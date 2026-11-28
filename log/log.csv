@@ -5963,3 +5963,33 @@
 2026-11-28 21:37:30;nsatz;n0825:nsatz;der Mut;Stoffel ist Legastheniker: Mit den neuen Hilfsmitteln hat er endlich den _____ gefunden, seine Texte zu veröffentlichen.;der Mut;fast;Mut;basamak:B2 | bicim:bos0 | not:m3 | R:0.94 | S:5.6 | ısınma | fazla artikel | sek:3 | ipucu:0
 2026-11-28 21:37:39;prod;w0480:prod;trotz;-e rağmen (+ Gen) | _____ Grippe bin ich zur Arbeit gegangen.;Tatlen;falsch;trotz;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
 2026-11-28 21:37:43;yeni;w0480;trotz;tanıtım;;neu;-e rağmen (+ Gen);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-28 21:37:52;prod;w0281:prod;komplett;eksiksiz | Die Wohnung ist jetzt _____ eingerichtet.;total;falsch;komplett;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-11-28 21:37:56;yeni;w0281;komplett;tanıtım;;neu;eksiksiz;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-28 21:38:03;abr;v230:abr;erleben;yaşamak, deneyimlemek;erfühlen;falsch;erleben (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2
+2026-11-28 21:38:08;yeni;v230;erleben;tanıtım;;neu;yaşamak, deneyimlemek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-28 21:38:16;wort;n1026:wort;der Schaden;hasar, zarar | Dafür bezahlt einem die Versicherung … _____, den man erleidet.;die Sorge;falsch;der Schaden;basamak:B2 | bicim:yaz0 | not:m1 | R:0.72 | S:0.3 | düzeltti | kelime yanlış | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-11-28 21:38:18;ayir;w0595~v177;eigen ~ sich eignen für;kendi (-ne ait);eigen;richtig;eigen;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-11-28 21:38:29;gram;g:temporal:22;temporal/seit-bis;Seitdem ich regelmäßig Sport ___, schlafe ich besser.;mache;richtig;mache;tur:akis | tür:wahl | z:1 | sek:11
+2026-11-28 21:38:45;satz;v063:satz;sich aufregen über;Er _____ sich über jede Kleinigkeit _____.;rege auf;fast;regt auf;basamak:B2 | bicim:bos0 | not:m2 | R:0.49 | S:0.2 | çekim | sek:10 | ipucu:0
+2026-11-28 21:38:48;abr;v230:abr;erleben;yaşamak, deneyimlemek;erleben;richtig;erleben (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:38:51;prod;w0480:prod;trotz;-e rağmen (+ Gen) | Beide Projekte konnten _____ des Widerstands nicht gestoppt werden.;trotz;richtig;trotz;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-11-28 21:38:54;prod;w0281:prod;komplett;eksiksiz | Erst seit 1945 ist die Krankheit aus Europa _____ verschwunden.;komplett;richtig;komplett;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-11-28 21:38:59;wort;n1026:wort;der Schaden;hasar, zarar;der Schaden;richtig;der Schaden;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.3 | tekrar:1 | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:38:59;tur;akis;Çalış;;;bitti;;cevap:14 | doğru:8 | küçük:2 | yanlış:4 | puan:106 | dk:2 | yeni:3 | seviye+:0 | tekrar:7 | ipucusuz:0 | gram:1/1
+2026-11-28 21:39:04;abr;v650:abr;wirken;"etki etmek; … görünmek";wirken;richtig;wirken;basamak:B2 | bicim:yaz0 | not:m3 | R:0.77 | S:0.4 | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:39:06;bed;v421:bed;raten;(birine) tavsiye etmek;raten;richtig;raten;basamak:B1 | bicim:sec | not:m3 | R:0.94 | S:3.5 | şık:v220/v531/v437 | çeldirici:biçim/biçim/biçim | sek:1
+2026-11-28 21:39:09;erk;n0383:erk;die Form;biçim, şekil;die Form;richtig;die Form;basamak:B1 | bicim:sec | not:m3 | R:0.94 | S:3.5 | şık:n0384/n1018/n0381 | çeldirici:biçim/karışma/biçim | sek:3
+2026-11-28 21:39:21;abr;v531:abr;treten;basmak, adım atmak;tetten;falsch;treten;basamak:B2 | bicim:yaz0 | not:m1 | R:0.78 | S:0.1 | düzeltti | sek:10 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:39:21;leech;v531;treten;basmak, adım atmak;;takiliyor;;günler:2026-11-23,2026-11-27,2026-11-28
+2026-11-28 21:39:27;bed;v368:bed;sich(D) leisten;(bir şeye) parası yetmek, kendine … almak;sich(D) leisten;richtig;sich(D) leisten;basamak:B1 | bicim:sec | not:m3 | R:0.94 | S:3.5 | şık:v366/v369/v432 | çeldirici:biçim/biçim/biçim | sek:6
+2026-11-28 21:39:42;gram;g:adjektiv:95;adjektiv/ohne;ich / esse / gern / frischen / Fisch / mit / Kartoffeln;ich esse gern frischen Kartoffeln mit Fisch;fast;Ich esse gern frischen Fisch mit Kartoffeln.;tur:akis | tür:ordnen | z:2 | kelime sırası | sek:10
+2026-11-28 21:39:49;satz;v211:satz;entstehen;Er _____ in den Wolken, wenn es sehr kalt ist und die Temperatur mindestens 12 Grad Celsius unter Null liegt.;entsteht;richtig;entsteht;basamak:B2 | bicim:bos0 | not:m3 | R:0.63 | S:1.6 | sek:7 | ipucu:0
+2026-11-28 21:39:57;wort;n1375:wort;der Wetterbericht;hava raporu;das Wetterbericht;fast;der Wetterbericht;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.76 | S:13.6 | kurtarma | kapı:7g | artikel das → der | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:40:01;abr;v531:abr;treten;basmak, adım atmak;treten;richtig;treten;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.1 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:40:07;bed;v282:bed;gebrauchen;„In einem reizüberfluteten Land“, wie Lefèvre es sagt, können eben alle ein wenig Ruhe gebrauchen.;kullanmak;richtig;kullanmak;basamak:B1 | bicim:metinde | not:m3 | R:0.94 | S:5.6 | şık:v281/v612/v422 | çeldirici:biçim/biçim/biçim | sek:6
+2026-11-28 21:40:11;prod;w0274:prod;kaum;neredeyse hiç | Ich kann Sie _____ verstehen. Bitte sprechen Sie lauter.;kaum;richtig;kaum;basamak:B2 | bicim:yaz0 | not:m3 | R:0.78 | S:2.8 | sek:3 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:40:16;prod;w0329:prod;mitten;ortasında (mitten in) | Wir haben eine Wohnung _____ in der Stadt.;mitten;richtig;mitten;basamak:B2 | bicim:yaz0 | not:m3 | R:0.93 | S:3.3 | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:40:16;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:2 | yanlış:1 | puan:92 | dk:1 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:0 | gram:0/1
+2026-11-28 21:40:25;nsatz;w0082:nsatz;daher;Die Familie meiner Mutter ist sehr groß, _____ habe ich viele Tanten.;deswegen;falsch;daher;basamak:B2 | bicim:bos | not:m1 | R:0.79 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:1
+2026-11-28 21:40:25;leech;w0082;daher;"bu yüzden; oradan";;takiliyor;;günler:2026-11-23,2026-11-27,2026-11-28
+2026-11-28 21:40:28;abr;v571:abr;verbieten;(birine bir şeyi) yasaklamak | Ich werde meinen Kindern das Rauchen _____.;verbieten;richtig;verbieten (Dat, Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.93 | S:3.0 | sek:4 | ipucu:0 | ipucu-tür:trcumle
