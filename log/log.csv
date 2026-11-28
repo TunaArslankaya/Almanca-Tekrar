@@ -5993,3 +5993,33 @@
 2026-11-28 21:40:25;nsatz;w0082:nsatz;daher;Die Familie meiner Mutter ist sehr groß, _____ habe ich viele Tanten.;deswegen;falsch;daher;basamak:B2 | bicim:bos | not:m1 | R:0.79 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:1
 2026-11-28 21:40:25;leech;w0082;daher;"bu yüzden; oradan";;takiliyor;;günler:2026-11-23,2026-11-27,2026-11-28
 2026-11-28 21:40:28;abr;v571:abr;verbieten;(birine bir şeyi) yasaklamak | Ich werde meinen Kindern das Rauchen _____.;verbieten;richtig;verbieten (Dat, Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.93 | S:3.0 | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:40:33;abr;v500:abr;steigen;"çıkmak, tırmanmak; artmak";steigen;richtig;steigen;basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:2.7 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:40:41;erk;w0472:erk;tief;Allerdings ist sie nicht sehr tief, denn sie gehört noch zum Schelf, dem Meeresboden direkt am Kontinent Europa.;derin;richtig;derin;basamak:B1 | bicim:metinde | not:m3 | R:0.79 | S:5.8 | şık:w0056/w0272/w0290 | çeldirici:karışma/bilinen/bilinen | sek:5
+2026-11-28 21:40:44;prod;w0082:prod;daher;"bu yüzden; oradan";daher;richtig;daher;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.1 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:40:49;gram;g:verbstellung:82;verbstellung/frage;___ ___ morgen Abend? – Ich weiß es noch nicht. (du · arbeiten);"Arbeitest ; du";richtig;"Arbeitest ; du";tur:akis | tür:luecke | z:2 | sek:5
+2026-11-28 21:40:56;satz;v688:satz;bewältigen;Wie _____ du den Stress vor den Prüfungen?;bewältigst;richtig;bewältigst;basamak:B2 | bicim:bos0 | not:m3 | R:0.61 | S:1.4 | sek:6 | ipucu:0
+2026-11-28 21:41:04;wort;n0236:wort;der Dialekt;lehçe, şive | Ich verstehe dich besser, wenn du nicht _____ sprichst.;der Dialet;fast;der Dialekt;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.77 | S:4.7 | kurtarma | kısmi | yazım | sek:6 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:41:08;abr;v644:abr;werfen;atmak, fırlatmak;werfen;richtig;werfen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:13.8 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:41:12;wort;n1358:wort;die Ware;mal, ürün;die Ware;richtig;die Ware;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:16.2 | kapı:14g | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:41:17;prod;w0595:prod;eigen;kendi (-ne ait);eignen;falsch;eigen;basamak:B2 | bicim:yaz0 | not:m1 | R:0.79 | S:0.7 | düzeltti | farklı | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:41:17;leech;w0595;eigen;kendi (-ne ait);;takiliyor;;günler:2026-11-04,2026-11-16,2026-11-28
+2026-11-28 21:41:33;nsatz;w0114:nsatz;durcheinander;Mein Zeitplan für diese Woche ist völlig _____.;kompliziert;falsch;durcheinander;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:15.8 | düzeltti | farklı | sek:12 | ipucu:1
+2026-11-28 21:41:46;abr;v695:abr;unterzeichnen;(resmî belge) imzalamak | Die beiden Länder _____ morgen ein Abkommen.;unterzeichnen;richtig;unterzeichnen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.94 | S:4.4 | sek:13 | ipucu:2 | ipucu-tür:trcumle
+2026-11-28 21:41:49;prod;w0595:prod;eigen;kendi (-ne ait);eigen;richtig;eigen;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.7 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:41:52;prod;w0114:prod;durcheinander;karmakarışık;durcheinander;richtig;durcheinander;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:15.8 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:41:52;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:11 | küçük:1 | yanlış:3 | puan:129 | dk:2 | yeni:0 | seviye+:3 | tekrar:14 | ipucusuz:6 | gram:1/1
+2026-11-28 21:41:56;wort;x1523:wort;das Gehirn;beyin | Wenn … _____ nicht richtig funktioniert, dann ist jemand zum Beispiel immer sehr traurig.;das Gehirn;richtig;das Gehirn;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.79 | S:5.7 | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-11-28 21:42:10;abr;v294:abr;sich gewöhnen an;(bir şeye) alışmak | Ich kann mich einfach nicht daran _____, so früh aufzustehen.;a;falsch;sich gewöhnen an (an + Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.92 | S:1.2 | düzeltti | sek:7 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-11-28 21:42:13;prod;w0109:prod;drüben;karşıda, öte tarafta;drüben;richtig;drüben;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:1.9 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:42:18;art;n0383:art;die Form;mit ___ Form [Dat];dem;falsch;der;basamak:A | bicim:artOb | not:a1 | R:0.76 | S:0.1 | hâl:Dat | artikel dem → der | sek:3
+2026-11-28 21:42:23;stamm;v588:stamm;verlassen;Er hat seine Frau _____.;verlassen;richtig;verlassen;basamak:K | bicim:kokSatz | not:k3 | R:0.78 | S:24.1 | kök:verlassen | sek:4
+2026-11-28 21:42:28;abr;v294:abr;sich gewöhnen an;(bir şeye) alışmak;sich gewöhnen an;richtig;sich gewöhnen an (an + Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:1.2 | tekrar:1 | hafıza:yazılmadı | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:42:37;gram;g:vergleich:115;vergleich/je-desto;Je mehr ich arbeite, desto mehr Geld ich verdiene.;verdiene.;richtig;Je mehr ich arbeite, desto mehr Geld verdiene ich.;tur:akis | tür:fehler | z:2 | ghost:0 | sek:8
+2026-11-28 21:42:42;prod;w0625:prod;ehrenamtlich;gönüllü (karşılıksız) | Sie arbeitet zweimal pro Woche _____ in einer Bibliothek.;ehrenamtlich;richtig;ehrenamtlich;basamak:B2 | bicim:yaz0 | not:m3 | R:0.78 | S:11.2 | kurtarma | kapı:7g | sek:5 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:42:44;art;n0168:art;die Beziehung;Beziehung;die;richtig;die Beziehung;basamak:A | bicim:artikel | not:a3 | R:0.79 | S:16.0 | sek:1
+2026-11-28 21:42:52;wort;n1076:wort;das Semester;dönem (üniversite) | … _____ beginnt im Oktober.;das Semestar;fast;das Semester;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.79 | S:2.0 | kısmi | yazım | sek:5 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:42:59;nsatz;n0758:nsatz;die Mannschaft;Fußball ist eine Sportart, bei der zwei _____ mit einem Ball spielen.;die Mannschaft;fast;Mannschaften;basamak:B2 | bicim:bos0 | not:m2 | R:0.91 | S:10.5 | kapı:7g | artikel / ek | sek:4 | ipucu:0
+2026-11-28 21:43:03;prod;w0597:prod;selbe;aynı (im selben Haus);selbe;richtig;selbe;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:16.1 | kapı:14g | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-11-28 21:43:03;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:2 | yanlış:2 | puan:104 | dk:1 | yeni:0 | seviye+:1 | tekrar:11 | ipucusuz:2 | gram:1/1
+2026-11-28 21:43:08;art;x1557;das Vorurteil;kural kartı;;neu;das Vorurteil;bicim:kuralKart | kural:son parça: Urteil | örnek:n1292 | kanca | sek:4
+2026-11-28 21:43:11;art;x1557:art;das Vorurteil;für ___ Vorurteil [Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:6.4 | hâl:Akk | sek:2
