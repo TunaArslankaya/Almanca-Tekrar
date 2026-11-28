@@ -5946,3 +5946,20 @@
 2026-11-27 20:09:00;leech;w0195;genauso;tıpkı, aynı şekilde;;takiliyor;;günler:2026-11-17,2026-11-19,2026-11-27
 2026-11-27 20:09:04;prod;w0325:prod;mild;"ılık; yumuşak";mild;richtig;mild;basamak:B2 | bicim:yaz | not:m4 | R:0.87 | S:37.9 | sek:4 | ipucu:2 | ipucu-tür:tr
 2026-11-27 20:09:10;wort;n0521:wort;die Haut;cilt, deri;die Haze;falsch;die Haut;basamak:B2 | bicim:yaz0 | not:m1 | R:0.82 | S:0.1 | düzeltti | kelime yanlış | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-11-27 20:09:10;leech;n0521;die Haut;cilt, deri;;takiliyor;;günler:2026-11-20,2026-11-26,2026-11-27
+2026-11-27 20:09:17;wort;n0496:wort;die Gymnastik;jimnastik;das Gymnastik;fast;die Gymnastik;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.73 | S:9.6 | kurtarma | kapı:7g | artikel das → die | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-11-27 20:09:22;prod;w0626:prod;bedürftig;muhtaç, yoksul | Für ein Stipendium musst du nachweisen, dass du _____ bist.;bedürftig;richtig;bedürftig;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.3 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-11-27 20:09:25;prod;w0195:prod;genauso;tıpkı, aynı şekilde | Katarina sieht _____ aus wie ihre Schwester.;genauso;richtig;genauso;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.6 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:trcumle
+2026-11-27 20:09:36;nsatz;w0165:nsatz;feucht;Die Wäsche ist noch _____, sie muss noch trocknen.;mild;falsch;feucht;basamak:B3 | bicim:bos | not:m1 | R:0.77 | S:1.1 | zor | düzeltti | farklı | sek:8 | ipucu:1
+2026-11-27 20:09:42;abr;v288:abr;gelten;geçerli olmak;gilten;fast;gelten;basamak:B2 | bicim:yaz0 | not:m3 | R:0.81 | S:5.9 | kısmi | yazım | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-11-27 20:09:51;wort;n0521:wort;die Haut;cilt, deri | … _____ ist ganz glatt und weich.;der Hate;falsch;die Haut;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.1 | tekrar:1 | hafıza:yazılmadı | düzeltti | kelime yanlış | sek:7 | ipucu:0 | ipucu-tür:trcumle
+2026-11-27 20:09:58;wort;n0691:wort;die Kunst;sanat | Musik ist … _____ mit Tönen.;die Kunst;richtig;die Kunst;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.81 | S:2.9 | sek:6 | ipucu:2 | ipucu-tür:decumle
+2026-11-27 20:10:07;wort;x1576:wort;der Bundestag;Federal Meclis;die Bundeswa;falsch;der Bundestag;basamak:B2 | bicim:yaz0 | not:m1 | R:0.75 | S:0.8 | düzeltti | kelime yanlış | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-11-27 20:10:10;prod;w0165:prod;feucht;nemli | Die Wäsche ist noch _____.;feucht;richtig;feucht;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:1.1 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:2 | ipucu-tür:trcumle
+2026-11-27 20:10:10;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:7 | küçük:2 | yanlış:6 | puan:95 | dk:2 | yeni:0 | seviye+:3 | tekrar:15 | ipucusuz:5
+2026-11-28 21:37:16;gram;g:temporal;Temporale Nebensätze: als, wenn, bevor, nachdem, während, seit, bis;oto;;acildi;;b1:2
+2026-11-28 21:37:22;abr;v146:abr;bieten;(birine bir şey) sunmak, teklif etmek | Wie viel _____ Sie für das Fahrrad?;bieten;richtig;bieten (Dat, Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.94 | S:5.6 | ısınma | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-11-28 21:37:24;abr;v586:abr;verlangen;talep etmek;verlangen;richtig;verlangen (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.94 | S:5.6 | ısınma | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-11-28 21:37:30;nsatz;n0825:nsatz;der Mut;Stoffel ist Legastheniker: Mit den neuen Hilfsmitteln hat er endlich den _____ gefunden, seine Texte zu veröffentlichen.;der Mut;fast;Mut;basamak:B2 | bicim:bos0 | not:m3 | R:0.94 | S:5.6 | ısınma | fazla artikel | sek:3 | ipucu:0
+2026-11-28 21:37:39;prod;w0480:prod;trotz;-e rağmen (+ Gen) | _____ Grippe bin ich zur Arbeit gegangen.;Tatlen;falsch;trotz;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-11-28 21:37:43;yeni;w0480;trotz;tanıtım;;neu;-e rağmen (+ Gen);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
