@@ -6052,3 +6052,30 @@
 2026-11-29 11:45:39;abr;v184:abr;sich einigen auf;Grup bir restoran üzerinde anlaşıyor. | (bir şeyde) anlaşmak, uzlaşmak;sich eignen auf ;falsch;sich einigen auf (auf + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.98 | S:0.7 | ısınma | düzeltti | sek:7 | ipucu:2
 2026-11-29 11:45:39;leech;v184;sich einigen auf;(bir şeyde) anlaşmak, uzlaşmak;;takiliyor;;günler:2026-10-15,2026-11-28,2026-11-29
 2026-11-29 11:45:43;abr;v592:abr;sich verletzen;yaralanmak;sich verletzen;richtig;sich verletzen;basamak:B2 | bicim:yaz | not:m4 | R:0.98 | S:4.0 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-29 11:45:57;wort;n1064:wort;der Schutz;koruma | Alle reden heute über … _____ der Umwelt.;sichern;falsch;der Schutz;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:11 | ipucu:2 | ipucu-tür:trcumle
+2026-11-29 11:46:01;yeni;n1064;der Schutz;tanıtım;;neu;koruma;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-11-29 11:46:12;wort;n1287:wort;die Unterstützung;destek | Ich nehme … _____ gern an.;die Unterchads;falsch;die Unterstützung;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-11-29 11:46:16;yeni;n1287;die Unterstützung;tanıtım;;neu;destek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-29 11:46:29;yeni;v445;schätzen;tanıtım;;neu;"tahmin etmek; takdir etmek";basamak:B0 | bicim:tanit | not:- | parti | sek:13
+2026-11-29 11:46:32;art;n0496;die Gymnastik;kural kartı;;neu;die Gymnastik;bicim:kuralKart | kural:-ik | örnek:n0682,n0914,n0327 | kanca | sek:3
+2026-11-29 11:46:34;art;n0496:art;die Gymnastik;___ Gymnastik am Morgen tut mir gut. [Nom/Akk];Die;richtig;Die;basamak:A | bicim:artOb | not:a3 | R:0.51 | S:0.1 | hâl:Nom/Akk | sek:2
+2026-11-29 11:46:42;nsatz;w0485:nsatz;überhaupt;Du willst mit meinem Auto fahren? Hast du _____ einen Führerschein?;überhaupt;richtig;überhaupt;basamak:B2 | bicim:bos | not:m4 | R:0.76 | S:1.1 | sek:4 | ipucu:1
+2026-11-29 11:46:55;gram;g:plusquamperfekt:1;plusquamperfekt/bildung;Als ich am Bahnhof ankam, ___ der Zug schon ___. (abfahren);"war ; abgefahren";richtig;"war ; abgefahren";tur:akis | tür:luecke | z:1 | sek:13
+2026-11-29 11:47:06;nsatz;n0967:nsatz;das Recht;Die Rechnung stimmt nicht? Dann haben Sie das _____, das Geld zurückzubekommen.;das Recht;richtig;Recht;basamak:B2 | bicim:bos0 | not:m3 | R:0.49 | S:0.6 | fazla artikel | sek:3 | ipucu:0 | öneri:fast
+2026-11-29 11:47:16;abr;v184:abr;sich einigen auf;(bir şeyde) anlaşmak, uzlaşmak | Können wir uns darauf _____?;einigen auf;falsch;sich einigen auf (auf + Akk);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.7 | tekrar:1 | hafıza:yazılmadı | düzeltti | dönüşlü, sich eksik | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-11-29 11:47:20;wort;n1064:wort;der Schutz;koruma | Studienleiter Ege sagt: Langfristig will man … _____ medizinisch nachbilden.;der Schutz;richtig;der Schutz;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-11-29 11:47:31;abr;v445:abr;schätzen;"tahmin etmek; takdir etmek";salgen;falsch;schätzen (Akk);basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ikinci | düzeltti | sek:7 | ipucu:0 | ipucu-tür:tr
+2026-11-29 11:47:31;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:100 | dk:2 | yeni:3 | seviye+:1 | tekrar:7 | ipucusuz:3 | gram:1/1
+2026-11-29 11:47:37;art;n0383:art;die Form;wegen ___ Form [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.75 | S:0.6 | hâl:Gen | sek:2
+2026-11-29 11:47:48;nsatz;w0108:nsatz;drinnen;Ist jemand _____?;da;falsch;drinnen;basamak:B3 | bicim:bos | not:m1 | R:0.79 | S:0.8 | zor | düzeltti | farklı | sek:3 | ipucu:1
+2026-11-29 11:47:52;erk;w0281:erk;komplett;Außerdem kann eine KI verschiedene Geräte zu einem großen Netzwerk verbinden, das sich nur schwer komplett abschalten lässt.;eksiksiz;richtig;eksiksiz;basamak:B1 | bicim:metinde | not:m3 | R:0.97 | S:4.2 | şık:w0280/w0282/w0504 | çeldirici:biçim/biçim/bilinen | sek:3
+2026-11-29 11:47:55;erk;w0480:erk;trotz;-e rağmen (+ Gen);trotz;richtig;trotz;basamak:B1 | bicim:sec | not:m3 | R:0.97 | S:3.0 | şık:w0541/w0138/w0533 | çeldirici:bilinen/bilinen/bilinen | sek:3
+2026-11-29 11:47:59;art;n0967:art;das Recht;Recht;die;falsch;das Recht;basamak:A | bicim:artikel | not:a1 | R:0.77 | S:0.7 | artikel die → das | sek:2
+2026-11-29 11:47:59;leech;n0967;das Recht;"hak; hukuk";;takiliyor;;günler:2026-11-16,2026-11-18,2026-11-29
+2026-11-29 11:48:04;gram;g:zweiteilig:68;zweiteilig/zwar;Mein Mitbewohner ist ___ manchmal laut, ___ er ist sehr hilfsbereit.;"zwar ; aber";richtig;"zwar ; aber";tur:akis | tür:luecke | z:2 | ghost:2 | sek:5
+2026-11-29 11:48:13;satz;v430:satz;reichen;Im Mittelalter konnten sich nur _____ Leute farbige Stoffe leisten.;reichnen;fast;reiche;basamak:B2 | bicim:bos0 | not:m2 | R:0.47 | S:0.3 | çekim | sek:5 | ipucu:0
+2026-11-29 11:48:31;wort;n0780:wort;die Menge;"miktar; kalabalık | Wir haben noch … _____ Zeit.";die Mehre;falsch;die Menge;basamak:B2 | bicim:yaz0 | not:m1 | R:0.80 | S:1.0 | kurtarma | düzeltti | kelime yanlış | sek:15 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:48:56;prod;w0163:prod;fest;sağlam, sabit | Als wir nach Hause kamen, haben die Kinder schon _____ geschlafen.;fall;falsch;fest;basamak:B2 | bicim:yaz0 | not:m1 | R:0.80 | S:1.0 | düzeltti | farklı | sek:22 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:49:03;satz;v230:satz;erleben;„Wir _____ jetzt, dass wir mitten im menschengemachten Klimawandel sind“, sagt Umweltminister Carsten Schneider (SPD).;erleben;richtig;erleben;basamak:B2 | bicim:bos0 | not:m3 | R:0.97 | S:4.2 | sek:7 | ipucu:0
+2026-11-29 11:49:11;abr;v294:abr;sich gewöhnen an;(bir şeye) alışmak | Ich kann mich nicht … das Essen _____.;sich gewöhnen an;richtig;sich gewöhnen an (an + Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.94 | S:1.8 | sek:8 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:49:13;wort;n0780:wort;die Menge;"miktar; kalabalık | Ich kenne schon … _____ Leute in der Stadt.";die Menge;richtig;die Menge;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:1.0 | tekrar:1 | sek:3 | ipucu:0 | ipucu-tür:decumle
