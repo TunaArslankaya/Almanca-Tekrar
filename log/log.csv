@@ -6109,3 +6109,33 @@
 2026-11-29 11:52:24;gram;g:vergleich:57;vergleich/als-wie;Mein Handy ist genauso alt ___ deins.;wie;richtig;wie;tur:akis | tür:luecke | z:2 | ghost:2 | sek:3
 2026-11-29 11:52:28;prod;w0599:prod;eingespannt sein;çok meşgul olmak (iş yüzünden);eingespannt sein;richtig;eingespannt sein;basamak:B2 | bicim:yaz | not:m4 | R:0.80 | S:11.9 | kurtarma | sek:4 | ipucu:2 | ipucu-tür:tr
 2026-11-29 11:52:33;wort;n0436:wort;das Gefühl;duygu, his | Liebe ist … _____ von starker Zuneigung und Verbundenheit zwischen zwei Menschen.;das Gefühl;richtig;das Gefühl;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.89 | S:12.9 | sek:5 | ipucu:2 | ipucu-tür:decumle
+2026-11-29 11:52:38;wort;n1353:wort;die Wahl;seçim | Vor … _____ stellen sich die Menschen vor, die gewählt werden wollen.;die Wahl;richtig;die Wahl;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.88 | S:3.0 | sek:5 | ipucu:0 | ipucu-tür:decumle
+2026-11-29 11:52:44;prod;w0640:prod;ausgewogen;dengeli (beslenme, oran) | Das Mittagessen in der Mensa ist nicht immer _____.;ausgewogen;richtig;ausgewogen;basamak:B2 | bicim:yaz0 | not:m3 | R:0.77 | S:1.2 | sek:5 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:52:48;abr;v654:abr;sich wundern über;(bir şeye) şaşırmak;sich wundern über;richtig;sich wundern über (über + Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.2 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-11-29 11:52:51;nsatz;w0515:nsatz;verwandt;Anders ist das, wenn ein Mann und eine Frau schon immer miteinander _____ waren, weil sie zur selben Familie gehören.;verwandt;richtig;verwandt;basamak:B2 | bicim:bos0 | not:m3 | R:0.87 | S:5.8 | sek:3 | ipucu:0
+2026-11-29 11:52:51;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:10 | küçük:1 | yanlış:1 | puan:123 | dk:1 | yeni:0 | seviye+:3 | tekrar:11 | ipucusuz:3 | gram:1/1
+2026-11-29 11:52:55;art;n1000:art;das Risiko;Risiko;das;richtig;das Risiko;basamak:A | bicim:artikel | not:a3 | R:0.80 | S:1.4 | sek:2
+2026-11-29 11:52:57;prod;w0081:prod;dagegen;buna karşı;dagegen;richtig;dagegen;basamak:B2 | bicim:yaz0 | not:m3 | R:0.87 | S:2.1 | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-11-29 11:53:31;abr;v191:abr;einsetzen;kullanmak, devreye sokmak;entstehen;falsch;einsetzen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.86 | S:1.1 | düzeltti | sek:29 | ipucu:2 | ipucu-tür:tr
+2026-11-29 11:53:41;prod;w0279:prod;knapp;"kıt; ucu ucuna | Mach schnell. Die Zeit ist _____.";weing;falsch;knapp;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-11-29 11:53:45;yeni;w0279;knapp;tanıtım;;neu;"kıt; ucu ucuna";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-29 11:53:49;yeni;v662;zerstören;tanıtım;;neu;yok etmek, tahrip etmek;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-11-29 11:53:51;art;n0232:art;der Gedanke;wegen ___ Gedankens [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.69 | S:0.6 | hâl:Gen | sek:1
+2026-11-29 11:54:04;wort;n0903:wort;die Pflicht;görev, yükümlülük | Als Autofahrer müssen Sie eine Versicherung haben. Das ist _____.;Pernad;falsch;die Pflicht;basamak:B2 | bicim:yaz0 | not:m1 | R:0.86 | S:0.1 | düzeltti | kelime yanlış | sek:9 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:54:04;leech;n0903;die Pflicht;görev, yükümlülük;;takiliyor;;günler:2026-11-26,2026-11-28,2026-11-29
+2026-11-29 11:54:10;gram;g:zweiteilig:62;zweiteilig/kontrast;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;hata yok;richtig;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;tur:akis | tür:fehler | z:1 | sek:6
+2026-11-29 11:54:29;wort;n0448:wort;die Gemeinschaft;topluluk | Wir leben in … _____ mit vielen Kulturen.;die Gemeinschaft;richtig;die Gemeinschaft;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.80 | S:7.7 | kurtarma | kapı:7g | sek:18 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:54:33;abr;v662:abr;zerstören;yok etmek, tahrip etmek;zerstören;richtig;zerstören (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-11-29 11:54:36;abr;v191:abr;einsetzen;kullanmak, devreye sokmak;einsetzen;richtig;einsetzen (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:1.1 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-11-29 11:54:39;prod;w0279:prod;knapp;"kıt; ucu ucuna | Die Fahrt war kurz. Nur _____ eine Stunde.";knapp;richtig;knapp;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:2 | ipucu:0 | ipucu-tür:decumle
+2026-11-29 11:54:43;wort;n0903:wort;die Pflicht;görev, yükümlülük | Auch die Opposition im Bundestag ist gegen … neu… _____ zum Wehr- oder Zivildienst.;die Pflicht;richtig;die Pflicht;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.1 | tekrar:1 | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-11-29 11:54:43;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:0 | yanlış:3 | puan:96 | dk:2 | yeni:2 | seviye+:0 | tekrar:8 | ipucusuz:0 | gram:1/1
+2026-11-29 11:54:47;art;n0973;der Regen;kural kartı;;neu;der Regen;bicim:kuralKart | kanca | sek:3
+2026-11-29 11:54:49;art;n0973:art;der Regen;mit ___ Regen [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.79 | S:6.1 | hâl:Dat | sek:2
+2026-11-29 11:54:56;wort;n1407:wort;das Zeichen;işaret | „Baum“ oder „tree“ ist also … _____ oder das Symbol für die Sache selbst.;das Zeichnen;falsch;das Zeichen;basamak:B2 | bicim:yaz0 | not:m1 | R:0.86 | S:0.5 | düzeltti | kelime yanlış | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-11-29 11:55:01;prod;w0493:prod;unbedingt;mutlaka | Wenn du in Hamburg bist, musst du dir _____ den Hafen ansehen.;unbedingt;richtig;unbedingt;basamak:B2 | bicim:yaz0 | not:m3 | R:0.85 | S:2.7 | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-11-29 11:55:12;wort;n0772:wort;die Medizin;"tıp; ilaç | Du musst noch … _____ nehmen.";die Medikamment;falsch;die Medizin;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-11-29 11:55:16;yeni;n0772;die Medizin;tanıtım;;neu;"tıp; ilaç";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-29 11:55:24;yeni;w0259;inzwischen;tanıtım;;neu;"bu arada; artık";basamak:B0 | bicim:tanit | not:- | parti | sek:7
+2026-11-29 11:55:28;art;n1372:art;der Wert;___ Wert meines alten Autos ist sehr gering. [Nom];Der;richtig;Der;basamak:A | bicim:artOb | not:a3 | R:0.79 | S:8.5 | hâl:Nom | sek:4
+2026-11-29 11:55:35;prod;w0461:prod;statt;yerine (+ Gen) | Der Intensivkurs findet täglich von 9 bis 12 Uhr _____.;statt;richtig;statt;basamak:B2 | bicim:yaz0 | not:m3 | R:0.84 | S:4.5 | sek:7 | ipucu:0 | ipucu-tür:trcumle
