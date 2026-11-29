@@ -360,3 +360,5 @@ v701 | Heute habe ich mir ein Stück Kuchen gegönnt. | Bugün kendime bir dilim
 v701 | Sie gönnt sich nie etwas, weil sie immer spart. | O (kadın) kendine hiçbir şey ısmarlamıyor, çünkü hep tasarruf ediyor.
 v701 | Nach der langen Woche haben wir uns ein gutes Essen gegönnt. | Uzun haftanın ardından kendimize güzel bir yemek ısmarladık.
 v294 | Ich kann mich einfach nicht daran gewöhnen, so früh aufzustehen. | Bu kadar erken kalkmaya bir türlü alışamıyorum.
+v294 | Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | Üç ay sonra Bremen'deki havaya alıştım.
+v294 | Gewöhnst du dich langsam an die deutsche Sprache? | Yavaş yavaş Almancaya alışıyor musun?

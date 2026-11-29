@@ -80,4 +80,8 @@ window.KANCA = {
   w0195: "genauso → GENAU + so: tam öyle; tek kelime yazılır",
   n0179: "der Blitz → BLİTZ: 'blits' flaş gibi çakar = şimşek; der = mavi gök",
   n0047: "der Antrag → AN + Trag: dilekçeyi (başvuruyu) memura 'taşıyıp' sunarsın; der (mavi dosya)",
+  n0521: "die Haut → HAVUT gibi: havuta girince cildin ıslanır = cilt; die (kırmızı) ten",
+  v531: "treten → TRETEN: 'tren' gibi, trene basarak binersin = basmak, adım atmak (Fuß treten)",
+  w0082: "daher → DA-HER: 'da' (orada) + 'her' (buradan): oradan buraya geldi, bu yüzden; deswegen ile aynı anlamda",
+  w0595: "eigen → AYGEN: 'ay-gen' = ayın geni bana ait, kendime ait = eigen (mein eigenes Zimmer); eignen ≠ eigen",
 };

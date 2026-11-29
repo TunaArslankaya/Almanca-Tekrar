@@ -5282,3 +5282,5 @@ Bitte entfernen Sie Ihre Fahrräder aus dem Hausflur. | der Hausflur = apartman 
 Er hat den Fleck mit Salz entfernt. | der Fleck = leke; das Salz = tuz
 Der Zaun soll verhindern, dass Kinder auf die Straße laufen. | der Zaun = çit
 Wir müssen verhindern, dass sich das Problem wiederholt. | sich wiederholen = tekrarlanmak
+Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | das Wetter = hava; der Monat = ay
+Gewöhnst du dich langsam an die deutsche Sprache? | langsam = yavaş yavaş; die Sprache = dil

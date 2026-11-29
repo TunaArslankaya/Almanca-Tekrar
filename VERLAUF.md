@@ -529,3 +529,11 @@ Son incelenen log satırı değişmedi (bu not uygulama / içerik değişikliği
 - Kancalar: 13 takılan kelime (fließend, hageln, Bedürfnis, unterschreiben, drinnen, ebenfalls, sogar, verwandt, verhindern, genauso, Blitz, Antrag). Cümleler: unterscheiden, entfernen, verhindern ×2 (saetze.txt + glossen). DW metni (Endlager) sözlüğünde Goethe B1 listesinde olan kelime bulunamadı, ekleme yapılmadı.
 - Dikkat: 14 `dikkat;cok-yanlis`, 32 `leech` satırı; Ünite 4 / sosyal konu kelimeleri (Gerechtigkeit, Ehrlichkeit, Solidarität) 15–27.11'de tekrar tekrar takılıyor.
 Son incelenen log satırı: 2026-11-27 20:09:10
+
+**2026-11-29 (gece işi, otomatik; 27.11 20:09 → 28.11 21:46, 97 satır)**
+- Düzeltme: `daten/feedback.js`'e 33 düzeltme (yazma, boşluk, gramer, art). Sistem hatası olarak işaretlenenler: deswegen = daher (w0082 nsatz), zwei Mannschaften (çoğul), „an einigen Orten“ (v184 boşluğu fiile bağlanmış). Seçmeli yanlışlar tek tek yazılmadı.
+- Tekrarlayan hata: (1) artikel (das Gymnastik, das Maschine, das Wetterbericht; mit + Dat dişil: dem → der), (2) benzer / başka kelime (eignen / eigen / einigen, die Flucht / weglassen, Schaden / Sorge), (3) yazım (gilten, tetten, Dialet, Semestar).
+- Gramer: `bilmiyorum` etiketli gram satırı yok. Yoklamada bilip sonra yanlış yapılan kelime yok. `cumle` / `ceviri` satırı yok.
+- Kancalar: Haut, treten, daher, eigen. Cümle: sich gewöhnen an (bilmiyorum) x2 (saetze_refl + glossen). DW metni sözlüğünde (Dackel, Endlager) listede olan kelime bulunamadı.
+- Dikkat: 1 `dikkat;cok-yanlis`, 4 `leech` (Haut, treten, daher, eigen).
+Son incelenen log satırı: 2026-11-28 21:46:42
