@@ -6168,3 +6168,4 @@
 2026-11-29 11:59:13;abr;v605:abr;verschreiben;(birine ilaç) yazmak | Können Sie mir etwas gegen Husten _____?;verschreiben;richtig;verschreiben (Dat, Akk);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:2.0 | tekrar:1 | hafıza:yazılmadı | sek:5 | ipucu:2 | ipucu-tür:trcumle
 2026-11-29 11:59:16;wort;n0371:wort;die Flucht;kaçış;die Flucht;richtig;die Flucht;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.1 | tekrar:1 | sek:3 | ipucu:0 | ipucu-tür:tr
 2026-11-29 11:59:16;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:8 | küçük:1 | yanlış:6 | puan:93 | dk:2 | yeni:0 | seviye+:0 | tekrar:14 | ipucusuz:2 | gram:1/1
+2026-11-30 20:40:44;wort;n0229:wort;die Daten;veriler (çoğul);die Daten;richtig;die Daten;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:46.1 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
