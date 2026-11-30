@@ -6182,3 +6182,30 @@
 2026-11-30 23:50:40;art;n0433;die Geduld;kural kartı;;neu;die Geduld;bicim:kuralKart | kanca | sek:3
 2026-11-30 23:50:43;art;n0433:art;die Geduld;wegen ___ Geduld [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.74 | S:3.3 | hâl:Gen | sek:2
 2026-11-30 23:50:53;wort;n0371:wort;die Flucht;kaçış | Die Menschen sind auf … _____ und bitten um Asyl.;der Flucht;fast;die Flucht;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.65 | S:0.5 | artikel der → die | sek:8 | ipucu:0 | ipucu-tür:trcumle
+2026-11-30 23:51:03;nsatz;n0168:nsatz;die Beziehung;Wir haben gute _____ zu unseren Nachbarn.;Behaltnis;falsch;Beziehungen;basamak:B2 | bicim:bos0 | not:m1 | R:0.94 | S:1.0 | düzeltti | farklı | sek:7 | ipucu:0
+2026-11-30 23:51:14;nsatz;w0047:nsatz;begeistert;Nicht alle waren von dem Vorschlag _____.;beas;falsch;begeistert;basamak:B2 | bicim:bos0 | not:m1 | R:0.94 | S:1.0 | düzeltti | farklı | sek:7 | ipucu:0
+2026-11-30 23:51:25;wort;n0255:wort;der Druck;"baskı; basınç | Vor der Prüfung stehe ich unter groß… _____.";die Drucke;fast;der Druck;basamak:B2 | bicim:yaz0 | not:m2,a1 | R:0.93 | S:10.0 | kapı:7g | çekim, artikel die → der | sek:9 | ipucu:0 | ipucu-tür:trcumle
+2026-11-30 23:51:40;gram;g:zweiteilig:115;zweiteilig/sowohl;wir / brauchen / sowohl / Ihren Pass / als auch / Ihr Visum;wir brauchen sowohl Ihren Pass als auch Ihr Visum;richtig;Wir brauchen sowohl Ihren Pass als auch Ihr Visum.;tur:akis | tür:ordnen | z:2 | ghost:0 | sek:14
+2026-11-30 23:51:48;nsatz;w0026:nsatz;anwesend;Heute sind nur zwölf Schüler _____, die anderen sind krank.;dabei;falsch;anwesend;basamak:B2 | bicim:bos | not:m1 | R:0.67 | S:0.4 | düzeltti | farklı | sek:4 | ipucu:1
+2026-11-30 23:51:54;wort;n0168:wort;die Beziehung;ilişki | Eltern haben … besonder… _____ zu ihren Kindern, auch besondere Rechte und Pflichten.;die Beziehung;richtig;die Beziehung;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:1.0 | tekrar:1 | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-11-30 23:51:59;abr;v572:abr;verbinden;"bağlamak; (yarayı) sarmak";verbinden;richtig;verbinden (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.78 | S:3.0 | kurtarma | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-11-30 23:52:09;prod;w0047:prod;begeistert;çok hevesli, hayran (von + D: -e);bedasda;falsch;begeistert;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:1.0 | tekrar:1 | hafıza:yazılmadı | düzeltti | farklı | sek:6 | ipucu:0 | ipucu-tür:tr
+2026-11-30 23:52:19;art;n1000:art;das Risiko;Ich nehme keinen Kredit auf. ___ Risiko ist mir zu hoch. [Akk];Die;falsch;das;basamak:A | bicim:artOb | not:a1 | R:0.90 | S:0.4 | hâl:Akk | artikel die → das | sek:7
+2026-11-30 23:52:19;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-11-30 23:52:27;abr;v691:abr;herausfinden;bulup çıkarmak, öğrenmek | Wir müssen _____, wer den Fehler gemacht hat.;herausfinden;richtig;herausfinden (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.93 | S:13.1 | kapı:7g | sek:8 | ipucu:0 | ipucu-tür:trcumle
+2026-11-30 23:52:31;prod;w0026:prod;anwesend;orada bulunan, hazır | Ist Herr Weber heute _____ oder ist er im Urlaub?;anwesend;richtig;anwesend;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.4 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:trcumle
+2026-11-30 23:52:31;tur;akis;Çalış;;;bitti;;cevap:13 | doğru:6 | küçük:2 | yanlış:5 | puan:90 | dk:2 | yeni:0 | seviye+:0 | tekrar:12 | ipucusuz:0 | gram:1/1
+2026-11-30 23:52:35;art;n0474:art;das Gewitter;mit ___ Gewitter [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:10.9 | hâl:Dat | sek:3
+2026-11-30 23:52:41;bed;v445:bed;schätzen;schätzen;parlamak / … gibi görünmek;falsch;tahmin etmek;basamak:B1 | bicim:anla | not:m1 | R:0.73 | S:0.1 | şık:v459/v443/v447 | çeldirici:biçim/biçim/biçim | sek:3
+2026-11-30 23:52:44;erk;n0772:erk;die Medizin;tıp;die Medizin;richtig;die Medizin;basamak:B1 | bicim:sec | not:m3 | R:0.93 | S:3.8 | şık:n0800/n0770/n0771 | çeldirici:karışma/biçim/karışma | sek:3
+2026-11-30 23:53:01;wort;n0426:wort;das Gebiet;bölge | Die Zeitschrift berichtet regelmäßig über Fortschritte auf … _____ der Medizin.;die Erfindung;falsch;das Gebiet;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:14 | ipucu:2 | ipucu-tür:trcumle
+2026-11-30 23:53:05;yeni;n0426;das Gebiet;tanıtım;;neu;bölge;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-30 23:53:18;wort;x1579:wort;der Bürgermeister;belediye başkanı | … _____ will entschlossen gegen die Wohnungsnot kämpfen.;Meister;falsch;der Bürgermeister;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-11-30 23:53:22;yeni;x1579;der Bürgermeister;tanıtım;;neu;belediye başkanı;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-30 23:53:27;erk;w0259:erk;inzwischen;bu arada;inzwischen;richtig;inzwischen;basamak:B1 | bicim:sec | not:m3 | R:0.93 | S:3.8 | şık:w0266/w0329/w0094 | çeldirici:bilinen/bilinen/bilinen | sek:5
+2026-11-30 23:53:30;art;n0994;das Rezept;kural kartı;;neu;das Rezept;bicim:kuralKart | kanca | sek:3
+2026-11-30 23:53:32;art;n0994:art;das Rezept;wegen ___ Rezepts [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:8.9 | hâl:Gen | sek:2
+2026-11-30 23:53:42;abr;v445:abr;schätzen;"tahmin etmek; takdir etmek";stützen;falsch;schätzen (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.1 | tekrar:1 | hafıza:yazılmadı | düzeltti | sek:6 | ipucu:0 | ipucu-tür:tr
+2026-11-30 23:54:17;gram;g:temporal:39;temporal/bevor;Sınava girmeden önce çok çalışmam lazım.;Bevor ich die Prüfung gehe, muss ich viel Lernen;richtig;Bevor ich die Prüfung mache, muss ich viel lernen.;tur:akis | tür:ceviri | z:2 | öneri:falsch | sek:20
+2026-11-30 23:54:25;wort;n0426:wort;das Gebiet;bölge | … _____ nennt man Tropen.;die Gedas;falsch;das Gebiet;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ikinci | düzeltti | kelime yanlış | sek:5 | ipucu:0 | ipucu-tür:decumle
+2026-11-30 23:54:25;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
