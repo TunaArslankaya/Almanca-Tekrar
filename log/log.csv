@@ -6209,3 +6209,6 @@
 2026-11-30 23:54:17;gram;g:temporal:39;temporal/bevor;Sınava girmeden önce çok çalışmam lazım.;Bevor ich die Prüfung gehe, muss ich viel Lernen;richtig;Bevor ich die Prüfung mache, muss ich viel lernen.;tur:akis | tür:ceviri | z:2 | öneri:falsch | sek:20
 2026-11-30 23:54:25;wort;n0426:wort;das Gebiet;bölge | … _____ nennt man Tropen.;die Gedas;falsch;das Gebiet;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ikinci | düzeltti | kelime yanlış | sek:5 | ipucu:0 | ipucu-tür:decumle
 2026-11-30 23:54:25;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-11-30 23:54:31;wort;x1579:wort;der Bürgermeister;belediye başkanı | Außerdem arbeiten dort … _____ und die Verwaltung: der Chef der Stadt und seine Mitarbeiter.;der Bürgermeister;richtig;der Bürgermeister;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:6 | ipucu:0 | ipucu-tür:decumle
+2026-11-30 23:54:36;nsatz;w0057:nsatz;bereits;Bitte melde dich bei Frau Kaiser. Sie hat _____ dreimal angerufen.;bereits;richtig;bereits;basamak:B2 | bicim:bos0 | not:m3 | R:0.55 | S:0.6 | sek:2 | ipucu:0
+2026-11-30 23:54:36;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:79 | dk:2 | yeni:2 | seviye+:0 | tekrar:7 | ipucusuz:0 | gram:1/1
