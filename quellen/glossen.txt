@@ -5284,3 +5284,13 @@ Der Zaun soll verhindern, dass Kinder auf die Straße laufen. | der Zaun = çit
 Wir müssen verhindern, dass sich das Problem wiederholt. | sich wiederholen = tekrarlanmak
 Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | das Wetter = hava; der Monat = ay
 Gewöhnst du dich langsam an die deutsche Sprache? | langsam = yavaş yavaş; die Sprache = dil
+Jeder Mensch hat das Recht auf Bildung. | die Bildung = eğitim
+Du hast das Recht, die Aussage zu verweigern. | die Aussage = ifade; verweigern = reddetmek
+Meine Schwester studiert Recht in Bremen. | studieren = üniversitede okumak
+Als Mieter hat man Rechte und Pflichten. | der Mieter = kiracı; das Recht = hak
+Die Teilnahme am Deutschkurs ist Pflicht. | die Teilnahme = katılım
+Vertrauen ist die Basis jeder Freundschaft. | die Basis = temel; die Freundschaft = arkadaşlık
+Ich habe das Vertrauen in ihn verloren. | verlieren = kaybetmek
+Nach der Lüge war das Vertrauen weg. | die Lüge = yalan
+Bei dem Sturm ist ein großer Schaden entstanden. | der Sturm = fırtına; entstehen = ortaya çıkmak
+Der Schaden am Auto kostet achthundert Euro. | kosten = tutmak (fiyat)

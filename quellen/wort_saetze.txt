@@ -3579,3 +3579,14 @@ n0306 | der Erfolg | Der Erfolg kam erst nach vielen Jahren harter Arbeit. | Ba�
 n0306 | der Erfolg | Wir hatten mit unserem Projekt großen Erfolg. | Projemizle büyük başarı elde ettik.
 n0306 | der Erfolg | Ohne Fleiß gibt es keinen Erfolg. | Çalışkanlık olmadan başarı olmaz.
 n0306 | der Erfolg | Herzlichen Glückwunsch zu deinem Erfolg! | Başarın için tebrikler!
+n0967 | das Recht | Jeder Mensch hat das Recht auf Bildung. | Her insanın eğitim hakkı vardır.
+n0967 | das Recht | Du hast das Recht, die Aussage zu verweigern. | İfade vermeyi reddetme hakkın var.
+n0967 | das Recht | Meine Schwester studiert Recht in Bremen. | Kız kardeşim Bremen'de hukuk okuyor.
+n0903 | die Pflicht | Es ist meine Pflicht, dir zu helfen. | Sana yardım etmek benim görevim.
+n0903 | die Pflicht | Als Mieter hat man Rechte und Pflichten. | Kiracı olarak insanın hakları ve görevleri vardır.
+n0903 | die Pflicht | Die Teilnahme am Deutschkurs ist Pflicht. | Almanca kursuna katılım zorunludur.
+n1326 | das Vertrauen | Vertrauen ist die Basis jeder Freundschaft. | Güven, her arkadaşlığın temelidir.
+n1326 | das Vertrauen | Ich habe das Vertrauen in ihn verloren. | Ona olan güvenimi kaybettim.
+n1326 | das Vertrauen | Nach der Lüge war das Vertrauen weg. | Yalandan sonra güven kalmadı.
+n1026 | der Schaden | Bei dem Sturm ist ein großer Schaden entstanden. | Fırtınada büyük bir hasar oluştu.
+n1026 | der Schaden | Der Schaden am Auto kostet achthundert Euro. | Arabadaki hasar sekiz yüz euro tutuyor.

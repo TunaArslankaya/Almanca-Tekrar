@@ -84,4 +84,10 @@ window.KANCA = {
   v531: "treten → TRETEN: 'tren' gibi, trene basarak binersin = basmak, adım atmak (Fuß treten)",
   w0082: "daher → DA-HER: 'da' (orada) + 'her' (buradan): oradan buraya geldi, bu yüzden; deswegen ile aynı anlamda",
   w0595: "eigen → AYGEN: 'ay-gen' = ayın geni bana ait, kendime ait = eigen (mein eigenes Zimmer); eignen ≠ eigen",
+  v184: "sich einigen auf → ICH EYİ GEN: 'ay, iyi gen' = ikimiz de aynı fikirde, anlaşırız; dönüşlü (uns einigen) + auf + Akk; eignen / eigen ile karıştırma",
+  n0967: "das Recht → 'rest' gibi: hakkını ver, rest çekme; kural yok, ezberle: das (yeşil) hukuk kitabı",
+  n1326: "das Vertrauen → FER-TRAU-EN: 'fer' + 'trau' (Türkçe 'travma'dan uzak): güven = Vertrauen; Verhalten (davranış) değil; das (yeşil) kuşak",
+  n0903: "die Pflicht → 'pilicht' gibi: pilot görevini yapmak zorunda = görev, zorunluluk; die (kırmızı) görev kartı",
+  n1026: "der Schaden → ŞADEN: 'şaden' = 'şaşırtan zarar': arabanın çizilmesi = hasar; der (mavi) araba",
+  w0003: "abhängig → AB-HENG-IG: 'ab' (-den) + 'hängen' (asılı): bir şeye asılı = bağımlı; hep von + Dat (von den Eltern abhängig)",
 };

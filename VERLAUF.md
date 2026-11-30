@@ -537,3 +537,11 @@ Son incelenen log satırı: 2026-11-27 20:09:10
 - Kancalar: Haut, treten, daher, eigen. Cümle: sich gewöhnen an (bilmiyorum) x2 (saetze_refl + glossen). DW metni sözlüğünde (Dackel, Endlager) listede olan kelime bulunamadı.
 - Dikkat: 1 `dikkat;cok-yanlis`, 4 `leech` (Haut, treten, daher, eigen).
 Son incelenen log satırı: 2026-11-28 21:46:42
+
+**2026-11-30 (gece işi, otomatik; 28.11 21:46 → 29.11 11:58, 115 satır)**
+- Düzeltme: `daten/feedback.js`'e 34 düzeltme (yazma, boşluk, abr, yoklama). İtiraz: Wet → Wert (n1372) haklı (fast, yazım). Sistem hatası: abhängig von (w0003, edat eklemek hata değil). verzichten (v620): edat eksik sayıldı, cümledeki „…“ yanıltıcı olabilir.
+- Tekrarlayan hata: (1) benzer / başka kelime (Vertrauen ↔ Verhalten, Antrag ↔ Auftrag, Zeichen ↔ Zeichnen, Medizin ↔ Medikament, Schaden ↔ Schatz), (2) edatlı fiil karışması (sich einigen auf, sich wundern über, verzichten auf, sich vornehmen), (3) artikel (das Mittel, der Erfolg, das Recht), (4) yazım.
+- Gramer: `bilmiyorum` etiketli gram satırı yok. `cumle` / `ceviri` satırı yok. Yoklamada bilip sonra yanlış yapılan kelime yok.
+- Kancalar: sich einigen auf, Recht, Vertrauen, Pflicht, Schaden, abhängig. Cümleler: wort_saetze'ye 11 (Recht ×3, Pflicht ×3, Vertrauen ×3, Schaden ×2) + glossen. DW metni (Endlager) sözlüğünde Goethe B1 listesinde olan kelime bulunamadı, ekleme yapılmadı.
+- Dikkat: `leech` satırları: sich einigen auf, Recht, Vertrauen, Pflicht, Schaden, abhängig.
+Son incelenen log satırı: 2026-11-29 11:58:28
