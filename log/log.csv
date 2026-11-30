@@ -6169,3 +6169,13 @@
 2026-11-29 11:59:16;wort;n0371:wort;die Flucht;kaçış;die Flucht;richtig;die Flucht;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.1 | tekrar:1 | sek:3 | ipucu:0 | ipucu-tür:tr
 2026-11-29 11:59:16;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:8 | küçük:1 | yanlış:6 | puan:93 | dk:2 | yeni:0 | seviye+:0 | tekrar:14 | ipucusuz:2 | gram:1/1
 2026-11-30 20:40:44;wort;n0229:wort;die Daten;veriler (çoğul);die Daten;richtig;die Daten;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:46.1 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-11-30 20:41:06;abr;v226:abr;erkennen;tanımak, fark etmek;erkennen;richtig;erkennen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.94 | S:36.7 | ısınma | sek:21 | ipucu:2 | ipucu-tür:tr
+2026-11-30 20:41:16;satz;v213:satz;entwickeln;Die ersten richtigen Telefone _____ dann fünfzehn Jahre später die beiden Amerikaner Alexander Bell und Thomas Alva Edison.;etwickeln;falsch;entwickelten;basamak:B2 | bicim:bos0 | not:m1 | R:0.94 | S:1.7 | ısınma | düzeltti | farklı | sek:5 | ipucu:0
+2026-11-30 20:41:25;abr;v550:abr;umgehen mit;(bir şeyle / biriyle) başa çıkmak, davranmak | Sie kann gut … Kindern _____.;unterhalten;falsch;umgehen mit (mit + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-11-30 20:41:30;yeni;v550;umgehen mit;tanıtım;;neu;(bir şeyle / biriyle) başa çıkmak, davranmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-11-30 20:41:35;abr;v674:abr;zwingen zu;(birini bir şeye) zorlamak;a;falsch;zwingen zu (Akk, zu + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:2 | ipucu:2 | bilmiyorum
+2026-11-30 20:41:40;yeni;v674;zwingen zu;tanıtım;;neu;(birini bir şeye) zorlamak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-11-30 20:41:44;yeni;n1287;die Unterstützung;tanıtım;;neu;destek;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-11-30 20:41:47;art;n0313;die Erlaubnis;kural kartı;;neu;die Erlaubnis;bicim:kuralKart | kanca | sek:3
+2026-11-30 20:41:50;art;n0313:art;die Erlaubnis;Ohne ___ Erlaubnis meines Vaters darf ich nicht fahren. [Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.74 | S:3.0 | hâl:Akk | sek:2
+2026-11-30 20:41:52;ayir;w0119~w0117;eher ~ eben;daha çok, daha ziyade;eher;richtig;eher;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
