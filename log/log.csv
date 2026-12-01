@@ -6213,3 +6213,33 @@
 2026-11-30 23:54:36;nsatz;w0057:nsatz;bereits;Bitte melde dich bei Frau Kaiser. Sie hat _____ dreimal angerufen.;bereits;richtig;bereits;basamak:B2 | bicim:bos0 | not:m3 | R:0.55 | S:0.6 | sek:2 | ipucu:0
 2026-11-30 23:54:36;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:79 | dk:2 | yeni:2 | seviye+:0 | tekrar:7 | ipucusuz:0 | gram:1/1
 2026-12-01 18:27:37;gram;g:konjunktiv2-verg;Konjunktiv II der Vergangenheit: hätte gemacht, wäre gefahren;oto;;acildi;;b1:3
+2026-12-01 18:27:47;wort;x1579:wort;der Bürgermeister;belediye başkanı;der Bürgermeister;richtig;der Bürgermeister;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.96 | S:4.8 | ısınma | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:27:51;abr;v213:abr;entwickeln;geliştirmek;entwickeln;richtig;entwickeln (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.94 | S:2.8 | ısınma | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:27:56;nsatz;x1503:nsatz;die Erwartung;Ich bin mit großen _____ nach Deutschland gekommen.;Erwartung;fast;Erwartungen;basamak:B2 | bicim:bos0 | not:m2 | R:0.93 | S:13.5 | ısınma | kapı:7g | çekim | sek:3 | ipucu:0
+2026-12-01 18:28:03;abr;v096:abr;sich befinden;bulunmak;sein;falsch;sich befinden;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
+2026-12-01 18:28:07;yeni;v096;sich befinden;tanıtım;;neu;bulunmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-01 18:28:13;abr;v493:abr;starten;"başlamak; (uçak) kalkmak";fliegen;falsch;starten;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2
+2026-12-01 18:28:17;yeni;v493;starten;tanıtım;;neu;"başlamak; (uçak) kalkmak";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-01 18:28:22;yeni;n1287;die Unterstützung;tanıtım;;neu;destek;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-12-01 18:28:25;art;n0800;das Mittel;kural kartı;;neu;das Mittel;bicim:kuralKart | sek:3
+2026-12-01 18:28:27;art;n0800:art;das Mittel;mit ___ Mittel [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.61 | S:0.4 | hâl:Dat | sek:2
+2026-12-01 18:28:40;wort;n0398:wort;die Freude;sevinç | Meine Patenschaft für den kleinen Ali macht mir viel _____.;die Freue;falsch;die Freude;basamak:B2 | bicim:yaz0 | not:m1 | R:0.72 | S:0.2 | düzeltti | kelime yanlış | sek:8 | ipucu:0 | ipucu-tür:trcumle
+2026-12-01 18:28:40;leech;n0398;die Freude;sevinç;;takiliyor;;günler:2026-11-26,2026-11-28,2026-12-01
+2026-12-01 18:28:56;gram;g:konjunktiv2-verg:1;konjunktiv2-verg/formen;Wenn ich früher aufgestanden ___, hätte ich den Bus nicht verpasst. (haben oder sein?);bin;falsch;wäre;tur:akis | tür:luecke | z:1 | sek:13
+2026-12-01 18:29:06;satz;v231:satz;erledigen;Vieles wird heute auch von Maschinen und Robotern _____.;erledigen;fast;erledigt;basamak:B2 | bicim:bos0 | not:m2 | R:0.43 | S:0.1 | çekim | sek:4 | ipucu:0
+2026-12-01 18:29:09;abr;v493:abr;starten;"başlamak; (uçak) kalkmak";starten;richtig;starten;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:29:13;abr;v096:abr;sich befinden;bulunmak;sich befinden;richtig;sich befinden;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:29:26;wort;n1287:wort;die Unterstützung;destek | Die stark gewachsene AfD ist zum Beispiel gegen … militärisch… _____ der Ukraine.;der Unterstützen;falsch;die Unterstützung;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ikinci | düzeltti | kelime yanlış | sek:9 | ipucu:0 | ipucu-tür:decumle
+2026-12-01 18:29:30;wort;n0398:wort;die Freude;sevinç | Man kennt Gefühle wie Angst, _____, Trauer oder Liebe.;die Freude;richtig;die Freude;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.2 | tekrar:1 | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-12-01 18:29:30;tur;akis;Çalış;;;bitti;;cevap:13 | doğru:6 | küçük:2 | yanlış:5 | puan:89 | dk:2 | yeni:3 | seviye+:0 | tekrar:7 | ipucusuz:0 | gram:0/1
+2026-12-01 18:29:34;art;n0496;die Gymnastik;kural kartı;;neu;die Gymnastik;bicim:kuralKart | kural:-ik | örnek:n0914,n0682,n1197 | kanca | sek:3
+2026-12-01 18:29:36;art;n0496:art;die Gymnastik;___ Gymnastik am Morgen tut mir gut. [Nom/Akk];Die;richtig;Die;basamak:A | bicim:artOb | not:a3 | R:0.65 | S:0.6 | hâl:Nom/Akk | sek:2
+2026-12-01 18:29:48;abr;v445:abr;schätzen;"tahmin etmek; takdir etmek";saldaa;falsch;schätzen (Akk);basamak:B2 | bicim:yaz0 | not:m1 | R:0.72 | S:0.1 | düzeltti | sek:8 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:29:48;leech;v445;schätzen;"tahmin etmek; takdir etmek";;takiliyor;;günler:2026-11-29,2026-11-30,2026-12-01
+2026-12-01 18:29:52;nsatz;w0490:nsatz;um … zu;_____ gesund _____ bleiben, musst du Sport machen und Gemüse essen.;Um zu;richtig;Um zu;basamak:B3 | bicim:bos | not:m4 | R:0.92 | S:58.7 | sek:4 | ipucu:1
+2026-12-01 18:29:59;nsatz;w0315:nsatz;manche;Zum Wetter gehören Wind, Stürme, Regen, Schnee und _____ mehr.;manche;fast;manches;basamak:B3 | bicim:bos | not:m2 | R:0.92 | S:53.5 | çekim | sek:5 | ipucu:1
+2026-12-01 18:30:01;art;n0383:art;die Form;Form;die;richtig;die Form;basamak:A | bicim:artikel | not:a3 | R:0.79 | S:1.6 | sek:1
+2026-12-01 18:30:09;gram;g:adjektiv:96;adjektiv/ohne;Ich mag starke Kaffee nicht.;hata yok;falsch;Ich mag starken Kaffee nicht.;tur:akis | tür:fehler | z:2 | hatayı görmedi | ghost:1 | sek:4
+2026-12-01 18:30:17;abr;v445:abr;schätzen;"tahmin etmek; takdir etmek";stätzen;falsch;schätzen (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.1 | tekrar:1 | hafıza:yazılmadı | düzeltti | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:30:29;nsatz;x1559:nsatz;der Umgang;Der _____ mit Geld ist nicht einfach.;erreichen;falsch;Umgang;basamak:B2 | bicim:bos | not:m1 | R:0.64 | S:0.4 | düzeltti | farklı | sek:9 | ipucu:1
+2026-12-01 18:30:35;wort;n0047:wort;der Antrag;başvuru, dilekçe | … _____ auf ein Stipendium wurde angenommen.;Der Antrag;richtig;der Antrag;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.75 | S:1.0 | kurtarma | sek:3 | ipucu:0 | ipucu-tür:trcumle
