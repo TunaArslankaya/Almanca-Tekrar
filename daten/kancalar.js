@@ -90,4 +90,11 @@ window.KANCA = {
   n0903: "die Pflicht → 'pilicht' gibi: pilot görevini yapmak zorunda = görev, zorunluluk; die (kırmızı) görev kartı",
   n1026: "der Schaden → ŞADEN: 'şaden' = 'şaşırtan zarar': arabanın çizilmesi = hasar; der (mavi) araba",
   w0003: "abhängig → AB-HENG-IG: 'ab' (-den) + 'hängen' (asılı): bir şeye asılı = bağımlı; hep von + Dat (von den Eltern abhängig)",
+  n0398: "die Freude → FROYDE: 'floyde' → içi sevinç dolu; die (kırmızı) kalp; Freude am Spielen",
+  v445: "schätzen → ŞETSEN: şıp diye fiyat tahmin et ya da birini takdir et; Ich schätze …",
+  v099: "begleiten → BE-GLAY-TEN: birine bey gibi eşlik et; begleiten + Akk",
+  n1000: "das Risiko → RİZİKO: Türkçedeki 'riziko' gibi; das (yeşil) risk",
+  n0552: "der Humor → HÜMOR: Türkçe mizah; der (mavi) komedyen",
+  n1028: "der Schatten → ŞATTEN: ağaç gölgesinde şat diye serinlik; der (mavi) ağaç",
+  n1320: "die Versichertenkarte → Versicherung (sigorta) + Karte (kart); die (kırmızı) kart",
 };

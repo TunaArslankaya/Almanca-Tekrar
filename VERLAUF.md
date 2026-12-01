@@ -545,3 +545,11 @@ Son incelenen log satırı: 2026-11-28 21:46:42
 - Kancalar: sich einigen auf, Recht, Vertrauen, Pflicht, Schaden, abhängig. Cümleler: wort_saetze'ye 11 (Recht ×3, Pflicht ×3, Vertrauen ×3, Schaden ×2) + glossen. DW metni (Endlager) sözlüğünde Goethe B1 listesinde olan kelime bulunamadı, ekleme yapılmadı.
 - Dikkat: `leech` satırları: sich einigen auf, Recht, Vertrauen, Pflicht, Schaden, abhängig.
 Son incelenen log satırı: 2026-11-29 11:58:28
+
+**2026-12-01 (gece işi, otomatik; 29.11 11:58 → 01.12 18:51, 234 satır)**
+- Düzeltme: `daten/feedback.js`'e 68 düzeltme (yazma, boşluk, abr, art, gram, yoklama). İtiraz: Bevor … Prüfung gehen ve v589 (haksız), v142 er/du (haklı: Türkçe belirsiz), n0371 auf der Flucht (sistem hatasıydı), v445 seçmeli çözümü (sistem hatası olabilir: scheinen anlamı karışmış).
+- Tekrarlayan hata: (1) artikel hâli artOb (die/den/dem, eril Akk: den), (2) benzer kelime (Schaden/Schatten, Umgang/erreichen, ausgewogen/ausreichend), (3) çekim (Konj. II hätte/hatte, Partizip), (4) yazım (begeistert, Gesetz).
+- Yoklamada bilmeyip tanıtılan: umgehen mit, zwingen zu, sich befinden, starten, warnen vor, Gebiet, Bürgermeister, menschlich. `bilmiyorum` gram satırı, `cumle` / `ceviri` satırı yok.
+- Kancalar: Freude, schätzen, begleiten, Risiko, Humor, Schatten, Versichertenkarte. Cümleler: wort_saetze 10, saetze 6, saetze_refl 2 + glossen. DW metni (Starmind) sözlüğünde Goethe B1 listesinde olan kelime bulunamadı.
+- Dikkat: `leech`: Freude, schätzen, begleiten, Risiko, sich vorstellen, Humor, Versichertenkarte, Schatten.
+Son incelenen log satırı: 2026-12-01 18:51:51

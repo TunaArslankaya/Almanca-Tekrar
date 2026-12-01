@@ -5294,3 +5294,21 @@ Ich habe das Vertrauen in ihn verloren. | verlieren = kaybetmek
 Nach der Lüge war das Vertrauen weg. | die Lüge = yalan
 Bei dem Sturm ist ein großer Schaden entstanden. | der Sturm = fırtına; entstehen = ortaya çıkmak
 Der Schaden am Auto kostet achthundert Euro. | kosten = tutmak (fiyat)
+Die Kinder haben viel Freude am Spielen. | das Spielen = oyun oynama
+Ihr Besuch hat mir große Freude gemacht. | der Besuch = ziyaret
+Er hat einen trockenen Humor. | trocken = kuru
+Ohne Humor ist das Leben schwer. | das Leben = hayat; schwer = zor
+Bitte legen Sie Ihre Versichertenkarte an der Anmeldung vor. | die Anmeldung = kayıt; vorlegen = göstermek
+Ich habe meine Versichertenkarte zu Hause vergessen. | vergessen = unutmak
+Wir setzen uns in den Schatten. | sich setzen = oturmak
+Im Schatten ist es zehn Grad kühler. | kühl = serin; das Grad = derece
+Das Risiko ist bei dieser Anlage hoch. | die Anlage = yatırım
+Er geht kein Risiko ein. | ein|gehen = girmek
+Ich schätze, die Reparatur kostet etwa hundert Euro. | die Reparatur = tamir; kosten = tutmak; etwa = yaklaşık
+Wir schätzen unseren Lehrer sehr. | der Lehrer = öğretmen
+Mein Bruder begleitet mich zum Bahnhof. | der Bahnhof = istasyon
+Die Krankenschwester begleitet den Patienten zur Untersuchung. | die Krankenschwester = hemşire; der Patient = hasta; die Untersuchung = muayene
+Viele Menschen leiden unter Stress. | der Stress = stres
+Er leidet unter dem Lärm in der Stadt. | der Lärm = gürültü; die Stadt = şehir
+Kannst du dir vorstellen, im Ausland zu leben? | das Ausland = yurt dışı; leben = yaşamak
+Ich kann mir das gut vorstellen. | gut = iyi

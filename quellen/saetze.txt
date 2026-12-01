@@ -1399,3 +1399,9 @@ v202 | Bitte entfernen Sie Ihre Fahrräder aus dem Hausflur. | Lütfen bisikletl
 v202 | Er hat den Fleck mit Salz entfernt. | O (erkek) lekeyi tuzla çıkardı.
 v584 | Der Zaun soll verhindern, dass Kinder auf die Straße laufen. | Çit, çocukların yola koşmasını engellemeli.
 v584 | Wir müssen verhindern, dass sich das Problem wiederholt. | Sorunun tekrarlanmasını önlemeliyiz.
+v445 | Ich schätze, die Reparatur kostet etwa hundert Euro. | Tahminime göre tamir yaklaşık yüz euro tutuyor.
+v445 | Wir schätzen unseren Lehrer sehr. | Öğretmenimizi çok takdir ediyoruz.
+v099 | Mein Bruder begleitet mich zum Bahnhof. | Kardeşim beni istasyona kadar geçiriyor.
+v099 | Die Krankenschwester begleitet den Patienten zur Untersuchung. | Hemşire hastaya muayeneye eşlik ediyor.
+v366 | Viele Menschen leiden unter Stress. | Birçok insan stresten muzdarip.
+v366 | Er leidet unter dem Lärm in der Stadt. | Şehirdeki gürültüden rahatsızlık çekiyor.

@@ -3590,3 +3590,13 @@ n1326 | das Vertrauen | Ich habe das Vertrauen in ihn verloren. | Ona olan güve
 n1326 | das Vertrauen | Nach der Lüge war das Vertrauen weg. | Yalandan sonra güven kalmadı.
 n1026 | der Schaden | Bei dem Sturm ist ein großer Schaden entstanden. | Fırtınada büyük bir hasar oluştu.
 n1026 | der Schaden | Der Schaden am Auto kostet achthundert Euro. | Arabadaki hasar sekiz yüz euro tutuyor.
+n0398 | die Freude | Die Kinder haben viel Freude am Spielen. | Çocuklar oyun oynamaktan çok keyif alıyor.
+n0398 | die Freude | Ihr Besuch hat mir große Freude gemacht. | Ziyaretiniz bana büyük sevinç yaşattı.
+n0552 | der Humor | Er hat einen trockenen Humor. | Kuru bir mizah anlayışı var.
+n0552 | der Humor | Ohne Humor ist das Leben schwer. | Mizah olmadan hayat zor.
+n1320 | die Versichertenkarte | Bitte legen Sie Ihre Versichertenkarte an der Anmeldung vor. | Lütfen sigorta kartınızı kayıtta gösterin.
+n1320 | die Versichertenkarte | Ich habe meine Versichertenkarte zu Hause vergessen. | Sigorta kartımı evde unuttum.
+n1028 | der Schatten | Wir setzen uns in den Schatten. | Gölgeye oturuyoruz.
+n1028 | der Schatten | Im Schatten ist es zehn Grad kühler. | Gölgede on derece daha serin.
+n1000 | das Risiko | Das Risiko ist bei dieser Anlage hoch. | Bu yatırımda risk yüksek.
+n1000 | das Risiko | Er geht kein Risiko ein. | Hiçbir riske girmiyor.

@@ -362,3 +362,5 @@ v701 | Nach der langen Woche haben wir uns ein gutes Essen gegönnt. | Uzun haft
 v294 | Ich kann mich einfach nicht daran gewöhnen, so früh aufzustehen. | Bu kadar erken kalkmaya bir türlü alışamıyorum.
 v294 | Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | Üç ay sonra Bremen'deki havaya alıştım.
 v294 | Gewöhnst du dich langsam an die deutsche Sprache? | Yavaş yavaş Almancaya alışıyor musun?
+v629 | Kannst du dir vorstellen, im Ausland zu leben? | Yurt dışında yaşamayı hayal edebiliyor musun?
+v629 | Ich kann mir das gut vorstellen. | Bunu çok iyi hayal edebiliyorum.
