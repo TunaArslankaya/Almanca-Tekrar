@@ -6292,3 +6292,33 @@
 2026-12-01 18:36:07;art;n0972;die Regel;kural kartı;;neu;die Regel;bicim:kuralKart | kanca | sek:3
 2026-12-01 18:36:10;art;n0972:art;die Regel;wegen ___ Regel [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.85 | S:2.0 | hâl:Gen | sek:2
 2026-12-01 18:36:21;prod;w0037:prod;ausreichend;yeterli | Leider gibt es in der Innenstadt nicht _____ Parkplätze.;ausgewogen;falsch;ausreichend;basamak:B2 | bicim:yaz0 | not:m1 | R:0.79 | S:0.9 | düzeltti | farklı | sek:9 | ipucu:0 | ipucu-tür:trcumle
+2026-12-01 18:36:55;gram;g:adjektiv:97;adjektiv/ohne;Bremen'de iyi kahveyi nerede bulabilirim?;Wo finde ich guten Kaffee in Bremen?;richtig;Wo kann ich in Bremen guten Kaffee finden?;tur:akis | tür:ceviri | z:3 | öneri:fast | sek:17
+2026-12-01 18:37:03;prod;w0586:prod;zuverlässig;güvenilir | Ist diese Information aus dem Internet wirklich _____?;zuverlässig;richtig;zuverlässig;basamak:B2 | bicim:yaz0 | not:m3 | R:0.80 | S:10.9 | kurtarma | kapı:7g | sek:7 | ipucu:0 | ipucu-tür:trcumle
+2026-12-01 18:37:06;abr;v633:abr;warnen vor;(birini bir şeye karşı) uyarmak;warnen vor;richtig;warnen vor (Akk, vor + Dat);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:37:10;abr;v629:abr;sich(D) vorstellen;(bir şeyi) hayal etmek, gözünde canlandırmak;sich vorstellen;richtig;sich(D) vorstellen (Akk);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:4.8 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:37:14;abr;v550:abr;umgehen mit;(bir şeyle / biriyle) başa çıkmak, davranmak;umgehen mit;richtig;umgehen mit (mit + Dat);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:37:18;prod;w0037:prod;ausreichend;yeterli;ausreichend;richtig;ausreichend;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.9 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:37:18;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:0 | yanlış:4 | puan:94 | dk:2 | yeni:2 | seviye+:1 | tekrar:8 | ipucusuz:2 | gram:1/1
+2026-12-01 18:37:22;art;n0926;die Praxis;kural kartı;;neu;die Praxis;bicim:kuralKart | kanca | sek:3
+2026-12-01 18:37:24;art;n0926:art;die Praxis;___ Praxis von Dr. Müller ist am Montag geschlossen. [Nom/Akk];Die;richtig;Die;basamak:A | bicim:artOb | not:a3 | R:0.81 | S:5.2 | hâl:Nom/Akk | sek:2
+2026-12-01 18:37:34;abr;v262:abr;folgen;(birini) takip etmek;folgen an;falsch;folgen (Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:8.1 | düzeltti | edat, edat: edatsız | sek:7 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:37:37;wort;x1575:wort;die Regierung;hükümet;die Regierung;richtig;die Regierung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:20.7 | kapı:14g | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:37:49;prod;w0323:prod;menschlich;insani | Fehler zu machen ist _____.;Menschen;falsch;menschlich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:37:53;yeni;w0323;menschlich;tanıtım;;neu;insani;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-01 18:37:57;yeni;v674;zwingen zu;tanıtım;;neu;(birini bir şeye) zorlamak;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-12-01 18:38:01;art;n1082;der Service;kural kartı;;neu;der Service;bicim:kuralKart | kanca | sek:3
+2026-12-01 18:38:04;art;n1082:art;der Service;Ich war mit ___ Service in der Werkstatt nicht zufrieden. [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.57 | S:1.1 | hâl:Dat | sek:3
+2026-12-01 18:38:09;satz;v588:satz;verlassen;Wegen des Feueralarms mussten alle Studenten das Gebäude _____.;verlassen;richtig;verlassen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:46.0 | sek:4 | ipucu:1
+2026-12-01 18:38:48;gram;g:temporal:44;temporal/waehrend;Sen duş alırken ben kahvaltı hazırlıyorum.;Während du duscht, mache ich Frühstück;fast;Während du duschst, mache ich das Frühstück.;tur:akis | tür:ceviri | z:2 | fiil çekimi (özne uyumu) | sek:30
+2026-12-01 18:38:59;abr;v262:abr;folgen;(birini) takip etmek | Ich kann der Diskussion im Seminar nicht immer _____, weil alle so schnell sprechen.;folgen;richtig;folgen (Dat);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:8.1 | tekrar:1 | hafıza:yazılmadı | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:39:03;prod;w0323:prod;menschlich;insani;menschlich;richtig;menschlich;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:39:13;abr;v674:abr;zwingen zu;(birini bir şeye) zorlamak;zweien zu;falsch;zwingen zu (Akk, zu + Dat);basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ikinci | düzeltti | sek:6 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:39:21;wort;n1077:wort;das Seminar;seminer | Für … _____ muss man sich bis Freitag online anmelden.;das Seminar;richtig;das Seminar;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.80 | S:10.1 | kurtarma | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:39:23;nsatz;w0067:nsatz;bisher;Der Mangel an Spenderorganen hat auch politische Gründe: Denn in Deutschland gilt _____ die sogenannte Entscheidungslösung.;bisher;richtig;bisher;basamak:B2 | bicim:bos0 | not:m3 | R:0.91 | S:16.2 | kapı:7g | sek:2 | ipucu:0
+2026-12-01 18:39:23;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:105 | dk:2 | yeni:2 | seviye+:2 | tekrar:8 | ipucusuz:4 | gram:0/1
+2026-12-01 18:39:29;art;n1375;der Wetterbericht;kural kartı;;neu;der Wetterbericht;bicim:kuralKart | kural:son parça: Bericht | örnek:n0148 | kanca | sek:5
+2026-12-01 18:39:33;art;n1375:art;der Wetterbericht;mit ___ Wetterbericht [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.58 | S:0.4 | hâl:Dat | sek:3
+2026-12-01 18:39:36;nsatz;w0118:nsatz;ebenfalls;Die beiden Eheleute legen _____ ein Versprechen ab, vor einem Pfarrer oder einem Priester.;ebenfalls;richtig;ebenfalls;basamak:B2 | bicim:bos0 | not:m3 | R:0.91 | S:5.7 | sek:3 | ipucu:0
+2026-12-01 18:39:40;nsatz;n1384:nsatz;das Wissen;Er hat ein großes _____ über Pflanzen.;Wissen;richtig;Wissen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:33.0 | zor | sek:4 | ipucu:1
+2026-12-01 18:39:44;art;n1169:art;der Sturm;___ Sturm hat in der Nacht mehrere Bäume umgeworfen. [Nom];Der;richtig;Der;basamak:A | bicim:artOb | not:a3 | R:0.62 | S:1.7 | hâl:Nom | sek:3
+2026-12-01 18:39:49;prod;w0354:prod;neugierig;meraklı | Die Nachbarn sind ziemlich _____.;neugierig;richtig;neugierig;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:19.5 | kapı:14g | sek:5 | ipucu:2 | ipucu-tür:trcumle
