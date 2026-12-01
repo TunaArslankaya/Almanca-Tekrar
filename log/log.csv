@@ -6368,3 +6368,27 @@
 2026-12-01 18:46:24;art;n0844:art;der Nebel;Wegen ___ dichten Nebels fahren die Züge heute langsamer. [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.79 | S:4.8 | hâl:Gen | sek:3
 2026-12-01 18:46:35;nsatz;n1028:nsatz;der Schatten;Im Sommer sitzen die Studenten gern im _____ der Bäume vor der Bibliothek.;Schaden;falsch;Schatten;basamak:B3 | bicim:bos | not:m1 | R:0.89 | S:1.8 | düzeltti | farklı | sek:7 | ipucu:1
 2026-12-01 18:46:35;leech;n1028;der Schatten;gölge;;takiliyor;;günler:2026-10-15,2026-11-05,2026-12-01
+2026-12-01 18:46:42;gram;g:plusquamperfekt:49;plusquamperfekt/nachdem;Nachdem wir gegessen hatten, räumten wir die Küche auf.;hata yok;richtig;Nachdem wir gegessen hatten, räumten wir die Küche auf.;tur:akis | tür:fehler | z:2 | sek:6
+2026-12-01 18:46:46;prod;w0172:prod;frech;arsız, şımarık | Du darfst in der Schule nicht so _____ sein.;frech;richtig;frech;basamak:B2 | bicim:yaz0 | not:m3 | R:0.82 | S:9.6 | kurtarma | kapı:7g | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-12-01 18:46:48;abr;v400:abr;nutzen;kullanmak, yararlanmak;nutzen;richtig;nutzen (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.89 | S:5.3 | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:46:56;luecke;x1504:nsatz;die Behauptung;Das ist nur eine _____!;Behauptung;richtig;Behauptung;basamak:B3 | bicim:metin | not:m3 | R:0.87 | S:5.2 | kaynak:u1:t1
+2026-12-01 18:46:56;luecke;v545:satz;übertreiben;Ich habe mich sehr darüber aufgeregt, denn er _____ immer.;übertreiben;fast;übertreibt;basamak:B3 | bicim:metin | not:m2 | R:0.89 | S:5.0 | kaynak:u1:t1 | çekim: übertreibt
+2026-12-01 18:46:56;akt;luecke:u1:t1;metinde boşluk;Mein Mitbewohner behauptet, dass ich nie putze. Das ist nur eine Behauptung! Ich habe mich sehr darüber aufgeregt, denn er übertreibt immer.;Behauptung / übertreiben;fast;Behauptung / übertreibt;puan:2/2 | boşluk:2
+2026-12-01 18:47:05;wort;n1028:wort;der Schatten;gölge | Die großen Bäume geben im Sommer viel _____.;der Schatten;richtig;der Schatten;basamak:B2 | bicim:yaz | not:a3 | R:1.00 | S:1.8 | tekrar:1 | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:47:17;wort;n1442:wort;der Zustand;durum | Als wir in die Wohnung eingezogen sind, war sie in sehr schlecht… _____.;das Zustand;fast;der Zustand;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.89 | S:13.6 | artikel das → der | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:47:17;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:2 | yanlış:1 | puan:115 | dk:1 | yeni:0 | seviye+:1 | tekrar:11 | ipucusuz:3 | gram:1/1
+2026-12-01 18:47:28;art;n1064:art;der Schutz;Alle reden heute über ___ Schutz der Umwelt. [Akk];die ;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.90 | S:0.6 | hâl:Akk | artikel die → den | sek:8
+2026-12-01 18:47:31;prod;w0579:prod;zumindest;en azından;zumindest;richtig;zumindest;basamak:B2 | bicim:yaz0 | not:m3 | R:0.89 | S:5.3 | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:47:35;wort;n0306:wort;der Erfolg;başarı | Einige Politikerinnen und Politiker wollten die Widerspruchslösung 2020 einführen – ohne _____.;der Erfolg;richtig;der Erfolg;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.89 | S:4.1 | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-12-01 18:47:43;art;n1373:art;der Wettbewerb;___ Wettbewerb hat eine Schule aus Hamburg gewonnen. [Akk];Der;fast;Den;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:36.1 | hâl:Akk | hâl | sek:5
+2026-12-01 18:47:57;abr;v294:abr;sich gewöhnen an;(bir şeye) alışmak;sich gewohnen an;fast;sich gewöhnen an (an + Akk);basamak:B2 | bicim:yaz0 | not:m2 | R:0.88 | S:2.8 | umlaut | sek:9 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:48:16;gram;g:konjunktiv2-verg:4;konjunktiv2-verg/formen;Ohne deine Hilfe ___ ich die Prüfung nicht ___. (bestehen);"hatte ; bestanden";fast;"hätte ; bestanden";tur:akis | tür:luecke | z:2 | umlaut (başka biçim) | yazım | ghost:1 | öneri:falsch | sek:15
+2026-12-01 18:48:23;wort;n0028:wort;die Änderung;değişiklik | Bitte informieren Sie uns sofort über … _____ Ihrer Adresse.;die Änderung;richtig;die Änderung;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.83 | S:15.9 | kurtarma | kapı:7g | sek:7 | ipucu:0 | ipucu-tür:trcumle
+2026-12-01 18:48:26;wort;n0691:wort;die Kunst;sanat;die Kunst;richtig;die Kunst;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.88 | S:6.0 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:48:33;nsatz;w0109:nsatz;drüben;Ich warte _____ vor der Bäckerei auf dich.;drüben;richtig;drüben;basamak:B3 | bicim:bos | not:m4 | R:0.87 | S:4.3 | zor | sek:7 | ipucu:1
+2026-12-01 18:48:35;wort;n1228:wort;der Tod;ölüm;der Tod;richtig;der Tod;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.87 | S:6.0 | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:48:40;abr;v211:abr;entstehen;oluşmak, ortaya çıkmak;entstehen;richtig;entstehen;basamak:B2 | bicim:yaz | not:m4 | R:0.86 | S:3.1 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:48:43;abr;v218:abr;erfüllen;yerine getirmek (dilek, koşul);erfüllen;richtig;erfüllen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.85 | S:5.2 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:48:43;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:3 | yanlış:1 | puan:108 | dk:1 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:4 | gram:0/1
+2026-12-01 18:48:47;abr;v539:abr;übernehmen;üstlenmek, devralmak;übernehmen;richtig;übernehmen (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.85 | S:5.0 | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:48:50;prod;w0163:prod;fest;sağlam, sabit;fest;richtig;fest;basamak:B2 | bicim:yaz0 | not:m3 | R:0.83 | S:2.4 | sek:3 | ipucu:0 | ipucu-tür:tr
