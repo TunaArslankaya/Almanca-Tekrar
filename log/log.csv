@@ -6322,3 +6322,23 @@
 2026-12-01 18:39:40;nsatz;n1384:nsatz;das Wissen;Er hat ein großes _____ über Pflanzen.;Wissen;richtig;Wissen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:33.0 | zor | sek:4 | ipucu:1
 2026-12-01 18:39:44;art;n1169:art;der Sturm;___ Sturm hat in der Nacht mehrere Bäume umgeworfen. [Nom];Der;richtig;Der;basamak:A | bicim:artOb | not:a3 | R:0.62 | S:1.7 | hâl:Nom | sek:3
 2026-12-01 18:39:49;prod;w0354:prod;neugierig;meraklı | Die Nachbarn sind ziemlich _____.;neugierig;richtig;neugierig;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:19.5 | kapı:14g | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-01 18:39:57;gram;g:plusquamperfekt:66;plusquamperfekt/bildung;Du hast mir nichts gesagt. → Plusquamperfekt;Du hattest mir nichts gesagt;richtig;Du hattest mir nichts gesagt.;tur:akis | tür:umform | z:2 | sek:8
+2026-12-01 18:40:06;abr;v577:abr;vereinbaren;kararlaştırmak;verienbaren;fast;vereinbaren (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.80 | S:8.9 | kurtarma | kısmi | kapı:7g | yazım | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:40:13;satz;v529:satz;treiben;Der Wind hat das Boot aufs Meer _____.;getriebt;fast;getrieben;basamak:B2 | bicim:bos0 | not:m2 | R:0.91 | S:17.2 | kapı:7g | çekim | sek:4 | ipucu:0
+2026-12-01 18:40:19;wort;n0469:wort;die Gewalt;şiddet;das Gewalt;fast;die Gewalt;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.91 | S:19.5 | kapı:14g | artikel das → die | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:40:24;abr;v571:abr;verbieten;(birine bir şeyi) yasaklamak;verbieten;richtig;verbieten (Dat, Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.90 | S:5.8 | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:40:29;wort;n0875:wort;die Organisation;organizasyon, kuruluş;die Organisation;richtig;die Organisation;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.90 | S:19.9 | kapı:14g | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:41:26;satz;v589:satz;sich verlassen auf;Siz (hepiniz) kapıcımıza güvenebilirsiniz.;Sie können sich auf unserem Hausmeister verlassen.  ;richtig;Ihr könnt euch auf unseren Hausmeister verlassen.;basamak:B4 | bicim:cumle | not:m3 | R:0.90 | S:16.6 | sek:38 | ipucu:2 | öneri:falsch
+2026-12-01 18:41:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:3 | yanlış:0 | puan:131 | dk:2 | yeni:0 | seviye+:3 | tekrar:11 | ipucusuz:3 | gram:1/1
+2026-12-01 18:41:34;art;n0552:art;der Humor;___ Humor des Komikers verstehe ich nicht. [Akk];Die;falsch;Den;basamak:A | bicim:artOb | not:a1 | R:0.71 | S:0.4 | hâl:Akk | artikel die → den | sek:4
+2026-12-01 18:41:34;leech;n0552;der Humor;mizah;;takiliyor;;günler:2026-11-07,2026-11-13,2026-12-01
+2026-12-01 18:41:37;art;n0811:art;der Motor;Motor;der;richtig;der Motor;basamak:A | bicim:artikel | not:- | R:- | S:- | artset:-or | hafıza:yazılmadı | sek:2
+2026-12-01 18:41:43;art;n0810:art;der Monitor;Monitor;die;falsch;der Monitor;basamak:A | bicim:artikel | not:- | R:- | S:- | artset:-or | hafıza:yazılmadı | artikel die → der | sek:3
+2026-12-01 18:42:28;satz;v142:satz;beweisen;Parayı ödediğini kanıtlayabilir misin?;Kannst du beweisen, dass er das Geld bezahlt hat?;richtig;Kannst du beweisen, dass du das Geld bezahlt hast?;basamak:B4 | bicim:cumle | not:m3 | R:0.90 | S:6.7 | sek:30 | ipucu:2 | öneri:falsch
+2026-12-01 18:42:30;abr;v437:abr;retten;kurtarmak;retten;richtig;retten (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:7.8 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-01 18:42:37;gram;g:vergleich:6;vergleich/als-wie;Deutsch ist mehr schwer als Englisch.;mehr;richtig;Deutsch ist schwerer als Englisch.;tur:akis | tür:fehler | z:2 | ghost:0 | sek:6
+2026-12-01 18:42:44;wort;n0464:wort;das Gesetz;kanun;das Gesitz;fast;das Gesetz;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.81 | S:3.4 | kurtarma | kısmi | yazım | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-01 18:42:46;erk;w0279:erk;knapp;kıt;knapp;richtig;knapp;basamak:B1 | bicim:sec | not:m3 | R:0.90 | S:4.5 | şık:w0515/w0407/w0504 | çeldirici:bilinen/bilinen/bilinen | sek:2
+2026-12-01 18:42:51;bed;v662:bed;zerstören;So kann man zum Spaß ein Flugzeug zerstören, sich in Nachtclubs herumtreiben oder zum Friseur gehen.;yok etmek, tahrip etmek;richtig;yok etmek, tahrip etmek;basamak:B1 | bicim:metinde | not:m3 | R:0.90 | S:5.8 | şık:v610/v378/v630 | çeldirici:biçim/karışma/konu | sek:4
+2026-12-01 18:42:54;erk;n1064:erk;der Schutz;Bei den Griechen und Römern ging es darum, die Götter zu ehren, die zum Schutz des Herrschers da waren.;koruma;richtig;koruma;basamak:B1 | bicim:metinde | not:m3 | R:0.90 | S:5.8 | şık:n1026/n1028/n1048 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-01 18:42:59;nsatz;w0627:nsatz;übrig;Man unterscheidet auch zwischen Blutsverwandtschaft und _____ Verwandtschaft.;übrings;fast;übriger;basamak:B2 | bicim:bos0 | not:m2 | R:0.90 | S:11.8 | kapı:7g | çekim | sek:3 | ipucu:0
