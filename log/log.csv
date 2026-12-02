@@ -6393,3 +6393,7 @@
 2026-12-01 18:48:47;abr;v539:abr;übernehmen;üstlenmek, devralmak;übernehmen;richtig;übernehmen (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.85 | S:5.0 | sek:3 | ipucu:0 | ipucu-tür:tr
 2026-12-01 18:48:50;prod;w0163:prod;fest;sağlam, sabit;fest;richtig;fest;basamak:B2 | bicim:yaz0 | not:m3 | R:0.83 | S:2.4 | sek:3 | ipucu:0 | ipucu-tür:tr
 2026-12-01 18:51:51;abr;v366:abr;leiden unter;stresten muzdarip olmak | (bir şeyden) acı çekmek, muzdarip olmak;be;falsch;leiden unter (unter + Dat);basamak:B2 | bicim:kalip | not:m1 | R:0.80 | S:0.3 | düzeltme:geç | sek:174 | ipucu:2
+2026-12-02 22:06:23;abr;v262:abr;folgen;(birini) takip etmek | _____ Sie der Reiseleiterin.;Folgen;richtig;folgen (Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.98 | S:11.0 | ısınma | sek:4 | ipucu:2 | ipucu-tür:decumle
+2026-12-02 22:06:31;wort;n1320:wort;die Versichertenkarte;sigorta kartı | Ohne _____ müssen Sie den Arztbesuch selbst bezahlen.;die Versichertenkarte;richtig;die Versichertenkarte;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.97 | S:7.6 | ısınma | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-02 22:06:37;wort;n0925:wort;die Präsentation;sunum;die Präsentation;richtig;die Präsentation;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.97 | S:7.6 | ısınma | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-02 22:06:45;wort;n1145:wort;der Stoff;"kumaş; madde; konu | Was für … _____ ist das? – Wolle.";die Kloth;falsch;der Stoff;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:trcumle
