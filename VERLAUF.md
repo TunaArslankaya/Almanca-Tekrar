@@ -553,3 +553,11 @@ Son incelenen log satırı: 2026-11-29 11:58:28
 - Kancalar: Freude, schätzen, begleiten, Risiko, Humor, Schatten, Versichertenkarte. Cümleler: wort_saetze 10, saetze 6, saetze_refl 2 + glossen. DW metni (Starmind) sözlüğünde Goethe B1 listesinde olan kelime bulunamadı.
 - Dikkat: `leech`: Freude, schätzen, begleiten, Risiko, sich vorstellen, Humor, Versichertenkarte, Schatten.
 Son incelenen log satırı: 2026-12-01 18:51:51
+
+**2026-12-03 (gece işi, otomatik; 01.12 18:51 → 02.12 22:09, 34 satır)**
+- Düzeltme: `daten/feedback.js`'e 8 düzeltme (yoklamada bilemeyen: der Stoff, per, das Mitglied; dabei, sich vorstellen, Konj. II hätte, yazım). İtiraz: Konj. II :2 haksız (hatte ≠ hätte); :31 yapı doğru ama „Ome“ yazım hatası, kısmen haklı.
+- Tekrarlayan hata: hätte/hatte, dönüşlü sich eksik, benzer kelime (Verein/Mitglied).
+- Yoklamada bilmeyip tanıtılan: der Stoff, per, das Mitglied. `bekannt` yok; `bilmiyorum`, `cumle`, `ceviri`, `lesen-wort` satırı yok.
+- Cümleler: wort_saetze 10 (Stoff ×3, per ×4, Mitglied ×3) + glossen. DW metni (Starmind) sözlüğünde Goethe B1 listesinde olan yeni kelime bulunamadı.
+- Dikkat: `leech` satırı yok.
+Son incelenen log satırı: 2026-12-02 22:09:54

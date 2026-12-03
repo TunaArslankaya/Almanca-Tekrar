@@ -5312,3 +5312,13 @@ Viele Menschen leiden unter Stress. | der Stress = stres
 Er leidet unter dem Lärm in der Stadt. | der Lärm = gürültü; die Stadt = şehir
 Kannst du dir vorstellen, im Ausland zu leben? | das Ausland = yurt dışı; leben = yaşamak
 Ich kann mir das gut vorstellen. | gut = iyi
+Für das Kleid brauche ich zwei Meter Stoff. | das Kleid = elbise; brauchen = ihtiyacı olmak; der Meter = metre
+Dieser Stoff fühlt sich sehr weich an. | sich anfühlen = hissettirmek; weich = yumuşak
+Der Stoff für die Prüfung ist ziemlich umfangreich. | die Prüfung = sınav; ziemlich = oldukça; umfangreich = kapsamlı
+Ich schicke dir die Unterlagen per E-Mail. | schicken = göndermek; die Unterlagen = belgeler
+Die Ware wird per Post geliefert. | die Ware = mal; die Post = posta; liefern = teslim etmek
+Sie können per Karte oder bar bezahlen. | die Karte = kart; bar = nakit; bezahlen = ödemek
+Wir bleiben per Telefon in Kontakt. | bleiben = kalmak; das Telefon = telefon; der Kontakt = iletişim
+Er ist seit drei Jahren Mitglied im Sportverein. | seit = -dir; das Jahr = yıl; der Sportverein = spor kulübü
+Alle Mitglieder der Familie waren beim Fest. | alle = bütün; die Familie = aile; das Fest = bayram, şenlik
+Neue Mitglieder zahlen im ersten Monat nichts. | neu = yeni; zahlen = ödemek; der Monat = ay; nichts = hiçbir şey

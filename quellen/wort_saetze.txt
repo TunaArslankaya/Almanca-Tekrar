@@ -3600,3 +3600,13 @@ n1028 | der Schatten | Wir setzen uns in den Schatten. | Gölgeye oturuyoruz.
 n1028 | der Schatten | Im Schatten ist es zehn Grad kühler. | Gölgede on derece daha serin.
 n1000 | das Risiko | Das Risiko ist bei dieser Anlage hoch. | Bu yatırımda risk yüksek.
 n1000 | das Risiko | Er geht kein Risiko ein. | Hiçbir riske girmiyor.
+n1145 | der Stoff | Für das Kleid brauche ich zwei Meter Stoff. | Elbise için iki metre kumaşa ihtiyacım var.
+n1145 | der Stoff | Dieser Stoff fühlt sich sehr weich an. | Bu kumaş çok yumuşak hissettiriyor.
+n1145 | der Stoff | Der Stoff für die Prüfung ist ziemlich umfangreich. | Sınavın konusu oldukça kapsamlı.
+w0384 | per | Ich schicke dir die Unterlagen per E-Mail. | Belgeleri sana e-postayla gönderiyorum.
+w0384 | per | Die Ware wird per Post geliefert. | Mal postayla teslim edilir.
+w0384 | per | Sie können per Karte oder bar bezahlen. | Kartla ya da nakit ödeyebilirsiniz.
+w0384 | per | Wir bleiben per Telefon in Kontakt. | Telefonla iletişimde kalıyoruz.
+n0798 | das Mitglied | Er ist seit drei Jahren Mitglied im Sportverein. | Üç yıldır spor kulübünün üyesi.
+n0798 | das Mitglied | Alle Mitglieder der Familie waren beim Fest. | Ailenin bütün üyeleri bayramdaydı.
+n0798 | das Mitglied | Neue Mitglieder zahlen im ersten Monat nichts. | Yeni üyeler ilk ay hiçbir şey ödemez.

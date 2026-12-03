@@ -887,4 +887,12 @@ window.FEEDBACK = [
   { zeit: "2026-12-01 18:48:16", id: "g:konjunktiv2-verg:4", antwort: "hatte ; bestanden", richtig: "hätte ; bestanden", urteil: "fast", text: "hätte (Konj. II, umlaut). İtiraz haksız: hatte ≠ hätte." },
   { zeit: "2026-12-01 18:51:51", id: "v366:abr", antwort: "be", richtig: "leiden unter (unter + Dat)", urteil: "falsch", text: "leiden unter + Dat: unter Stress leiden." },
   { zeit: "2026-12-01 18:37:10", id: "v629:abr", antwort: "sich vorstellen", richtig: "sich(D) vorstellen (Akk)", urteil: "richtig", text: "Doğru." },
+  { zeit: "2026-12-02 22:06:45", id: "n1145:wort", antwort: "die Kloth", richtig: "der Stoff", urteil: "falsch", text: "Yoklamada bilemedi: der Stoff = kumaş; madde; konu. „Kloth“ diye bir kelime yok. Eril: der Stoff." },
+  { zeit: "2026-12-02 22:07:03", id: "w0384:prod", antwort: "Paten", richtig: "per", urteil: "falsch", text: "Yoklamada bilemedi: per = ile, yoluyla (per E-Mail, per Fax, per Post). „Paten“ başka bir kelime." },
+  { zeit: "2026-12-02 22:07:15", id: "n0798:wort", antwort: "das Verein", richtig: "das Mitglied", urteil: "falsch", text: "Yoklamada bilemedi: das Mitglied = üye. Verein (der) = dernek, kulüp; boşlukta „üye“ gerekiyordu. Verein eril: der Verein." },
+  { zeit: "2026-12-02 22:07:43", id: "g:konjunktiv2-verg:2", antwort: "hatte", richtig: "hätte", urteil: "fast", text: "hatte → hätte: Konj. II (Vergangenheit) için hätte + Partizip II (hätte geholfen). İtiraz haksız: hatte ≠ hätte." },
+  { zeit: "2026-12-02 22:07:55", id: "w0079:nsatz", antwort: "weil", richtig: "dabei", urteil: "falsch", text: "weil → dabei: „Was hast du dir dabei gedacht?“ = Bunu yaparken ne düşündün? weil bağlaç, burada uymaz." },
+  { zeit: "2026-12-02 22:08:08", id: "n1145:wort", antwort: "der Storf", richtig: "der Stoff", urteil: "fast", text: "Yazım: Stoff (ff), Storf değil. Artikel doğru." },
+  { zeit: "2026-12-02 22:08:29", id: "v629:abr", antwort: "vorstellen", richtig: "sich(D) vorstellen (Akk)", urteil: "falsch", text: "„sich“ eksik: Kannst du dir vorstellen, … = dönüşlü fiil, dir (Dativ) gerekir." },
+  { zeit: "2026-12-02 22:09:18", id: "g:konjunktiv2-verg:31", antwort: "Hätte ich doch meine Ome oft besucht.", richtig: "Hätte ich doch meine Oma öfter besucht!", urteil: "fast", text: "Yapı doğru (Hätte ich doch … besucht). Yazım: Oma, Ome değil. „oft“ yerine „öfter“ (daha sık) daha doğal. Sistemin ilk kararı falsch'tı; itiraz kısmen haklı: yapı doğru, yazım hatası var." },
 ];
