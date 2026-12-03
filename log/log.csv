@@ -6555,3 +6555,33 @@
 2026-12-03 22:46:09;abr;v618:abr;verwenden;kullanmak;verwanden;richtig;verwenden (Akk);basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:26 | ipucu:2
 2026-12-03 22:46:09;yeni;v618;verwenden;yoklama;verwanden;bekannt;kullanmak;basamak:B2 | bicim:yoklama | not:m4 | yoklama
 2026-12-03 22:46:11;art;n0766:art;die Maschine;wegen ___ Maschine [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:9.8 | hâl:Gen | sek:2
+2026-12-03 22:46:22;wort;n0168:wort;die Beziehung;ilişki | Eltern haben … besonder… _____ zu ihren Kindern, auch besondere Rechte und Pflichten.;die Behauptung;falsch;die Beziehung;basamak:B2 | bicim:yaz0 | not:m1 | R:0.90 | S:0.5 | düzeltti | kelime yanlış | sek:6 | ipucu:0 | ipucu-tür:decumle
+2026-12-03 22:46:25;abr;v221:abr;erhöhen;artırmak, yükseltmek;erhöhen;richtig;erhöhen (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:1.0 | tekrar:1 | hafıza:yazılmadı | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:47:09;gram;g:zweiteilig:79;zweiteilig/entweder;Wir kochen heute selbst. Oder wir bestellen eine Pizza. → entweder … oder;Wir entweder heute kochen selbst, oder bestellen heute eine Pizza;falsch;Entweder kochen wir heute selbst oder wir bestellen eine Pizza.;tur:akis | tür:umform | z:2 | fiil yeri | kelime sırası | eksik kelime | fazla kelime | sek:35
+2026-12-03 22:47:14;wort;n1315:wort;der Verlust;kayıp | Gleichzeitig kann der Einsatz zu … _____ von Fachwissen führen, warnen Fachleute.;der Verlust;richtig;der Verlust;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:decumle
+2026-12-03 22:47:21;abr;v272:abr;frieren;"üşümek; donmak";freien;falsch;frieren;basamak:B2 | bicim:yaz0 | not:m1 | R:0.84 | S:1.8 | kurtarma | düzeltti | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:47:21;leech;v272;frieren;"üşümek; donmak";;takiliyor;;günler:2026-10-03,2026-10-15,2026-12-03
+2026-12-03 22:47:26;wort;n0168:wort;die Beziehung;ilişki;die Beziehung;richtig;die Beziehung;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.5 | tekrar:1 | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:47:37;abr;v592:abr;sich verletzen;yaralanmak;Verletzen;falsch;sich verletzen;basamak:B2 | bicim:yaz | not:m1 | R:0.89 | S:0.8 | düzeltti | dönüşlü, sich eksik | sek:8 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:47:41;abr;v272:abr;frieren;"üşümek; donmak | Wenn Sie _____, mache ich das Fenster wieder zu.";frieren;richtig;frieren;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:1.8 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-12-03 22:47:47;abr;v592:abr;sich verletzen;yaralanmak;sich verletzen;richtig;sich verletzen;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.8 | tekrar:1 | hafıza:yazılmadı | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:47:47;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:8 | küçük:1 | yanlış:6 | puan:102 | dk:3 | yeni:1 | seviye+:0 | tekrar:11 | ipucusuz:2 | gram:0/1 | bildi:1
+2026-12-03 22:47:51;art;n0244;die Diskussion;kural kartı;;neu;die Diskussion;bicim:kuralKart | kural:-ion | örnek:n0875,n0869,n0925 | kanca | sek:4
+2026-12-03 22:47:53;art;n0244:art;die Diskussion;mit ___ Diskussion [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:12.7 | hâl:Dat | sek:2
+2026-12-03 22:47:58;wort;n0800:wort;das Mittel;"araç; ilaç";die Mittel;fast;das Mittel;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.89 | S:6.2 | artikel die → das | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:48:05;wort;n1089:wort;der Sitz;"koltuk; merkez";der Gesetz;falsch;der Sitz;basamak:B2 | bicim:yaz | not:m1 | R:0.89 | S:1.0 | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:48:13;abr;v015:abr;achten auf;(bir şeye) dikkat etmek | _____ Sie bitte darauf, dass Sie abschließen, wenn Sie gehen.;acom;falsch;achten auf (auf + Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:48:17;yeni;v015;achten auf;tanıtım;;neu;(bir şeye) dikkat etmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:48:23;art;n1442:art;der Zustand;für ___ Zustand [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.74 | S:0.2 | hâl:Akk | artikel das → den | sek:3
+2026-12-03 22:48:28;wort;n0236:wort;der Dialekt;lehçe, şive | „_____“ kommt aus dem Griechischen und bedeutet so viel wie „Gespräch“ oder „Redeweise“.;Dialekt;fast;der Dialekt;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.90 | S:9.2 | kapı:7g | artikel eksik | sek:3 | ipucu:0 | ipucu-tür:decumle
+2026-12-03 22:48:45;gram;g:konjunktiv2-verg:29;konjunktiv2-verg/reue;Ich ___ lieber Informatik ___. (studieren);"würde ; studieren";falsch;"hätte ; studiert";tur:akis | tür:luecke | z:2 | ghost:1 | sek:13
+2026-12-03 22:48:55;abr;v256:abr;feststellen;tespit etmek;feststehen;falsch;feststellen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:1.8 | kurtarma | düzeltti | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:48:59;wort;n1089:wort;der Sitz;"koltuk; merkez";der Sitz;richtig;der Sitz;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:1.0 | tekrar:1 | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:49:01;abr;v015:abr;achten auf;(bir şeye) dikkat etmek;achten auf;richtig;achten auf (auf + Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:49:07;nsatz;n1000:nsatz;das Risiko;Das _____ ist bei dieser Anlage hoch.;Risiko;richtig;Risiko;basamak:B3 | bicim:bos | not:m4 | R:0.89 | S:20.7 | sek:6 | ipucu:1
+2026-12-03 22:49:11;wort;n1176:wort;das System;sistem;das System;richtig;das System;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.89 | S:20.7 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:49:16;abr;v256:abr;feststellen;tespit etmek | Die Polizei konnte nicht _____, wer den Unfall verursacht hat.;feststellen;richtig;feststellen (Akk);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:1.8 | tekrar:1 | hafıza:yazılmadı | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:49:16;tur;akis;Çalış;;;bitti;;cevap:13 | doğru:6 | küçük:2 | yanlış:5 | puan:88 | dk:1 | yeni:1 | seviye+:1 | tekrar:10 | ipucusuz:3 | gram:0/1
+2026-12-03 22:49:21;art;n1000:art;das Risiko;mit ___ Risiko [Dat];der;falsch;dem;basamak:A | bicim:artOb | not:a1 | R:0.66 | S:0.1 | hâl:Dat | artikel der → dem | sek:2
+2026-12-03 22:49:30;abr;v481:abr;sorgen für;"Müzik iyi bir atmosfer sağladı. | (bir şeyi) sağlamak; (birine) bakmak";einsetzen;falsch;sorgen für (für + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.89 | S:1.0 | düzeltti | sek:5 | ipucu:2
+2026-12-03 22:49:30;leech;v481;sorgen für;"(bir şeyi) sağlamak; (birine) bakmak";;takiliyor;;günler:2026-11-06,2026-11-19,2026-12-03
