@@ -6449,3 +6449,24 @@
 2026-12-03 22:33:51;wort;n1145:wort;der Stoff;"kumaş; madde; konu | Ich nehme immer eine Tüte aus _____ mit, wenn ich einkaufen gehe.";sie Soge;falsch;der Stoff;basamak:B2 | bicim:yaz0 | not:m1 | R:0.95 | S:0.6 | ısınma | düzeltti | kelime yanlış | sek:13 | ipucu:0 | ipucu-tür:trcumle
 2026-12-03 22:33:55;wort;n0798:wort;das Mitglied;üye;das Mitglied;richtig;das Mitglied;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.95 | S:5.4 | ısınma | sek:3 | ipucu:0 | ipucu-tür:tr
 2026-12-03 22:33:57;nsatz;w0384:nsatz;per;Ob Saugroboter, Kühlschrank oder Fernseher: Haushaltsgeräte lassen sich heute mühelos _____ Smartphone bedienen.;per;richtig;per;basamak:B2 | bicim:bos0 | not:m3 | R:0.95 | S:5.4 | ısınma | sek:2 | ipucu:0
+2026-12-03 22:34:10;abr;v167:abr;dienen;(birine / bir şeye) hizmet etmek, yaramak | Solche Kontakte _____ der Verbesserung der internationalen Beziehungen.;dauert;falsch;dienen (Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:34:14;yeni;v167;dienen;tanıtım;;neu;(birine / bir şeye) hizmet etmek, yaramak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:34:24;wort;n0350:wort;das Feld;"tarla; alan | Auf … _____ wächst Gemüse.";S;falsch;das Feld;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-03 22:34:28;yeni;n0350;das Feld;tanıtım;;neu;"tarla; alan";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:34:37;wort;n0208:wort;der Bürger;vatandaş | Viele _____ sind dagegen, dass die Bibliothek geschlossen wird.;Bürger;fast;der Bürger;basamak:B2 | bicim:yoklama | not:m4,a1 | R:0.00 | S:8.3 | yoklama | artikel eksik | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:34:37;yeni;n0208;der Bürger;yoklama;Bürger;bekannt;vatandaş;basamak:B2 | bicim:yoklama | not:m4,a1 | yoklama | artikel eksik
+2026-12-03 22:34:44;prod;w0047:prod;begeistert;çok hevesli, hayran (von + D: -e);begeistert;richtig;begeistert;basamak:B2 | bicim:yaz0 | not:m3 | R:0.73 | S:0.6 | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:34:49;wort;n1145:wort;der Stoff;"kumaş; madde; konu";der Storf;fast;der Stoff;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.6 | tekrar:1 | kısmi | yazım | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:34:54;gram;g:temporal:29;temporal/praep-konj;___ des Unterrichts darf man das Handy nicht benutzen.;Während;richtig;Während;tur:akis | tür:luecke | z:1 | sek:3
+2026-12-03 22:35:03;satz;v425:satz;rechnen mit;Ich hatte nicht damit _____, dass die Wohnungssuche in Bremen so schwierig ist.;gerechnet;richtig;gerechnet;basamak:B2 | bicim:bos0 | not:m3 | R:0.50 | S:0.6 | sek:9 | ipucu:0
+2026-12-03 22:35:12;wort;n0350:wort;das Feld;"tarla; alan";das Feld;richtig;das Feld;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:8 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:35:15;abr;v167:abr;dienen;(birine / bir şeye) hizmet etmek, yaramak;dienen;richtig;dienen (Dat);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:35:15;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:103 | dk:2 | yeni:2 | seviye+:0 | tekrar:6 | ipucusuz:0 | gram:1/1 | bildi:1
+2026-12-03 22:36:22;wort;n0371:wort;die Flucht;kaçış | Viele Menschen sind auf … _____ vor einem Krieg.;der Flucht;fast;die Flucht;basamak:B2 | bicim:yaz0 | not:m3,a1 | R:0.75 | S:1.5 | artikel der → die | sek:5 | ipucu:0 | ipucu-tür:decumle
+2026-12-03 22:36:29;nsatz;w0119:nsatz;eher;Mein Bruder ist _____ ruhig und spricht nicht viel.;ganz;falsch;eher;basamak:B2 | bicim:bos | not:m1 | R:0.92 | S:0.4 | düzeltti | farklı | sek:4 | ipucu:1
+2026-12-03 22:36:40;abr;v211:abr;entstehen;oluşmak, ortaya çıkmak | Bei der Arbeit am Computer können schnell Rückenschmerzen _____.;erfa;falsch;entstehen;basamak:B2 | bicim:yaz | not:m1 | R:0.92 | S:0.7 | düzeltti | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:36:40;leech;v211;entstehen;oluşmak, ortaya çıkmak;;takiliyor;;günler:2026-11-17,2026-11-18,2026-12-03
+2026-12-03 22:36:46;abr;v565:abr;verursachen;(bir şeye) sebep olmak;a;falsch;verursachen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2 | bilmiyorum
+2026-12-03 22:36:50;yeni;v565;verursachen;tanıtım;;neu;(bir şeye) sebep olmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:36:56;abr;v294:abr;sich gewöhnen an;(bir şeye) alışmak | Wir müssen uns … die neuen Regeln _____.;sich gewöhnen an;richtig;sich gewöhnen an (an + Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.92 | S:4.2 | sek:6 | ipucu:0 | ipucu-tür:trcumle
+2026-12-03 22:37:01;wort;n0780:wort;die Menge;"miktar; kalabalık";die Menge;richtig;die Menge;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.77 | S:2.4 | sek:4 | ipucu:0 | ipucu-tür:tr
