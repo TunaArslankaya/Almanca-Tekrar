@@ -6525,3 +6525,33 @@
 2026-12-03 22:43:09;prod;w0209:prod;glatt;"kaygan; pürüzsüz | Ihre Haut ist ganz _____ und weich.";glatt;richtig;glatt;basamak:B2 | bicim:yaz0 | not:m3 | R:0.83 | S:13.6 | kurtarma | kapı:7g | sek:2 | ipucu:0 | ipucu-tür:trcumle
 2026-12-03 22:43:11;prod;w0461:prod;statt;yerine (+ Gen);statt;richtig;statt;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.9 | tekrar:1 | hafıza:yazılmadı | sek:2 | ipucu:0 | ipucu-tür:tr
 2026-12-03 22:43:15;prod;w0504:prod;verantwortlich;sorumlu;verantwortlich;richtig;verantwortlich;basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:10.8 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:43:27;abr;v282:abr;gebrauchen;kullanmak;gebrachte;falsch;gebrauchen (Akk);basamak:B2 | bicim:yaz0 | not:m1 | R:0.90 | S:0.3 | düzeltti | sek:8 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:43:37;wort;x1561:wort;die Not;"sıkıntı, darlık; acil durum | Wegen der hohen Miete sind viele Studenten in finanziell… _____.";die Schutz;falsch;die Not;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.3 | düzeltti | kelime yanlış | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:43:45;abr;v282:abr;gebrauchen;kullanmak | Wir können diese Möbel gut _____.;gebrauchten;fast;gebrauchen (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.3 | tekrar:1 | hafıza:yazılmadı | çekim | sek:5 | ipucu:0 | ipucu-tür:trcumle
+2026-12-03 22:43:47;wort;x1561:wort;die Not;"sıkıntı, darlık; acil durum";die Not;richtig;die Not;basamak:B2 | bicim:yaz | not:a3 | R:1.00 | S:0.3 | tekrar:1 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:43:47;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:10 | küçük:1 | yanlış:4 | puan:110 | dk:2 | yeni:0 | seviye+:1 | tekrar:12 | ipucusuz:4 | gram:0/1 | bildi:2
+2026-12-03 22:43:49;art;n0948:art;die Quittung;Quittung;die;richtig;die Quittung;basamak:A | bicim:artikel | not:a3 | R:0.93 | S:5.7 | sek:1
+2026-12-03 22:43:53;abr;v230:abr;erleben;yaşamak, deneyimlemek;erleben;richtig;erleben (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:10.6 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:43:59;nsatz;w0281:nsatz;komplett;Auch nach dem _____ Atomausstieg Deutschlands im Jahr 2023 lagert der Müll weiterhin unter anderem an früheren Kernkraftwerken.;komplett;fast;kompletten;basamak:B2 | bicim:bos0 | not:m2 | R:0.90 | S:10.3 | kapı:7g | çekim | sek:3 | ipucu:0
+2026-12-03 22:44:06;wort;n1369:wort;das Werk;"eser; fabrika | Wir haben gestern … _____ besichtigt.";die Firma;falsch;das Werk;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:44:10;yeni;n1369;das Werk;tanıtım;;neu;"eser; fabrika";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:44:26;abr;v122:abr;beschließen;karar vermek;entscheidung;falsch;beschließen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:9 | ipucu:2
+2026-12-03 22:44:30;yeni;v122;beschließen;tanıtım;;neu;karar vermek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:44:38;wort;n0692:wort;der Künstler;sanatçı;der Künstler;richtig;der Künstler;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:8 | ipucu:2
+2026-12-03 22:44:38;yeni;n0692;der Künstler;yoklama;der Künstler;bekannt;sanatçı;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
+2026-12-03 22:44:41;art;n0972;die Regel;kural kartı;;neu;die Regel;bicim:kuralKart | kanca | sek:3
+2026-12-03 22:44:45;art;n0972:art;die Regel;mit ___ Regel [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:3.1 | hâl:Dat | sek:3
+2026-12-03 22:44:48;abr;v687:abr;ausbilden;yetiştirmek, (meslek) eğitimi vermek;ausbilden;richtig;ausbilden (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:14.5 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:44:58;gram;g:temporal:105;temporal/nachdem;Nachdem sie nach Hause ___ ___, rief sie ihre Mutter an. (kommen · Plusquamperfekt);"gekommen ; war";richtig;"gekommen ; war";tur:akis | tür:luecke | z:2 | ghost:2 | sek:9
+2026-12-03 22:45:02;abr;v605:abr;verschreiben;(birine ilaç) yazmak;verschreiben;richtig;verschreiben (Dat, Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.84 | S:4.5 | kurtarma | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:45:08;abr;v122:abr;beschließen;karar vermek;beschliesen;fast;beschließen (Akk);basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | kısmi | yazım | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:45:12;wort;n1369:wort;das Werk;"eser; fabrika";das Werk;richtig;das Werk;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:45:12;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:2 | yanlış:2 | puan:99 | dk:1 | yeni:2 | seviye+:2 | tekrar:6 | ipucusuz:4 | gram:1/1 | bildi:1
+2026-12-03 22:45:15;art;n1088:art;die Situation;mit ___ Situation [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:13.3 | hâl:Dat | sek:2
+2026-12-03 22:45:21;abr;v221:abr;erhöhen;artırmak, yükseltmek;steigen;falsch;erhöhen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.90 | S:1.0 | düzeltti | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-03 22:45:27;nsatz;w0388:nsatz;politisch;Der Fall hat Diskussionen über _____ Glaubwürdigkeit und Doppelmoral ausgelöst.;politisch;fast;politische;basamak:B2 | bicim:bos0 | not:m2 | R:0.90 | S:7.4 | çekim | sek:3 | ipucu:0
+2026-12-03 22:45:37;wort;n1315:wort;der Verlust;kayıp | … _____ meiner Uhr ärgert mich sehr.;Verlassen;falsch;der Verlust;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-03 22:45:41;yeni;n1315;der Verlust;tanıtım;;neu;kayıp;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-03 22:46:09;abr;v618:abr;verwenden;kullanmak;verwanden;richtig;verwenden (Akk);basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:26 | ipucu:2
+2026-12-03 22:46:09;yeni;v618;verwenden;yoklama;verwanden;bekannt;kullanmak;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-03 22:46:11;art;n0766:art;die Maschine;wegen ___ Maschine [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:9.8 | hâl:Gen | sek:2
