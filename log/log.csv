@@ -6699,3 +6699,5 @@
 2026-12-04 23:20:02;leech;n1240;das Training;antrenman;;takiliyor;;günler:2026-10-02,2026-10-03,2026-12-04
 2026-12-04 23:20:09;nsatz;w0260:nsatz;irgendwann;Darum wurde _____ der Beruf des Automechanikers erfunden.;irgendwann;richtig;irgendwann;basamak:B2 | bicim:bos0 | not:m3 | R:0.94 | S:30.7 | sek:6 | ipucu:0
 2026-12-04 23:20:12;prod;w0328:prod;miteinander;birbiriyle | In vielen Ländern ist es verboten, dass Eltern eng _____ verwandt sind.;miteinander;richtig;miteinander;basamak:B2 | bicim:yaz | not:m4 | R:0.94 | S:36.0 | sek:3 | ipucu:2 | ipucu-tür:decumle
+2026-12-04 23:21:05;art;x1478:art;das Frühjahr;wegen ___ Frühjahrs [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:12.3 | hâl:Gen | kısmi | sek:20 | yavaş
+2026-12-04 23:21:11;wort;n0293:wort;die Energie;enerji | Meine kleine Schwester hat so viel _____, dass sie nie müde wird.;die Energie;richtig;die Energie;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.96 | S:152.5 | sek:6 | ipucu:2 | ipucu-tür:trcumle
