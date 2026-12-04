@@ -185,6 +185,7 @@
   Kendiliğinden açılış sırası seviyeye göre: B1 → `Gramer.B1_SIRA` (Netzwerk neu B1.2 K7–12: plusquamperfekt, temporal, konjunktiv2-verg, adjektiv, negation, wortbildung, passiv, relativ, je-desto, partizip-adj; sonra zweiteilig, genitiv, praep-verben, zu-infinitiv …), B2 → `B2_SIRA`; açılış logu `b1:N` / `b2:N`. Test: `node tests/test_grammatik.js` (20.11 bloğu).
 - **20.11 çeviri denetimi** (Tuna: "bazı çeviriler berbat"): 5 ajan wort_saetze / saetze / saetze_refl / kaliplar / anlam dosyalarının hepsini okudu (~10.700 satır), 230 düzeltme (bozuk / robot gibi Türkçe, yanlış fiile götüren karşılık: gelassen ≠ unuttum, beobachten ≠ görmek, akzeptieren ≠ saygı duymak; "(siz, kibar)" → "(siz)"; 11 Almanca hata: Es hat → Er hat, Konzent, soru işareti, Haben sie …); Almancası değişen cümlenin glossen anahtarı da.
   Sonuç panelinde cümleli soruda "çeviri kötü" (`cevBtnHTML` / `cevPanel`) → log `akt;ceviri:<öğe>` (frage gösterilen Türkçe / anlam, antwort Almanca cümle, notiz `bicim:`); gece işi ve "sonuçlarıma bak" (adım 4b) düzeltir.
+- **4.12 umlaut girişi** (Tuna: "umlaut ä yazamıyorum"; Türkçe klavye, Konjunktiv II boşluğunda "hatte" yazıp itiraz ediyordu): ä ö ü ß düğmeleri (`UMLAUT_IC`, "a: o: u: s:" notuyla) ve "a:" → ä kısayolu (`KURZ`, `cevapKutusu`) gramer kutularında da (`.g-inp`: boşluk / metin / tam cümle; `api.umlaut`, gramer.js `uml()`). Test: `node tests/e2e_umlaut.js`.
 - Mimari ve gerekçeler: `TASARIM.md`.
 
 ## "Sonuçlarıma bak" dendiğinde

@@ -860,6 +860,8 @@
   }
   // içerikteki "doğrulanmadı" işareti (?) öğrenciye gösterilmez
   const kapTemiz = s => String(s || '').replace(/\s*\?/g, '');
+  // 4.12: ä ö ü ß düğmeleri (uygulamanın UMLAUT_IC'i; "a:" → ä kısayolu uygulamada, .g-inp kutularında da)
+  const uml = () => (api && api.umlaut) || '';
   // ---- konu listesi ----
   function renderListe() {
     const ids = Object.keys(GR);
@@ -957,7 +959,7 @@
     } else if (u.tur === 'luecke') {
       const n = (u.soru.match(/___/g) || []).length; let i = 0;
       const html = esc(u.soru).replace(/___/g, () => `<input class="g-inp" data-i="${i++}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="boşluk ${i}">`);
-      govde = `<div class="soru g-soru g-luecke">${html}</div>${ipucu}<div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>${n > 1 ? '<div class="soluk">Tab ile sonraki boşluğa geç.</div>' : ''}`;
+      govde = `<div class="soru g-soru g-luecke">${html}</div>${uml()}${ipucu}<div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>${n > 1 ? '<div class="soluk">Tab ile sonraki boşluğa geç.</div>' : ''}`;
     } else if (u.tur === 'ordnen') {
       if (!q.parcalar) q.parcalar = karistir(u.soru.split(' / ').map(x => x.trim()));
       const kalan = q.parcalar.map((p, i) => ({ p, i })).filter(x => !q.secim.includes(x.i));
@@ -969,17 +971,17 @@
       const hataVar = u.hata && u.hata !== '-';
       if (q.adim === 1) govde = `<div class="soru g-soru g-fehler">${toks.map((t, i) => /\S/.test(t) ? `<button class="g-tok${q.tok === i ? ' secili' : ''}" data-g="tok" data-i="${i}" type="button">${esc(t)}</button>` : ' ').join('')}</div>${ipucu}
         <p class="aciklama">Hatalı kelimeye dokun; cümle doğruysa „Hata yok“.</p><div class="sira"><button class="btn" data-g="hata-yok" type="button">Hata yok</button>${bilmBtn}</div>`;
-      else govde = `<div class="soru g-soru"><s>${esc(u.hata)}</s> hatalı. Cümlenin doğrusunu yaz:</div><div class="soluk">${esc(u.soru)}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button>${bilmBtn}</div>`;
+      else govde = `<div class="soru g-soru"><s>${esc(u.hata)}</s> hatalı. Cümlenin doğrusunu yaz:</div><div class="soluk">${esc(u.soru)}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">${uml()}</div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button>${bilmBtn}</div>`;
       if (!hataVar && q.adim === 2) q.adim = 1;
     } else if (u.tur === 'umform') {
       const [kaynak, hedef] = u.soru.split(' → ');
-      govde = `<div class="soru g-soru">${de(kaynak)}</div><div class="kural">${esc(umformYonerge((hedef || '').trim()))}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="yeni cümle"></div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
+      govde = `<div class="soru g-soru">${de(kaynak)}</div><div class="kural">${esc(umformYonerge((hedef || '').trim()))}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="yeni cümle">${uml()}</div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
     } else if (u.tur === 'ceviri') {
-      govde = `<div class="soluk g-yonerge">Almancası</div><div class="soru g-soru g-ceviri">${esc(u.soru)}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Almanca cümle" lang="de"></div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
+      govde = `<div class="soluk g-yonerge">Almancası</div><div class="soru g-soru g-ceviri">${esc(u.soru)}</div>${ipucu}<div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Almanca cümle" lang="de">${uml()}</div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
     } else if (u.tur === 'text') {
       let i = 0;
       const html = esc(u.soru).replace(/___(\s*\(([^)]*)\))?/g, (m, p, ip) => { const k = i++; return `<span class="g-bos"><input class="g-inp" data-i="${k}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="de" aria-label="boşluk ${k + 1}">${ip ? `<span class="g-ip">(${ip})</span>` : ''}</span>`; });
-      govde = `<div class="soluk g-yonerge">Metindeki boşlukları doldur</div><div class="soru g-soru g-luecke g-text">${html}</div>${ipucu}<div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
+      govde = `<div class="soluk g-yonerge">Metindeki boşlukları doldur</div><div class="soru g-soru g-luecke g-text">${html}</div>${uml()}${ipucu}<div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
     } else if (u.tur === 'eslestir') {
       if (!q.sagSira) { q.sagSira = karistir(u.sag.map((_, j) => j)); q.es = {}; q.solSec = 0; }
       const solOf = j => { const k = Object.keys(q.es).find(i => q.es[i] === j); return k == null ? null : +k; };
@@ -996,7 +998,7 @@
         <div class="sira"><button class="btn ana" data-g="kontrol" type="button"${aktif === -1 ? '' : ' disabled'}>Kontrol <kbd>Enter</kbd></button>${bilmBtn}</div>`;
     } else if (u.tur === 'dinle') {
       govde = `<div class="soluk g-yonerge">Dinle, duyduğun cümleyi yaz</div><div class="sira g-dinle"><button class="btn buyuk ana" data-g="dinle" type="button">🔊 Dinle</button><button class="btn mini" data-g="dinle" data-hiz="yavas" type="button">🐢 yavaş</button></div>${ipucu}
-        <div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="duyduğun cümle" lang="de"></div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
+        <div class="cevap"><input id="cevap" class="g-inp g-tam" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="duyduğun cümle" lang="de">${uml()}</div><div class="sira"><button class="btn ana" data-g="kontrol" type="button">Kontrol <kbd>Enter</kbd></button><button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button></div>`;
       // ilk gösterimde bir kez kendiliğinden oku (tarayıcı izni: kullanıcı sayfaya dokunduysa)
       if (!q.caldi && root.navigator && root.navigator.userActivation && root.navigator.userActivation.hasBeenActive) { q.caldi = true; api.later(() => { if (ses && ses.q === q && !q.done) api.sprich(u.soru); }, 250); }
     }

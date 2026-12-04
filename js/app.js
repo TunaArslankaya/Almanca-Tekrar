@@ -3361,7 +3361,9 @@
   // ä/ö/ü tuşları yalnız yazma kutusu varken; ana sorularda satır kutuya bitişik (.klavye.ic), genel satır paket / metin / dikte için
   const tastatur = () => { $('#umlaut').hidden = !kart.querySelector('#cevap, .u-luecke') || !!kart.querySelector('.klavye.ic') || !!(aktuell && aktuell.typ === 'einf'); };
   let letzteEingabe = null;
-  document.addEventListener('focusin', e => { if (e.target.id === 'cevap' || (e.target.classList && e.target.classList.contains('u-luecke'))) letzteEingabe = e.target; });
+  // 4.12: gramer boşluk kutuları (.g-inp) da (Tuna: "umlaut ä yazamıyorum"; Konjunktiv II boşluğunda düğme ve a: kısayolu yoktu)
+  const cevapKutusu = el => !!el && (el.id === 'cevap' || el.id === 'duzelt-inp' || (el.classList && (el.classList.contains('u-luecke') || el.classList.contains('g-inp'))));
+  document.addEventListener('focusin', e => { if (e.target.id !== 'duzelt-inp' && cevapKutusu(e.target)) letzteEingabe = e.target; });
   let timers = [];
   const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
   const clearTimers = () => { timers.forEach(clearTimeout); timers = []; };
@@ -3661,7 +3663,7 @@
 
   // odak ekranı: üst %45 talimat + kelime / cümle + seviye noktaları (.q-ust), alt %55 cevap alanı (.q-alt, başparmak bölgesi);
   // sonuç paneli cevap alanının yerine açılır (#sonuc). Bilmiyorum / Göster hep alt satırın solunda.
-  const UMLAUT_IC = `<div class="klavye ic" aria-label="Özel harfler">${['ä', 'ö', 'ü', 'ß'].map(c => `<button type="button" data-c="${c}" tabindex="-1">${c}</button>`).join('')}</div>`;
+  const UMLAUT_IC = `<div class="klavye ic" aria-label="Özel harfler">${['ä', 'ö', 'ü', 'ß'].map(c => `<button type="button" data-c="${c}" tabindex="-1">${c}</button>`).join('')}<span class="ipucu">ya da yaz: a: o: u: s: (ha:tte → hätte)</span></div>`;
   function render(q) {
     sesKes();   // önceki sorunun sesi yeni soruya taşmasın
     kart.classList.remove('fx-dogru', 'fx-fast', 'fx-yanlis', 'cevaplandi', 'duzen');
@@ -6147,7 +6149,7 @@
   kart.addEventListener('mousedown', e => { if (e.target.closest('.klavye.ic, .kb-chip, .cy-btn')) e.preventDefault(); });
   kart.addEventListener('click', e => {
     const uk = e.target.closest('.klavye.ic button');
-    if (uk) { const i = uk.closest('.duzelt-kutu:not(.akt)') ? $('#duzelt-inp') : letzteEingabe && kart.contains(letzteEingabe) && letzteEingabe.classList.contains('u-luecke') && !letzteEingabe.disabled ? letzteEingabe : $('#cevap'); if (i && !i.readOnly) { const p = i.selectionStart == null ? i.value.length : i.selectionStart; i.value = i.value.slice(0, p) + uk.dataset.c + i.value.slice(i.selectionEnd == null ? p : i.selectionEnd); i.setSelectionRange(p + 1, p + 1); i.focus(); if (i.id === 'duzelt-inp') duzeltKontrol(false); else if (i.dataset && i.dataset.dz != null) aktDuzeltKontrol(i); } return; }
+    if (uk) { const i = uk.closest('.duzelt-kutu:not(.akt)') ? $('#duzelt-inp') : letzteEingabe && kart.contains(letzteEingabe) && (letzteEingabe.classList.contains('u-luecke') || letzteEingabe.classList.contains('g-inp')) && !letzteEingabe.disabled && !letzteEingabe.readOnly ? letzteEingabe : $('#cevap') || kart.querySelector('.g-inp:not([disabled])'); if (i && !i.readOnly) { const p = i.selectionStart == null ? i.value.length : i.selectionStart; i.value = i.value.slice(0, p) + uk.dataset.c + i.value.slice(i.selectionEnd == null ? p : i.selectionEnd); i.setSelectionRange(p + 1, p + 1); i.focus(); if (i.id === 'duzelt-inp') duzeltKontrol(false); else if (i.dataset && i.dataset.dz != null) aktDuzeltKontrol(i); } return; }
     if (aktuell && aktuell.typ === 'gramTur') { if (gramTurOlay(e, false)) return; }
     if (aktuell && aktuell.mc && !aktuell.offen && !aktuell.done && !e.target.closest('[data-act]')) { mcAufdecken(aktuell); return; }
     const kb = e.target.closest('.kb-chip'); if (kb) { bankaEkle(kb); return; }
@@ -6332,7 +6334,7 @@
   // ä kısayolları
   const KURZ = { 'a:': 'ä', 'o:': 'ö', 'u:': 'ü', 's:': 'ß', 'A:': 'Ä', 'O:': 'Ö', 'U:': 'Ü' };
   kart.addEventListener('input', e => {
-    const i = e.target; if (i.id !== 'cevap' && i.id !== 'duzelt-inp' && !(i.classList && i.classList.contains('u-luecke'))) return;
+    const i = e.target; if (!cevapKutusu(i)) return;
     const pos = i.selectionStart, two = i.value.slice(pos - 2, pos);
     if (KURZ[two]) { i.value = i.value.slice(0, pos - 2) + KURZ[two] + i.value.slice(pos); i.setSelectionRange(pos - 1, pos - 1); }
     if (i.id === 'duzelt-inp') duzeltKontrol(false);
@@ -6513,7 +6515,7 @@
     try { NL.forEach(n => { labelIdx[label(n.id)] = n.id; }); VERBEN.forEach(v => { labelIdx[v.anz || v.inf] = v.id; if (v.inf) labelIdx[v.inf] = labelIdx[v.inf] || v.id; }); WOERTER.forEach(w => { labelIdx[w.de] = w.id; }); } catch (e) { console.warn(e); }
     Gramer.init({
       S: () => S, save, logEintrag, bilmedik: bilmedikIsle, xpEkle: n => { if (!gramTurAcik()) xpEkle(n); }, heuteM, toast, sprich, esc, deHTML, now, tag, FSRS, G, later, konfeti, tastatur, devamBtn, otoMs,
-      kart: () => kart, ret: () => S.einst.ret, durum: t => { const d = $('#durum-satiri'); if (d) d.innerHTML = t; },
+      kart: () => kart, ret: () => S.einst.ret, durum: t => { const d = $('#durum-satiri'); if (d) d.innerHTML = t; }, umlaut: UMLAUT_IC,
       // turdaki gram sorusunda (gramTur) sayaç / puan / fx uygulamanın (gramTurBitti): Gramer çağırsa da iki kez sayılmasın
       fx: u => { if (!gramTurAcik()) fxCevap(u); }, soruSayisi: () => session.q, odakla: () => !!(window.matchMedia && matchMedia('(hover: hover)').matches),
       aktifKapitel: () => { const U = uAktivler()[0]; return U && U.kapitel ? 'K' + U.kapitel : null; },
