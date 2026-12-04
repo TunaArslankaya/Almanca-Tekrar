@@ -1217,3 +1217,7 @@ button.as-pil:hover { border-color: var(--accent); }
 .kural-kart .kk-ornek { margin-top: .7rem; }
 .kural-kart .kk-ornek .chips { margin-top: .3rem; }
 .kural-kart .kural { margin-top: .6rem; }
+
+/* 4.12: gizli ipucu düğmesi / açılan baş harf */
+.ip-yer { margin-top: .6rem; }
+.g-soru + .klavye.ic { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: .6rem 0; }

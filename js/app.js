@@ -644,8 +644,8 @@
   // 4.12 (Tuna: "yardımlardan kelimeleri bilmesem de çıkarabiliyorum, başlarından"; 6 inceleme: yaz0'daki yanlışların %94–98'i gösterilen
   // harfle başlıyordu, aynı kelime ipuçlu %80–90 / ipucusuz %30–50): harf ipucu varsayılan gizli. "İpucu" düğmesi yalnız ana kelimenin baş
   // harfini açar (uzunluk, sich / edat şekli yok); açılmazsa cevap ipucusuz biçim sayılır (yaz0 → yaz, bos0 → bos: ipucuKapat).
-  const ipGizliYer = (et) => `<div class="ip-yer" id="ip-yer"><button class="btn mini ip-ac" data-act="ipucu-ac" type="button">${et || 'İpucu: baş harf'}</button><span class="soluk"> açarsan ipuçlu sayılır</span></div>`;
-  const basHarfHTML = s => { const w = String(s || '').replace(/^sich(\(D\))?\s+/, '').trim().split(/\s+/)[0] || ''; return w ? `<div class="soluk">İpucu: <code>${esc(w[0])}…</code></div>` : ''; };
+  const ipGizliYer = (et) => `<div class="ip-yer" id="ip-yer"><button class="btn mini ip-ac" data-act="ipucu-ac" type="button" title="açarsan ipuçlu sayılır (seviye atlatmaz)">${et || 'İpucu: baş harf'}</button></div>`;
+  const basHarfHTML = s => { const w = String(s || '').replace(/^sich(\(D\))?\s+/, '').trim().split(/\s+/)[0] || ''; return w ? `<div class="ip-yer">İpucu: <b>${esc(w[0])}…</b></div>` : ''; };
   // baş harf + uzunluk ipucu
   const ipucuHTML = s => `<div class="soluk">İpucu: <code>${esc(String(s).split(' ').map(w => w[0] + '·'.repeat(Math.max(0, w.length - 1))).join(' '))}</code> <span class="soluk">(${String(s).replace(/\s/g, '').length} harf)</span></div>`;
 
@@ -3689,7 +3689,8 @@
 
   // odak ekranı: üst %45 talimat + kelime / cümle + seviye noktaları (.q-ust), alt %55 cevap alanı (.q-alt, başparmak bölgesi);
   // sonuç paneli cevap alanının yerine açılır (#sonuc). Bilmiyorum / Göster hep alt satırın solunda.
-  const UMLAUT_IC = `<div class="klavye ic" aria-label="Özel harfler">${['ä', 'ö', 'ü', 'ß'].map(c => `<button type="button" data-c="${c}" tabindex="-1">${c}</button>`).join('')}<span class="ipucu">ya da yaz: a: o: u: s: (ha:tte → hätte)</span></div>`;
+  // 4.12: yanındaki küçük not kalktı (Tuna: "genel fonta uymayan küçük yazı"); kısayol düğmelerin title'ında
+  const UMLAUT_IC = `<div class="klavye ic" aria-label="Özel harfler" title="ä ö ü ß · klavyeden: a: o: u: s: (ha:tte → hätte)">${['ä', 'ö', 'ü', 'ß'].map(c => `<button type="button" data-c="${c}" tabindex="-1">${c}</button>`).join('')}</div>`;
   function render(q) {
     sesKes();   // önceki sorunun sesi yeni soruya taşmasın
     kart.classList.remove('fx-dogru', 'fx-fast', 'fx-yanlis', 'cevaplandi', 'duzen');

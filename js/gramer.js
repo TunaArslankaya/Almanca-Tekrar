@@ -937,7 +937,7 @@
   // 4.12 (6 inceleme: turdaki kural özeti ve bölüm adı cevabı veriyordu, "Keşke: Hätte ich doch …!"): özet düğmeyle açılır, açılırsa ipucu
   function turKural() {
     if (!(ses && ses.art === 'tur' && !ses.ghostKey && girisYok(ses.id))) return '';
-    if (!(ses.q && ses.q.kuralAcik)) return `<div class="kural g-kurz g-tur-kural"><button class="btn mini" data-g="kural-ac" type="button">Kuralı göster</button> <span class="soluk">açarsan ipuçlu sayılır</span></div>`;
+    if (!(ses.q && ses.q.kuralAcik)) return `<div class="kural g-kurz g-tur-kural"><button class="btn mini" data-g="kural-ac" type="button" title="açarsan ipuçlu sayılır">Kuralı göster</button></div>`;
     const [ilk, kalan] = kurzOzet(GR[ses.id].kopf.kurz);
     return `<div class="kural g-kurz g-tur-kural"><b>Kural</b> · ${de(ilk)}${kalan ? ` <details class="g-tur-kural-devam"><summary>devamı</summary>${de(kalan)}</details>` : ''}</div>`;
   }
