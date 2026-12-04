@@ -6664,3 +6664,21 @@
 2026-12-04 21:32:28;yeni;n0962;die Reaktion;tanıtım;;neu;tepki;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2026-12-04 21:32:38;prod;w0154:prod;extrem;aşırı | Die Prüfung war _____ schwer.;ziemlich;falsch;extrem;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:5 | ipucu:2 | ipucu-tür:trcumle
 2026-12-04 21:32:43;yeni;w0154;extrem;tanıtım;;neu;aşırı;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:6
+2026-12-04 21:35:55;wort;n0426:wort;das Gebiet;bölge | Es sorgt dafür, dass das Wasser aus … groß… _____ nicht dort bleibt, sondern abfließt.;das Gesa;falsch;das Gebiet;basamak:B2 | bicim:yaz0 | not:m1 | R:0.78 | S:0.1 | düzeltti | kelime yanlış | sek:189 | ipucu:0 | ipucu-tür:decumle
+2026-12-04 21:35:55;leech;n0426;das Gebiet;bölge;;takiliyor;;günler:2026-11-30,2026-12-03,2026-12-04
+2026-12-04 21:36:01;wort;n1287:wort;die Unterstützung;destek;die Unterstützung;richtig;die Unterstützung;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.1 | tekrar:1 | sek:5 | ipucu:0 | ipucu-tür:tr
+2026-12-04 21:36:06;gram;g:temporal:67;temporal/sobald-solange;Solange ich krank war, konnte ich nicht arbeiten.;hata yok;richtig;Solange ich krank war, konnte ich nicht arbeiten.;tur:akis | tür:fehler | z:1 | sek:5
+2026-12-04 21:36:13;satz;v278:satz;sich fürchten vor;Man sagt dann auch: Man _____ sich vor diesen Dingen.;fürchten;fast;fürchtet;basamak:B2 | bicim:bos | not:m2 | R:0.62 | S:1.5 | çekim | sek:4 | ipucu:1
+2026-12-04 21:36:16;prod;w0154:prod;extrem;aşırı;extrem;richtig;extrem;basamak:B2 | bicim:yaz0 | not:m3 | R:0.00 | S:2.3 | ikinci | sek:2 | ipucu:0 | ipucu-tür:tr
+2026-12-04 21:36:21;wort;n0962:wort;die Reaktion;tepki | Auf weitere Anmeldungen folgte … _____.;die Reaktion;richtig;die Reaktion;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.00 | S:2.3 | ikinci | sek:5 | ipucu:0 | ipucu-tür:decumle
+2026-12-04 21:36:24;wort;n0426:wort;das Gebiet;bölge;das Gebiet;richtig;das Gebiet;basamak:B2 | bicim:yaz0 | not:a3 | R:1.00 | S:0.1 | tekrar:1 | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-04 21:36:24;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:1 | yanlış:4 | puan:82 | dk:5 | yeni:2 | seviye+:0 | tekrar:7 | ipucusuz:0 | gram:1/1
+2026-12-04 21:36:34;art;n0746:art;die Luft;Ich gehe kurz an ___ frische Luft, mir ist schlecht. [Akk];der;fast;die;basamak:A | bicim:artOb | not:a3 | R:0.76 | S:4.5 | hâl:Akk | hâl | sek:6
+2026-12-04 21:36:41;wort;n0179:wort;der Blitz;şimşek | Die Elektrizität entlädt sich in … _____.;der Blitz;richtig;der Blitz;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.94 | S:2.5 | sek:6 | ipucu:2 | ipucu-tür:decumle
+2026-12-04 21:36:46;abr;v256:abr;feststellen;tespit etmek;feststellen;richtig;feststellen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.94 | S:2.4 | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-04 21:36:49;art;n1369:art;das Werk;mit ___ Werk [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.95 | S:7.1 | hâl:Dat | sek:3
+2026-12-04 21:37:00;prod;w0037:prod;ausreichend;yeterli | Trink im Sommer _____ Wasser!;ausgezeichnet;falsch;ausreichend;basamak:B2 | bicim:yaz0 | not:m1 | R:0.80 | S:0.3 | düzeltti | farklı | sek:7 | ipucu:0 | ipucu-tür:trcumle
+2026-12-04 21:37:14;gram;g:konjunktiv2-verg:1;konjunktiv2-verg/formen;Wenn ich früher aufgestanden ___, hätte ich den Bus nicht verpasst. (haben oder sein?);bin;falsch;wäre;tur:akis | tür:luecke | z:1 | sek:10
+2026-12-04 21:37:18;wort;x1547:wort;die Toleranz;hoşgörü | Die Schule organisiert eine Projektwoche zum Thema _____.;die Toleranz;richtig;die Toleranz;basamak:B2 | bicim:yaz0 | not:m3,a3 | R:0.83 | S:4.2 | kurtarma | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-12-04 21:37:22;wort;n0972:wort;die Regel;kural;die Regel;richtig;die Regel;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.94 | S:2.4 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-04 21:37:29;prod;w0037:prod;ausreichend;yeterli;ausgewogen;falsch;ausreichend;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.3 | tekrar:1 | hafıza:yazılmadı | düzeltti | farklı | sek:3 | ipucu:0 | ipucu-tür:tr
