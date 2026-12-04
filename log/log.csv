@@ -6614,3 +6614,8 @@
 2026-12-03 22:52:46;abr;v650:abr;wirken;"etki etmek; … görünmek";wirken;richtig;wirken;basamak:B2 | bicim:yaz0 | not:m3 | R:0.86 | S:2.5 | sek:2 | ipucu:0 | ipucu-tür:tr
 2026-12-03 22:52:55;wort;n1287:wort;die Unterstützung;destek | Wer bedürftig ist, bekommt vom Staat _____.;Unbedings;falsch;die Unterstützung;basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.2 | tekrar:1 | hafıza:yazılmadı | düzeltti | kelime yanlış | sek:5 | ipucu:0 | ipucu-tür:trcumle
 2026-12-03 22:53:00;abr;v099:abr;begleiten;(birine) eşlik etmek | Darf ich Sie _____?;begleiten;richtig;begleiten (Akk);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.4 | tekrar:1 | hafıza:yazılmadı | sek:4 | ipucu:0 | ipucu-tür:trcumle
+2026-12-03 22:53:03;abr;v674:abr;zwingen zu;(birini bir şeye) zorlamak;zwingen zu;richtig;zwingen zu (Akk, zu + Dat);basamak:B2 | bicim:yaz0 | not:- | R:1.00 | S:0.2 | tekrar:1 | hafıza:yazılmadı | sek:3 | ipucu:0 | ipucu-tür:tr
+2026-12-03 22:53:03;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:9 | küçük:2 | yanlış:4 | puan:116 | dk:2 | yeni:0 | seviye+:1 | tekrar:14 | ipucusuz:2 | gram:1/1
+2026-12-04 21:26:26;gram;g:adjektiv;Adjektivdeklination: mit bestimmtem, unbestimmtem und ohne Artikel;oto;;odak;;b1:4
+2026-12-04 21:26:32;wort;n0381:wort;die Forderung;talep | Die Schülerinnen unterstützen … _____ nach einer neuen Schuluniform.;die Forderung;richtig;die Forderung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.99 | S:16.2 | ısınma | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-04 21:26:39;prod;w0056:prod;bereit;hazır;bereit;richtig;bereit;basamak:B2 | bicim:yaz | not:m4 | R:0.97 | S:6.1 | ısınma | sek:4 | ipucu:2 | ipucu-tür:tr
