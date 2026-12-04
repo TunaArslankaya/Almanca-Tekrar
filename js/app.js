@@ -1362,7 +1362,7 @@
     const synHint = syn.length ? `<div class="soluk">Anlamdaşı var · başı: <code>${esc(synPraefix(n.id, syn))}…</code></div>` : '';
     return Object.assign({
       html: `<div class="tur"><span>kelime · ${IP_KOPF[ip.tur]}</span></div>
-        ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(n.tr, n.lemma))}<span class="alt">Artikeliyle yaz${n.plOnly ? ' (çoğul isim)' : ''}: der / die / das + isim</span></div>` : ipCumleHTML(ip, 'Boşluktaki ismi artikeliyle, tekil yaz: der / die / das + isim')}${lv === 0 ? ipucuHTML(n.lemma) : synHint}`,
+        ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(n.tr, n.lemma))}<span class="alt">Artikeliyle yaz${n.plOnly ? ' (çoğul isim)' : ''}: der / die / das + isim</span></div>` : ipCumleHTML(ip, 'Boşluktaki ismi artikeliyle, tekil yaz: der / die / das + isim (cümledeki hâli de olur: den …)')}${lv === 0 ? ipucuHTML(n.lemma) : synHint}`,
       syn: inp => synTreffer(syn, inp),
       ziel: (n.plOnly ? 'die ' : n.art + ' ') + n.lemma, input: true, placeholder: 'z. B. der Bahnhof',
       pruef: inp => pruefWort(n, inp),
@@ -1379,8 +1379,21 @@
     if (t.length === 1) { const m = /^(der|die|das)([A-ZÄÖÜ].*)$/.exec(t[0]); if (m) { t = [m[1], m[2]]; ekTag = 'boşluk eksik'; } }
     // belirsiz artikel (ein Vorurteil): kelime doğru, belirli artikel yok → artikelsiz gibi (fast, 'artikel eksik')
     const belirsiz = t.length > 1 && /^(ein|eine|einen|einem|einer|eines|kein|keine)$/i.test(t[0]);
-    const artIn = t.length > 1 && /^(der|die|das)$/i.test(t[0]) ? t[0].toLowerCase() : null;
-    const kelime = artIn || belirsiz ? t.slice(1).join(' ') : t.join(' ');
+    let artIn = t.length > 1 && /^(der|die|das)$/i.test(t[0]) ? t[0].toLowerCase() : null, artVerilen = artIn, artNot = null, artYazim = false, ayir = false;
+    // 4.12 (Tuna: cümle bağlamında "denr Hafen" yazdı → "kelime yanlış"; akkusativ gerekiyor sandı): artikel yerinde çekimli belirli artikel
+    // (den / dem / des) ya da artikel yazım hatası (denr) kelimeyi yanlış yapmaz. den → der (tekil eril); dem / des → der ya da das (cinsiyet
+    // kanıtlanmaz: artikel eksik gibi); yazım hatasında lev 1 içindeki artikellerin cinsiyeti tek ise o verilmiş sayılır (küçük hata).
+    if (!artIn && !belirsiz && t.length > 1) {
+      const w = t[0].toLowerCase(), ART = { den: ['der'], dem: ['der', 'das'], des: ['der', 'das'], der: ['der'], die: ['die'], das: ['das'] };
+      const cekimli = !!ART[w];
+      const ad = cekimli ? ART[w] : w.length >= 3 && w.length <= 4 && w[0] === 'd' ? [...new Set(Object.keys(ART).filter(a => Kern.lev(w, a) === 1).flatMap(a => ART[a]))] : [];
+      if (ad.length) {
+        ayir = true; artVerilen = t[0];
+        if (ad.length === 1) { artIn = ad[0]; artYazim = !cekimli; artNot = cekimli ? `cümledeki hâli (${w}) · sözlük biçimi ${art} ${n.lemma}` : `artikel yazımı (${t[0]})`; }
+        else artNot = `çekimli artikel (${w}): cinsiyeti göstermez · sözlük biçimi ${art} ${n.lemma}`;
+      }
+    }
+    const kelime = artIn || belirsiz || ayir ? t.slice(1).join(' ') : t.join(' ');
     let r = G.pruefen(kelime, n.lemma, n.alt || [], { lemma: true });
     const ganz = G.pruefen(inp, ziel);
     // doğru isim, yanlış biçim (der Schmerzen → der Schmerz): G.pruefen lemma 'cekim' → fast (m2), artikel ayrıca değerlendirilir
@@ -1391,7 +1404,9 @@
     // isim küçük harfle (die toleranz): her modülde küçük hata, seviye atlatmaz (8.11 tutarlılık)
     if (r.tip === 'dogru' && /^[a-zäöü]/.test(kelime) && /^[A-ZÄÖÜ]/.test(n.lemma)) r = Object.assign({}, r, { tip: 'yazim', tags: ['büyük harf'] });
     if (ekTag && r.tip === 'dogru') r = Object.assign({}, r, { tip: 'yazim', tags: [ekTag] });
-    const artikel = n.plOnly || cogul ? null : { sinandi: true, dogru: artIn === art, verilen: artIn, dogrusu: art, eksik: !artIn };
+    if (artYazim && artIn === art && r.tip === 'dogru') r = Object.assign({}, r, { tip: 'yazim', tags: [artNot] });
+    else if (artNot) r = Object.assign({}, r, { tags: (r.tags || []).concat(artNot) });
+    const artikel = n.plOnly || cogul ? null : { sinandi: true, dogru: artIn === art, verilen: artVerilen, dogrusu: art, eksik: !artIn };
     const artOk = !artikel || artikel.dogru;
     return { urteil: r.tip === 'dogru' && artOk ? 'richtig' : 'fast', tip: r.tip, artikel, tags: r.tags.filter(x => x !== 'groß/klein' || r.tip !== 'dogru'), diff: ganz.diff, ziel };
   }

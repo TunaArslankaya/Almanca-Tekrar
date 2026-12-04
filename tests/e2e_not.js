@@ -68,6 +68,17 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   ok(r.urteil === 'fast' && r.tip === 'yazim' && r.tags.includes('büyük harf'), 'isim', `das vorurteil: ${JSON.stringify(r)}`);
   r = await T('pruefWort', 'x1557', 'das Vorurteil');
   ok(r.urteil === 'richtig', 'isim', `das Vorurteil: ${r.urteil}`);
+  // 4.12 (Tuna: "denr Hafen" → "kelime yanlış"): çekimli artikel / artikel yazımı kelimeyi yanlış yapmaz
+  r = await T('pruefWort', 'n0499', 'den Hafen');
+  ok(r.urteil === 'richtig' && r.artikel.dogru, 'isim', `den Hafen (cümledeki hâli, eril): ${JSON.stringify(r)}`);
+  r = await T('pruefWort', 'n0499', 'denr Hafen');
+  ok(r.urteil === 'fast' && r.tip === 'yazim' && r.artikel.dogru, 'isim', `denr Hafen (artikel yazımı): ${JSON.stringify(r)}`);
+  r = await T('pruefWort', 'n0499', 'dem Hafen');
+  ok(r.urteil === 'fast' && r.tip === 'dogru' && r.artikel.eksik, 'isim', `dem Hafen (cinsiyet kanıtlanmaz): ${JSON.stringify(r)}`);
+  r = await T('pruefWort', 'x1557', 'den Vorurteil');
+  ok(r.urteil === 'fast' && r.tip === 'dogru' && !r.artikel.dogru && !r.artikel.eksik, 'isim', `den Vorurteil (yanlış cinsiyet): ${JSON.stringify(r)}`);
+  r = await T('pruefWort', 'n0499', 'dier Hafen');
+  ok(r.urteil === 'fast' && r.tip === 'dogru' && r.artikel.eksik, 'isim', `dier Hafen (die / der belirsiz): ${JSON.stringify(r)}`);
   // artikel + umlaut hatası: not etiketlerinde artikel kalır (panel + log)
   const nv = await p.evaluate(() => { const N = window.__tekrar._not, r = N.pruefWort('n0587', 'der Kalte'); return N.notVerF({ bicim: 'yaz', tip: r.tip, artikel: r.artikel, etiketler: [] }); });
   ok(nv.ergebnis === 'fast' && nv.etiketler.includes('artikel der → die'), 'isim', `der Kalte: ${JSON.stringify(nv)}`);
