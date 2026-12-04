@@ -3610,3 +3610,14 @@ w0384 | per | Wir bleiben per Telefon in Kontakt. | Telefonla iletişimde kalıy
 n0798 | das Mitglied | Er ist seit drei Jahren Mitglied im Sportverein. | Üç yıldır spor kulübünün üyesi.
 n0798 | das Mitglied | Alle Mitglieder der Familie waren beim Fest. | Ailenin bütün üyeleri bayramdaydı.
 n0798 | das Mitglied | Neue Mitglieder zahlen im ersten Monat nichts. | Yeni üyeler ilk ay hiçbir şey ödemez.
+n0350 | das Feld | Die Bauern arbeiten den ganzen Tag auf dem Feld. | Çiftçiler bütün gün tarlada çalışıyor.
+n0350 | das Feld | Hinter dem Dorf liegt ein großes Feld mit Weizen. | Köyün arkasında buğday ekili büyük bir tarla var.
+n0350 | das Feld | Bitte füllen Sie alle Felder im Formular aus. | Lütfen formdaki bütün alanları doldurun.
+n0426 | das Gebiet | Dieses Gebiet ist im Winter oft ohne Strom. | Bu bölge kışın sık sık elektriksiz kalıyor.
+n0426 | das Gebiet | Er ist Experte auf dem Gebiet der Chemie. | O, kimya alanında uzman.
+n1369 | das Werk | Das Werk der Firma liegt außerhalb der Stadt. | Firmanın fabrikası şehrin dışında.
+n1369 | das Werk | Dieses Werk des Künstlers ist weltberühmt. | Sanatçının bu eseri dünyaca ünlü.
+n1315 | der Verlust | Der Verlust seines Jobs hat ihn sehr getroffen. | İşini kaybetmek onu çok etkiledi.
+n1315 | der Verlust | Bei Verlust der Karte rufen Sie bitte die Bank an. | Kartın kaybolması durumunda lütfen bankayı arayın.
+n0077 | der Auftrag | Wir haben den Auftrag gestern bekommen. | Siparişi / işi dün aldık.
+n0077 | der Auftrag | Der Chef gibt mir einen neuen Auftrag. | Patron bana yeni bir görev veriyor.

@@ -1405,3 +1405,11 @@ v099 | Mein Bruder begleitet mich zum Bahnhof. | Kardeşim beni istasyona kadar 
 v099 | Die Krankenschwester begleitet den Patienten zur Untersuchung. | Hemşire hastaya muayeneye eşlik ediyor.
 v366 | Viele Menschen leiden unter Stress. | Birçok insan stresten muzdarip.
 v366 | Er leidet unter dem Lärm in der Stadt. | Şehirdeki gürültüden rahatsızlık çekiyor.
+v565 | Rauchen verursacht viele Krankheiten. | Sigara içmek birçok hastalığa sebep olur.
+v565 | Der Unfall hat einen langen Stau verursacht. | Kaza uzun bir trafik sıkışıklığına sebep oldu.
+v211 | Im Winter entstehen oft Probleme mit der Heizung. | Kışın kalorifer ile ilgili sık sık sorunlar ortaya çıkıyor.
+v211 | Wie ist das Foto entstanden? | Bu fotoğraf nasıl ortaya çıktı?
+v167 | Das Sofa dient auch als Bett. | Kanepe aynı zamanda yatak olarak işe yarıyor.
+v167 | Die Stiftung dient den Kindern in der Stadt. | Vakıf şehirdeki çocuklara hizmet ediyor.
+v122 | Die Regierung beschließt ein neues Gesetz. | Hükümet yeni bir yasa kararı alıyor.
+v122 | Wir haben beschlossen, nach Bremen zu ziehen. | Bremen'e taşınmaya karar verdik.

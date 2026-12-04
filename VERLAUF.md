@@ -561,3 +561,12 @@ Son incelenen log satırı: 2026-12-01 18:51:51
 - Cümleler: wort_saetze 10 (Stoff ×3, per ×4, Mitglied ×3) + glossen. DW metni (Starmind) sözlüğünde Goethe B1 listesinde olan yeni kelime bulunamadı.
 - Dikkat: `leech` satırı yok.
 Son incelenen log satırı: 2026-12-02 22:09:54
+
+**2026-12-04 (gece işi, otomatik; 02.12 22:10 → 03.12 22:53, ~160 satır)**
+- Düzeltme: `daten/feedback.js`'e 60 düzeltme (yazma / boşluk / fiil / gramer). İtiraz: Konj. II :26 (Hatte ≠ Hätte) haksız.
+- Tekrarlayan hata: benzer kelime karışması (Auftrag/Antrag, Gebiet/Gesetz, begleiten/begeistert, Not), boşlukta çekim eksik (kompletten, politische, einzige, internationalen), yazım (überhaupt, tatsächlich, beschließen), edat/kalıp (zwingen zu, leiden unter, enttäuscht von), Konj. II geçmiş (hätte + Partizip).
+- Seçmeli: art / erk karışıkları az (Zustand das/den, Risiko der/dem).
+- Yoklamada bilemeyip tanıtılan: dienen, das Feld, verursachen, das Werk, beschließen, der Verlust, achten auf. `bekannt` sonra yanlış: der Bürger (artikel eksik).
+- Kancalar: die Not, der Auftrag, frieren, entstehen, statt, sorgen für, enttäuscht. Cümleler: wort_saetze 11 (Feld, Gebiet, Werk, Verlust, Auftrag) + saetze 8 (verursachen, entstehen, dienen, beschließen) + glossen. DW metinlerinde (Dackel, Endlager, Starmind) emin olunan yeni Goethe B1 kelimesi eklenmedi.
+- Dikkat: `leech`: Not, leiden unter, entstehen, enttäuscht, Auftrag, statt, frieren, sorgen für; `dikkat cok-yanlis` 2 kez.
+Son incelenen log satırı: 2026-12-03 22:53:00

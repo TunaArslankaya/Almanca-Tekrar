@@ -5322,3 +5322,22 @@ Wir bleiben per Telefon in Kontakt. | bleiben = kalmak; das Telefon = telefon; d
 Er ist seit drei Jahren Mitglied im Sportverein. | seit = -dir; das Jahr = yıl; der Sportverein = spor kulübü
 Alle Mitglieder der Familie waren beim Fest. | alle = bütün; die Familie = aile; das Fest = bayram, şenlik
 Neue Mitglieder zahlen im ersten Monat nichts. | neu = yeni; zahlen = ödemek; der Monat = ay; nichts = hiçbir şey
+Die Bauern arbeiten den ganzen Tag auf dem Feld. | der Bauer = çiftçi; arbeiten = çalışmak; der Tag = gün
+Hinter dem Dorf liegt ein großes Feld mit Weizen. | hinter = arkasında; das Dorf = köy; der Weizen = buğday
+Bitte füllen Sie alle Felder im Formular aus. | ausfüllen = doldurmak; alle = bütün; das Formular = form
+Dieses Gebiet ist im Winter oft ohne Strom. | der Winter = kış; oft = sık sık; der Strom = elektrik
+Er ist Experte auf dem Gebiet der Chemie. | der Experte = uzman; die Chemie = kimya
+Das Werk der Firma liegt außerhalb der Stadt. | die Firma = firma; außerhalb = dışında; die Stadt = şehir
+Dieses Werk des Künstlers ist weltberühmt. | der Künstler = sanatçı; weltberühmt = dünyaca ünlü
+Der Verlust seines Jobs hat ihn sehr getroffen. | der Job = iş; treffen = etkilemek, vurmak; sehr = çok
+Bei Verlust der Karte rufen Sie bitte die Bank an. | die Karte = kart; anrufen = aramak; die Bank = banka
+Wir haben den Auftrag gestern bekommen. | gestern = dün; bekommen = almak
+Der Chef gibt mir einen neuen Auftrag. | der Chef = patron; geben = vermek; neu = yeni
+Rauchen verursacht viele Krankheiten. | rauchen = sigara içmek; viele = çok; die Krankheit = hastalık
+Der Unfall hat einen langen Stau verursacht. | der Unfall = kaza; lang = uzun; der Stau = trafik sıkışıklığı
+Im Winter entstehen oft Probleme mit der Heizung. | der Winter = kış; oft = sık sık; das Problem = sorun; die Heizung = kalorifer
+Wie ist das Foto entstanden? | wie = nasıl; das Foto = fotoğraf
+Das Sofa dient auch als Bett. | das Sofa = kanepe; auch = de, da; das Bett = yatak
+Die Stiftung dient den Kindern in der Stadt. | die Stiftung = vakıf; das Kind = çocuk; die Stadt = şehir
+Die Regierung beschließt ein neues Gesetz. | die Regierung = hükümet; neu = yeni; das Gesetz = yasa
+Wir haben beschlossen, nach Bremen zu ziehen. | nach = -e doğru; ziehen = taşınmak

@@ -97,4 +97,11 @@ window.KANCA = {
   n0552: "der Humor → HÜMOR: Türkçe mizah; der (mavi) komedyen",
   n1028: "der Schatten → ŞATTEN: ağaç gölgesinde şat diye serinlik; der (mavi) ağaç",
   n1320: "die Versichertenkarte → Versicherung (sigorta) + Karte (kart); die (kırmızı) kart",
+  x1561: "die Not → Notausgang (acil çıkış) = Not-çıkışı: sıkıntı, acil durum; die (kırmızı) alarm lambası",
+  n0077: "der Auftrag = auf + tragen: üstüne yüklenen iş (sipariş, görev); der Antrag = an-trag: dilekçe, başvuru. İkisi de der",
+  v272: "frieren → İngilizce freeze: donmak, üşümek (ich friere, es friert)",
+  v211: "entstehen = ent + stehen: bir şey ayağa kalkar, ortaya çıkar",
+  w0461: "statt (+ Gen.) = yerine: Stadt (şehir) değil, tek t; İngilizce instead",
+  v481: "sorgen für → die Sorge (endişe): endişelenip ilgilenmek, sağlamak; für + Akk",
+  w0641: "enttäuscht = ent + täuschen (aldatmak): aldanma bitti → hayal kırıklığı; enttäuscht von + Dat",
 };
