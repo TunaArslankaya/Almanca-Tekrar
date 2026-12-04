@@ -54,7 +54,7 @@ const durum = p => p.evaluate(() => {
   if (!a) return { tur: 'yok' };
   const s = a.sel || {};
   const ad = a.typ === 'tanit' ? 'tanit' : a.typ === 'turSonu' ? 'turSonu' : a.typ === 'leer' ? 'leer' : a.typ === 'paket' ? 'paket'
-    : a.typ === 'akt' ? (a.art === 'luecke' ? 'metin' : a.art) : a.yoklama ? 'yoklama' : a.bicim === 'kokSatz' ? 'kok' : a.bicim || a.typ;
+    : a.typ === 'akt' ? (a.art === 'luecke' ? 'metin' : a.art) : a.yoklama ? 'yoklama' : (a.bicimSor || a.bicim) === 'kokSatz' ? 'kok' : a.bicimSor || a.bicim || a.typ;
   const r = { tur: ad, typ: a.typ, id: a.id, bicim: a.bicim, neden: s.neden || null, kaynak: s.kaynak || null, mc: !!a.mc, art: !!a.artFrage, input: !!a.input,
     done: !!a.done, islendi: !!a.islendi, offen: !!a.offen, wartet: !!a.wartet, ziel: a.ziel, leerTeklif: !!a.teklif, sebep: a.sebep,
     yoklama: !!a.yoklama, ok: a.optionen ? a.optionen.findIndex(o => o.ok) : -1, tuzakArt: a.optionen ? a.optionen.findIndex(o => o.tuzak === 'artikel') : -1, nopt: a.optionen ? a.optionen.length : 0, schritt: a.schritt, warte: !!a.warte, itirazVar: a.itirazVar && !a.itiraz,

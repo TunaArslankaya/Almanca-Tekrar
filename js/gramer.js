@@ -404,7 +404,9 @@
     if (o.giris) {
       if ((((st().konu[id] || {}).turV || {}).ok || 0) < 2) {
         const z1 = uebungen(id).filter(u => u.z === 1 && (turUygun(u) || u.tur === 'wahl' || (u.tur === 'luecke' && u.opt)) && (!teil || u.teil === teil) && u.n !== ausser && !(o.fehlerYok && u.tur === 'fehler'));
-        const z1y = z1.filter(turUygun); if (z1.length) return secUebung(id, z1y.length ? z1y : z1, new Set());
+        // 4.12 (zweiteilig:8 beş kez, konjunktiv2-verg aynı 3 soru her gün): son 3 günde görülen z1 gelmez; taze z1 yoksa z2'ye geçilir
+        const gs = konuSt(id).gesehen || {}, taze = a => a.filter(u => !gs[u.n] || now() - gs[u.n] > 3 * DAY);
+        const z1y = taze(z1.filter(turUygun)), z1t = taze(z1); if (z1y.length || z1t.length) return secUebung(id, z1y.length ? z1y : z1t, new Set());
       }
       const z2g = aday.filter(u => u.z === 2); if (z2g.length) return secUebung(id, z2g, new Set());
     }
@@ -417,9 +419,10 @@
   // Turda ipucusuz, itirazsız doğru → konu turlardan 2 / 4 / 8 / 16 gün çekilir (art arda doğru sayısıyla); küçük hata → 1 gün; yanlış → sıfırlanır, hemen uygun.
   const TUR_ARALIK = [2, 4, 8, 16];
   const turHazir = (id, t) => { const v = (st().konu[id] || {}).turV; return !(v && v.due > t); };
-  function turVYaz(ks, urteil, itiraz, t) {
+  // 4.12: kolay (z1 ya da kural / Türkçe ipucu açık) doğru ok'u artırır (giriş setsiz konu z2'ye geçsin) ama konuyu en çok 1 gün öteler
+  function turVYaz(ks, urteil, itiraz, t, kolay) {
     const v = ks.turV || { ok: 0 };
-    if (urteil === 'richtig' && !itiraz) { v.ok = (v.ok || 0) + 1; v.due = t + TUR_ARALIK[Math.min(v.ok, TUR_ARALIK.length) - 1] * DAY; }
+    if (urteil === 'richtig' && !itiraz) { v.ok = (v.ok || 0) + 1; v.due = t + (kolay ? 1 : TUR_ARALIK[Math.min(v.ok, TUR_ARALIK.length) - 1]) * DAY; }
     else if (urteil === 'falsch') { v.ok = 0; v.due = 0; }
     else v.due = t + DAY;
     v.t = t; ks.turV = v;
@@ -931,8 +934,10 @@
     const p = s.split(' · '); let a = p[0], i = 1; while (i < p.length && (a + ' · ' + p[i]).length <= 130) a += ' · ' + p[i++];
     return i < p.length ? [a, p.slice(i).join(' · ')] : [s, ''];
   }
+  // 4.12 (6 inceleme: turdaki kural özeti ve bölüm adı cevabı veriyordu, "Keşke: Hätte ich doch …!"): özet düğmeyle açılır, açılırsa ipucu
   function turKural() {
     if (!(ses && ses.art === 'tur' && !ses.ghostKey && girisYok(ses.id))) return '';
+    if (!(ses.q && ses.q.kuralAcik)) return `<div class="kural g-kurz g-tur-kural"><button class="btn mini" data-g="kural-ac" type="button">Kuralı göster</button> <span class="soluk">açarsan ipuçlu sayılır</span></div>`;
     const [ilk, kalan] = kurzOzet(GR[ses.id].kopf.kurz);
     return `<div class="kural g-kurz g-tur-kural"><b>Kural</b> · ${de(ilk)}${kalan ? ` <details class="g-tur-kural-devam"><summary>devamı</summary>${de(kalan)}</details>` : ''}</div>`;
   }
@@ -942,14 +947,14 @@
     const q = ses.q, teil = (g.teile || {})[u.teil] || { name: u.teil };
     const dz = ses.art === 'derin' ? ses.derin : null, dzO = dz && derinOzet(dz);
     const sayac = ses.art === 'tani' ? ` · test ${ses.tani.n + 1}/~${TANI_OTURUM}` : ses.art === 'tur' ? '' : dz ? ` · ${ses.i + 1}. alıştırma · ${dzO.tamam}/${dzO.toplam} bölüm tamam` : ` · ${ses.i + 1}/${ses.set.length}`;
-    const ust = `<div class="tur"><span class="yeni">gramer · ${esc(TUR_AD[u.tur] || u.tur)}</span><span>${esc(g.kopf.titel)}${ses.art === 'tani' ? '' : ' · ' + esc(teil.name)}${sayac}${ses.art === 'ghost' || (ses.art === 'tur' && ses.ghostKey) ? ' · hayalet' : ''}</span></div>`
+    const ust = `<div class="tur"><span class="yeni">gramer · ${esc(TUR_AD[u.tur] || u.tur)}</span><span>${esc(ses.art === 'tur' ? g.kopf.titel.split(':')[0] : g.kopf.titel)}${ses.art === 'tani' || ses.art === 'tur' ? '' : ' · ' + esc(teil.name)}${sayac}${ses.art === 'ghost' || (ses.art === 'tur' && ses.ghostKey) ? ' · hayalet' : ''}</span></div>`
       // boylu boyuna: bölüm çubukları (tamam / zorluk basamağı), istediğin an Bitir
       + (dz ? `<div class="g-derin"><span class="soluk">bölümler</span>${Object.keys(dz.teil).map(k => { const t = dz.teil[k]; return `<span class="g-derin-t${t.tamam ? ' tamam' : k === u.teil ? ' simdi' : ''}" title="${esc((g.teile[k] || {}).name || k)}">${t.tamam && !t.tukendi ? '✓' : t.tamam ? '–' : ['', '●○○', '●●○', '●●●'][t.z]}</span>`; }).join('')}<button class="btn mini" data-g="derin-bitir" type="button">Bitir</button></div>` : '');
     // her türde "Bilmiyorum" (tahmin yerine; Zayıflar → Bilmediklerim listesine girer); yazı kutusu yoksa 0 tuşu
     const bilmBtn = '<button class="btn" data-g="bilmiyorum" type="button">Bilmiyorum</button>';
     const trVar = u.tr && u.tr !== '-';
     // ordnen'de Türkçe baştan görünür (12.11: eş değer dizilişlerden hangisinin istendiği anlamdan belli olsun; ipucu sayılmaz)
-    const ipucu = !trVar ? '' : u.z === 1 || q.ipucu || u.tur === 'ordnen' ? `<div class="soluk g-tr">${esc(u.tr)}</div>` : `<div class="soluk"><button class="btn mini" data-g="ipucu" type="button">Türkçesi (ipucu)</button></div>`;
+    const ipucu = !trVar ? '' : (u.z === 1 && ses.art !== 'tur') || q.ipucu || u.tur === 'ordnen' ? `<div class="soluk g-tr">${esc(u.tr)}</div>` : `<div class="soluk"><button class="btn mini" data-g="ipucu" type="button">Türkçesi (ipucu)</button></div>`;
     const hover = api.odakla && api.odakla();
     const woerter = (u.woerter || []).filter(w => api.kelimeAnlam && !api.kelimeGesehen(w)).map(w => `<span class="chip" title="${esc(api.kelimeAnlam(w) || '')}">${esc(w)}${api.kelimeAnlam(w) ? ' = ' + esc(api.kelimeAnlam(w)) : ''}</span>`).join('');
     let govde = '';
@@ -1152,7 +1157,7 @@
     if (ses.art === 'tur') {   // turda: konu kartı, gün sayacı, xp, fx değişmez (app bitti'de sayar)
       const x = ks.tur && ks.tur.g === gun() ? ks.tur : (ks.tur = { g: gun(), n: 0 }); if (!ghostModu) x.n++;
       if (ghostModu) { const t0 = now(); ks.hayT = (ks.hayT || []).filter(y => t0 - y < 8 * DAY).concat(t0); }
-      if (!ghostModu) turVYaz(ks, urteil, !!q.itiraz, now());
+      if (!ghostModu) turVYaz(ks, urteil, !!q.itiraz, now(), u.z === 1 || !!q.ipucu);
       api.save && api.save();
       const cb = ses.turBitti, sonuc = { urteil, antwort: q.antwort, oneri: ['', 'falsch', 'fast', 'richtig'][q.oneri] };
       ses = turOnceki; turOnceki = null; turEl = null;
@@ -1261,6 +1266,7 @@
     else if (a === 'ghost-basla') ghostBaslat();
     else if (a === 'ses') api.sprich(b.dataset.metin);
     else if (a === 'ipucu') { ses.q.ipucu = true; renderUebung(); }
+    else if (a === 'kural-ac') { ses.q.kuralAcik = true; ses.q.ipucu = true; renderUebung(); }
     else if (a === 'sec') cevapla(b.dataset.v);
     else if (a === 'kontrol') kontrol();
     else if (a === 'bilmiyorum') cevapla('', true);

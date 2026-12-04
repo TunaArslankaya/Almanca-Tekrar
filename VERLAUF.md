@@ -570,3 +570,10 @@ Son incelenen log satırı: 2026-12-02 22:09:54
 - Kancalar: die Not, der Auftrag, frieren, entstehen, statt, sorgen für, enttäuscht. Cümleler: wort_saetze 11 (Feld, Gebiet, Werk, Verlust, Auftrag) + saetze 8 (verursachen, entstehen, dienen, beschließen) + glossen. DW metinlerinde (Dackel, Endlager, Starmind) emin olunan yeni Goethe B1 kelimesi eklenmedi.
 - Dikkat: `leech`: Not, leiden unter, entstehen, enttäuscht, Auftrag, statt, frieren, sorgen für; `dikkat cok-yanlis` 2 kez.
 Son incelenen log satırı: 2026-12-03 22:53:00
+
+**2026-12-04 (Tuna: "umlaut ä yazamıyorum" + "cevaplarıma bak, yardımlardan kelimeleri bilmesem de çıkarabiliyorum, başlarından" + "denr Hafen kelime yanlış dedi")**
+- Umlaut: gramer kutularında ä ö ü ß düğmeleri ve "a:" kısayolu yoktu (Konjunktiv II'de 5 kez "hatte", her seferinde itiraz) → eklendi (e2e_umlaut).
+- İsim cevabında çekimli artikel (den Hafen) ve artikel yazımı (denr) kelimeyi yanlış yapmıyor (e2e_not).
+- 6 inceleme ajanı (aynı görev, `arastirma/2026-12-04-ipucu/`): 19.11'den beri anlam cevaplarının ~%65'i harf görerek; ipuçlu yanlışların %94–98'i gösterilen harfle başlıyor; ipuçlu doğru sonrayı öngörmüyor (sonraki ipucusuz %42–49) ama hafıza onu ipucusuz kadar büyütüyordu; "başı:" öneki ipucusuz sayılıyordu; ~25 emekli yalnız ipuçlu; gramerde başlık / kural özeti cevabı veriyordu, aynı z1 alıştırması 4–5 kez.
+- Düzeltildi (CLAUDE.md "4.12 ipucu sızıntısı"): harf ipucu gizli düğmede, açmadan cevap ipucusuz sayılır; "başı:" kalktı; ipuçlu doğru az büyür; emeklilik / 60 g / oturdu ipucusuz kanıt ister; ön test sıkı; umlaut not 3; abhängig von; boşlukta eş anlamlı küçük hata; gramer başlık / kural / Türkçe gizli, z1 tekrarı yok.
+Son incelenen log satırı değişmedi (bu not uygulama değişikliği).

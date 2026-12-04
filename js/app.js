@@ -631,7 +631,7 @@
   function frageYaz(id, ipuclu, sade) {
     const k = kind(id), lv = ipuclu ? 0 : 2, ip = yazIpucu(id, sade);
     const q = k === 'n' ? frageWort(byId[id], lv, ip) : k === 'v' ? frageAbr(vById[id], lv, ip) : frageProd(wById[id], lv, ip);
-    q.ipucu = ipuclu ? 1 : 0;
+    q.ipucu = ipuclu && !q.ipGizli ? 1 : 0;   // 4.12: gizli harf ipucu açılınca 1 (ipucuAc)
     return q;
   }
   function frageCumle(id, uretec, lv) {
@@ -641,6 +641,11 @@
     if (k === 'v') return frageSatz(vById[id], lv, uretec === 'luecke');
     return frageWortSatz(id, lv);
   }
+  // 4.12 (Tuna: "yardımlardan kelimeleri bilmesem de çıkarabiliyorum, başlarından"; 6 inceleme: yaz0'daki yanlışların %94–98'i gösterilen
+  // harfle başlıyordu, aynı kelime ipuçlu %80–90 / ipucusuz %30–50): harf ipucu varsayılan gizli. "İpucu" düğmesi yalnız ana kelimenin baş
+  // harfini açar (uzunluk, sich / edat şekli yok); açılmazsa cevap ipucusuz biçim sayılır (yaz0 → yaz, bos0 → bos: ipucuKapat).
+  const ipGizliYer = (et) => `<div class="ip-yer" id="ip-yer"><button class="btn mini ip-ac" data-act="ipucu-ac" type="button">${et || 'İpucu: baş harf'}</button><span class="soluk"> açarsan ipuçlu sayılır</span></div>`;
+  const basHarfHTML = s => { const w = String(s || '').replace(/^sich(\(D\))?\s+/, '').trim().split(/\s+/)[0] || ''; return w ? `<div class="soluk">İpucu: <code>${esc(w[0])}…</code></div>` : ''; };
   // baş harf + uzunluk ipucu
   const ipucuHTML = s => `<div class="soluk">İpucu: <code>${esc(String(s).split(' ').map(w => w[0] + '·'.repeat(Math.max(0, w.length - 1))).join(' '))}</code> <span class="soluk">(${String(s).replace(/\s/g, '').length} harf)</span></div>`;
 
@@ -1359,10 +1364,11 @@
   function frageWort(n, lv, ip) {
     ip = ip || { tur: 'tr' };
     const syn = synOf(n.id);
-    const synHint = syn.length ? `<div class="soluk">Anlamdaşı var · başı: <code>${esc(synPraefix(n.id, syn))}…</code></div>` : '';
+    // 4.12: "Anlamdaşı var · başı: X…" kalktı (harf gösteriyor, ipucusuz sayılıyordu); anlamdaşı yazarsa synTreffer yeniden sorar
     return Object.assign({
       html: `<div class="tur"><span>kelime · ${IP_KOPF[ip.tur]}</span></div>
-        ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(n.tr, n.lemma))}<span class="alt">Artikeliyle yaz${n.plOnly ? ' (çoğul isim)' : ''}: der / die / das + isim</span></div>` : ipCumleHTML(ip, 'Boşluktaki ismi artikeliyle, tekil yaz: der / die / das + isim (cümledeki hâli de olur: den …)')}${lv === 0 ? ipucuHTML(n.lemma) : synHint}`,
+        ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(n.tr, n.lemma))}<span class="alt">Artikeliyle yaz${n.plOnly ? ' (çoğul isim)' : ''}: der / die / das + isim</span></div>` : ipCumleHTML(ip, 'Boşluktaki ismi artikeliyle, tekil yaz: der / die / das + isim (cümledeki hâli de olur: den …)')}${lv === 0 ? ipGizliYer() : ''}`,
+      ipGizli: lv === 0 ? basHarfHTML(n.lemma) : null,
       syn: inp => synTreffer(syn, inp),
       ziel: (n.plOnly ? 'die ' : n.art + ' ') + n.lemma, input: true, placeholder: 'z. B. der Bahnhof',
       pruef: inp => pruefWort(n, inp),
@@ -1418,9 +1424,11 @@
       syn: inp => synTreffer(syn, inp),
       html: `<div class="tur"><span>${esc(KL_TR[w.kl])} · ${IP_KOPF[ip.tur]}</span></div>
         ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(w.tr, w.de))}</div>` : ipCumleHTML(ip, 'Boşluktaki kelimeyi yalın (eksiz) yaz')}
-        ${lv === 0 ? ipucuHTML(w.de) : syn.length ? `<div class="soluk">Anlamdaşı var · başı: <code>${esc(synPraefix(w.id, syn))}…</code></div>` : ''}`,
+        ${lv === 0 ? ipGizliYer() : ''}`,
+      ipGizli: lv === 0 ? basHarfHTML(w.de) : null,
       ziel: w.de, input: true, placeholder: 'Almanca kelime',
-      pruef: inp => G.pruefen(inp, w.de, [w.de.replace(/ … /g, ' ').replace(/…/g, '')], { lemma: true }),
+      // 4.12: Türkçesi edatı söylüyorsa ("(von + D: -den)") kelime + edat da doğru (abhängig von, enttäuscht von: falsch sayılıyordu)
+      pruef: inp => G.pruefen(inp, w.de, [w.de.replace(/ … /g, ' ').replace(/…/g, '')].concat((String(w.tr).match(/\((\p{L}+) \+ [ADG]\b/gu) || []).map(m => w.de + ' ' + m.slice(1).split(' ')[0])), { lemma: true }),
       loesungHTML: () => `<b>${esc(w.de)}</b>${ip.de ? `<div class="soluk">${deHTML(ip.de)}</div>` : ''}`,
       erkl: () => (w.bsp || []).slice(0, 1).map(b => 'Örnek: ' + deHTML(b)),
     }, ipAlan(ip, w.tr));
@@ -1436,7 +1444,8 @@
       html: `<div class="tur"><span>fiil · ${IP_KOPF[ip.tur]}</span></div>
         ${ip.tur === 'tr' ? `<div class="soru">${esc(maskTr(v.tr, v.inf + ' ' + (G.praesensForms(v)[2] || '') + ' ' + (v.ptForm || '') + ' ' + (v.p2 || '')))}${yon ? `<span class="alt">${yon}</span>` : ''}</div>`
           : ipCumleHTML(ip, 'Boşluktaki fiili mastarıyla yaz' + (preps.length ? ' (gizli edatla): ' + yon.replace(/^Edatla birlikte yaz, /, '') : v.refl ? '; gerekiyorsa sich ile.' : '.'))}
-        ${lv === 0 ? ipucuHTML(v.anz.replace('sich(D)', 'sich')) : syn.length ? `<div class="soluk">Anlamdaşı var · başı: <code>${esc(synPraefix(v.id, syn))}…</code></div>` : ''}`,
+        ${lv === 0 ? ipGizliYer() : ''}`,
+      ipGizli: lv === 0 ? basHarfHTML(v.inf || v.anz) : null,
       ziel: v.anz + (v.obj.length ? ' (' + G.objMuster(v) + ')' : ''), input: true,
       placeholder: preps.length ? 'z. B. warten auf A' : 'Almanca fiil',
       pruef: inp => pruefAbr(v, inp),
@@ -1587,8 +1596,9 @@
     return {
       html: `<div class="tur"><span>cümle · boşluk doldur (Goethe örneği)</span></div>
         <div class="soru">${deHTML(l.text).replace(/_____/g, '<span class="bosluk">_____</span>')}</div>
-        <div class="chips"><span class="chip vurgu">${esc(v.tr)}</span>${lv1 === 0 && l.answer.toLowerCase() !== v.inf.toLowerCase() ? `<span class="chip">${esc(v.anz)}</span>` : ''}${l.n > 1 ? `<span class="chip">${l.n} boşluk: sırayla, boşlukla ayırarak yaz</span>` : ''}</div>`,
+        <div class="chips"><span class="chip vurgu">${esc(v.tr)}</span>${l.n > 1 ? `<span class="chip">${l.n} boşluk: sırayla, boşlukla ayırarak yaz</span>` : ''}</div>${lv1 === 0 && l.answer.toLowerCase() !== v.inf.toLowerCase() ? ipGizliYer('İpucu: mastar') : ''}`,
       ziel: l.answer, input: true, placeholder: 'eksik kelime(ler)', kontext: l.text, modus: 'luecke', lvGercek: lv1,
+      ipGizli: lv1 === 0 && l.answer.toLowerCase() !== v.inf.toLowerCase() ? `<div class="chips"><span class="chip">${esc(v.anz)}</span></div>` : null,
       pruef: inp => G.bosPruef(inp, l.answer),
       loesungHTML: () => { const w = l.answer.split(' '); let i = 0; return deHTML(l.text.replace(/_____/g, () => w[i++] || '')); },
       erkl: () => [`${esc(v.anz)}: ${esc(v.tr)}`, kalipZeile(v.id)],
@@ -1790,8 +1800,9 @@
       html: `<div class="tur"><span>${esc(STUFE_TR[Math.min(lv, 1)])}${x.tr ? '' : ' · gerçek metinden'}</span></div>
         <div class="soluk">${x.tr ? esc(x.tr) : `aranan: <b>${esc(kurzTr(trOf(id)))}</b>${x.quelle ? ' · ' + esc(x.quelle) : ''}`}</div>
         <div class="soru">${deHTML(l.text).replace(/_____/g, '<span class="bosluk">_____</span>')}</div>
-        ${lv === 0 && hinweisHTML ? `<div class="chips">${hinweisHTML}</div>` : ''}${l.n > 1 ? '<div class="soluk">2 boşluk: sırayla, aralarına boşluk koyarak yaz.</div>' : ''}`,
+        ${lv === 0 && hinweisHTML ? ipGizliYer('İpucu: kelime') : ''}${l.n > 1 ? '<div class="soluk">2 boşluk: sırayla, aralarına boşluk koyarak yaz.</div>' : ''}`,
       ziel: l.answer, input: true, placeholder: 'boşluktaki kelime(ler)', kontext: x.de, modus, lvGercek: Math.min(lv, 1),
+      ipGizli: lv === 0 && hinweisHTML ? `<div class="chips">${hinweisHTML}</div>` : null,
       pruef: inp => ifadeBosPruef(id, inp, l.answer, l.text),
       loesungHTML: () => deHTML(x.de),
       erkl: () => [`${deItemHTML(id)}: ${esc(trOf(id))}`],
@@ -3971,6 +3982,8 @@
       else r = Object.assign({}, r, { urteil: 'fast', tip: 'umlaut', tags: ['umlaut'] });
     }
     if (isim && r.urteil !== 'falsch' && kucukIsim(input, ziel)) r = Object.assign({}, r, { urteil: 'fast', tip: r.tip === 'dogru' || !r.tip ? 'yazim' : r.tip, tags: (r.tags || []).filter(x => x !== 'groß/klein').concat('büyük harf') });
+    // 4.12 (6 inceleme: bereits → schon, daher → deshalb, Erde → Welt cümlede yanlış m1; metin boşluğunda aynı cevap küçük hata): eş anlamlı küçük hata
+    if (r.urteil === 'falsch' && id && esAnlamli(input, id)) r = Object.assign({}, r, { urteil: 'fast', tip: 'yazim', tags: ['eş anlamlı: aranan ' + String(ziel).trim()] });
     return r;
   }
   const bosA = (input, ziel, alts, id) => bosSon(G.bosPruef(input, ziel, alts), input, ziel, id);
@@ -4035,9 +4048,25 @@
   const yardimNot = (not, s) => !(s && s.yardim) || not.m == null || not.m < 3 ? not : Object.assign({}, not, { c: (not.c || 0) + (s.yardim >= 2 ? 1.2 : 0.5) });
 
   // ---------- yazarak ----------
+  // 4.12: gizli ipucu (q.ipGizli) — düğmeyle açılır (ipuçlu sayılır); açılmadan cevaplanırsa soru ipucusuz biçime döner
+  function ipucuAc() {
+    const q = aktuell; if (!q || q.done || !q.ipGizli || q.ipucuAcik) return;
+    q.ipucuAcik = true; q.ipucu = 1;
+    const yer = kart.querySelector('#ip-yer'); if (yer) yer.outerHTML = q.ipGizli;
+    const i = $('#cevap'); if (i) i.focus();
+  }
+  function ipucuKapat(q) {
+    if (!q || !q.ipGizli || q.ipucuAcik) return;
+    if (q.bicimSor == null) q.bicimSor = q.bicim;   // sorulan biçim (test sürücüsü / inceleme); q.bicim değerlendirilen biçim olur
+    if (q.bicim === 'yaz0') { q.bicim = 'yaz'; q.ipucuLv = 2; }
+    else if (q.bicim === 'bos0') { q.bicim = 'bos'; q.ipucuLv = 1; }
+    if (q.lvGercek === 0) q.lvGercek = 1;
+    q.ipucu = 0;
+  }
   function auswerten(input, weissNicht) {
     const q = aktuell;
     if (!q || q.done) return;
+    ipucuKapat(q);
     // anlamdaşı yazdıysa: yanlış sayma, tekrar sor (önce kendi cevabı: doğruysa anlamdaş kontrolüne hiç girme)
     const syn = !weissNicht && q.syn && q.pruef(input).urteil !== 'richtig' && q.syn(input);
     if (syn) {
@@ -4057,7 +4086,9 @@
     if (res.tags && !res.cumle) res.tags = res.tags.map(t => t !== 'artikel/çekim' ? t : tip === 'yanlis' ? 'farklı kelime' : kind(q.id) === 'v' ? 'çekim' : kind(q.id) === 'n' ? 'artikel / ek' : 'ek').filter((t, i, a) => a.indexOf(t) === i);
     q.res = res;
     // yoklama: kelime biliniyorsa (yazım / umlaut / hâl dahil) "zaten biliyorsun"; değilse tanıtım
-    if (q.yoklama) tip = ['dogru', 'yazim', 'umlaut', 'hal', 'mastar', 'cekim'].includes(tip) ? 'yoklama' : weissNicht ? tip : 'yanlis';
+    // 4.12 (6 inceleme: "folgreich" → erfolgreich "biliyordun", S 8,3): ön testte yazım hatası yalnız tek harf farkıysa bilmek sayılır
+    const yoklamaYazimOk = () => { const k = x => G.norm(String(x || '')).toLowerCase().replace(/\s*\(.*\)\s*$/, '').replace(/^(der|die|das|den|dem|des)\s+/, '').replace(/^sich\s+/, '').trim(); return Kern.lev(k(input), k(q.ziel)) <= 1; };
+    if (q.yoklama) tip = ['dogru', 'umlaut', 'hal', 'mastar', 'cekim'].includes(tip) || (tip === 'yazim' && yoklamaYazimOk()) ? 'yoklama' : weissNicht ? tip : 'yanlis';
     // tam cümle (G.cumleKontrol): etiketler olduğu gibi log'a (yazım dahil); zor: ipucusuz zor soru (Kern.notVer: doğruysa not 4)
     const yardim = (q.yardim || []).length;
     const sonuc = { bicim: q.bicim, tip, artikel: res.artikel || null, etiketler: (res.tags || []).filter(x => !/^bilgi/.test(x) && (res.cumle || !['yazım', 'umlaut', 'umlaut/ß'].includes(x))), yanlis: res.yanlis, kokYanlis: res.kokYanlis,
@@ -4369,6 +4400,7 @@
     if (et.length) n.push(et.join(', '));
     if (q.sek != null) n.push(`sek:${q.sek}`);
     if (q.ipucuLv != null) n.push(`ipucu:${q.ipucuLv}`);
+    if (q.ipGizli) n.push(q.ipucuAcik ? 'ipucu-düğme:açtı' : 'ipucu-düğme:açmadı');
     if (q.ipucuTur) n.push(`ipucu-tür:${q.ipucuTur}`);
     if (q.oneri) n.push(`öneri:${q.oneri}`);
     if ((not.etiketler || []).includes('sayılmadı')) n.push('sayılmadı');
@@ -4408,7 +4440,7 @@
       const sel = q.sel || {};
       if (!q.yoklama && sel.neden !== 'mini' && sel.neden !== 'ikinci' && !r.sayilmadi) { tu.tekrar = (tu.tekrar || 0) + 1; if (r.ergebnis !== 'falsch') tu.tekrarOk = (tu.tekrarOk || 0) + (r.ergebnis === 'richtig' ? 1 : 0.5); }
       // "seviye atlayanlar" kutlaması yalnız tam doğru ve ipucusuz cevapta (ipuçlu küçük hatada seviye sesi yanıltıcı; 8.11)
-      const ipucsuzDogru = r.ergebnis === 'richtig' && !((q.ipucu || 0) > 0) && q.bicim !== 'yaz0' && q.bicim !== 'bos0' && q.lvGercek !== 0;
+      const ipucsuzDogru = r.ergebnis === 'richtig' && !((q.ipucu || 0) > 0) && q.bicim !== 'yaz0' && q.bicim !== 'bos0' && q.lvGercek !== 0 && !(q.sel && q.sel.kaynak === 'kuyruk');   // 4.12: kuyruk = doğrusu az önce görüldü
       if (ipucsuzDogru && r.out.seviyeSonra > r.out.seviyeOnce && r.out.seviyeOnce > 0) { tu.seviye.push(id); (session.seviyeCip = session.seviyeCip || []).push({ id, sv: r.out.seviyeSonra }); }
     }
     if (q.kontext) kxEkle(id, q.kontext, t);
@@ -6219,6 +6251,7 @@
     else if (act === 'itiraz') itirazEt();
     else if (act === 'aski' || act === 'aski-geri') askiPanel(act === 'aski-geri');
     else if (act === 'ceviri-kotu') cevPanel();
+    else if (act === 'ipucu-ac') ipucuAc();
     else if (act === 'cumle-yardim') cumleYardim();
     else if (act === 'hatirlat-evet') { const sa = $('#a-saat'); S.ayar4.saat = session.hatirlatSaat || sikSaat(); if (sa) sa.value = S.ayar4.saat; save(); googleTakvim(); const h = $('#ts-hatirlat'); if (h) h.remove(); }
     else if (act === 'hatirlat-hayir') { const h = $('#ts-hatirlat'); if (h) h.remove(); }

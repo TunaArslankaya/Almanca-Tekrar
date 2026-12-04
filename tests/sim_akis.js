@@ -116,28 +116,31 @@ async function simule(p, o) {
             }
             const it = S.items[sel.id] || {};
             let p, sonuc;
+            // 4.12: harf ipucu gizli düğmede; Tuna IP_AC olasılığıyla açar (varsayılan 0,5), açmazsa ipucusuz biçim (yaz0 → yaz, bos0 → bos)
+            let bic = sel.bicim;
+            if (sel.tur === 'm' && /^(yaz0|bos0)$/.test(bic) && !(rnd() < o.IP_AC)) bic = bic === 'yaz0' ? 'yaz' : 'bos';
             if (sel.tur === 'art') { top.art++; p = it.art && it.art.S ? sig(logit(kirp(Kr.R(it.art, t))) + (sel.bicim === 'artOb' ? KD.artOb : KD.art)) : 0.6; const ok = rnd() < p; sonuc = { bicim: sel.bicim, tip: 'flas', dogru: ok, sure: 2000 }; }
             else if (sel.tur === 'kok') { const kk = S.kok[sel.base] || {}; p = kk.S ? sig(logit(kirp(Kr.R(kk, t))) + KD.kok) : 0.6; sonuc = { bicim: sel.bicim, tip: 'stamm', yanlis: rnd() < p ? 0 : 2 }; }
             else {
               const yeniOge = !(it.m && it.m.S) || sel.neden === 'mini' || sel.neden === 'ikinci';
-              const off = /^(sec|anla|metinde)$/.test(sel.bicim) ? KD.sec : /0$/.test(sel.bicim) ? KD.ipl : KD.ipsz;
+              const off = /^(sec|anla|metinde)$/.test(bic) ? KD.sec : /0$/.test(bic) ? KD.ipl : KD.ipsz;
               p = yeniOge ? (sel.neden === 'ikinci' ? KD.ikinci : KD.yeni) : sig(logit(kirp(Kr.R(it.m, t))) + off);
               const ok = rnd() < p, n_ = T.byId[sel.id] && !T.byId[sel.id].plOnly;
               const artSinandi = n_ && (sel.bicim === 'sec' || /^yaz/.test(sel.bicim));
               // cevap süresi: Tuna'nın ipucusuz doğrularının ~%70'i ≤ 6 sn (D6 hızlı not 4)
-              sonuc = { bicim: sel.bicim, tip: ok ? 'dogru' : 'yanlis', sure: rnd() < 0.7 ? 4000 : 9000, zor: !!sel.zor, artikel: artSinandi && ok ? { sinandi: true, dogru: rnd() < (it.art && it.art.S ? sig(logit(kirp(Kr.R(it.art, t))) + KD.art) : 0.6), verilen: 'der', dogrusu: T.byId[sel.id].art } : null };
+              sonuc = { bicim: bic, tip: ok ? 'dogru' : 'yanlis', sure: rnd() < 0.7 ? 4000 : 9000, zor: !!sel.zor, artikel: artSinandi && ok ? { sinandi: true, dogru: rnd() < (it.art && it.art.S ? sig(logit(kirp(Kr.R(it.art, t))) + KD.art) : 0.6), verilen: 'der', dogrusu: T.byId[sel.id].art } : null };
             }
             let not = Kr.notVer(sonuc);
             if (sel.neden === 'ikinci') not = Object.assign({}, not, { m: null, a: null, k: null });
             const bm0 = (it.m && it.m.bm) || 0, S0 = it.m && it.m.S;
             if (not.hizli && not.m === 4) top.hizli4++;
-            const out = Kr.uygula(S, sel.id, not, t, { b: sel.b, ipucu: /^(yaz0|bos0)$/.test(sel.bicim) });
+            const out = Kr.uygula(S, sel.id, not, t, { b: sel.b, ipucu: /^(yaz0|bos0)$/.test(bic) });
             if (out.m && out.m.yazildi) yoyo(S0, S.items[sel.id].m.S);
             gor(sel.id, tExp); if (sel.yenidenTanit) gor(sel.id, tExp);
             if (GERCEK.has(sel.kaynak)) top.vadGercek++;
             if (sel.kaynak === 'takilan') top.takilan++;
             if (sel.tur === 'm') {
-              top.mSay++; if (IPSZ.test(sel.bicim)) top.ipsz++; else if (IPL.test(sel.bicim)) top.ipl++;
+              top.mSay++; if (IPSZ.test(bic)) top.ipsz++; else if (IPL.test(bic)) top.ipl++;
               if (sel.yenidenTanit) top.rt++;
               if (((S.items[sel.id].m && S.items[sel.id].m.bm) || 0) > bm0) top.bmArt++;
             }
@@ -198,7 +201,7 @@ async function simule(p, o) {
     if (ilk) console.log(`açılışta: askıda ${ilk.askida} (oto ${ilk.askiOto}) · emekli ${ilk.emekli} · takılan ${ilk.takilan} · vadeli anlam ${ilk.vadeli} / artikel ${ilk.vadeliArt} · ipucusuz bilinen ${ilk.ipucusuz} · önemli ${ilk.onemli.n}'den bilinen ${ilk.onemli.bilinen}`);
   }
   console.log(`başarı modeli: ${KAL ? 'kalibre (Tuna log)' : 'eski'} ${JSON.stringify(KD)}`);
-  const r = await simule(p, { GUN, K, DELTA, TOHUM, GRAM, KD, DBG: !!process.env.DBG, YOK_P: process.env.YOK_P != null ? +process.env.YOK_P : 0.6 });
+  const r = await simule(p, { GUN, K, DELTA, TOHUM, GRAM, KD, DBG: !!process.env.DBG, YOK_P: process.env.YOK_P != null ? +process.env.YOK_P : 0.6, IP_AC: process.env.IP_AC != null ? +process.env.IP_AC : 0.5 });
   const fehler = [];
   // Yük ölçütleri tohumların ORTALAMASI üzerinden: tek tohumun 7. gün değeri gürültülü (aynı kodda 10 tohumda 57–81;
   // HEAD'de bile 10 tohumun 5'i tek başına ölçütü aşıyordu). Tohum başına değerler yazdırılır; kota ve yazım kuralı tohum başına.

@@ -674,7 +674,12 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(Gr._ic.girisYok('nominal-verbal') && !Gr._ic.girisYok('adjektiv'), true, 'girisYok: kartsız oto konu');
   // kural özeti: giriş setsiz konunun tur sorusunda üstte @kurz (ilk cümleler), hayalette / kartlı konuda yok
   Gr.turRender(turEl, ts, () => {});
-  eq(/g-tur-kural/.test(turEl.innerHTML) && turEl.innerHTML.includes(Gr._ic.kurzOzet(GR['nominal-verbal'].kopf.kurz)[0]), true, 'tur: giriş setsiz konuda kural özeti');
+  // 4.12: kural özeti düğmeyle açılır (açılırsa ipucu); turda başlıkta bölüm adı yok
+  eq(/g-tur-kural/.test(turEl.innerHTML) && /data-g="kural-ac"/.test(turEl.innerHTML) && !turEl.innerHTML.includes(Gr._ic.kurzOzet(GR['nominal-verbal'].kopf.kurz)[0]), true, '4.12 tur: kural özeti kapalı, düğme var');
+  { const teilAd = ((GR['nominal-verbal'].teile || {})[(GR['nominal-verbal'].uebungen.find(x => x.n === ts.n) || {}).teil] || {}).name;
+    eq(!teilAd || !turEl.innerHTML.includes(teilAd), true, '4.12 tur: başlıkta bölüm adı yok', teilAd); }
+  Gr.turKlick({ target: B('kural-ac') });
+  eq(turEl.innerHTML.includes(Gr._ic.kurzOzet(GR['nominal-verbal'].kopf.kurz)[0]), true, 'tur: "Kuralı göster" ile giriş setsiz konuda kural özeti');
   Gr.turKlick({ target: B('bilmiyorum') }); Gr.turTus(ENTER); while (later.length) later.shift()();
   { const [a, b] = Gr._ic.kurzOzet(GR.passiv.kopf.kurz); eq(a.length <= 150 && a.length > 40 && (a + ' ' + b).replace(/\s+/g, ' ').length >= GR.passiv.kopf.kurz.replace(/\s+/g, ' ').length - 2, true, 'kurzOzet: kısa baş + devamı (kayıpsız)', [a, b]); }
   eq(Gr._ic.kurzOzet('Kısa kural.')[1], '', 'kurzOzet: kısa kural bölünmez');

@@ -77,7 +77,9 @@ function reviewEski(card, g, now, retention) {
 const ornek = (bicim, ek) => K.guncelle({ S: 4, D: 5, last: T - gecen(4, 0.85) * DAY, reps: 3, lapses: 0, pk: 2 }, 3, T, 0.85, K.OFS[bicim] + (ek || 0));
 yakin(K.R({ S: 4, last: T - gecen(4, 0.85) * DAY }, T), 0.85, 1e-9, 'R = 0,85 kurulumu');
 yakin(ornek('sec').S, 7.8, 0.1, '§4.1 sec → S 7,8');
-['anla', 'metinde', 'yaz0', 'bos0'].forEach(b => yakin(ornek(b).S, 13.9, 0.1, `§4.1 ${b} → S 13,9`));
+['anla', 'metinde'].forEach(b => yakin(ornek(b).S, 13.9, 0.1, `§4.1 ${b} → S 13,9`));
+// 4.12: ipuçlu biçim (yalnız ipucu düğmesi açıldıysa) seçmeli kadar az büyür
+['yaz0', 'bos0'].forEach(b => yakin(ornek(b).S, 7.8, 0.1, `4.12: ${b} (ipucu açıldı) → S 7,8 (seçmeli gibi)`));
 ['yaz', 'bos', 'cumle', 'metin'].forEach(b => yakin(ornek(b).S, 19.7, 0.1, `§4.1 ${b} → S 19,7`));
 eq(Math.round((ornek('sec').due - T) / DAY), 15, '§4.1 sec aralığı 15 g');
 eq(Math.round((ornek('yaz').due - T) / DAY), 38, '§4.1 yaz aralığı 38 g (pk ≥ 2)');
@@ -128,14 +130,15 @@ const NT = [
   ['seçmelide doğru > 15 sn', { bicim: 'sec', tip: 'dogru', sure: 16000, artikel: { sinandi: true, dogru: true } }, { m: 3, a: 3, c: 2.2, ergebnis: 'richtig', et: 'yavaş' }],
   ['yazım hatası', { bicim: 'yaz', tip: 'yazim', artikel: { sinandi: true, dogru: true } }, { m: 3, a: 3, c: 0.7, ergebnis: 'fast', et: 'yazım' }],
   ['yazım + artikel yanlış', { bicim: 'yaz', tip: 'yazim', artikel: { sinandi: true, dogru: false, verilen: 'der', dogrusu: 'die' } }, { m: 3, a: 1, c: 0.7, ergebnis: 'fast', et: 'yazım,artikel der → die' }],
-  ['mastar eki eksik', { bicim: 'yaz0', tip: 'mastar' }, { m: 3, a: null, c: 1.2, ergebnis: 'fast', et: 'mastar eki' }],
+  ['mastar eki eksik', { bicim: 'yaz0', tip: 'mastar' }, { m: 3, a: null, c: 2.2, ergebnis: 'fast', et: 'mastar eki' }],
   ['isim doğru, artikel yanlış', { bicim: 'yaz', tip: 'dogru', artikel: { sinandi: true, dogru: false, verilen: 'der', dogrusu: 'die' } }, { m: 3, a: 1, c: 0, ergebnis: 'fast', et: 'artikel der → die' }],
   ['isim doğru, artikel eksik', { bicim: 'yaz', tip: 'dogru', artikel: { sinandi: true, dogru: false, eksik: true } }, { m: 3, a: 1, ergebnis: 'fast', et: 'artikel eksik' }],
   ['seçmelide yanlış artikelli şık', { bicim: 'sec', tip: 'dogru', sure: 2000, artikel: { sinandi: true, dogru: false, verilen: 'der', dogrusu: 'das' } }, { m: 3, a: 1, c: 1.5, ergebnis: 'fast', et: 'artikel der → das' }],
-  ['umlaut', { bicim: 'yaz', tip: 'umlaut' }, { m: 2, a: null, ergebnis: 'fast', et: 'umlaut' }],
+  // 4.12: umlaut düşmesi (Türkçe klavyede ä yok) yazım gibi not 3, büyüme az
+  ['umlaut', { bicim: 'yaz', tip: 'umlaut' }, { m: 3, a: null, c: 0.7, ergebnis: 'fast', et: 'umlaut' }],
   // 8.11: kelime ≈ (umlaut / çekim) + artikel ✗ → artikel ayrı notlanır (a1 + etiket); artikel doğruysa a3
-  ['umlaut + artikel yanlış', { bicim: 'yaz', tip: 'umlaut', artikel: { sinandi: true, dogru: false, verilen: 'der', dogrusu: 'die' } }, { m: 2, a: 1, ergebnis: 'fast', et: 'umlaut,artikel der → die' }],
-  ['umlaut + artikel doğru', { bicim: 'yaz', tip: 'umlaut', artikel: { sinandi: true, dogru: true } }, { m: 2, a: 3, ergebnis: 'fast', et: 'umlaut' }],
+  ['umlaut + artikel yanlış', { bicim: 'yaz', tip: 'umlaut', artikel: { sinandi: true, dogru: false, verilen: 'der', dogrusu: 'die' } }, { m: 3, a: 1, ergebnis: 'fast', et: 'umlaut,artikel der → die' }],
+  ['umlaut + artikel doğru', { bicim: 'yaz', tip: 'umlaut', artikel: { sinandi: true, dogru: true } }, { m: 3, a: 3, ergebnis: 'fast', et: 'umlaut' }],
   ['çekim + artikel yanlış', { bicim: 'yaz', tip: 'cekim', artikel: { sinandi: true, dogru: false, verilen: 'das', dogrusu: 'der' } }, { m: 2, a: 1, ergebnis: 'fast', et: 'çekim,artikel das → der' }],
   ['çekim + artikel eksik', { bicim: 'yaz', tip: 'cekim', artikel: { sinandi: true, dogru: false, eksik: true } }, { m: 2, a: 1, ergebnis: 'fast', et: 'çekim,artikel eksik' }],
   ['hâl yanlış', { bicim: 'yaz', tip: 'hal' }, { m: 2, ergebnis: 'fast', et: 'hâl' }],
@@ -316,8 +319,10 @@ NT.forEach(([ad, girdi, bekl]) => {
   eq(Sg.items.n2.m.bm, 2, 'eski: son doğru cevap B2 → bm 2');
   eq(Math.round((Sg.items.n2.m.due - T) / DAY), 13, 'eski: bm 2 → last + 14 gün (57 değil)');
   eq(K.seviye(Sg.items.n2, 'n2'), 2, 'seviye bm\'yi aşmaz: S 17 ama yalnız yazdı → Yazıyor');
+  { const Sq = yeniS({ n2: { m: { S: 57, D: 1, last: T - DAY, due: T + 56 * DAY, reps: 2, lapses: 0, lastG: 3, pk: 1, bm: 1 } } }); K.aralikKisalt(Sq, T);
+    eq(Math.round((Sq.items.n2.m.due - T) / DAY), 56, '14.11: S 57, lapses 0, ipucusuz kanıtlı → kapı yok (60 g kalır)'); }
   { const Sq = yeniS({ n2: { m: { S: 57, D: 1, last: T - DAY, due: T + 56 * DAY, reps: 2, lapses: 0, lastG: 3, pk: 0, bm: 1 } } }); K.aralikKisalt(Sq, T);
-    eq(Math.round((Sq.items.n2.m.due - T) / DAY), 56, '14.11: S 57, lapses 0 → kapı yok (60 g kalır)'); }
+    ok(Math.round((Sq.items.n2.m.due - T) / DAY) <= 7, '4.12: S 57 ama ipucusuz kanıt yok (yalnız ipuçlu büyüdü) → 7 g kapısı', (Sq.items.n2.m.due - T) / DAY); }
   ok(K.basamak(Sg.items.n2, { id: 'n2', t: Sg.items.n2.m.due }, () => 0.9).b <= 3, 'sonraki soru en çok bir basamak yukarı (B3)');
   // yeni yazım: B2'de doğru → aralık ≤ 14; B3'te doğru → bm 3, aralık ≤ 30
   const Su = yeniS({ n3: { m: { S: 9, D: 8, last: T - 6 * DAY, due: T, reps: 3, lapses: 0, lastG: 3, pk: 2, bm: 2, gun: '2026-09-25' } } });
@@ -884,8 +889,8 @@ eq(K.yazimMi('Krankenversichrug', 'Krankenversicherung'), true, 'yazım: ≥ 10 
     K.uygula(S2, 'n1', K.notVer({ bicim: 'yaz', tip: 'dogru' }), T, { b: 2, ipucu: true });
     eq(S2.items.n1.m.ds, 1, 'ds: ipuçlu doğru değiştirmez');
     const S3 = yeniS({ n1: quit({ ds: 2 }) });
-    K.uygula(S3, 'n1', K.notVer({ bicim: 'yaz', tip: 'umlaut' }), T, { b: 2 });
-    eq(S3.items.n1.m.ds, 0, 'ds: not 2 (umlaut) → 0');
+    K.uygula(S3, 'n1', K.notVer({ bicim: 'yaz', tip: 'hal' }), T, { b: 2 });
+    eq(S3.items.n1.m.ds, 0, 'ds: not 2 (hâl) → 0');
     const S4 = yeniS({ n1: quit({ ds: 2, gun: K.gun4(T) }) });
     K.uygula(S4, 'n1', K.notVer({ bicim: 'yaz', tip: 'yanlis' }), T, { b: 2 });
     eq(S4.items.n1.m.ds, 2, 'ds: günde tek yazım (aynı gün ikinci cevap sayılmaz)');
@@ -1485,11 +1490,13 @@ eq(K.yazimMi('Krankenversichrug', 'Krankenversicherung'), true, 'yazım: ≥ 10 
     eq(JSON.stringify(K.birlestir(o1, o2).oturan), JSON.stringify({ r1: T, r5: T - 2 * DAY }), 'birlestir: oturan birleşimi (30 gün)');
   }
   // D3 emekli: A1–A2 (tier ≤ 2) öğe S ≥ 7 ya da ipucusuz üretmiş (lapses ≤ 1), son cevap doğru → en üst basamak, 60 g; B1 değil
-  const Se = yeniS({ r6: { m: h(10, 0.9, { pk: 0, bm: 1 }), art: h(10, 0.9) }, n11: { m: h(3, 0.9, { pk: 1, bm: 1, lapses: 2 }) }, r1: { m: h(10, 0.9) }, n5: { m: h(3, 0.9, { pk: 0, bm: 1, lastG: 3 }) } });
+  // 4.12: A2'de S ≥ 7 tek başına yetmez (ipuçlu doğrularla emekli oluyordu): ipucusuz kanıt (pk ≥ 1 / bm ≥ 2) şart; r7 yalnız S 10
+  const Se = yeniS({ r6: { m: h(10, 0.9, { pk: 1, bm: 1 }), art: h(10, 0.9) }, r7: { m: h(10, 0.9, { pk: 0, bm: 1 }) }, n11: { m: h(3, 0.9, { pk: 1, bm: 1, lapses: 2 }) }, r1: { m: h(10, 0.9) }, n5: { m: h(3, 0.9, { pk: 0, bm: 1, lastG: 3 }) } });
   K.duzen1411(Se, T, {});
   ok(Se.items.r6.m.emk && Se.items.r6.m.bm === 4 && Se.items.r6.m.pk === 2 && Math.round((Se.items.r6.m.due - Se.items.r6.m.last) / DAY) === 60, 'D3: A2 öğe S 10 → emekli (bm üst, 60 g)', Se.items.r6.m);
   ok(Math.round((Se.items.r6.art.due - Se.items.r6.art.last) / DAY) === 60, 'D3: emekli isimde zayıf olmayan artikel de 60 g');
   ok(!Se.items.n11.m.emk && !Se.items.r1.m.emk && !Se.items.n5.m.emk, 'D3: lapses 2 / B1 / pk 0 ve S < 7 → emekli değil');
+  ok(!Se.items.r7.m.emk, '4.12: A2 öğe S 10 ama ipucusuz kanıt yok → emekli değil', Se.items.r7.m);
   K.uygula(Se, 'r6', K.notVer({ bicim: 'yaz', tip: 'yanlis' }), T + 2 * DAY, { b: 2 });
   ok(!Se.items.r6.m.emk && Se.items.r6.m.due <= K.ertesiGun4(T + 2 * DAY), 'D3: yanlış cevap emekliliği kaldırır (yarın yeniden)');
   K.uygula(Se, 'r6', K.notVer({ bicim: 'yaz', tip: 'dogru', sure: 9000 }), T + 3 * DAY, { b: 2 });
@@ -1499,9 +1506,10 @@ eq(K.yazimMi('Krankenversichrug', 'Krankenversicherung'), true, 'yazım: ≥ 10 
   { const Sz = yeniS({ r6: { m: h(30, 0.9, { emk: 1, due: T + 50 * DAY }), art: h(5, 0.7, { lapses: 1, due: T - DAY }) }, n11: { m: h(30, 0.9, { emk: 1, due: T + 50 * DAY }), art: h(5, 0.7, { lapses: 2, due: T - DAY }) } });
     eq(K.vadeliler(Sz, T).map(v => v.id).join(','), 'n11', 'D3: emekli isimde artikel yalnız lapses ≥ 2'); }
   // D4: S ≥ 30, lapses ≤ 1 → aralık 60 g; S ≥ 21 → pk kapısı yok (açılışta uzatma)
-  { const Su = yeniS({ n1: { m: { S: 98, D: 4, last: T - DAY, due: T + 6 * DAY, reps: 6, lapses: 0, lastG: 3, pk: 0, bm: 1 } }, n2: { m: { S: 25, D: 4, last: T - DAY, due: T + 6 * DAY, reps: 6, lapses: 2, lastG: 3, pk: 0, bm: 2 } } });
+  { const Su = yeniS({ n1: { m: { S: 98, D: 4, last: T - DAY, due: T + 6 * DAY, reps: 6, lapses: 0, lastG: 3, pk: 1, bm: 1 } }, n3: { m: { S: 98, D: 4, last: T - DAY, due: T + 6 * DAY, reps: 6, lapses: 0, lastG: 3, pk: 0, bm: 1 } }, n2: { m: { S: 25, D: 4, last: T - DAY, due: T + 6 * DAY, reps: 6, lapses: 2, lastG: 3, pk: 0, bm: 2 } } });
     K.duzen1411(Su, T, {});
-    ok(Su.items.n1.m.due - T > 50 * DAY, 'D4: Nebel benzeri (S 98, pk 0, bm 1) 7 g kapısından 60 g sınırına', (Su.items.n1.m.due - T) / DAY);
+    ok(Su.items.n1.m.due - T > 50 * DAY, 'D4: Nebel benzeri (S 98, pk 1, bm 1) 7 g kapısından 60 g sınırına', (Su.items.n1.m.due - T) / DAY);
+    ok(Su.items.n3.m.due - T <= 7 * DAY, '4.12: S 98 ama ipucusuz kanıt yok (pk 0, bm 1) → 7 g kapısında kalır', (Su.items.n3.m.due - T) / DAY);
     ok(Math.round((Su.items.n2.m.due - Su.items.n2.m.last) / DAY) === 14, 'D4: S 25, lapses 2: pk kapısı yok ama bm 2 sınırı (14 g)', (Su.items.n2.m.due - Su.items.n2.m.last) / DAY); }
   // D5 takılan: kural, havuzdan çıkış, yuva, kart, çıkış
   ok(K.takildiMi({ S: 3, lapses: 4, D: 7 }) && K.takildiMi({ S: 1, lapses: 3, D: 9.6 }) && !K.takildiMi({ S: 3, lapses: 3, D: 9.6 }) && !K.takildiMi({ S: 1, lapses: 3, D: 9 }), 'takildiMi');

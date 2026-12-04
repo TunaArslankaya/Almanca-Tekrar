@@ -59,7 +59,9 @@
   // ================= Puanlama (§4) =================
   // biçim ofseti c: doğru cevapta büyüme R_ef = σ(logit R + c) ile; zor biçime negatif c yok
   // 6.11 (S3): artOb (artikel öbek içinde üretim) 0 · kalip (Türkçe kalıp → fiil + edat yazma) 0
-  const OFS = { sec: 1.5, anla: 0.5, metinde: 0.5, yaz0: 0.5, bos0: 0.5, yaz: 0, bos: 0, cumle: 0, metin: 0, yoklama: 0, artikel: 0.5, artOb: 0, kalip: 0, kokSec: 1.0, kok: 0, kokSatz: 0 };
+  // 4.12 (6 inceleme: ipuçlu doğru S'i ipucusuz kadar büyütüyordu, ×2,1 / ×2,4; ipuçlu doğrudan sonraki ipucusuz cevap %42–49 doğru):
+  // yaz0 / bos0 0,5 → 1,5 (seçmeli gibi; artık yalnız ipucu düğmesi açıldıysa bu biçimde kalır) ve büyüme tavanı ipuçluda ×1,6
+  const OFS = { sec: 1.5, anla: 0.5, metinde: 0.5, yaz0: 1.5, bos0: 1.5, yaz: 0, bos: 0, cumle: 0, metin: 0, yoklama: 0, artikel: 0.5, artOb: 0, kalip: 0, kokSec: 1.0, kok: 0, kokSatz: 0 };
   const KISMI = 0.7;                      // yazım / yavaşlık: not 3, büyüme biraz az, D değişmez
   const PK_BICIM = new Set(['yaz', 'bos', 'cumle', 'metin', 'yoklama', 'kalip']);
   const SECMELI = new Set(['sec', 'anla', 'metinde']);
@@ -76,7 +78,7 @@
   // 15.11 (E2, yo-yo: tek hızlı doğru S 8 → 145, tek yanlış S 22 → 1,9): hızlı not 4 yalnız S ≥ 7 ve bm ≥ 2 öğede; anlam S'i tek doğru cevapla
   // en çok ×2,5 büyür (ya da +1); güçlü öğede (S ≥ 21, pk ≥ 1) tek yanlış S'i en çok ×0,4'e indirir (FSRS lapse yerine yumuşak düşüş;
   // vade yarın, sonraki soru ipucusuz: E5)
-  const HIZLI_KAPI = { S: 7, bm: 2 }, BUYUME_TAVAN = 2.5, YUMUSAK = { S: 21, pk: 1, kat: 0.4 }, YUMUSAK7 = { S: 7, kat: 0.25 };
+  const HIZLI_KAPI = { S: 7, bm: 2 }, BUYUME_TAVAN = 2.5, BUYUME_TAVAN_IPUCLU = 1.6, YUMUSAK = { S: 21, pk: 1, kat: 0.4 }, YUMUSAK7 = { S: 7, kat: 0.25 };
   // 15.11 (E1) kişisel kalibrasyon (Tuna'nın log'u 25.10–14.11, v5 anlam satırları; sistem notu m ≥ 3 ~ σ(logit R + δ), en çok olabilirlik):
   // seçmeli +0,9 · ipuçlu (yaz0 / bos0) −1,2 · ipucusuz (yaz / bos / cumle / kalip) −1,6 · metin boşluğu −2,6. Model üretimi abartıyor
   // (R 0,85–0,95 → gerçek ipucusuz %62). Anlam hafızasının aralığı hedef R'yi bu kaymanın lambda kadarıyla yükselterek hesaplanır:
@@ -172,7 +174,8 @@
       case 'mastar': et.unshift('mastar eki'); return r(3, null, 'fast', { c: c + KISMI });
       // 8.11: kelimede umlaut / hâl / çekim hatası varken artikel de ayrı notlanır (kelime ≈, artikel ✗ → a1 + 'artikel der → die';
       // önceden a null: artikel hafızası ne cezalanıyor ne ödüllendiriliyordu, log'da da artikel hatası yoktu)
-      case 'umlaut': et.unshift('umlaut'); artEt(); return r(2, aNot(), 'fast');
+      // 4.12: umlaut düşmesi çoğunlukla klavye (Türkçe klavyede ä yok; 6 inceleme: düşmelerin 14/15'i ä): yazım gibi not 3, büyüme az
+      case 'umlaut': et.unshift('umlaut'); artEt(); return r(3, aNot(), 'fast', { c: c + KISMI });
       case 'hal': et.unshift('hâl'); artEt(); return r(2, aNot(), 'fast');
       case 'edat': et.unshift('edat'); return r(1, null, 'falsch');
       case 'donuslu': et.unshift('dönüşlü'); return r(1, null, 'falsch');
@@ -250,7 +253,8 @@
         // 15.11 (E2): büyüme tavanı; güçlü öğede yumuşak düşüş
         // (S ≥ 21, pk ≥ 1 → ×0,4; ipucusuz kanıtlı S ≥ 7 → ×0,25: S 10 → 1,5 düşüşü haftalarca döngü yapıyordu)
         const yum = hm && hm.S >= YUMUSAK.S && (hm.pk || 0) >= YUMUSAK.pk ? YUMUSAK.kat : hm && hm.S >= YUMUSAK7.S && kanitli(hm) ? YUMUSAK7.kat : 0;
-        x = yaz(it.m, not.m, (not.c || 0) + rtC, PK_BICIM.has(not.bicim) && !opts.ipucu, aksamM, false, { tavan: BUYUME_TAVAN, yumusak: yum, retAralik: retAnlam(ret) });
+        const ipCevap = !!opts.ipucu || IPUCLU_BICIM.has(not.bicim);
+        x = yaz(it.m, not.m, (not.c || 0) + rtC, PK_BICIM.has(not.bicim) && !opts.ipucu, aksamM, false, { tavan: ipCevap ? BUYUME_TAVAN_IPUCLU : BUYUME_TAVAN, yumusak: yum, retAralik: retAnlam(ret) });
       }
       const hOnce = it.m;
       it.m = x.h; out.m = x.r;
@@ -269,7 +273,7 @@
         // 14.11 (D4): çok güçlü öğe (S ≥ 30, lapses ≤ 1) ipucusuz tam doğruda en üst basamağa (60 g); merdiveni basamak basamak çıkmaz
         if (tamDogru && bEtkin && (h.S || 0) >= GUCLU_UST.S && (h.lapses || 0) <= GUCLU_UST.lapses) h.bm = Math.max(h.bm, ustBasamak(id));
         if (h.bm > bm0) h.bmT = t;
-        if ((h.S || 0) >= 21 && !((hOnce && hOnce.S) >= 21) && !h.otT) h.otT = t;   // "oturdu" (S ilk kez ≥ 21): ilerleme göstergesi
+        if ((h.S || 0) >= 21 && !((hOnce && hOnce.S) >= 21) && !h.otT && kanitli(h)) h.otT = t;   // 4.12: ipucusuz kanıtla   // "oturdu" (S ilk kez ≥ 21): ilerleme göstergesi
         // 15.11 (E10 için): oturmuş (S ≥ 21) öğe yanlışla düştü: "bu hafta çöken" (ilerleme: oturan − çöken)
         if (not.m === 1 && hOnce && (hOnce.S || 0) >= 21) h.cokT = t;
         // 15.11 (E4): lapse zamanları (son 30 gün; giriş ölçütü). lz'siz eski hafızada ilk lapse'le başlar (öncesi bilinmiyor: eski sayılır)
@@ -494,7 +498,8 @@
   const bmBaslat = h => Math.max((h.pk || 0) === 0 ? 1 : 2, h.b && h.lastG >= 3 ? h.b : 0);
   // 14.11 (D4): çok güçlü öğe (S ≥ 30, lapses ≤ 1) basamak kapısına takılmaz: aralık sınırı 60 g (Nebel S 98 → 7 g, Wolke S 129 → 14 g idi)
   const GUCLU_UST = { S: 30, lapses: 1 };
-  const bmAralik = (h, id) => ((h.S || 0) >= GUCLU_UST.S && (h.lapses || 0) <= GUCLU_UST.lapses) || (h.bm || 1) >= ustBasamak(id) ? MAX_ARALIK : BM_ARALIK[Math.max(1, h.bm || 1)];
+  // 4.12: S ≥ 30 kolu ipucusuz kanıt ister (yalnız ipuçlu doğrularla S 55'e çıkan gleichzeitig 45 gün ortadan kalkıyordu)
+  const bmAralik = (h, id) => ((h.S || 0) >= GUCLU_UST.S && (h.lapses || 0) <= GUCLU_UST.lapses && kanitli(h)) || (h.bm || 1) >= ustBasamak(id) ? MAX_ARALIK : BM_ARALIK[Math.max(1, h.bm || 1)];
   // Mevcut hafızalarda MAX_ARALIK'tan uzun aralık varsa (eski %85 hesabı) vadeyi last + 60 güne çeker; anlam hafızasında pk kapısını
   // (pk 0 → 7 g, pk 1 → 14 g: göçte uygulanmamıştı) ve basamak kapısını (bm) da uygular; idempotent, her açılışta ucuz
   function aralikKisalt(S, t) {
@@ -564,7 +569,8 @@
     // ipucusuz doğru kanıtı (pk ≥ 1 / bm ≥ 2) yalnız takılmamış öğede (lapses ≤ 1): S 2'de iki kez düşmüş Apotheke emekli olmaz
     // 15.11 (E7): A1 (tier 1) öğede son cevabın doğru olması yeter (kommen, können: ipuçlu doğrularla kanıt hiç birikmiyordu)
     if (tier === 1) return true;
-    return tier <= 2 && (h.S >= 7 || (((h.pk || 0) >= 1 || (h.bm || 0) >= 2) && (h.lapses || 0) <= 1));
+    // 4.12 (6 inceleme: 72 emeklinin ~25'i hiç ipucusuz doğru yapmadan, yalnız ipuçlu S ≥ 7 ile emekli olmuştu): A2'de S ≥ 7 yolu kalktı
+    return tier <= 2 && ((h.pk || 0) >= 1 || (h.bm || 0) >= 2) && (h.lapses || 0) <= 1;
   }
   // 15.11 (E7): kök (çekim) sorusu yalnız düzensiz, B1 (tier 3) ve sık / önemli fiilde (A1–A2 fiillerde kommen, essen, können … sorulmaz)
   function kokUygun(id) {
@@ -1681,7 +1687,7 @@
   }
   function ilerleme(S, t, n) {
     const g7 = t - 7 * DAY, o = { ipucusuz: 0, buHaftaAtlayan: 0, buHaftaOturan: 0, buHaftaCoken: 0, askida: 0, askiOto: 0, askiTakildi: 0, emekli: 0, takilan: 0, takilanSinir: TAKILAN.HAVUZ, vadeli: 0, vadeliArt: 0 };
-    const bilinen = it => !!(it && it.m && it.m.S) && !askidaMi(it) && ((it.m.bm || 0) >= 2 || !!it.m.emk || it.m.S >= 21);
+    const bilinen = it => !!(it && it.m && it.m.S) && !askidaMi(it) && ((it.m.bm || 0) >= 2 || !!it.m.emk || (it.m.S >= 21 && kanitli(it.m)));   // 4.12: S ≥ 21 tek başına yetmez
     Object.entries(S.items || {}).forEach(([id, it]) => {
       if (C.kind(id) === 'p') return;
       if (askidaMi(it)) { o.askida++; if (it.askida.neden === 'oto') o.askiOto++; if (it.askida.sebep === 'takildi') o.askiTakildi++; return; }
@@ -1707,7 +1713,7 @@
     askiyaAl, askidanAl, askidaMi, askiAday, duzen1411, onarim1411, duzen1511, takilanSinir, ASKI_KUME, emekliAday, emekliYap, takildiMi, TAKILAN, cumleIciMi, artBagli, artUygun, kokUygun, ART_OTURMUS,
     // 18.11
     KURS_TABAN, kursOf, kursMi, kursListe, kursBekleyen, kursDuzen,
-    ONEMLI_TABAN, ART_BAGLI, ART_TAKILAN, GUCLU_UST, PK_KAPI_S, HIZLI_MS, BAGLAM_S, ART_TUR_TOP, HIZLI_KAPI, BUYUME_TAVAN, YUMUSAK, ART_TUR, RT_TUR, onemOf, onemPOf, nadirMi, onemVar, ilerleme, onemliListe,
+    ONEMLI_TABAN, ART_BAGLI, ART_TAKILAN, GUCLU_UST, PK_KAPI_S, HIZLI_MS, BAGLAM_S, ART_TUR_TOP, HIZLI_KAPI, BUYUME_TAVAN, BUYUME_TAVAN_IPUCLU, OFS, YUMUSAK, ART_TUR, RT_TUR, onemOf, onemPOf, nadirMi, onemVar, ilerleme, onemliListe,
     init, get ctx() { return C; },
     DAY, OFS, KISMI, PK_BICIM, SECMELI, SECMELI_VADE, ARA, GRAM_ADIM, VAD_DUSUK, secmeliSerbest, edatliObj,
     KAL, retAnlam, Rgercek, YUMUSAK7, GUCLU, gucluMu, kanitli, ZAYIF_PAY, AZ_PAY, azOnemMi, yukKisMi, yuvaAcik, gramPencere, RT_GUN, RT_OFS, cekirdekMi,
