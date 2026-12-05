@@ -6756,3 +6756,30 @@
 2026-12-05 20:01:18;prod;w0115:prod;durchschnittlich;ortalama;durchschnitlich;fast;durchschnittlich;basamak:B2 | bicim:yaz | not:m3 | R:0.96 | S:4.1 | ısınma | kısmi | yazım | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-05 20:01:23;nsatz;n0617:nsatz;die Kindheit;Darüber hinaus ist eine _____ auf dem Bauernhof aber auch gut für die Gesundheit.;Kindheit;richtig;Kindheit;basamak:B2 | bicim:bos | not:m4 | R:0.96 | S:5.0 | ısınma | sek:5 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-05 20:01:32;prod;w0580:prod;zunächst;ilk önce | _____ möchte ich alle begrüßen!;Vor allem;falsch;zunächst;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-05 20:01:36;yeni;w0580;zunächst;tanıtım;;neu;ilk önce;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-05 20:01:54;wort;n1198:wort;die Technologie;teknoloji | Große Fortschritte gab es in … _____.;der Teknologie;falsch;die Technologie;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | artikel der → die | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-05 20:01:58;yeni;n1198;die Technologie;tanıtım;;neu;teknoloji;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-05 20:02:02;yeni;n0499;der Hafen;tanıtım;;neu;liman;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-12-05 20:02:05;art;n1000;das Risiko;kural kartı;;neu;das Risiko;bicim:kuralKart | kanca | sek:3
+2026-12-05 20:02:07;art;n1000:art;das Risiko;mit ___ Risiko [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.62 | S:0.4 | hâl:Dat | sek:2
+2026-12-05 20:02:10;ayir;n1028~n1026;der Schatten ~ der Schaden;gölge;der Schatten;richtig;der Schatten;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:3
+2026-12-05 20:02:24;gram;g:konjunktiv2-verg:92;konjunktiv2-verg/modal;Du hast dein Handy im Zug vergessen. Du ___ besser aufpassen sollen.;hättest;richtig;hättest;tur:akis | tür:wahl | z:1 | sek:13
+2026-12-05 20:02:33;nsatz;w0343:nsatz;nämlich;Sie fürchtet _____, dass Spielerinnen mit dieser Methode davon abgehalten werden könnten, „während ihrer Karriere schwanger zu werden“.;nämlich;richtig;nämlich;basamak:B2 | bicim:bos | not:m4 | R:0.44 | S:0.3 | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-05 20:02:42;prod;w0580:prod;zunächst;ilk önce | Wie die Ameisen _____ nach Europa kommen, ist oft nicht klar.;zunächts;fast;zunächst;basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ikinci | kısmi | yazım | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-05 20:02:46;wort;n1198:wort;die Technologie;teknoloji;die Technologie;richtig;die Technologie;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ikinci | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-05 20:02:49;wort;n0499:wort;der Hafen;liman | Der Hamburger _____ ist der größte in Deutschland und einer der größten der Welt.;der Hafen;richtig;der Hafen;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ikinci | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-05 20:02:49;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:2 | yanlış:2 | puan:106 | dk:2 | yeni:3 | seviye+:2 | tekrar:6 | ipucusuz:5 | gram:1/1
+2026-12-05 20:02:53;art;n0800;das Mittel;kural kartı;;neu;das Mittel;bicim:kuralKart | sek:3
+2026-12-05 20:02:54;art;n0800:art;das Mittel;mit ___ Mittel [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.69 | S:0.7 | hâl:Dat | sek:1
+2026-12-05 20:03:00;abr;v282:abr;gebrauchen;kullanmak;gebrauchen;richtig;gebrauchen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.74 | S:0.8 | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-05 20:03:29;abr;v121:abr;sich beschäftigen mit;Boş zamanımda müzikle uğraşmayı severim. | (bir şeyle) uğraşmak, ilgilenmek;sich rew;falsch;sich beschäftigen mit (mit + Dat);basamak:B2 | bicim:kalip | not:m1 | R:0.95 | S:0.5 | düzeltti | sek:15 | ipucu:2
+2026-12-05 20:03:34;prod;w0368:prod;nun;şimdi, işte;eben;falsch;nun;basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.5 | düzeltti | farklı | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-05 20:03:50;wort;n0767:wort;das Material;malzeme;die Material;fast;das Material;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.95 | S:5.8 | artikel die → das | sek:8 | ipucu:2 | ipucu-tür:tr
+2026-12-05 20:04:13;gram;g:temporal:173;temporal/sobald-solange;Hasta olduğun sürece spor yapma.;Während du krank bist, mach keinen Sport;falsch;Solange du krank bist, mach keinen Sport.;tur:akis | tür:ceviri | z:2 | yanlış kelime | sek:14
+2026-12-05 20:04:20;abr;v121:abr;sich beschäftigen mit;(bir şeyle) uğraşmak, ilgilenmek;sich beschäftigen mit;richtig;sich beschäftigen mit (mit + Dat);basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.5 | tekrar:1 | hafıza:yazılmadı | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-05 20:04:29;nsatz;n0076:nsatz;die Aufnahme;Die _____ vom Konzert sind leider sehr schlecht geworden.;Record;falsch;Aufnahmen;basamak:B2 | bicim:bos | not:m1 | R:0.63 | S:0.3 | düzeltti | farklı | sek:5 | ipucu:1
+2026-12-05 20:04:37;luecke;x1504:nsatz;die Behauptung;Das ist nur eine _____!;Behauptung;richtig;Behauptung;basamak:B3 | bicim:metin | not:m3 | R:0.92 | S:8.0 | kaynak:u1:t1
+2026-12-05 20:04:37;luecke;v545:satz;übertreiben;Ich habe mich sehr darüber aufgeregt, denn er _____ immer.;übertreiben;fast;übertreibt;basamak:B3 | bicim:metin | not:m2 | R:0.91 | S:6.5 | kaynak:u1:t1 | çekim: übertreibt
+2026-12-05 20:04:37;akt;luecke:u1:t1;metinde boşluk;Das ist nur eine Behauptung! Ich habe mich sehr darüber aufgeregt, denn er übertreibt immer. Am Abend haben wir versucht, das Problem in Ruhe zu klären.;Behauptung / übertreiben;fast;Behauptung / übertreibt;puan:2/2 | boşluk:2
+2026-12-05 20:04:54;prod;w0368:prod;nun;şimdi, işte | Ich wohne _____ schon seit drei Jahren in Bremen.;solange;falsch;nun;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.5 | tekrar:1 | hafıza:yazılmadı | düzeltti | farklı | sek:12 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-05 20:04:59;wort;n0047:wort;der Antrag;başvuru, dilekçe;der Antrag;richtig;der Antrag;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.78 | S:2.4 | kurtarma | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
