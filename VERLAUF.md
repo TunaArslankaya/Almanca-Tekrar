@@ -577,3 +577,11 @@ Son incelenen log satırı: 2026-12-03 22:53:00
 - 6 inceleme ajanı (aynı görev, `arastirma/2026-12-04-ipucu/`): 19.11'den beri anlam cevaplarının ~%65'i harf görerek; ipuçlu yanlışların %94–98'i gösterilen harfle başlıyor; ipuçlu doğru sonrayı öngörmüyor (sonraki ipucusuz %42–49) ama hafıza onu ipucusuz kadar büyütüyordu; "başı:" öneki ipucusuz sayılıyordu; ~25 emekli yalnız ipuçlu; gramerde başlık / kural özeti cevabı veriyordu, aynı z1 alıştırması 4–5 kez.
 - Düzeltildi (CLAUDE.md "4.12 ipucu sızıntısı"): harf ipucu gizli düğmede, açmadan cevap ipucusuz sayılır; "başı:" kalktı; ipuçlu doğru az büyür; emeklilik / 60 g / oturdu ipucusuz kanıt ister; ön test sıkı; umlaut not 3; abhängig von; boşlukta eş anlamlı küçük hata; gramer başlık / kural / Türkçe gizli, z1 tekrarı yok.
 Son incelenen log satırı değişmedi (bu not uygulama değişikliği).
+
+**2026-12-05 (gece işi, otomatik)**
+- Log 3.12 22:53 sonrası ~40 yanlış / fast satırı düzeltildi (`daten/feedback.js`): yoklamada bilinmeyenler (liefern, ablehnen, Bereich, Reaktion, Technik, Material), yazım (Semester, entscheiden), çekim (zugestimmt, fürchtet), Konj. II (hätte / wäre), Plusquamperfekt hata bulma, mit + Dativ artikel.
+- Sistem hatası: n0499 „den Hafen“ (yoklama) falsch sayılmıştı (4.12 düzeltmesinden önce); feedback'te belirtildi.
+- Tekrarlayan: benzer kelime karışması (leihen/liefern, abgeben/ablehnen, löschen/zerstören, Stoff/Material), yarım yazılan isimler, artikel (das Studio, das Material, der Bereich), Konj. II geçmiş.
+- Eklenen: wort_saetze 5 (Bereich, Unterstützung, Studio, Gebiet, Möglichkeit) + saetze 5 (liefern, zerstören, ablehnen, sich wenden an, sich verlaufen) + glossen 10. DW metninden yeni, emin olunan Goethe B1 kelimesi eklenmedi.
+- bilmiyorum / lesen-wort / leech / cumle / ceviri satırı yok.
+Son incelenen log satırı: 2026-12-04 23:24:30

@@ -5341,3 +5341,13 @@ Das Sofa dient auch als Bett. | das Sofa = kanepe; auch = de, da; das Bett = yat
 Die Stiftung dient den Kindern in der Stadt. | die Stiftung = vakıf; das Kind = çocuk; die Stadt = şehir
 Die Regierung beschließt ein neues Gesetz. | die Regierung = hükümet; neu = yeni; das Gesetz = yasa
 Wir haben beschlossen, nach Bremen zu ziehen. | nach = -e doğru; ziehen = taşınmak
+Ich möchte im Bereich Medizin arbeiten. | die Medizin = tıp; arbeiten = çalışmak
+Danke für deine Unterstützung beim Umzug! | danke = teşekkürler; der Umzug = taşınma
+Mein Bruder arbeitet in einem Fotostudio. | der Bruder = erkek kardeş; arbeiten = çalışmak; das Foto = fotoğraf
+In diesem Gebiet gibt es viele Seen. | der See = göl; viele = çok
+Es gibt noch eine andere Möglichkeit. | andere = başka; noch = daha
+Wir liefern Ihnen die Möbel nächste Woche. | die Möbel = mobilya; nächste = gelecek; die Woche = hafta
+Das Feuer hat das ganze Haus zerstört. | das Feuer = ateş, yangın; ganz = bütün; das Haus = ev
+Ich muss das Angebot leider ablehnen. | das Angebot = teklif; leider = maalesef; müssen = zorunda olmak
+Wenden Sie sich bitte an das Büro im ersten Stock. | das Büro = ofis; der Stock = kat; erste = birinci
+Wir haben uns im Wald verlaufen. | der Wald = orman

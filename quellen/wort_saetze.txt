@@ -3621,3 +3621,8 @@ n1315 | der Verlust | Der Verlust seines Jobs hat ihn sehr getroffen. | İşini 
 n1315 | der Verlust | Bei Verlust der Karte rufen Sie bitte die Bank an. | Kartın kaybolması durumunda lütfen bankayı arayın.
 n0077 | der Auftrag | Wir haben den Auftrag gestern bekommen. | Siparişi / işi dün aldık.
 n0077 | der Auftrag | Der Chef gibt mir einen neuen Auftrag. | Patron bana yeni bir görev veriyor.
+n0146 | der Bereich | Ich möchte im Bereich Medizin arbeiten. | Tıp alanında çalışmak istiyorum.
+n1287 | die Unterstützung | Danke für deine Unterstützung beim Umzug! | Taşınmadaki desteğin için teşekkürler!
+n1165 | das Studio | Mein Bruder arbeitet in einem Fotostudio. | Erkek kardeşim bir fotoğraf stüdyosunda çalışıyor.
+n0426 | das Gebiet | In diesem Gebiet gibt es viele Seen. | Bu bölgede çok göl var.
+n0807 | die Möglichkeit | Es gibt noch eine andere Möglichkeit. | Başka bir imkân daha var.

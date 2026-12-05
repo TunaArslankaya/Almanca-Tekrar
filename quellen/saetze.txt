@@ -1413,3 +1413,8 @@ v167 | Das Sofa dient auch als Bett. | Kanepe aynı zamanda yatak olarak işe ya
 v167 | Die Stiftung dient den Kindern in der Stadt. | Vakıf şehirdeki çocuklara hizmet ediyor.
 v122 | Die Regierung beschließt ein neues Gesetz. | Hükümet yeni bir yasa kararı alıyor.
 v122 | Wir haben beschlossen, nach Bremen zu ziehen. | Bremen'e taşınmaya karar verdik.
+v373 | Wir liefern Ihnen die Möbel nächste Woche. | Mobilyaları size gelecek hafta teslim ediyoruz.
+v662 | Das Feuer hat das ganze Haus zerstört. | Yangın bütün evi yok etti.
+v008 | Ich muss das Angebot leider ablehnen. | Maalesef teklifi reddetmek zorundayım.
+v642 | Wenden Sie sich bitte an das Büro im ersten Stock. | Lütfen birinci kattaki ofise başvurun.
+v590 | Wir haben uns im Wald verlaufen. | Ormanda yolumuzu kaybettik.
