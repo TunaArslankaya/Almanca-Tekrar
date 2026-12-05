@@ -301,7 +301,7 @@ die Entscheidung | 3 | karar
 die Entschuldigung | 1 | özür; affedersiniz
 die Enttäuschung | 3 | hayal kırıklığı
 die Entwicklung | 3 | gelişme
-die Erde | 3 | dünya; toprak
+die Erde | 3 | yeryüzü, dünya (gezegen); toprak
 das Erdgeschoss/ Ergeschoß | 2 | zemin kat
 das Ereignis | 3 | olay
 die Erfahrung | 2 | deneyim
@@ -589,7 +589,7 @@ der Kakao | 3 | kakao
 der Kalender | 2 | takvim
 die Kälte | 3 | soğuk
 die Kamera | 2 | kamera
-der Kampf | 3 | mücadele, savaş
+der Kampf | 3 | mücadele, kavga
 der Kanal | 3 | kanal
 der Kandidat | 3 | aday
 die Kanne | 3 | demlik, sürahi
@@ -1096,7 +1096,7 @@ das Sofa | 2 | kanepe
 der Sohn | 1 | oğul
 das Sonderangebot | 2 | özel indirim
 die Sonne | 1 | güneş
-die Sorge | 3 | endişe, kaygı
+die Sorge | 3 | endişe, kaygı (korku değil)
 die Soße/Sauce | 3 | sos
 das Souvenir | 3 | hatıra eşya
 der Sozialarbeiter | 3 | sosyal hizmet uzmanı
@@ -1197,7 +1197,7 @@ die Tat | 3 | eylem, suç
 der Täter | 3 | fail
 die Tätigkeit | 3 | faaliyet, iş
 die Tatsache | 3 | gerçek, olgu
-die Technik | 3 | teknik; teknoloji
+die Technik | 3 | teknik; mühendislik
 die Technologie | 3 | teknoloji
 der Tee | 1 | çay
 das Teil | 3 | parça (yedek parça)
@@ -1369,7 +1369,7 @@ der Wein | 1 | şarap
 die Weiterbildung | 3 | mesleki gelişim
 die Welt | 2 | dünya
 die Werbung | 3 | reklam
-das Werk | 3 | eser; fabrika
+das Werk | 3 | eser; (büyük) fabrika, tesis
 die Werkstatt | 3 | atölye, tamirhane
 das Werkzeug | 3 | alet
 der Wert | 3 | değer
@@ -1442,7 +1442,7 @@ die Zusammenarbeit | 3 | işbirliği
 der Zusammenhang | 3 | bağlam
 der Zuschauer | 3 | seyirci
 der Zuschlag | 3 | ek ücret
-der Zustand | 3 | durum
+der Zustand | 3 | hâl, durum (bir şeyin)
 die Zustimmung | 3 | onay
 die Zutaten | 3 | malzemeler (yemek, çoğul)
 der Zweck | 3 | amaç

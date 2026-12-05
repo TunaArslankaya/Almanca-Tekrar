@@ -30,7 +30,7 @@ v049 | Wir ärgern uns, weil der Bus nicht kommt. | Otobüs gelmediği için sin
 v063 | Reg dich nicht auf! | Sinirlenme!
 v063 | Sie hat sich über die hohe Miete aufgeregt. | O (kadın) yüksek kiraya sinirlendi.
 v063 | Warum regt ihr euch über das Wetter auf? | Siz (ikiniz) neden havaya sinirleniyorsunuz?
-v063 | Ich rege mich auf, wenn jemand zu spät kommt. | Biri geç kalınca sinirleniyorum.
+v063 | Ich rege mich auf, wenn jemand zu spät kommt. || Ich rege mich darüber auf, wenn jemand zu spät kommt. | Biri geç kalınca sinirleniyorum.
 v075 | Ich muss mich ein bisschen ausruhen. | Biraz dinlenmem gerekiyor.
 v075 | Hast du dich am Wochenende ausgeruht? | Hafta sonu dinlendin mi?
 v075 | Ruhen Sie sich nach der Operation aus! | Ameliyattan sonra dinlenin (siz).
@@ -263,7 +263,7 @@ v590 | Ich habe mich in der Stadt verlaufen. | Şehirde yolumu kaybettim.
 v590 | Hast du dich verlaufen? | Yolunu mu kaybettin?
 v590 | Die Touristen verlaufen sich oft in der Altstadt. | Turistler eski şehirde sık sık yollarını kaybediyor.
 v590 | Wir haben uns im Wald verlaufen. | Ormanda yolumuzu kaybettik.
-v592 | Ich habe mich beim Sport verletzt. | Spor yaparken yaralandım.
+v592 | Ich habe mich beim Sport verletzt. || Während ich Sport gemacht habe, habe ich mich verletzt. || Ich habe mich verletzt, als ich Sport gemacht habe. || Beim Sport habe ich mich verletzt. | Spor yaparken yaralandım.
 v592 | Hast du dich verletzt? | Yaralandın mı?
 v592 | Pass auf, sonst verletzt du dich! | Dikkat et, yoksa yaralanırsın!
 v592 | Er hat sich am Bein verletzt. | O (erkek) bacağından yaralandı.
@@ -302,7 +302,7 @@ v642 | Wende dich an den Hausmeister, wenn die Heizung kaputt ist! | Kalorifer b
 v654 | Ich wundere mich über das Wetter. | Havaya şaşırıyorum.
 v654 | Er hat sich über die hohe Rechnung gewundert. | O (erkek) yüksek faturaya şaşırdı.
 v654 | Wunderst du dich nicht? | Şaşırmıyor musun?
-v654 | Wir wundern uns, dass er nicht gekommen ist. | Onun (erkek) gelmemesine şaşırıyoruz.
+v654 | Wir wundern uns darüber, dass er nicht gekommen ist. || Wir wundern uns, dass er nicht gekommen ist. | Onun (erkek) gelmemesine şaşırıyoruz.
 v656 | Ich wünsche mir ein Fahrrad zum Geburtstag. | Doğum günüm için bir bisiklet istiyorum.
 v656 | Was wünschst du dir zu Weihnachten? | Noel için ne istiyorsun?
 v656 | Sie hat sich immer einen Hund gewünscht. | O (kadın) hep bir köpek istedi.
@@ -311,7 +311,7 @@ v111 | Ich bemühe mich um eine Stelle in Bremen. | Bremen'de bir iş bulmaya u�
 v111 | Er hat sich sehr um eine gute Note bemüht. | İyi bir not için çok çabaladı.
 v642 | Mit Fragen zu den Kosten wenden Sie sich bitte an das Sekretariat. | Masraflarla ilgili sorularınız için lütfen sekreterliğe başvurun.
 v642 | Wegen der Kritik habe ich mich an meinen Lehrer gewendet. | Eleştiri yüzünden öğretmenime başvurdum.
-v589 | Ihr könnt euch auf unseren Hausmeister verlassen. | Siz (hepiniz) kapıcımıza güvenebilirsiniz.
+v589 | Ihr könnt euch auf unseren Hausmeister verlassen. || Sie können sich auf unseren Hausmeister verlassen. | Siz (hepiniz) kapıcımıza güvenebilirsiniz.
 v589 | Wir haben uns auf den Zug verlassen und sind zu spät gekommen. | Trene güvendik ve geç kaldık.
 v589 | Verlass dich nicht auf das Wetter, nimm einen Regenschirm mit. | Havaya güvenme, yanına bir şemsiye al.
 v278 | Viele Menschen fürchten sich vor Spinnen. | Birçok insan örümceklerden korkar.

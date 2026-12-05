@@ -1624,7 +1624,7 @@ n1367 | die Welt | Überall auf der Welt gibt es Probleme. | Dünyanın her yeri
 n1367 | die Welt | Ich habe die besten Eltern der Welt. | Dünyanın en iyi anne babası bende.
 n1368 | die Werbung | Ich sehe gern Werbung im Fernsehen. | Televizyonda reklam izlemeyi severim.
 n1368 | die Werbung | Ich möchte keine Werbung im Briefkasten. | Posta kutumda reklam istemiyorum.
-n1369 | das Werk | Wir haben gestern das Werk besichtigt. | Dün fabrikayı gezdik.
+n1369 | das Werk | Wir haben gestern das Werk besichtigt, in dem die Autos gebaut werden. | Dün arabaların üretildiği fabrikayı gezdik.
 n1370 | die Werkstatt | Mein Wagen ist zurzeit in der Werkstatt. | Arabam şu an tamirhanede.
 n1371 | das Werkzeug | Wir hatten kein Werkzeug für die Reparatur dabei. | Tamir için yanımızda hiç alet yoktu.
 n1372 | der Wert | Das Haus hat einen Wert von ca. 1 Mio. Euro. | Evin değeri yaklaşık 1 milyon euro.
@@ -2512,7 +2512,7 @@ n1376 | die Wettervorhersage | Hast du heute schon die Wettervorhersage gelesen?
 w0344 | nass | Meine Haare sind noch nass. | Saçlarım hâlâ ıslak.
 w0344 | nass | Leg die nasse Jacke nicht auf das Sofa! || Leg die nasse Jacke nicht aufs Sofa! | Islak ceketi kanepeye koyma!
 n1373 | der Wettbewerb | Unser Chor nimmt an einem Wettbewerb teil. | Korumuz bir yarışmaya katılıyor.
-n1373 | der Wettbewerb | Den Wettbewerb hat eine Schule aus Hamburg gewonnen. || Eine Schule aus Hamburg hat den Wettbewerb gewonnen. | Yarışmayı Hamburg'dan bir okul kazandı.
+n1373 | der Wettbewerb | Eine Schule aus Hamburg hat den Wettbewerb gewonnen. || Den Wettbewerb hat eine Schule aus Hamburg gewonnen. | Yarışmayı Hamburg'dan bir okul kazandı.
 n1307 | das Verhalten | Sein Verhalten im Unterricht war nicht in Ordnung. || Ihr Verhalten im Unterricht war nicht in Ordnung. | Dersteki davranışı uygun değildi.
 n1307 | das Verhalten | Die Lehrerin hat mit den Eltern über das Verhalten von Tim gesprochen. || Die Lehrerin hat mit den Eltern über Tims Verhalten gesprochen. || Der Lehrer hat mit den Eltern über das Verhalten von Tim gesprochen. | Öğretmen anne babayla Tim'in davranışı hakkında konuştu.
 w0199 | gerecht | Ich finde diese Entscheidung nicht gerecht. | Bu kararı adil bulmuyorum.
@@ -2523,7 +2523,7 @@ w0172 | frech | Das Kind war sehr frech zu seiner Lehrerin. || Das Kind war zu s
 w0172 | frech | Sei nicht so frech! | Bu kadar arsız olma!
 n0432 | das Gedicht | Im Deutschkurs haben wir ein Gedicht von Goethe gelesen. || Wir haben im Deutschkurs ein Gedicht von Goethe gelesen. | Almanca kursunda Goethe'nin bir şiirini okuduk.
 n0432 | das Gedicht | Meine Tochter hat für ihre Oma ein Gedicht geschrieben. || Meine Tochter hat ein Gedicht für ihre Oma geschrieben. | Kızım büyükannesi için bir şiir yazdı.
-n0432 | das Gedicht | Kannst du das Gedicht auswendig? | Şiiri ezbere biliyor musun?
+n0432 | das Gedicht | Kannst du das Gedicht auswendig? || Weißt du das Gedicht auswendig? | Şiiri ezbere biliyor musun?
 w0114 | durcheinander | Nach der Party war die ganze Wohnung durcheinander. || Die ganze Wohnung war nach der Party durcheinander. | Partiden sonra bütün ev karmakarışıktı.
 w0114 | durcheinander | Ich bin heute ganz durcheinander, ich habe schlecht geschlafen. | Bugün kafam çok karışık, kötü uyudum.
 n0051 | die Anzeige | Ich habe die Anzeige in der Zeitung gesehen und möchte mich bewerben. | İlanı gazetede gördüm ve başvurmak istiyorum.
@@ -2586,7 +2586,7 @@ x1478 | das Frühjahr | Das Frühjahr war dieses Jahr sehr kalt. || Dieses Jahr 
 x1478 | das Frühjahr | Die Wohnung ist erst im Frühjahr fertig. || Die Wohnung wird erst im Frühjahr fertig. | Daire ancak ilkbaharda hazır olacak.
 w0108 | drinnen | Es regnet, wir bleiben heute drinnen. || Es regnet, heute bleiben wir drinnen. | Yağmur yağıyor, bugün içeride kalıyoruz.
 w0108 | drinnen | Drinnen ist es warm, draußen ist es kalt. | İçerisi sıcak, dışarısı soğuk.
-w0108 | drinnen | Ist jemand drinnen? | İçeride biri var mı?
+w0108 | drinnen | Im Winter spielen die Kinder lieber drinnen. | Kışın çocuklar içeride oynamayı tercih ediyor.
 x1479 | die Aussage | Die Polizei hat seine Aussage aufgeschrieben. || Die Polizei hat ihre Aussage aufgeschrieben. | Polis onun ifadesini yazdı.
 x1479 | die Aussage | Diese Aussage ist falsch. | Bu ifade yanlış.
 x1479 | die Aussage | Nach der Aussage des Zeugen war der Fahrer zu schnell. | Tanığın ifadesine göre sürücü çok hızlıydı.
@@ -2967,7 +2967,7 @@ x1563 | der Feuerwehrmann | Mein Nachbar arbeitet seit zwanzig Jahren als Feuerw
 x1563 | der Feuerwehrmann | Die Feuerwehrmänner waren nach zehn Minuten am Unfallort. || Nach zehn Minuten waren die Feuerwehrmänner am Unfallort. | İtfaiyeciler on dakika sonra kaza yerindeydi.
 x1563 | der Feuerwehrmann | Als Kind wollte mein Bruder unbedingt Feuerwehrmann werden. || Mein Bruder wollte als Kind unbedingt Feuerwehrmann werden. | Erkek kardeşim çocukken mutlaka itfaiyeci olmak istiyordu.
 x1563 | der Feuerwehrmann | Ein Feuerwehrmann hat uns erklärt, wie man einen Brand in der Küche löscht. | Bir itfaiyeci bize mutfakta çıkan bir yangının nasıl söndürüldüğünü anlattı.
-w0522 | vor allem | Ich lerne vor allem abends, weil ich tagsüber arbeite. || Weil ich tagsüber arbeite, lerne ich vor allem abends. | Gündüz çalıştığım için özellikle akşamları ders çalışıyorum.
+w0522 | vor allem | Ich esse gern Obst, vor allem Äpfel und Bananen. | Meyve yemeyi severim, özellikle elma ve muz.
 w0522 | vor allem | In Bremen regnet es viel, vor allem im Herbst. || Es regnet in Bremen viel, vor allem im Herbst. | Bremen'de çok yağmur yağar, özellikle sonbaharda.
 w0522 | vor allem | Bei der Prüfung ist vor allem der schriftliche Teil schwierig. || Vor allem der schriftliche Teil ist bei der Prüfung schwierig. | Sınavda özellikle yazılı bölüm zor.
 w0522 | vor allem | Vor allem müssen wir eine bezahlbare Wohnung finden. || Wir müssen vor allem eine bezahlbare Wohnung finden. | Her şeyden önce uygun fiyatlı bir daire bulmalıyız.
@@ -3173,7 +3173,7 @@ w0169 | flexibel | Bei der Arbeit muss man heute sehr flexibel sein. || Heute mu
 w0169 | flexibel | Ich kann meine Zeit flexibel einteilen, weil ich von zu Hause arbeite. || Weil ich von zu Hause arbeite, kann ich meine Zeit flexibel einteilen. | Evden çalıştığım için zamanımı esnek bir şekilde ayarlayabiliyorum.
 w0169 | flexibel | Bist du beim Termin flexibel? Am Montag habe ich nämlich keine Zeit. | Randevu konusunda esnek misin? Çünkü pazartesi vaktim yok.
 n0691 | die Kunst | In diesem Museum gibt es Kunst aus aller Welt. || Es gibt in diesem Museum Kunst aus aller Welt. | Bu müzede dünyanın her yerinden sanat eserleri var.
-n0691 | die Kunst | Gut zu kochen ist eine Kunst. | İyi yemek yapmak bir sanattır.
+n0691 | die Kunst | Gut zu kochen ist eine Kunst. || Gutes Essen zu kochen ist eine Kunst. | İyi yemek yapmak bir sanattır.
 n0691 | die Kunst | Die Stadt gibt jedes Jahr viel Geld für Kunst und Kultur aus. || Jedes Jahr gibt die Stadt viel Geld für Kunst und Kultur aus. | Şehir her yıl sanat ve kültür için çok para harcıyor.
 n0790 | die Miete | Die Miete muss bis zum dritten Tag des Monats auf dem Konto sein. | Kiranın ayın üçüncü gününe kadar hesapta olması gerekiyor.
 n0790 | die Miete | Seit Januar ist unsere Miete um 50 Euro gestiegen. || Unsere Miete ist seit Januar um 50 Euro gestiegen. | Ocaktan beri kiramız 50 avro arttı.

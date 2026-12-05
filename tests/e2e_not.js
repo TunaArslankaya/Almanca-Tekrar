@@ -35,7 +35,8 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   const v347 = 'v347';
   for (const [a, z] of [['legt', 'liegt'], ['Staat', 'Stadt'], ['verschieben', 'verschrieben'], ['setzen', 'sitzen']]) {
     r = await T('uPruef', a, z);
-    ok(r.u === 'falsch', 'uPruef', `${a} / ${z} başka kelime: ${JSON.stringify(r)}`);
+    // 5.12: bir harf uzaktaki başka sözlük kelimesi küçük hata 'karışma' (yanlış değil; yazım da değil)
+    ok(r.u === 'fast' && r.karisma && /karışma/.test(r.hinweis || ''), 'uPruef', `${a} / ${z} karışma: ${JSON.stringify(r)}`);
   }
   r = await T('uPruef', 'die Luft', 'Luft');
   ok(r.u === 'fast' && /fazla artikel/.test(r.hinweis), 'uPruef', `die Luft: ${JSON.stringify(r)}`);
@@ -96,6 +97,28 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   ok(r.urteil === 'fast' && r.tags.includes('tek biçim yaz') && !r.tags.some(x => /eksik/.test(x)), 'kök', `çok biçim: ${JSON.stringify(r)}`);
   r = await T('stammTekPruef', 'v347', 'konnte', 'könnte', 'fin', 'Präteritum');
   ok(r.urteil === 'falsch' && /Konjunktiv II/.test(r.tags.join()), 'kök', `könnte ← konnte: ${JSON.stringify(r)}`);
+  // 5.12 (denetim d9): kökün ünlüsü ve Partizip eki tutuyorsa küçük hata; sınanan şey yanlışsa yanlış
+  const KOK = [['bringen', 'gebracht', 'gebrachten', 'p2', 'Partizip', 'fast', /fazla ek/], ['wenden', 'gewandt', 'wandt', 'p2', 'Partizip', 'fast', /ge- eksik/],
+    ['dürfen', 'durfte', 'durfter', 'fin', 'Präteritum', 'fast', null], ['nehmen', 'genommen', 'genomen', 'p2', 'Partizip', 'fast', null], ['schreiben', 'geschrieben', 'geschriben', 'p2', 'Partizip', 'fast', null],
+    ['schreiben', 'geschrieben', 'geschreiben', 'p2', 'Partizip', 'falsch', /ünlü değişimi/], ['fahren', 'fährt', 'fahr', 'fin', 'Präsens', 'falsch', /ünlü değişimi/],
+    ['finden', 'gefunden', 'gefundet', 'p2', 'Partizip', 'falsch', null], ['bleiben', 'geblieben', 'gebliebt', 'p2', 'Partizip', 'falsch', null],
+    ['anrufen', 'angerufen', 'anrufen', 'p2', 'Partizip', 'falsch', /mastar/], ['geben', 'gab', 'gabt', 'fin', 'Präteritum', 'falsch', null], ['treffen', 'trifft', 'treffe', 'fin', 'Präsens', 'falsch', null]];
+  const kokR = await p.evaluate(L => L.map(([inf, hedef, inp, tur, et]) => { const T = window.__tekrar, v = T.VERBEN.find(x => x.inf === inf || x.base === inf); if (!v) return null; const r = T._not.stammTekPruef(v.id, hedef, inp, tur, et); return { u: r.urteil, tags: r.tags }; }), KOK);
+  KOK.forEach(([inf, hedef, inp, , , u, et], i) => { const x = kokR[i]; if (!x) { console.log(`  (kök: ${inf} listede yok, atlandı)`); return; } ok(x.u === u && (!et || et.test(x.tags.join())), 'kök', `${inp} ← ${hedef}: beklenen ${u}${et ? ' ' + et : ''}, gelen ${JSON.stringify(x)}`); });
+  // 5.12 doğrulama (yanlış kabul avı), gerçek sözlükle: önek değişimi / eşsesli kısa kök çekim ya da yazım değil; gerçek türetme ve
+  // Tuna'nın karıştırdığı çiftler aynı kalır; kökte umlaut da sınanan ünlü; yalnız çoğul isimde artikel
+  {
+    const ks = await p.evaluate(L => { window.__tekrar._not.yenidenNot({ id: 'n0001:wort', bicim: 'yaz', antwort: 'x', loesung: 'x' }); return L.map(([a, b]) => String(window.G.kelimeSinifi(a, b))); },
+      [['reisen', 'Reis'], ['wetten', 'Wetter'], ['abziehen', 'anziehen'], ['abmelden', 'anmelden'], ['entladen', 'einladen'], ['empfehlen', 'Empfehlung'], ['eignen', 'eigen'], ['Zeichnen', 'Zeichen'], ['außer', 'außen'], ['Bundeswa', 'Bundestag'], ['stätzen', 'schätzen']]);
+    ok(ks.join() === 'null,karisma,karisma,karisma,null,cekim,karisma,karisma,karisma,null,null', 'sınıf', 'kelimeSinifi (gerçek sözlük): ' + ks.join());
+    const kokU = await p.evaluate(L => L.map(([inf, hedef, inp, tur, et]) => { const T = window.__tekrar, v = T.VERBEN.find(x => x.inf === inf || x.base === inf); if (!v) return null; const r = T._not.stammTekPruef(v.id, hedef, inp, tur, et); return r.urteil + ':' + r.tags.join('|'); }),
+      [['fahren', 'fährt', 'fahrt', 'fin', 'er-Präsens'], ['dürfen', 'gedurft', 'gedürft', 'p2', 'Partizip'], ['hören', 'gehört', 'gehort', 'p2', 'Partizip']]);
+    ok(kokU[0] === null || /^falsch:.*ünlü değişimi/.test(kokU[0]), 'kök', 'fahrt ← fährt yanlış (ünlü değişimi) olmalı: ' + kokU[0]);
+    ok(kokU[1] === null || /^falsch:.*ünlü değişimi/.test(kokU[1]), 'kök', 'gedürft ← gedurft yanlış olmalı: ' + kokU[1]);
+    ok(kokU[2] === null || /^fast/.test(kokU[2]), 'kök', 'gehort ← gehört küçük hata (klavye) olmalı: ' + kokU[2]);
+    const pl = await p.evaluate(() => { const T = window.__tekrar, n = Object.values(T.byId).find(x => x.lemma === 'Eltern'); if (!n) return null; const P = T._not.pruefWort; return ['die Eltern', 'das Eltern', 'der Eltern', 'den Eltern'].map(x => P(n.id, x).urteil).join(); });
+    ok(pl === null || pl === 'richtig,fast,fast,richtig', 'isim', 'yalnız çoğul isimde artikel: ' + pl);
+  }
 
   // ikinci doğru biçim (build: p2Alt / pt3Alt; sich wenden an: gewandt / gewendet, wandte / wendete); alan yoksa yalnız asıl biçim
   const w0 = await p.evaluate(() => { const v = window.__tekrar._not.vById('v642'); return { p2s: v.p2s, pt: v.ptForm, p2Alt: v.p2Alt, pt3Alt: v.pt3Alt }; });
@@ -130,7 +153,7 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   ok(r.urteil === 'falsch' && !(r.tags || []).includes('tam cümle'), 'kalıp', `kalıp yazımında 'tam cümle' yok: ${JSON.stringify(r)}`);
 
   // ---- boşluk / paket (bosA) ----
-  const bos = [['die Fahrkarte', 'Fahrkarte', 'n0336', 'fast', /fazla artikel/], ['Zugx', 'Zug', 'n1434', 'falsch', null], ['Fahkrarte', 'Fahrkarte', 'n0336', 'fast', /yazım/],
+  const bos = [['die Fahrkarte', 'Fahrkarte', 'n0336', 'richtig', null], ['Zugx', 'Zug', 'n1434', 'falsch', null], ['Fahkrarte', 'Fahrkarte', 'n0336', 'fast', /yazım/],
     ['Pruefung', 'Prüfung', 'n0941', 'richtig', null], ['Prufung', 'Prüfung', 'n0941', 'fast', /umlaut/], ['seminar', 'Seminar', 'n1077', 'fast', /büyük harf/]];
   for (const [a, z, id, u, et] of bos) {
     r = await T('bosA', a, z, null, id);
@@ -138,9 +161,12 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   }
   // 12.11: fazla artikel 'yazım' değil (tip cumleFast); cümleli boşlukta belirleyici yokken uyan artikel doğru
   r = await T('bosA', 'die Fahrkarte', 'Fahrkarte', null, 'n0336');
-  ok(r.tip === 'cumleFast' && !(r.tags || []).includes('yazım'), 'boşluk', `fazla artikel yazım sayıldı: ${JSON.stringify(r)}`);
+  // 5.12: cinsiyete uyan artikel + isim (sözlük biçimi) boşlukta doğru; uymayan artikel küçük hata 'fazla artikel' (yazım değil)
+  ok(r.urteil === 'richtig' && !(r.tags || []).includes('yazım'), 'boşluk', `die Fahrkarte (sözlük biçimi) doğru olmalı: ${JSON.stringify(r)}`);
+  r = await T('bosA', 'das Fahrkarte', 'Fahrkarte', null, 'n0336');
+  ok(r.urteil === 'fast' && r.tip === 'cumleFast' && (r.tags || []).join() === 'fazla artikel', 'boşluk', `das Fahrkarte (yanlış cinsiyet) fazla artikel: ${JSON.stringify(r)}`);
   const ib = await p.evaluate(() => { const T = window.__tekrar; return [T.ifadeBosPruef('n0753', 'die Mahnung', 'Mahnung', 'Wenn du die Rechnung nicht pünktlich bezahlst, bekommst du eine _____.'), T.ifadeBosPruef('n0753', 'die Mahnung', 'Mahnung', 'Gestern habe ich _____ bekommen.')].map(r => ({ u: r.urteil, tip: r.tip, tags: r.tags })); });
-  ok(ib[0].u === 'fast' && ib[0].tip === 'cumleFast' && ib[0].tags.join() === 'fazla artikel', 'boşluk', `eine _____ + die Mahnung: ${JSON.stringify(ib[0])}`);
+  ok(ib[0].u === 'richtig' && /artikel gerekmiyordu/.test(ib[0].tags.join()), 'boşluk', `eine _____ + die Mahnung (doğru + bilgi): ${JSON.stringify(ib[0])}`);
   ok(ib[1].u === 'richtig', 'boşluk', `_____ (belirleyicisiz) + die Mahnung: ${JSON.stringify(ib[1])}`);
 
   // ---- tam cümle: "kelime sırası" (cumleYapi) → "aslında doğru" itirazı ----

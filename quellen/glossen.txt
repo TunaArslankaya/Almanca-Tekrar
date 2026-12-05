@@ -1173,7 +1173,7 @@ Wegen der Kritik habe ich mich an meinen Lehrer gewendet. | wegen = yüzünden; 
 Ich wundere mich über das Wetter. | das Wetter = hava
 Er hat sich über die hohe Rechnung gewundert. | hoch = yüksek; die Rechnung = fatura, hesap
 Wunderst du dich nicht? | -
-Wir wundern uns, dass er nicht gekommen ist. | -
+Wir wundern uns darüber, dass er nicht gekommen ist. | darüber = buna, bu konuda
 Ich wünsche mir ein Fahrrad zum Geburtstag. | das Fahrrad = bisiklet; der Geburtstag = doğum günü
 Was wünschst du dir zu Weihnachten? | Weihnachten = Noel
 Sie hat sich immer einen Hund gewünscht. | immer = hep; der Hund = köpek
@@ -2805,7 +2805,7 @@ Ich möchte eine Weiterbildung machen. | -
 Ich habe die besten Eltern der Welt. | die Eltern = anne baba
 Ich sehe gern Werbung im Fernsehen. | das Fernsehen = televizyon
 Ich möchte keine Werbung im Briefkasten. | der Briefkasten = posta kutusu
-Wir haben gestern das Werk besichtigt. | besichtigen = gezmek, görmek
+Wir haben gestern das Werk besichtigt, in dem die Autos gebaut werden. | besichtigen = gezmek, görmek; bauen = yapmak, üretmek
 Mein Wagen ist zurzeit in der Werkstatt. | der Wagen = araba; zurzeit = şu anda
 Wir hatten kein Werkzeug für die Reparatur dabei. | die Reparatur = tamir; dabeihaben = yanında olmak
 Das Haus hat einen Wert von ca. 1 Mio. Euro. | ca. (circa) = yaklaşık
@@ -3857,7 +3857,7 @@ Leg die nasse Jacke nicht auf das Sofa! | die Jacke = ceket; das Sofa = kanepe
 Im Januar schneit es in Bremen nur selten. | selten = nadiren
 Es hat die ganze Nacht geschneit. | -
 Unser Chor nimmt an einem Wettbewerb teil. | der Chor = koro; teilnehmen an = katılmak
-Den Wettbewerb hat eine Schule aus Hamburg gewonnen. | gewinnen = kazanmak
+Eine Schule aus Hamburg hat den Wettbewerb gewonnen. | gewinnen = kazanmak
 Sein Verhalten im Unterricht war nicht in Ordnung. | der Unterricht = ders; in Ordnung = uygun, yerinde
 Die Lehrerin hat mit den Eltern über das Verhalten von Tim gesprochen. | -
 Ich finde diese Entscheidung nicht gerecht. | die Entscheidung = karar
@@ -3967,7 +3967,7 @@ Das Frühjahr war dieses Jahr sehr kalt. | -
 Die Wohnung ist erst im Frühjahr fertig. | erst = ancak; fertig = hazır
 Es regnet, wir bleiben heute drinnen. | -
 Drinnen ist es warm, draußen ist es kalt. | draußen = dışarıda
-Ist jemand drinnen? | jemand = biri
+Im Winter spielen die Kinder lieber drinnen. | lieber = tercihen, daha çok
 Die Polizei hat seine Aussage aufgeschrieben. | aufschreiben = yazıya geçirmek
 Diese Aussage ist falsch. | -
 Nach der Aussage des Zeugen war der Fahrer zu schnell. | der Zeuge = tanık; der Fahrer = sürücü
@@ -4502,7 +4502,7 @@ Mein Nachbar arbeitet seit zwanzig Jahren als Feuerwehrmann. | der Nachbar = kom
 Die Feuerwehrmänner waren nach zehn Minuten am Unfallort. | der Unfallort = kaza yeri
 Als Kind wollte mein Bruder unbedingt Feuerwehrmann werden. | unbedingt = mutlaka
 Ein Feuerwehrmann hat uns erklärt, wie man einen Brand in der Küche löscht. | erklären = açıklamak; der Brand = yangın; löschen = söndürmek
-Ich lerne vor allem abends, weil ich tagsüber arbeite. | tagsüber = gündüz
+Ich esse gern Obst, vor allem Äpfel und Bananen. | -
 In Bremen regnet es viel, vor allem im Herbst. | der Herbst = sonbahar
 Bei der Prüfung ist vor allem der schriftliche Teil schwierig. | die Prüfung = sınav; schriftlich = yazılı; der Teil = bölüm
 Vor allem müssen wir eine bezahlbare Wohnung finden. | bezahlbar = uygun fiyatlı
@@ -5351,3 +5351,4 @@ Das Feuer hat das ganze Haus zerstört. | das Feuer = ateş, yangın; ganz = bü
 Ich muss das Angebot leider ablehnen. | das Angebot = teklif; leider = maalesef; müssen = zorunda olmak
 Wenden Sie sich bitte an das Büro im ersten Stock. | das Büro = ofis; der Stock = kat; erste = birinci
 Wir haben uns im Wald verlaufen. | der Wald = orman
+Wir haben gestern das Werk besichtigt. | besichtigen = gezmek, görmek

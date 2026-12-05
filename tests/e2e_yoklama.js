@@ -1,9 +1,10 @@
-// Ön test (yoklama) ve "Biliyorum, sonra sor" (19.11). Kullanım: node tests/e2e_yoklama.js
-// 1) tekrar sırası boşken (bütün vadeler ileride) ön test hakkı bitmiş: tanıtımda "Biliyorum, sonra sor" → tur "şimdilik bu kadar"
-//    diye bitmeden ertelenen kelime ön testle sorulur; aynı kelime turda yeniden tanıtılmaz (Tuna 19.11: "atıyor, sonra tekrar aynısı")
+// Ön test (yoklama) ve "Biliyorum · yarın sor" (19.11; 5.12: ertesi gün). Kullanım: node tests/e2e_yoklama.js
+// 1) tekrar sırası boşken (bütün vadeler ileride) ön test hakkı bitmiş: tanıtımda "Biliyorum · yarın sor" → kelime o gün bir daha
+//    gösterilmez / sorulmaz (Tuna 19.11: "atıyor, sonra tekrar aynısı"; 5.12: "kelimeyi veriyor, hemen sonra soruyor"), ertesi gün
+//    tanıtımsız ön testle sorulur
 // 2) ön testi bilemeyince gelen tanıtımda "Biliyorum, sonra sor" yok; tanıtım satırında `yoklama` etiketi
 // 3) bilinen ön test: kotadan düşmez, tur sonunda "zaten biliyordun", tur satırında bildi:N
-// 4) normal tur (vadeliler var): ertelenen kelime tur bitmeden sorulur
+// 4) normal tur (vadeliler var): "Biliyorum" denen kelime ertesi gün sorulur; bilemezse tanıtım kartı
 // 5) "çeviri kötü" düğmesi (20.11): cümleli soruda log akt;ceviri:<öğe>
 const D = require('./surucu');
 let hata = 0;
@@ -26,7 +27,7 @@ function kopya(o) {
 const durum = p => p.evaluate(() => {
   const T = window.__tekrar, q = T.aktuell, ot = T.ot;
   return { typ: q && q.typ, id: q && q.id, yoklama: !!(q && q.yoklama), kisa: !!(q && q.kisa), sorBtn: !!document.querySelector('[data-act="tanit-sor"]'),
-    n: T.tur ? T.tur.n : 0, ert: ((ot && ot.yoklamaErt) || []).map(x => x.id), bos: !!document.querySelector('#kart .bos') };
+    n: T.tur ? T.tur.n : 0, bos: !!document.querySelector('#kart .bos') };
 });
 const loglar = p => p.evaluate(() => window.__tekrar.S.log.filter(e => e.modus === 'yeni' || e.modus === 'tur' || /bicim:yoklama/.test(e.notiz || '')).map(e => ({ modus: e.modus, id: e.id, ergebnis: e.ergebnis, frage: e.frage, notiz: e.notiz })));
 // ön test ve diğer sorular ortak sürücüyle (surucu.adim: yoklamada fiil yalnız mastar + sich)
@@ -36,33 +37,59 @@ const cevapla = (p, s, dogru) => D.adim(p, { dogru: dogru ? 1 : 0 });
   const b = await D.tarayici();
   if (!b) { console.log('e2e_yoklama: Playwright yok, atlandı'); return; }
 
-  // 1) tekrar sırası boş + ön test hakkı bitmiş (günde 20): tanıtım → "Biliyorum, sonra sor"
+  // 1) tekrar sırası boş + ön test hakkı bitmiş (günde 20): tanıtım → "Biliyorum · yarın sor" (5.12): kelime bu turda bir daha
+  //    gösterilmez / sorulmaz, kotaya sayılmaz (iddia); ertesi gün tanıtımsız ön testle sorulur, bilinirse 'yeni;bekannt'
   {
     const p = await D.sayfa(b, { zustand: kopya({ ileri: true, gs4: { yoklama: 20 } }), saatOfs: SAAT - Date.now() });
     await p.waitForTimeout(400);
     await p.evaluate(() => window.__tekrar.starte('akis', 12));
     await p.waitForTimeout(300);
-    let s = await durum(p), ertId = null, adimSay = 0, ikinciTanit = false, sorulduYok = false, gorulen = [];
-    for (; adimSay < 40; adimSay++) {
+    let s = await durum(p), ertId = null, yineGoruldu = null, gorulen = [];
+    for (let i = 0; i < 40; i++) {
       s = await durum(p);
       if (s.typ === 'tanit') gorulen.push(s.id);
-      if (s.typ === 'tanit' && ertId && s.id === ertId) ikinciTanit = true;
+      if (ertId && s.id === ertId) yineGoruldu = s.typ + (s.yoklama ? ':yoklama' : '');
       if (s.typ === 'tanit' && !s.kisa && !ertId) {
-        ok(s.sorBtn, '[1] ön testsiz tanıtımda "Biliyorum, sonra sor" yok');
+        ok(s.sorBtn, '[1] ön testsiz tanıtımda "Biliyorum · yarın sor" yok');
         ertId = s.id;
         await p.click('[data-act="tanit-sor"]'); await p.waitForTimeout(250);
         continue;
       }
-      if (s.yoklama && s.id === ertId) { sorulduYok = true; await cevapla(p, s, true); continue; }
       if (s.typ === 'leer' || s.typ === 'turSonu' || s.bos) break;
-      if (s.yoklama) { await cevapla(p, s, true); continue; }
       await D.adim(p, { dogru: 1 });
     }
     ok(ertId, '[1] tanıtım kartı gelmedi (tekrar sırası boşken parti bekleniyordu): ' + JSON.stringify(s));
-    ok(sorulduYok, `[1] ertelenen kelime (${ertId}) tur bitmeden ön testle sorulmadı; son: ${JSON.stringify(s)} · görülen tanıtımlar: ${gorulen.join(',')}`);
-    ok(!ikinciTanit, `[1] ertelenen kelime (${ertId}) aynı turda yeniden tanıtıldı`);
-    const L = await loglar(p);
-    ok(L.some(e => e.modus === 'yeni' && e.id === ertId && e.ergebnis === 'bekannt'), `[1] ertelenen kelime bilinince 'yeni;bekannt' satırı yok: ${JSON.stringify(L.filter(e => e.id === ertId))}`);
+    ok(!yineGoruldu, `[1] "Biliyorum" denen kelime (${ertId}) aynı turda yeniden geldi (${yineGoruldu}); görülen tanıtımlar: ${gorulen.join(',')}`);
+    let L = await loglar(p);
+    ok(L.some(e => e.modus === 'yeni' && e.id === ertId && e.ergebnis === 'iddia'), `[1] 'yeni;iddia' satırı yok: ${JSON.stringify(L.filter(e => e.id === ertId))}`);
+    const it0 = await p.evaluate(id => { const it = window.__tekrar.S.items[id] || {}; return { iddia: it.iddia, tanit: !!it.tanit, yeni4: it.yeni4 || null, m: !!(it.m && it.m.S) }; }, ertId);
+    ok(it0.iddia === 1 && it0.tanit && !it0.yeni4 && !it0.m, '[1] iddia durumu (tanit + iddia, kotaya sayılmaz, hafıza yok): ' + JSON.stringify(it0));
+    // aynı gün yeni turda da sorulmaz
+    await p.evaluate(() => window.__tekrar.starte('akis', 12)); await p.waitForTimeout(300);
+    let ayniGun = null;
+    for (let i = 0; i < 30; i++) {
+      s = await durum(p);
+      if (s.id === ertId) { ayniGun = s.typ; break; }
+      if (s.typ === 'leer' || s.typ === 'turSonu' || s.bos) break;
+      await D.adim(p, { dogru: 1 });
+    }
+    ok(!ayniGun, `[1] "Biliyorum" denen kelime aynı gün başka turda geldi (${ayniGun})`);
+    // ertesi gün: tanıtımsız ön test → bilinince 'yeni;bekannt', hafıza kolay başlangıç, iddia kalkar
+    await p.evaluate(() => { window.__tekrar.saat(86400000); window.__tekrar.starte('akis', 12); }); await p.waitForTimeout(400);
+    let soruldu = false, onceTanit = false;
+    for (let i = 0; i < 40 && !soruldu; i++) {
+      s = await durum(p);
+      if (s.id === ertId && s.typ === 'tanit') { onceTanit = true; break; }
+      if (s.id === ertId && s.yoklama) { soruldu = true; await cevapla(p, s, true); break; }
+      if (s.typ === 'leer' || s.typ === 'turSonu' || s.bos) break;
+      await D.adim(p, { dogru: 1 });
+    }
+    ok(!onceTanit, `[1] ertesi gün "Biliyorum" denen kelime ön testten önce tanıtıldı (${ertId})`);
+    ok(soruldu, `[1] ertesi gün "Biliyorum" denen kelime (${ertId}) ön testle sorulmadı; son: ${JSON.stringify(s)}`);
+    L = await loglar(p);
+    ok(L.some(e => e.modus === 'yeni' && e.id === ertId && e.ergebnis === 'bekannt'), `[1] ertesi gün bilinince 'yeni;bekannt' satırı yok: ${JSON.stringify(L.filter(e => e.id === ertId))}`);
+    const it1 = await p.evaluate(id => { const it = window.__tekrar.S.items[id] || {}; return { iddia: it.iddia || null, S: it.m && it.m.S, yeni4: it.yeni4 || null }; }, ertId);
+    ok(!it1.iddia && it1.S > 7 && !it1.yeni4, '[1] bilinen iddia: hafıza kolay başlangıç, iddia yok, kota yok: ' + JSON.stringify(it1));
     ok(!p.hatalar.length, '[1] sayfa hatası: ' + p.hatalar.join(' | '));
     await p.ctx.close();
   }
@@ -99,23 +126,48 @@ const cevapla = (p, s, dogru) => D.adim(p, { dogru: dogru ? 1 : 0 });
     await p.ctx.close();
   }
 
-  // 4) normal tur (gerçek vadeler) + ön test hakkı bitmiş: ertelenen kelime tur sonundan önce sorulur
+  // 4) normal tur (gerçek vadeler) + ön test hakkı bitmiş: "Biliyorum · yarın sor" → bu turda sorulmaz; ertesi gün ön testte
+  //    bilemezse hemen tanıtım kartı ("Biliyorum" düğmesi yok), iddia kalkar (normal yeni kelime olur)
   {
     const p = await D.sayfa(b, { zustand: kopya({ gs4: { yoklama: 20 } }), saatOfs: SAAT - Date.now() });
     await p.waitForTimeout(400);
     await p.evaluate(() => window.__tekrar.starte('akis', 12));
     await p.waitForTimeout(300);
-    let ertId = null, soruldu = false, s, ertN = 0;
+    let ertId = null, yine = null, s;
     for (let i = 0; i < 40; i++) {
       s = await durum(p);
       if (s.typ === 'turSonu' || s.typ === 'leer' || s.bos) break;
-      if (s.typ === 'tanit' && !s.kisa && !ertId && s.sorBtn) { ertId = s.id; ertN = s.n; await p.click('[data-act="tanit-sor"]'); await p.waitForTimeout(250); continue; }
-      if (s.yoklama && s.id === ertId) { soruldu = true; await cevapla(p, s, true); continue; }
-      if (s.yoklama) { await cevapla(p, s, true); continue; }
+      if (ertId && s.id === ertId) yine = s.typ;
+      if (s.typ === 'tanit' && !s.kisa && !ertId && s.sorBtn) { ertId = s.id; await p.click('[data-act="tanit-sor"]'); await p.waitForTimeout(250); continue; }
       await D.adim(p, { dogru: 1 });
     }
-    if (ertId) ok(soruldu || ertN >= 11, `[4] ertelenen kelime (${ertId}, ${ertN}. cevapta) tur bitmeden sorulmadı`);
-    else console.log('  (4 atlandı: turda tanıtım yoktu)');
+    if (ertId) {
+      ok(!yine, `[4] "Biliyorum" denen kelime (${ertId}) aynı turda yeniden geldi (${yine})`);
+      await p.evaluate(() => { window.__tekrar.saat(86400000); window.__tekrar.starte('akis', 12); }); await p.waitForTimeout(400);
+      let soruldu = false, sonra = null;
+      for (let i = 0; i < 40; i++) {
+        s = await durum(p);
+        if (s.typ === 'turSonu' || s.typ === 'leer' || s.bos) break;
+        if (s.id === ertId && s.yoklama) { soruldu = true; await cevapla(p, s, false); sonra = await durum(p); break; }
+        await D.adim(p, { dogru: 1 });
+      }
+      ok(soruldu, `[4] ertesi gün "Biliyorum" denen kelime (${ertId}) ön testle sorulmadı; son: ${JSON.stringify(s)}`);
+      if (soruldu) {
+        ok(sonra.typ === 'tanit' && sonra.id === ertId && !sonra.sorBtn, `[4] ön testi bilemeyince tanıtım kartı ("Biliyorum" düğmesiz) gelmedi: ${JSON.stringify(sonra)}`);
+        await D.adim(p, { dogru: 1 });
+        const it = await p.evaluate(id => { const it = window.__tekrar.S.items[id] || {}; return { iddia: it.iddia || null, tanit: !!it.tanit, m: !!(it.m && it.m.S) }; }, ertId);
+        ok(!it.iddia && it.tanit && !it.m, '[4] bilinemeyen iddia normal yeni kelime olur (tanıtıldı, hafıza yok): ' + JSON.stringify(it));
+        // tanıtımdan sonra bu turda sorulmaz (göster → sor)
+        let ayniTur = null;
+        for (let i = 0; i < 30; i++) {
+          s = await durum(p);
+          if (s.typ === 'turSonu' || s.typ === 'leer' || s.bos) break;
+          if (s.id === ertId) { ayniTur = s.typ; break; }
+          await D.adim(p, { dogru: 1 });
+        }
+        ok(!ayniTur, `[4] tanıtılan kelime aynı turda soruldu (${ayniTur})`);
+      }
+    } else console.log('  (4 atlandı: turda tanıtım yoktu)');
     ok(!p.hatalar.length, '[4] sayfa hatası: ' + p.hatalar.join(' | '));
     await p.ctx.close();
   }
@@ -149,6 +201,6 @@ const cevapla = (p, s, dogru) => D.adim(p, { dogru: dogru ? 1 : 0 });
   }
 
   await b.close();
-  console.log(hata ? `e2e_yoklama: ${hata} hata` : 'e2e_yoklama: geçti (boş sırada "Biliyorum, sonra sor", ön testten gelen tanıtım, bildi, normal tur, çeviri kötü)');
+  console.log(hata ? `e2e_yoklama: ${hata} hata` : 'e2e_yoklama: geçti ("Biliyorum · yarın sor": aynı gün yok, ertesi gün ön test; ön testten gelen tanıtım, bildi, çeviri kötü)');
   process.exit(hata ? 1 : 0);
 })();

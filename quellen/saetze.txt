@@ -927,7 +927,7 @@ v175 | Nach dem Sport duscht er sich. | Spordan sonra duş alıyor.
 v175 | Hast du dich schon geduscht? | Duş aldın mı?
 v184 | Wir haben uns auf einen Termin geeinigt. | Bir tarih üzerinde anlaştık.
 v184 | Die Parteien konnten sich nicht einigen. | Partiler anlaşamadı.
-v184 | Habt ihr euch auf einen Preis geeinigt? | Bir fiyatta anlaştınız mı?
+v184 | Habt ihr euch auf einen Preis geeinigt? || Haben Sie sich auf einen Preis geeinigt? | Bir fiyatta anlaştınız mı?
 v209 | Ich möchte mich bei dir entschuldigen. | Senden özür dilemek istiyorum.
 v209 | Er hat sich für die Verspätung entschuldigt. | Gecikme için özür diledi.
 v209 | Du musst dich bei deiner Schwester entschuldigen. | Kız kardeşinden özür dilemen gerekiyor.
@@ -1135,7 +1135,7 @@ v672 | Ich stimme dir zu, das ist eine gute Idee. | Sana katılıyorum, bu iyi b
 v672 | Er hat meinem Vorschlag sofort zugestimmt. || Sie hat meinem Vorschlag sofort zugestimmt. | Önerime hemen onay verdi.
 v629 | Das habe ich mir anders vorgestellt. || Ich habe mir das anders vorgestellt. | Bunu kendi kafamda farklı hayal etmiştim.
 v142 | Das müssen Sie erst beweisen. | Bunu önce sizin kanıtlamanız gerek.
-v142 | Kannst du beweisen, dass du das Geld bezahlt hast? | Parayı ödediğini kanıtlayabilir misin?
+v142 | Kannst du beweisen, dass du das Geld bezahlt hast? || Kannst du beweisen, dass er das Geld bezahlt hat? || Kannst du beweisen, dass sie das Geld bezahlt hat? | Parayı ödediğini kanıtlayabilir misin?
 v691 | Wir müssen herausfinden, wer den Fehler gemacht hat. | Hatayı kimin yaptığını bulmamız gerek.
 v691 | Ich habe herausgefunden, dass der Laden sonntags geöffnet ist. | Dükkânın pazar günleri açık olduğunu öğrendim.
 v550 | Er kann gut mit Kindern umgehen. | Çocuklarla iyi başa çıkar.
@@ -1387,7 +1387,7 @@ v218 | Meine Eltern haben mir jeden Wunsch erfüllt. | Annemle babam her dileği
 v695 | Bitte unterzeichnen Sie den Vertrag auf der letzten Seite. | Lütfen sözleşmeyi son sayfada imzalayın.
 v695 | Ich habe den Mietvertrag gestern unterzeichnet. | Kira sözleşmesini dün imzaladım.
 v695 | Die beiden Länder unterzeichnen morgen ein Abkommen. | İki ülke yarın bir antlaşma imzalıyor.
-v695 | Das Formular ist erst gültig, wenn es unterzeichnet ist. | Form ancak imzalandığında geçerli olur.
+v695 | Das Formular ist erst gültig, wenn es unterzeichnet ist. || Das Formular ist erst gültig, wenn es unterschrieben ist. | Form ancak imzalandığında geçerli olur.
 v695 | Bevor du etwas unterzeichnest, solltest du alles genau lesen. | Bir şey imzalamadan önce her şeyi dikkatlice okumalısın.
 v402 | Die Zeitung hat einen Artikel über unsere Schule veröffentlicht. | Gazete okulumuz hakkında bir makale yayımladı.
 v402 | Die Ergebnisse der Prüfung werden nächste Woche veröffentlicht. | Sınav sonuçları gelecek hafta yayımlanacak.

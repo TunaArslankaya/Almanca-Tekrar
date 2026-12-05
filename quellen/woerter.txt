@@ -196,7 +196,7 @@ geheim | adj | 3 | gizli
 gemeinsam | adj | 2 | ortak; birlikte
 gemütlich | adj | 2 | rahat, keyifli
 genau | adj | 1 | tam, kesin
-genauso | adv | 3 | tıpkı, aynı şekilde
+genauso | adv | 3 | tıpkı (… gibi), aynen öyle
 genug | adv | 2 | yeterince
 gerade | adv | 1 | şu anda; düz
 geradeaus | adv | 1 | dümdüz
@@ -369,7 +369,7 @@ normal | adj | 2 | normal
 normalerweise | adv | 2 | normalde
 nötig | adj | 3 | gerekli
 notwendig | adj | 3 | zorunlu
-nun | adv | 3 | şimdi, işte
+nun | adv | 3 | şimdi, artık
 nur | adv | 1 | sadece
 nützlich | adj | 3 | faydalı
 ob | konj | 2 | -ip -mediğini (Ich weiß nicht, ob …)
@@ -580,7 +580,7 @@ zufällig | adv | 3 | tesadüfen
 zufrieden | adj | 2 | memnun
 zukünftig | adj | 3 | gelecekteki
 zuletzt | adv | 3 | en son
-zumindest | adv | 3 | en azından
+zumindest | adv | 3 | hiç değilse, en azından
 zunächst | adv | 3 | ilk önce
 zurück | adv | 2 | geri
 zurzeit | adv | 3 | şu sıralar
@@ -637,7 +637,7 @@ nebeneinander | adv | 3 | yan yana
 aneinander | adv | 3 | birbirine
 füreinander | adv | 3 | birbiri için
 voneinander | adv | 3 | birbirinden
-sich Mühe geben | andere | 3 | çaba göstermek
+sich Mühe geben | andere | 3 | özen göstermek, emek vermek
 eine Entscheidung treffen | andere | 3 | karar vermek
 einen Vertrag schließen | andere | 3 | antlaşma / sözleşme yapmak
 den Faden verlieren | andere | 3 | (konuşurken) konuyu kaybetmek

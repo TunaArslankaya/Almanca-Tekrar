@@ -538,9 +538,14 @@
   }
   // tek kelimede yazım hatası mı (ek / çekim farkı değil): G.yakin 'yazim'; ya da aynı harfler yer değiştirmiş (Kläte, Aphoteke: ≥ 5 harf, ≤ 2 adım)
   const harfler = s => s.split('').sort().join('');
+  // 5.12 (denetim): teil fiil / kelime biçimini sınıyorsa (etiket artikel/çekim, zaman, yardımcı fiil) hedef fiil biçiminde yalnız ünlü
+  // farkı (Sprech ← Sprich, gebt ← gibt) yazım değil, sınanan kuralın hatası
+  const unsuzIsk = x => acikL(String(x)).replace(/[aeiouy]/g, '');
+  let bicimAktif = true;
   function yazimMi(w, t) {
     const a = String(w || ''), b = String(t || '');
     if (!a || !b || acikL(a) === acikL(b)) return false;
+    if (bicimAktif && unsuzIsk(a) === unsuzIsk(b) && Gx() && Gx().fiilBicimiMi && Gx().fiilBicimiMi(b)) return false;
     const k = Gx() && Gx().yakin ? Gx().yakin(a, b) : null;
     if (k === 'yazim') return true;
     if (k === 'cekim') return false;
@@ -548,6 +553,7 @@
     return bl.length >= 5 && harfler(al) === harfler(bl) && dlev(al, bl) <= 2;
   }
   // tek boşluk (parça): { s: 'richtig'|'fast'|'falsch', tag } · bas: boşluk cümle başında (büyük/küçük harf hiç sayılmaz)
+  let iyelikSecim = false;
   function parcaPruef(giris, hedefler, bas) {
     const u = norm(giris);
     if (!u) return { s: 'falsch' };
@@ -565,12 +571,18 @@
       const n = norm(h);
       if (uml0(u) === uml0(n)) {
         const uw = u.split(' '), nw = n.split(' ');
-        if (uw.some((w, i) => umlautBaska(w, nw[i]))) return { s: 'falsch', tag: 'umlaut (başka biçim)' };
+        // 5.12: yalnız fiil / kelime biçimini sınayan teil'de (verbstellung'da "fahrt ← fährt" klavye kayması: küçük hata)
+        if (bicimAktif && uw.some((w, i) => umlautBaska(w, nw[i]))) return { s: 'falsch', tag: 'umlaut (başka biçim)' };
         return { s: 'fast', tag: 'umlaut' };
       }
     }
     // kaynaşmış edat (im / in dem, zum / zu dem …): listede yoksa küçük hata (dilbilgisel olarak doğru, yalnız biçim)
     for (const h of hedefler) { if (kaynasAc(fold(u)) === kaynasAc(fold(norm(h)))) return { s: 'fast', tag: 'kaynaştırma' }; }
+    // 5.12: iyelik gövdesi seçilecekken ("(sein · ihr)") gövde doğru, eki yanlış (seiner ← seine): iki adımın biri doğru → küçük hata
+    if (iyelikSecim) for (const h of hedefler) {
+      const IY = /^(mein|dein|sein|ihr|unser|euer|eur)(e|en|em|er|es)?$/, mu = IY.exec(acikL(u)), mh = IY.exec(acikL(norm(h)));
+      if (mu && mh && mu[1] === mh[1] && (mu[2] || '') !== (mh[2] || '')) return { s: 'fast', tag: 'ek (gövde doğru)' };
+    }
     // konuşma dili (FORMAT.md 4.7): Genitiv yerine von + Dativ, wegen / trotz / während + Dativ → doğru Almanca, yazı dilinde Genitiv: küçük hata
     for (const h of hedefler) { if (konusmaDili(u, h)) return { s: 'fast', tag: 'konuşma dili (yazıda Genitiv)' }; }
     // tek kelimede yazım hatası (Mnoaten, gleesen; 7.11 denetim: 574 denemenin 573'ü tam yanlıştı); ek / çekim farkı gramer hatası kalır
@@ -675,7 +687,7 @@
     // (Sie / sie hariç: cümle ya da bölüm başındaki özne "Sie" geçerli dizilişte ortaya gelir: Weil sie …, war sie krank)
     const hitap = diff.some((x, i) => x.t === 'ok' && i > 0 && acikL(x.d) !== 'sie' && hitapFark(x.w || '', x.d || ''));
     // umlautsuz biçim başka bir dilbilgisel biçim (hätte → hatte, würde → wurde): yanlış
-    if (diff.some(x => x.w && x.d && umlautBaska(x.w, x.d))) return sonuc('falsch', ['umlaut (başka biçim)']);
+    if (bicimAktif && diff.some(x => x.w && x.d && umlautBaska(x.w, x.d))) return sonuc('falsch', ['umlaut (başka biçim)']);
     if (r.urteil === 'richtig') return hitap ? sonuc('fast', ['büyük/küçük harf']) : sonuc('richtig', []);
     const tags = (r.tags || []).filter(t => t !== 'büyük/küçük harf');
     if (r.urteil === 'fast' && tags.length && tags.every(t => KUCUK_T.has(t) || (!siraSert && t === 'kelime sırası'))) return sonuc('fast', hitap ? tags.concat('büyük/küçük harf') : tags);
@@ -750,7 +762,34 @@
   // wahl / seçenekli luecke: seçilen metin · luecke / text: boşluk girişleri dizisi · ordnen / umform / ceviri / dinle: cümle
   // eslestir: dizi, giris[i] = sol i'ye eşlenen sağ öğenin dosyadaki sırası (null = eşlenmedi) · kategori: { öğe: grup sırası }
   const uKonu = u => { const kur = () => { konuOf = new Map(); Object.keys(GR).forEach(id => (GR[id].uebungen || []).forEach(x => konuOf.set(x, id))); }; if (!konuOf) kur(); if (!konuOf.has(u)) kur(); return konuOf.get(u); };
-  function pruef(u, giris) { kipAktif = KIP_KONU.has(uKonu(u)); try { return pruef0(u, giris); } finally { kipAktif = false; } }
+  // teil'in etiketi (FORMAT.md: o teil'de sınanan hata türü): biçim (artikel/çekim, zaman, yardımcı fiil) sınanıyor mu
+  const teilEtiket = u => { const g = GR[uKonu(u)]; return g ? (((g.teile || {})[u.teil] || {}).etiket || g.kopf.etiket || '') : ''; };
+  const BICIM_ET = new Set(['artikel/çekim', 'zaman', 'yardımcı fiil', '']);
+  function pruef(u, giris) {
+    kipAktif = KIP_KONU.has(uKonu(u)); bicimAktif = BICIM_ET.has(teilEtiket(u));
+    iyelikSecim = /\((?:[^()]*\b(?:mein|dein|sein|ihr|unser|euer)\b[^()]*·[^()]*\b(?:mein|dein|sein|ihr|unser|euer)\b[^()]*)\)/.test(String(u.soru || ''));
+    try { return pruef0(u, giris); } finally { kipAktif = false; bicimAktif = true; iyelikSecim = false; }
+  }
+  // 5.12 (denetim d8): tam cümlede TEK hata var ve o hata teil'in sınadığı türden değilse küçük hata. Sayılanlar: artikel / edat gibi
+  // işlev kelimesinin yanlışı ya da eksik edat (… nicht den Sport ← zum Sport; als München ← als in München), aynı fiilin başka biçimi
+  // (heiratet ← geheiratet), kısa kelimede tek harf (Ome ← Oma). Eksik fiil, yanlış içerik kelimesi, kelime sırası sayılmaz.
+  const ISLEV_ART = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|kein\w*|mein\w*|dein\w*|sein\w*|ihr\w*|unser\w*|eur\w*)$/i;
+  const ISLEV_EDAT = /^(an|auf|in|ueber|unter|vor|hinter|neben|zwischen|mit|nach|zu|von|bei|aus|seit|fuer|um|gegen|ohne|durch|am|im|zum|zur|vom|beim|ans|ins|aufs)$/i;
+  function konuDisiTek(u, r) {
+    const d = (r.diff || []).filter(x => x.t !== 'ok' && !(x.t === 'yazim'));
+    if (d.length !== 1) return null;
+    const x = d[0], et = teilEtiket(u), w = acikL(x.w || ''), h = acikL(x.d || ''), Gq = Gx();
+    const artT = et === 'artikel/çekim' || et === 'hâl', edatT = et === 'edat' || et === 'hâl', bicimT = BICIM_ET.has(et);
+    if (x.t === 'yanlis' && w && h) {
+      if (ISLEV_ART.test(w) && ISLEV_ART.test(h)) return artT ? null : 'artikel/çekim';
+      if ((ISLEV_EDAT.test(w) || ISLEV_ART.test(w)) && ISLEV_EDAT.test(h)) return edatT || (ISLEV_ART.test(w) && artT) ? null : 'edat';
+      if (Gq && Gq.aileAyni && Gq.aileAyni(x.w, x.d)) return bicimT ? null : 'fiil biçimi';
+      if (h.length <= 4 && h.length >= 3 && w[0] === h[0] && dlev(w, h) === 1 && !(Gq && Gq.fiilBicimiMi && Gq.fiilBicimiMi(x.d))) return 'yazım';
+      return null;
+    }
+    if (x.t === 'eksik' && h && ISLEV_EDAT.test(h)) return edatT ? null : 'edat';
+    return null;
+  }
   function pruef0(u, giris) {
     const T = u.tur;
     if (T === 'wahl' || (T === 'luecke' && u.opt)) return { urteil: u.cevap.includes(giris) ? 'richtig' : 'falsch', tags: [], antwort: String(giris == null ? '' : giris) };
@@ -765,6 +804,14 @@
         let enIyi = null;
         for (const c of u.cevap) { const set = c.split(' ; '); const d = parcalar.map((p, i) => parcaPruef(p, [set[i] || ''], basta[i])); if (!enIyi || puan(d) > puan(enIyi.d)) enIyi = { d, set }; }
         sn = enIyi ? enIyi.d : []; hedef = (enIyi ? enIyi.set : []).map(x => [x]);
+        // 5.12 (doğrulama): sıra / yapı sınayan teil'de çok kelimeli boşlukta tek artikel biçimi farkı (in der Türkei ← in die Türkei,
+        // öbek soruda verilmiş) konu dışı tek hata: küçük hata. Artikel / hâl / edat / biçim sınayan teil'de katı kalır.
+        const et = teilEtiket(u), yanlis = sn.map((x, i) => (x.s === 'falsch' ? i : -1)).filter(i => i >= 0);
+        if (yanlis.length === 1 && !(BICIM_ET.has(et) || et === 'hâl' || et === 'edat')) {
+          const i = yanlis[0], wa = acikL(norm(parcalar[i])).split(/\s+/), wh = acikL(norm(String((hedef[i] || [])[0] || ''))).split(/\s+/);
+          const f = wa.length >= 2 && wa.length === wh.length ? wa.map((w, k) => [w, wh[k]]).filter(x => x[0] !== x[1]) : [];
+          if (f.length === 1 && ISLEV_ART.test(f[0][0]) && ISLEV_ART.test(f[0][1])) sn[i] = { s: 'fast', tag: 'artikel/çekim' };
+        }
       }
       const detay = sn.map(x => x.s), n = (hedef || []).length || 1;
       // text: boşlukların en az üçte ikisi doğru ya da küçük hatalı → küçük hata (7.11; eskiden yarısı yeterdi: 4 dönüşlü zamirin 2'si yanlış "fast")
@@ -778,7 +825,10 @@
     if (T === 'ordnen' || T === 'umform' || T === 'ceviri') {
       // ordnen'de parçalar boşlukla birleşir, virgül girilemez: virgül iki tarafta da yok sayılır (eskiden virgüllü her ordnen cevabı yanlış çıkıyordu)
       const antwort = String(giris || ''), virgulsuz = x => x.replace(/\s*,\s*/g, ' ').replace(/\s+/g, ' ').trim();
-      const r = T === 'ordnen' ? cumlePruef(virgulsuz(antwort), u.cevap.map(virgulsuz), siraSinar(u)) : cumlePruef(antwort, u.cevap, siraSinar(u));
+      // 5.12 (denetim: "es geht besser wieder meiner Oma" küçük hata alıyordu): sıralama alıştırmasının tek işi diziliş; geçerli başka
+      // dizilişler (alternatifler, G.cumleKontrol varyantları, esTakas) doğru, gerisi yanlış
+      const r = T === 'ordnen' ? cumlePruef(virgulsuz(antwort), u.cevap.map(virgulsuz), true) : cumlePruef(antwort, u.cevap, siraSinar(u));
+      if (T !== 'ordnen' && r.urteil === 'falsch') { const y = konuDisiTek(u, r); if (y && !(umformBas(u) && !acikL(norm(antwort)).startsWith(acikL(umformBas(u))))) return { urteil: 'fast', tags: [y, 'tek hata (konu dışı)'], antwort }; }
       if (T === 'ordnen' && r.urteil === 'fast' && r.tags.every(t => t === 'büyük/küçük harf')) r.urteil = 'richtig';
       if (T === 'ordnen' && r.urteil !== 'richtig' && !siraSinar(u) && esTakas(virgulsuz(antwort), u.cevap.map(virgulsuz))) return { urteil: 'richtig', tags: [], antwort };
       // "„Gestern“ ile başlayarak yeniden kur": cümle istenen kelimeyle başlamıyorsa (başka geçerli diziliş de olsa) dönüştürme yapılmamış
@@ -1471,5 +1521,5 @@
     // bugün gramer bölümünde bir set ya da tanı oturumu bitti mi (turdaki tek tek gramer soruları sayılmaz; Bugün → ikinci iş için)
     bugunYapildi: t => bugunYapildi(t),
     // DOM'suz iç işler (test): tanı sorusu / cevabı, sıra, konu durumu, +1 aday
-    _ic: { otoAc, b2Sira, turUebung, kurzOzet, hayaletIzin, turHayaletUygun, girisYok, turSon, fehlerTurIzin, yalnizHayalet, derinYeni, derinSonraki, derinIsle, taniSoru, taniCevap, taniDurum, sprintSira, konuDurum, ekYeni, bugunAcilan, sprintVade, yeniAc, fehlerIzin, zorAralik, esTakas, KILIT_MS, KILIT_YANLIS_MS, ses: () => ses } };
+    _ic: { pruef, cumlePruef, siraSinar, otoAc, b2Sira, turUebung, kurzOzet, hayaletIzin, turHayaletUygun, girisYok, turSon, fehlerTurIzin, yalnizHayalet, derinYeni, derinSonraki, derinIsle, taniSoru, taniCevap, taniDurum, sprintSira, konuDurum, ekYeni, bugunAcilan, sprintVade, yeniAc, fehlerIzin, zorAralik, esTakas, KILIT_MS, KILIT_YANLIS_MS, ses: () => ses } };
 })(window);

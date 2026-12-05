@@ -615,9 +615,14 @@
     const whole = new Set([v.inf, v.p2, v.pre ? v.pre + 'zu' + v.base : 'zu ' + v.base].filter(Boolean));
     if (v.pre && !v.sp) finite.forEach(f => whole.add(v.pre + f));
     const hits = [];
+    // 5.12 (denetim: "nur reiche Leute" → reichen, "an einigen Orten" → einigen): belirleyici / edat / derece zarfından sonra gelen, ardından
+    // isim gelen ekli kelime sıfattır, fiil değil
+    const SIFAT_ON = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|kein\w*|mein\w*|dein\w*|sein\w*|ihr\w*|unser\w*|eur\w*|dies\w*|jede\w*|viele|vielen|wenige|wenigen|alle|allen|manche|manchen|andere|anderen|nur|sehr|besonders|ganz|an|auf|in|über|unter|vor|hinter|neben|zwischen|mit|nach|von|bei|aus|seit|für|um|gegen|ohne|durch|am|im|zum|zur|vom|beim|ans|ins)$/i;
+    const sifatYeri = i => i > 0 && SIFAT_ON.test(clean(toks[i - 1])) && /^[A-ZÄÖÜ]/.test(clean(toks[i + 1] || '')) && /(e|en|er|es|em)$/.test(clean(toks[i]));
     toks.forEach((t, i) => {
       const c = clean(t);
       const lc = i === 0 ? c.charAt(0).toLowerCase() + c.slice(1) : c;
+      if (sifatYeri(i)) return;
       if (whole.has(c) || whole.has(lc)) hits.push(i);
       else if (!v.pre && (finite.has(c) || finite.has(lc))) hits.push(i);
       else if (v.pre && !v.sp && (finite.has(c) || finite.has(lc))) {
@@ -693,7 +698,7 @@
   }
   // 12.11 ek sözlük: Goethe listesinde olmayan ama gerçek, sık konuşma dili kelimeleri (da- birleşiklerinin kısa biçimi: drüber = darüber).
   // Yazılan kelime bunlardan biriyse başka bir kelimedir, hedefin yazım / çekim hatası sayılmaz (log 10.11: drüber → drüben "yazım" alıyordu)
-  const EK_LEX = new Set('drueber drunter drauf dran drin drum draus drueben rueber runter rauf raus'.split(' '));
+  const EK_LEX = new Set('drueber drunter drauf dran drin drum draus drueben rueber runter rauf raus schatz'.split(' '));
   const ekLex = w => EK_LEX.has(acik(String(w || '').toLowerCase().trim()));
   const lemHas = w => (!!LEMMA && lexHas(LEMMA, w)) || ekLex(w);
   // yer değiştirmiş iki komşu harf (Situaiton) tek hata sayılır (Damerau)
@@ -710,19 +715,61 @@
   const harfUzak = (a, b) => Math.min(dlev(a, b), dlev(acik(a), acik(b)), dlev(umlAt(a), umlAt(b)));
   // yazım hoşgörüsü: hedef kendi harf sayısıyla (ä tek harf) ≥ 5 harf ve uzaklık 1 ya da ≥ 10 harf ve ≤ 2; yalnız umlaut farkı ya da
   // yazılan sözlükte başka bir kelime / biçimse (legt / liegt, fährst / fährt, hieß / heiß) yazım değil. Girdi ham (umlautlu) ya da açık.
+  // 5.12 (Tuna: "bazı kelimelerde 1 harf yanlış diye hatalar veriyor"; 9 denetçi 873 cevabı tek tek okudu): yazım mesafesi kelime uzadıkça
+  // genişler: 4+ harfte 1 harf (Wet → Wert, Pane → Pate), 8+ harfte 2 (Botenschaft, Kinderheit, ubedings, Teknologie), 13+ harfte 3
+  // (Gerechkeit → Gerechtigkeit, Gleichbereitgung); 2–3 harfte baş harf ya da son üç harf tutmalı. Aynı harfler başka sırada
+  // (Gerihn → Gehirn) 5+ harfte 2 adım. Dönen: harf uzaklığı (1–3), hoşgörü dışıysa 0. Sözlükten bağımsız (başka kelime mi: yazimTok / karisma).
+  const harfSira = s => umlAt(s).split('').sort().join('');
+  function yazimUzak(x, t) {
+    const a = String(x).toLowerCase(), b = String(t).toLowerCase();
+    if (a === b) return 0;
+    const d = harfUzak(a, b), L = b.length, tutar = a[0] === b[0] || a.slice(-3) === b.slice(-3);
+    if (d === 1 && L >= 4) return 1;
+    if (d === 2 && L >= 5 && harfSira(a) === harfSira(b)) return 2;
+    // 5.12 (doğrulama): 2+ harfte yazılan da uzun olmalı (stätzen ← schätzen: 7 harfte 2 fark tahmin; yalnız harf atlama / ekleme
+    // — Abeilng ← Abteilung — hariç) ve fark kelimenin son
+    // parçasına toplanmamalı (Bundeswa ← Bundestag: ortak baştan sonra hedefin son 2–3 harfi tutmuyor: son parça bilinmiyor;
+    // tek harflik ek farkı — eingespanned ← eingespannt — yazım kalır)
+    let ob = 0; while (ob < a.length && ob < b.length && a[ob] === b[ob]) ob++;
+    const altDizi = (k, u) => { let i = 0; for (const c of u) if (i < k.length && k[i] === c) i++; return i === k.length; };
+    if (d >= 2 && ((Math.min(a.length, L) < 8 && !altDizi(a, b) && !altDizi(b, a)) || (L - ob >= 2 && L - ob <= 3 && a.length - ob <= 3))) return 0;
+    if (d === 2 && L >= 8 && tutar) return 2;
+    if (d === 3 && L >= 13 && tutar) return 3;
+    return 0;
+  }
+  // 2–3 harf farkında yazılan, hedeften çok BAŞKA bir sözlük kelimesine yakınsa yazım değil (verwanden: verwenden'e 1, verbinden'e 2 harf;
+  // stätzen: stützen'e 1, schätzen'e 2; bedürftnis: Bedürfnis'e 1, bedürftig'e 2)
+  const BY_CACHE = new Map();
+  function baskasinaYakin(x, t, d) {
+    if (!LEMMA || typeof LEMMA[Symbol.iterator] !== 'function') return false;
+    const a = String(x).toLowerCase(), k = a + '|' + t + '|' + d;
+    if (BY_CACHE.has(k)) return BY_CACHE.get(k);
+    let var_ = false;
+    for (const w0 of LEMMA) {
+      const w = String(w0);
+      // baş harf aynı olmalı (yazım hatası baş harfi pek bozmaz: Mindheit, Kindheit'e 1 harf ama aranan Minderheit)
+      if (/\s/.test(w) || w[0] !== a[0] || Math.abs(w.length - a.length) >= d + 1) continue;
+      if (harfUzak(a, w) < d && !aileAyni(w, t)) { var_ = true; break; }
+    }
+    if (BY_CACHE.size > 500) BY_CACHE.clear();
+    BY_CACHE.set(k, var_);
+    return var_;
+  }
+  // 5.12 doğrulama: aynı gövdeye başka önek (an / ab, ein / ent, auf / aus, ver / vor …) yazım kayması değil başka kelimedir
+  // (anmelden ↔ abmelden, einladen ↔ entladen, einschalten ↔ ausschalten zıt anlamlı). Gövde ≥ 4 harf.
+  const ONEKLER = ['ab', 'an', 'auf', 'aus', 'bei', 'ein', 'mit', 'nach', 'vor', 'zu', 'be', 'ent', 'er', 'ver', 'zer', 'um', 'ueber', 'unter', 'durch', 'weg', 'her', 'hin', 'los', 'fest', 'ge', 'emp', 'miss'];
+  function onekTakas(x, t) {
+    const a = acik(String(x || '')).toLowerCase(), b = acik(String(t || '')).toLowerCase();
+    if (a === b) return false;
+    for (const pa of ONEKLER) { if (!a.startsWith(pa)) continue; for (const pb of ONEKLER) { if (pa !== pb && b.startsWith(pb) && a.length - pa.length >= 4 && a.slice(pa.length) === b.slice(pb.length)) return true; } }
+    return false;
+  }
   function yazimTok(x, t, lex) {
     const a = String(x).toLowerCase(), b = String(t).toLowerCase();
     if (a === b || acik(a) === acik(b) || umlAt(a) === umlAt(b) || umlFold(a) === umlFold(b)) return false;
-    if (lexHas(lex, a) || ekLex(a)) return false;
-    const d = harfUzak(a, b);
-    if ((b.length >= 5 && d === 1) || (b.length >= 10 && d <= 2)) return true;
-    // 4 harfli hedefte yalnız fazladan bir harf (hoche → hohe) ya da komşu harf yer değiştirmesi (mdüe → müde); harf değişimi (Hous / Haus)
-    // ve eksik harf yanlış kalır
-    if (b.length === 4 && d === 1) {
-      const sir = s => umlAt(s).split('').sort().join('');
-      if (a.length === 5 || (a.length === 4 && sir(a) === sir(b) && dlev(umlAt(a), umlAt(b)) === 1)) return true;
-    }
-    return false;
+    if (lexHas(lex, a) || ekLex(a) || onekTakas(a, b)) return false;
+    const d = yazimUzak(a, b);
+    return d === 1 || (d >= 2 && !baskasinaYakin(a, t, d));
   }
   // aynı sözlük ailesi (8.11): fiilin mastarı / Präsens / Präteritum / Partizip'i (kann ↔ können, liest ↔ lesen, wird ↔ werden,
   // geregnet ↔ regnet), ismin tekil / çoğul / Genitiv'i (Haus ↔ Häuser). Anahtar: açık küçük harfli biçim → aile kimlikleri
@@ -764,6 +811,55 @@
     for (const id of a) if (b.has(id)) return true;
     return false;
   }
+  // 5.12: hedefin ailesindeki bütün biçimler (ters harita: aile kimliği → biçimler). Yazılan, bunlardan birine tek harf uzaksa aynı kelimenin
+  // yanlış yazılmış başka çekimi (etwickeln → entwickelten: mastara 1 harf; fürctet → gefürchtet: fürchtet'e 1 harf)
+  let AILE_TERS = null, AILE_TERS_KAYNAK = null;
+  // kelime bir fiilin çekimli / mastar / Partizip biçimi mi (gramer: ünlü değişimi yazım hatası sayılmasın: Sprech ← Sprich)
+  function fiilBicimiMi(w) {
+    const m = aile(); if (!m) return false;
+    const ids = m.get(acik(String(w || '').trim().toLowerCase()));
+    if (!ids) return false;
+    for (const id of ids) if (String(id).slice(0, 2) === 'v:') return true;
+    return false;
+  }
+  function aileBicimleri(t) {
+    const m = aile(); if (!m) return [];
+    if (AILE_TERS_KAYNAK !== m) { AILE_TERS = new Map(); m.forEach((ids, f) => ids.forEach(id => (AILE_TERS.get(id) || AILE_TERS.set(id, []).get(id)).push(f))); AILE_TERS_KAYNAK = m; }
+    const ids = m.get(acik(String(t).toLowerCase())); if (!ids) return [];
+    const out = []; ids.forEach(id => (AILE_TERS.get(id) || []).forEach(f => out.push(f)));
+    return out;
+  }
+  // kelime türü (sözlük biçimine göre): 'v' fiil mastarı, 'n' isim, 'w' sıfat / zarf / diğer. İki ayrı sözlük kelimesi aynı türdense birbirinin
+  // yerine geçmez (Zeichnung ≠ Zeichen); tür farklıysa aynı kökün türetmesi olabilir (unterstützen ↔ Unterstützung, entwickeln ↔ Entwicklung)
+  let SINIF = null, SINIF_KAYNAK = null;
+  function sinifOf(w) {
+    const D = veri();
+    if (!SINIF || SINIF_KAYNAK !== D.verben) {
+      SINIF = new Map(); SINIF_KAYNAK = D.verben;
+      const ekle = (f, c) => { f = String(f || '').trim(); if (!f || /[\s…]/.test(f)) return; const k = acik(f.toLowerCase()); SINIF.set(k, (SINIF.get(k) || '') + c); };
+      (D.verben || []).forEach(v => v && ekle(v.inf, 'v'));
+      (D.nomen || []).forEach(n => n && ekle(n.lemma, 'n'));
+      (D.woerter || []).forEach(x => x && ekle(x.de, 'w'));
+    }
+    return SINIF.get(acik(String(w || '').trim().toLowerCase())) || '';
+  }
+  const sinifOrtak = (x, t) => { const a = sinifOf(x), b = sinifOf(t); return !a || !b || [...a].some(c => b.includes(c)); };
+  // aynı kökün başka türetmesi (isim ↔ fiil eki): ek atılınca kökler aynı (Wählung → Wahl, Verhaltung → Verhalten, Unterstützen → Unterstützung)
+  // ya da uzun kökte tek harf farklı (entwickeln → Entwicklung)
+  const TUR_EK = ['ungen', 'ung', 'eln', 'ern', 'en', 'er', 'e', 'n', 't'];
+  const turKok = w => { for (const e of TUR_EK) if (w.length - e.length >= 4 && w.endsWith(e)) return w.slice(0, -e.length); return w; };
+  // mod 'lemma' (iki gerçek kelime, tür farklı): kökler aynı ya da biri ötekinin bir harf uzunu (Donner / donnern, entwickeln / Entwicklung);
+  // umlaut ayırt edilir, tek harf DEĞİŞİMİ sayılmaz (verwandt / verändern, Verwaltung / verhalten türetme değil).
+  // mod 'esit' (uydurma kelime): umlaut yok sayılarak kökler aynı (Wählung → Wahl). Modsuz: kökler aynı ya da uzun kökte tek harf farklı
+  function turetme(x, t, mod) {
+    if (mod === 'lemma') {
+      const a0 = turKok(String(x).toLowerCase()), b0 = turKok(String(t).toLowerCase()), n0 = Math.min(a0.length, b0.length);
+      return n0 >= 5 && (a0 === b0 || (n0 >= 6 && Math.abs(a0.length - b0.length) === 1 && (a0.startsWith(b0) || b0.startsWith(a0))));
+    }
+    const a = turKok(umlAt(String(x))), b = turKok(umlAt(String(t))), n = Math.min(a.length, b.length);
+    if (mod === 'esit') return n >= 4 && a === b;
+    return n >= 4 && (a === b || (n >= 6 && dlev(a, b) <= 1));
+  }
   // ek almayan kelimeler (zarf / bağlaç / edat: morgen, etwa, wegen): hedefe ek eklenmiş biçim çekim hatası olamaz (morgem → yazım, etwaen → yanlış)
   function cekimsizMi(t) {
     if (!CEKIMSIZ) {
@@ -801,10 +897,14 @@
     const a = acik(xs).toLowerCase(), b = acik(ts).toLowerCase(), lx = lex || LEX;
     if (!a || !b || a === b) return null;
     if (esd(a) === esd(b)) return 'yazim';
-    // ikisi de ayrı sözlük kelimesiyse (eignen / eigen, Gedicht / Geduld, liegen / legen) yakın değil
-    if (lemHas(xs) && lemHas(ts)) return null;
-    if (umlAt(xs) === umlAt(ts)) return 'yazim';   // yalnız umlaut / ß farkı
+    // 5.12: aynı kelimenin ailesi ÖNCE (die Regeln ← die Regel "regeln" fiiliyle, verboten ← verbieten sıfatla, Folge ← Folgen "folgen"
+    // fiiliyle çakışıp başka kelime sayılıyordu)
     if (aileAyni(xs, ts)) return 'cekim';
+    if (onekTakas(xs, ts)) return null;   // 5.12 doğrulama: önek değişimi (abziehen ← anziehen) çekim / yazım değil (tek harfse karisma)
+    // ikisi de ayrı sözlük kelimesiyse (eignen / eigen, Gedicht / Geduld, liegen / legen) yakın değil; tür farklıysa (fiil yerine isim)
+    // aynı kökün türetmesi çekim (der Unterstützen ← die Unterstützung). Tek harf uzaktaki başka kelime: karisma() (küçük hata)
+    if (lemHas(xs) && lemHas(ts)) return !sinifOrtak(xs, ts) && turetme(xs, ts, 'lemma') ? 'cekim' : null;
+    if (umlAt(xs) === umlAt(ts)) return 'yazim';   // yalnız umlaut / ß farkı
     const cekimsiz = cekimsizMi(ts), bilinen = lexHas(lx, xs) || ekLex(xs);
     if (ekLex(xs)) return null;   // ek sözlükte ayrı kelime (drüber ≠ drüben)
     if (!bilinen && ciftHarf(a, b) && yazimTok(xs, ts, lx)) return 'yazim';
@@ -828,7 +928,37 @@
       const g1 = govde(p1), g2 = govde(q1);
       if (g1 === g2 && g1.length >= 4) return 'cekim';
     }
+    // yazılan başka bir kelimenin sıfat ekli biçimiyse (gebrachte = gebracht + e ← bringen) bulanık eşleme yok
+    const cekimliBaska = (() => { const m = xs.toLowerCase().match(/^(.{5,}?)(e|en|er|es|em)$/); return !!m && lexHas(lx, m[1]) && !aileAyni(m[1], ts); })();
+    if (!bilinen && !cekimliBaska) {
+      const xl = xs.toLowerCase();
+      // aynı kökten uydurma türetme (Wählung → Wahl, Verhaltung → Verhalten)
+      if (turetme(xl, ts.toLowerCase(), 'esit')) return 'cekim';
+      // ayrılmayan önekten sonra ge- (vergelauft → verlaufen, begesucht → besuchen): öğrenci Partizip'i, ge atılınca gövde aynı
+      const m = a.match(/^(be|ver|er|ent|zer|emp|miss)ge(.{3,})$/);
+      if (m && govde(m[1] + m[2]) === govde(b) && govde(b).length >= 4) return 'cekim';
+      if (m && govde(m[1] + m[2]).replace(/t$/, '') === govde(b).replace(/t$/, '') && govde(b).length >= 5) return 'cekim';
+      // yazılan başka bir sözlük kelimesine daha yakınsa (verwanden: verwenden) bulanık eşleme yok
+      if (!baskasinaYakin(xs, ts, 2)) {
+        // 5.12: yazım + çekim birlikte (etwickeln → entwickelten, fürctet → gefürchtet): hedefin başka bir biçimine tek harf uzak
+        if (aileBicimleri(ts).some(f => f.length >= 5 && f !== b && harfUzak(acik(xl), f) === 1)) return 'cekim';
+        if (turetme(xl, ts.toLowerCase())) return 'cekim';
+      }
+    }
     return null;
+  }
+  // 5.12 (Tuna: mitten → "mitteln" / "mitte", außen → "außer" yanlış sayıldı; "1 harf yanlış diye hata veriyor"): yazılan sözlükte BAŞKA
+  // bir kelime (ya da başka kelimenin biçimi) ama hedefe yalnız tek harf uzak (hedef ≥ 5 harf): düz yanlış değil 'karışma' küçük hatası
+  // (not 2: seviye atlatmaz, panel iki kelimeyi ayırır). İki harf ve üstü (feststehen / feststellen, Antrag / Auftrag) başka kelime kalır.
+  function karisma(x, t, lex) {
+    const xs = String(x || '').trim(), ts = String(t || '').trim(), lx = lex || LEX;
+    if (!xs || ts.length < 5 || /\s/.test(xs) || /\s/.test(ts)) return false;
+    // 5.12 doğrulama (yanlış kabul avı: sözlükteki 128 773 komşu çiftin 1 466'sı karışma çıkıyordu): tek harf gerçekten tek harf olsun
+    // (umlaut / ß katlamasıyla değil: Größe ≠ Rose), baş harf aynı olsun (Rente ≠ Ente, brauchen ≠ rauchen)
+    const a = xs.toLowerCase(), b = ts.toLowerCase();
+    if (aileAyni(xs, ts) || a[0] !== b[0] || Math.min(dlev(a, b), dlev(acik(a), acik(b))) !== 1) return false;
+    // önek değişimi (abmelden ← anmelden, Vortrag ← Vertrag): yazılan sözlükte olmasa da başka kelimedir (yazım değil karışma)
+    return lemHas(xs) || lexHas(lx, xs) || ekLex(xs) || onekTakas(xs, ts);
   }
   // tek kelime sınıflayıcı (bölümler arası ortak kural; gramer / metin / paket / dinleme boşlukları da kullanabilir):
   // G.kelimeSinifi(yazilan, hedef, { lex }) → 'dogru' (aynı ya da ae / oe / ue / ss yazımı, gern = gerne) | 'buyukKucuk' (yalnız harf
@@ -843,7 +973,7 @@
     if (esd(xl) === esd(tl)) return xl === tl ? 'buyukKucuk' : 'dogru';
     if (umlFold(xs) === umlFold(ts)) return 'umlaut';
     if (umlAt(xs) === umlAt(ts)) return 'yazim';   // ß yerine tek s (Strase, gros); ss tam doğru
-    return yakin(xs, ts, opts && opts.lex);
+    return yakin(xs, ts, opts && opts.lex) || (karisma(xs, ts, opts && opts.lex) ? 'karisma' : null);
   }
   function pruefenLemma(input, ziel, alts, opts) {
     const cands = [ziel].concat(alts || []), u = norm(input), lex = opts.lex || LEX;
@@ -851,6 +981,8 @@
     for (const c of cands) { const n = norm(c); if (u === n || firstLow(u) === firstLow(n) || acik(u) === acik(n) || firstLow(acik(u)) === firstLow(acik(n))) return sonuc('richtig', 'dogru', c, []); }
     for (const c of cands) { const n = norm(c); if (acik(u).toLowerCase() === acik(n).toLowerCase()) return sonuc('fast', 'yazim', c, ['groß/klein']); }
     for (const c of cands) { const n = norm(c); if (umlFold(acik(u)) === umlFold(acik(n)) || umlFold(u) === umlFold(n)) return sonuc('fast', 'umlaut', c, ['umlaut']); }
+    // 5.12 (denetim: "vorallem" ← vor allem 'edat' yanlışı sayılıyordu): yalnız bitişik / ayrı yazım farkı küçük hata
+    { const sik = x => acik(x).toLowerCase().replace(/[\s-]+/g, ''); for (const c of cands) if (sik(u) && sik(u) === sik(norm(c))) return sonuc('fast', 'yazim', c, ['yazım']); }
     for (const c of cands) {
       const ut = toks(u), zt = toks(norm(c));
       if (ut.length !== zt.length) continue;
@@ -862,6 +994,12 @@
       if (ut.length !== zt.length) continue;
       const fark = zt.map((t, i) => [ut[i], t]).filter(([x, t]) => x.toLowerCase() !== t.toLowerCase());
       if (fark.length === 1 && yakin(fark[0][0], fark[0][1], lex) === 'cekim') return sonuc('fast', 'cekim', c, ['çekim']);
+    }
+    for (const c of cands) {
+      const ut = toks(u), zt = toks(norm(c));
+      if (ut.length !== zt.length) continue;
+      const fark = zt.map((t, i) => [ut[i], t]).filter(([x, t]) => x.toLowerCase() !== t.toLowerCase());
+      if (fark.length === 1 && !FUNKTION.test(fark[0][1]) && !PRAEP.test(fark[0][1]) && karisma(fark[0][0], fark[0][1], lex)) return sonuc('fast', 'karisma', c, [`karışma: „${fark[0][0]}“ başka kelime`]);
     }
     const r = pruefen(input, ziel, alts);
     r.urteil = 'falsch'; r.tip = 'yanlis';
@@ -966,9 +1104,26 @@
     const cands = [ziel].concat(alts || []), ut = toks(input);
     for (const c of cands) {
       const zt = toks(c);
-      if (ut.length === zt.length + 1 && ART_BAS.test(ut[0]) && !ART_BAS.test(zt[0]) && pruefen(ut.slice(1).join(' '), c).urteil === 'richtig') {
-        if (opts.cumle && opts.art && /^[A-ZÄÖÜ]/.test(zt[0]) && !bosDetVar(opts.cumle) && artUyar(opts.art, ut[0])) return Object.assign(r, { urteil: 'richtig', tip: 'dogru', ziel: c, tags: [] });
-        return Object.assign(r, { urteil: 'fast', tip: 'cumleFast', ziel: c, tags: ['fazla artikel'] });
+      if (ut.length === zt.length + 1 && ART_BAS.test(ut[0]) && !ART_BAS.test(zt[0])) {
+        const kalan = ut.slice(1).join(' ');
+        if (pruefen(kalan, c).urteil === 'richtig') {
+          // 5.12 (denetim: "eine _____" → "die Mahnung" 7 kez küçük hata): sözlük biçimi (artikel + isim) boşlukta da doğru, artikel ismin
+          // cinsiyetine uyuyorsa (boşluktan önce belirleyici olsun olmasın); uymuyorsa küçük hata
+          // 5.12 doğrulama (yanlış kabul avı: "eine _____" → "der Abbildung" doğru sayılıyordu): belirleyici VARSA yalnız sözlük artikeli
+          // (der / die / das; çoğul biçimde die) doğru + bilgi; çekimli / başka artikel küçük hata. Belirleyici yoksa öbeği kendisi kuruyor:
+          // cinsiyete uyan hâl biçimi de (mit … der Abbildung, den Hafen) doğru.
+          const det = bosDetVar(opts.cumle), a0 = acik(String(ut[0]).toLowerCase());
+          const sozluk = [].concat(opts.art || []).some(x => { const g = String(x || '').trim().toLowerCase(); return /^pl/.test(g) ? a0 === 'die' : a0 === g; });
+          if (opts.art && /^[A-ZÄÖÜ]/.test(zt[0]) && (det ? sozluk : artUyar(opts.art, ut[0]))) return Object.assign(r, { urteil: 'richtig', tip: 'dogru', ziel: c, tags: det ? ['bilgi: boşlukta artikel gerekmiyordu'] : [] });
+          return Object.assign(r, { urteil: 'fast', tip: 'cumleFast', ziel: c, tags: ['fazla artikel'] });
+        }
+        // artikel + yazım / çekim hatası birlikte (das Verhaltung ← Verhalten): kelime kendi kuralıyla
+        if (zt.length === 1) {
+          const k = kelimeSinifi(kalan, zt[0]);
+          if (k === 'umlaut') return Object.assign(r, { urteil: 'fast', tip: 'umlaut', ziel: c, tags: ['umlaut/ß'] });
+          if (k === 'yazim' || k === 'buyukKucuk') return Object.assign(r, { urteil: 'fast', tip: 'yazim', ziel: c, tags: ['yazım'] });
+          if (k === 'cekim') return Object.assign(r, { urteil: 'fast', tip: 'cekim', ziel: c, tags: ['çekim'] });
+        }
       }
       if (ut.length !== zt.length) continue;
       const fark = zt.map((t, i) => [ut[i], t]).filter(([x, t]) => x.toLowerCase() !== t.toLowerCase());
@@ -978,6 +1133,21 @@
       if (k === 'umlaut') return Object.assign(r, { urteil: 'fast', tip: 'umlaut', ziel: c, tags: ['umlaut/ß'] });
       if (k === 'yazim') return Object.assign(r, { urteil: 'fast', tip: 'yazim', ziel: c, tags: ['yazım'] });
       if (k === 'cekim') return Object.assign(r, { urteil: 'fast', tip: 'cekim', ziel: c, tags: ['çekim'] });
+      if (k === 'karisma') return Object.assign(r, { urteil: 'fast', tip: 'karisma', ziel: c, tags: [`karışma: „${fark[0][0]}“ başka kelime`] });
+    }
+    // 5.12: boşluğun yanında zaten basılı kelimeler yeniden yazılmış (_____ allem → "vor allem", von der Größe _____ → "abhängig von") ya da
+    // araya artikel girmiş (_____ Nebels → "Wegen des"): aranan kelime tam, fazlası cümlede var → doğru
+    if (opts.cumle && r.urteil !== 'richtig') {
+      const st = new Set(toks(String(opts.cumle).replace(/_{3,}/g, ' ').replace(/[.,!?;:„“"()…]/g, ' ')).map(w => w.toLowerCase()));
+      for (const c of cands) {
+        const zt = toks(c);
+        if (ut.length <= zt.length || ut.length > zt.length + 3) continue;
+        for (let i = 0; i + zt.length <= ut.length; i++) {
+          if (pruefen(ut.slice(i, i + zt.length).join(' '), c).urteil !== 'richtig') continue;
+          const ek = ut.slice(0, i).concat(ut.slice(i + zt.length));
+          if (ek.every(w => st.has(w.toLowerCase()) || ART_BAS.test(w))) return Object.assign(r, { urteil: 'richtig', tip: 'dogru', ziel: c, tags: ['bilgi: yalnız boşluktaki kelime yeterliydi'] });
+        }
+      }
     }
     if (r.urteil === 'fast' && r.tags.includes('umlaut/ß')) r.tip = 'umlaut';
     return r;
@@ -1325,10 +1495,12 @@
   // bir kelimeyse tek kelime sayılır (ckIliski: 'yazım', küçük hata); parçalardan biri hedefte tek başına geçiyorsa birleştirilmez
   function ckBirlesik(S, T) {
     const tk = new Set(T.map(t => t.k));
+    // 5.12: tireli bileşik ayrı yazılmış (Pizza Service ← Pizza-Service): tiresiz anahtar → hedefteki anahtar
+    const tire = new Map(); T.forEach(t => { if (/-/.test(t.k)) tire.set(t.k.replace(/-/g, ''), t.k); });
     const out = S.slice();
     for (let i = 0; i < out.length - 1; i++) {
-      const a = out[i], b = out[i + 1], k = a.k + b.k;
-      if (a.seg !== b.seg || a.kay || b.kay || !tk.has(k) || tk.has(a.k) || tk.has(b.k)) continue;
+      const a = out[i], b = out[i + 1], k0 = a.k + b.k, k = tk.has(k0) ? k0 : tire.get(k0);
+      if (a.seg !== b.seg || a.kay || b.kay || !k || tk.has(a.k) || tk.has(b.k)) continue;
       out.splice(i, 2, { w: a.w + ' ' + b.w, k, seg: a.seg, kay: false, bas: a.bas, bit: true });
     }
     return out;
@@ -1375,6 +1547,13 @@
       const isimEksik = x.t === 'eksik' && !r.T[x.ti].bas && ckBuyuk(r.T[x.ti]) && !ckFonk(k);
       const agir = x.t === 'yanlis' || (CK_AGIR.has(k) && !parcacik) || CK_NEG.has(k) || CK_PRAEP.has(k) || CK_KAYP[k] || CK_REFL.has(k) || CK_IRR[k] || (x.t === 'eksik' && r.fiilAday.has(x.ti)) || isimEksik;
       urteil = r.ana.length === 1 && !agir && r.T.length >= 6 && r.skor >= 0.8 ? 'fast' : 'falsch';
+      // 5.12 (denetim: "Der Arzt hat mich sehr untersucht" ← gründlich): hedef kelimeli cümlede tek hata hedef dışı bir zarf / sıfatsa
+      // (isim, fiil, olumsuzluk, edat, zamir, artikel değil; hedefte küçük harfle yazılan içerik kelimesi) küçük hata
+      if (urteil === 'falsch' && opts.hedefKelime && r.ana.length === 1 && x.t === 'yanlis' && x.ti != null && r.T.length >= 5 && r.skor >= 0.75) {
+        const tk = r.T[x.ti].k, sk = x.si != null ? r.S[x.si].k : '';
+        const yan = k1 => !!k1 && !CK_AGIR.has(k1) && !CK_NEG.has(k1) && !CK_PRAEP.has(k1) && !CK_KAYP[k1] && !CK_REFL.has(k1) && !CK_IRR[k1] && !ckFonk(k1);
+        if (yan(tk) && yan(sk) && !ckBuyuk(r.T[x.ti]) && !r.fiilAday.has(x.ti) && !fiilBicimiMi(tk) && ckHedefVar(opts.hedefKelime, r)) urteil = 'fast';
+      }
     }
     if (tags.has('dönüşlü zamir')) urteil = 'falsch';
     if (opts.hedefKelime && !ckHedefVar(opts.hedefKelime, r)) { urteil = 'falsch'; tags.add('hedef kelime'); }
@@ -1387,7 +1566,7 @@
   const api = {
     PERS, NAMEN, MODAL, IRR, praesens, praesensForms, praeteritumForms, regular, stemOf, cumleKontrol,
     np, pluralForm, umlaut, withPrep, woWort, bauen, uebung, luecke, pruefen, lexSetzen, norm, diff, toks, yakin, bosPruef,
-    kelimeSinifi, veriSetzen, kisiCekimi, EK_LEX,
+    kelimeSinifi, veriSetzen, kisiCekimi, EK_LEX, karisma, yazimUzak, aileAyni, artUyar, fiilBicimiMi,
     objMuster, KASUS_TR, POSS_TR, PREP_CASE, rahmenAufloesen, ndekAufgabe, reflAufgabe, imperativDu, NUR_3, REFL_AUS,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

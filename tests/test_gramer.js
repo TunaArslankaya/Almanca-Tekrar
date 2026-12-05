@@ -99,6 +99,13 @@ r = P(lk('___ du Lust?', 'Hättest'), ['hättest']);
 ok(r.urteil === 'richtig', 'luecke: cümle başı boşlukta büyük/küçük harf sayılmaz', r);
 r = P(lk('Wir sind gestern ___ Kino gegangen.', 'ins'), ['in das']);
 ok(r.urteil === 'fast' && r.tags.join() === 'kaynaştırma', 'luecke: kaynaştırma etiketli', r);
+// 5.12 doğrulama: sıra sınayan teil'de çok kelimeli boşlukta tek artikel biçimi farkı konu dışı tek hata (küçük); sıra / edat yanlışı yanlış kalır
+{ const ut = GR['satzklammer-tekamolo'].uebungen.find(x => /in die Türkei · im Sommer/.test(x.soru));
+  if (ut) {
+    r = P(ut, ['im Sommer', 'in der Türkei']); ok(r.urteil === 'fast' && r.tags.join() === 'artikel/çekim', 'tekamolo luecke: in der Türkei ← in die Türkei küçük hata (konu dışı artikel)', r);
+    ok(P(ut, ['in die Türkei', 'im Sommer']).urteil === 'falsch', 'tekamolo luecke: sıra yanlış → yanlış');
+    ok(P(ut, ['im Sommer', 'nach die Türkei']).urteil === 'falsch', 'tekamolo luecke: edat yanlış → yanlış');
+  } }
 r = P(U('satzklammer-tekamolo', 67), ['nachste Woche', 'mit dem Flugzeug']);
 ok(r.urteil === 'fast' && r.tags.join() === 'umlaut', 'satzklammer:67: etiket "umlaut" (eskiden teil etiketi "kelime sırası", log 6.11 13:11:54)', r);
 // text: en az üçte ikisi

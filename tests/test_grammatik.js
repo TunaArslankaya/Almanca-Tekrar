@@ -112,8 +112,8 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   [['liegen', 'legen'], ['legen', 'liegen'], ['setzen', 'sitzen'], ['sitzen', 'setzen'], ['bitten', 'bieten'], ['bieten', 'bitten'],
     ['Stadt', 'Staat'], ['Staat', 'Stadt'], ['schon', 'schön'], ['schön', 'schon'], ['zahlen', 'zählen'], ['zählen', 'zahlen'], ['drucken', 'drücken'], ['drücken', 'drucken']]
     .forEach(([a, b]) => { const r = L(a, b); eq(r.tip !== 'yazim' && r.tip !== 'dogru', true, `${a} ≠ ${b} (yazım sayılmaz: ${r.tip})`); });
-  eq(L('liegen', 'legen').tip, 'yanlis', 'liegen/legen yanlış');
-  eq(L('Staat', 'Stadt').tip, 'yanlis', 'Staat/Stadt yanlış');
+  eq(L('liegen', 'legen').tip, 'karisma', 'liegen/legen karışma (5.12: bir harf uzaktaki başka kelime küçük hata)');
+  eq(L('Staat', 'Stadt').tip, 'karisma', 'Staat/Stadt karışma');
   eq(L('schön', 'schon').tip, 'umlaut', 'schon/schön umlaut');
   // umlaut: Mutter/Mütter → fast (m2)
   const mu = L('Mutter', 'Mütter'); eq(mu.tip + ' ' + mu.urteil, 'umlaut fast', 'Mutter/Mütter umlaut fast');
@@ -129,16 +129,16 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(L('Tiscch', 'Tisch').tip, 'yazim', 'Tisch (5) lev 1 yazım');
   eq(L('Krankenhuas', 'Krankenhaus').tip, 'yazim', 'Krankenhaus (11) lev 2 yazım');
   eq(L('Krnknhuas', 'Krankenhaus').tip, 'yanlis', 'lev 3 yanlış');
-  eq(L('Hous', 'Haus').tip, 'yanlis', 'Haus (4) lev 1 yanlış');
+  eq(L('Hous', 'Haus').tip, 'yazim', 'Haus (4) lev 1 yazım (5.12: 4+ harfte 1 harf)');
   eq(L('Fahrkate', 'Fahrkarte').tip, 'yazim', 'Fahrkarte lev 1 yazım');
-  eq(L('Fahrkrtae', 'Fahrkarte').tip, 'yanlis', 'Fahrkarte (9) lev 2 yanlış');
+  eq(L('Fahrkrtae', 'Fahrkarte').tip, 'yazim', 'Fahrkarte (9) lev 2 yazım (5.12: 8+ harfte 2 harf)');
   // 5.11: yer değiştirmiş komşu harfler tek hata (Situaiton); aynı kelimenin başka eki çekim (Schmerzen → Schmerz, folgende → folgend)
   eq(L('Situaiton', 'Situation').tip, 'yazim', 'yer değiştirme tek yazım hatası');
   eq(L('Fahrkrate', 'Fahrkarte').tip, 'yazim', 'Fahrkarte yer değiştirme yazım');
   eq(L('Schmerzen', 'Schmerz').tip, 'cekim', 'çoğul / ek → çekim');
   eq(L('folgende', 'folgend').tip, 'cekim', 'sıfat eki → çekim');
   eq(L('Mahnung', 'Behauptung').tip, 'yanlis', 'başka kelime yanlış');
-  eq([['fett', 'fette'], ['macht', 'mache'], ['Aptheke', 'Apotheken'], ['Tablette', 'Tabletten']].map(([a, b]) => G.yakin(a, b)).join(), 'cekim,cekim,cekim,cekim', 'yakin: ek farkı çekim');
+  eq([['fett', 'fette'], ['macht', 'mache'], ['Aptheke', 'Apotheken'], ['Tablette', 'Tabletten']].map(([a, b]) => G.yakin(a, b)).join(), 'cekim,cekim,yazim,cekim', 'yakin: ek farkı çekim (Aptheke: 8+ harfli hedefte yalnız 2 harf atlama → yazım)');
   eq([['wartn', 'warten'], ['Semestar', 'Semester'], ['eingespanned', 'eingespannt']].map(([a, b]) => G.yakin(a, b)).join(), 'yazim,yazim,yazim', 'yakin: harf atlama / tek harf yazım');
   eq(G.yakin('ehrenamt', 'ehrenamtlichen'), null, 'yakin: başka kelime (Ehrenamt ≠ ehrenamtlich) değil');
   G.lexSetzen(new Set(['eignen', 'eigen', 'fett']), new Set(['eignen', 'eigen', 'fett']));
@@ -311,14 +311,15 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(['Kläte|Kälte', 'Prfüung|Prüfung', 'Gemsüe|Gemüse', 'Behröde|Behörde', 'flißeend|fließend', 'Frhüjahr|Frühjahr', 'fhärt|fährt', 'mdüe|müde', 'hoche|hohe']
     .map(p => KS(...p.split('|'))).join(), 'yazim,yazim,yazim,yazim,yazim,yazim,yazim,yazim,yazim', 'kelimeSinifi: umlautlu harfte yer değiştirme / 4 harfte fazla harf yazım');
   eq(['Hous|Haus', 'hieß|heiß', 'legt|liegt', 'legen|liegen', 'Staat|Stadt', 'verschieben|verschrieben', 'setzen|sitzen', 'bitten|bieten', 'etwaen|etwa']
-    .map(p => String(KS(...p.split('|')))).join(), 'null,null,null,null,null,null,null,null,null', 'kelimeSinifi: başka kelime / 4 harfte harf değişimi / zarfa ek yanlış');
+    .map(p => String(KS(...p.split('|')))).join(), 'yazim,null,karisma,karisma,karisma,karisma,karisma,karisma,null', 'kelimeSinifi: 4 harfte harf değişimi yazım / bir harf uzaktaki başka kelime karışma / zarfa ek yanlış');
   eq(['können|kann', 'werden|wird', 'regnet|geregnet', 'liest|lesen', 'gelöscht|löschen', 'fährst|fährt', 'gibt|geben', 'nimmt|nehmen', 'wendet|gewendet', 'läufst|läuft', 'Häuser|Haus']
     .map(p => G.yakin(...p.split('|'))).join(), 'cekim,cekim,cekim,cekim,cekim,cekim,cekim,cekim,cekim,cekim,cekim', 'yakin: ünlü değişimi / ge- / aynı aile çekim');
   eq(['morgem|morgen', 'Feuerwehrman|Feuerwehrmann', 'Komilitone|Kommilitone', 'Schmerztableten|Schmerztabletten'].map(p => G.yakin(...p.split('|'))).join(), 'yazim,yazim,yazim,yazim', 'yakin: morgem / çift harf yazım');
   const BP = (a, b) => (r => r.urteil + ':' + (r.tip || '') + ':' + r.tags.join('+'))(G.bosPruef(a, b));
   eq([BP('Strasse', 'Straße'), BP('Pruefung', 'Prüfung'), BP('fliessend', 'fließend')].join(' '), 'richtig:: richtig:: richtig::', 'boşluk: ae / ss tam doğru (kelime yazmadaki gibi)');
   eq([BP('Prufung', 'Prüfung'), BP('Fruhjahr', 'Frühjahr')].join(' '), 'fast:umlaut:umlaut/ß fast:umlaut:umlaut/ß', 'boşluk: umlaut düşmesi umlaut (yazım değil)');
-  eq([BP('legen', 'liegen'), BP('verschieben', 'verschrieben'), BP('Gedacht', 'Gedicht')].map(x => x.split(':')[0]).join(), 'falsch,falsch,falsch', 'boşluk: başka kelime yanlış');
+  eq([BP('legen', 'liegen'), BP('verschieben', 'verschrieben'), BP('Gedacht', 'Gedicht')].map(x => x.split(':')[0]).join(), 'fast,fast,fast', 'boşluk: bir harf uzaktaki başka kelime küçük hata (karışma)');
+  eq([BP('Mahnung', 'Behauptung'), BP('gehen', 'liegen')].map(x => x.split(':')[0]).join(), 'falsch,falsch', 'boşluk: uzak başka kelime yanlış');
   eq([BP('kann', 'können'), BP('regnet', 'geregnet'), BP('gelöscht', 'löschen'), BP('wird', 'werden')].map(x => x.split(':')[1]).join(), 'cekim,cekim,cekim,cekim', 'boşluk: aynı fiilin başka biçimi çekim');
   eq(BP('Kläte', 'Kälte'), 'fast:yazim:yazım', 'boşluk: umlautlu yer değiştirme yazım');
   eq(G.pruefen('Es gab mehr Arbeit als ich erwartet habe', 'Es gab mehr Arbeit, als ich erwartet habe.').urteil, 'richtig', 'pruefen: virgül eksik doğru');
@@ -330,7 +331,7 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(L('Kläte', 'Kälte').tip + ' ' + L('fährst', 'fährt').tip + ' ' + L('liest', 'lesen').tip, 'yazim cekim cekim', 'lemma: Kläte yazım, fährst çekim (sözlük umlautlu da aranır), liest çekim');
 
   // 12.11: ek sözlük (EK_LEX): drüber gerçek kelime → drüben'in yazım hatası değil (log 10.11 18:35:28); drüebn yine yazım
-  eq([String(KS('drüber', 'drüben')), KS('drüebn', 'drüben'), L('drüber', 'drüben').urteil, L('drüebn', 'drüben').urteil].join(), 'null,yazim,falsch,fast', 'EK_LEX: drüber ≠ drüben, drüebn yazım');
+  eq([String(KS('drüber', 'drüben')), KS('drüebn', 'drüben'), L('drüber', 'drüben').urteil, L('drüebn', 'drüben').urteil].join(), 'karisma,yazim,fast,fast', 'EK_LEX: drüber ≠ drüben (karışma, yazım değil), drüebn yazım');
   eq(G.cumleKontrol('Siehst du das Café da drüber?', ['Siehst du das Café da drüben?']).urteil, 'falsch', 'EK_LEX: cümlede drüber yanlış');
   // 12.11: G.kisiCekimi (aynı fiilin aynı zamandaki başka kişi çekimi); mastar / Partizip yerinde değil
   const KC = (a, b, c, i) => G.kisiCekimi(a, b, c ? { kelimeler: c.split(' '), i } : null);
@@ -340,8 +341,27 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(KC('besuche', 'besucht', 'Am Wochenende besucht meine Familie mich', 2), true, 'kisiCekimi: çekimli fiil yeri (2.)');
   // 12.11: bosPruef cümle + artikel: belirleyici yokken uyan artikel doğru; belirleyici varken fast 'fazla artikel' (tip cumleFast, yazım değil)
   const BO = (a, b, cumle, art) => (r => r.urteil + ':' + (r.tip || '') + ':' + r.tags.join('+'))(G.bosPruef(a, b, null, { cumle, art }));
-  eq(BO('die Mahnung', 'Mahnung', 'Wenn du die Rechnung nicht pünktlich bezahlst, bekommst du eine _____.', 'die'), 'fast:cumleFast:fazla artikel', 'bosPruef: belirleyici var → fazla artikel (log 10.11 18:20:04)');
-  eq(BO('die Mahnung', 'Mahnung', 'Ich habe eine sehr teure _____ bekommen.', 'die'), 'fast:cumleFast:fazla artikel', 'bosPruef: belirleyici + sıfat → fazla artikel');
+  eq(BO('die Mahnung', 'Mahnung', 'Wenn du die Rechnung nicht pünktlich bezahlst, bekommst du eine _____.', 'die'), 'richtig:dogru:bilgi: boşlukta artikel gerekmiyordu', 'bosPruef: belirleyici var, sözlük artikeli + isim → doğru + bilgi (5.12; log 10.11 18:20:04)');
+  eq(BO('die Mahnung', 'Mahnung', 'Ich habe eine sehr teure _____ bekommen.', 'die'), 'richtig:dogru:bilgi: boşlukta artikel gerekmiyordu', 'bosPruef: belirleyici + sıfat, sözlük artikeli + isim → doğru + bilgi');
+  // 5.12 (Tuna: "bazı kelimelerde 1 harf yanlış diye hatalar veriyor"): yazım hoşgörüsü kelime uzadıkça genişler
+  eq(['Wet|Wert', 'Schmertz|Schmerz', 'Wonung|Wohnung', 'Bäkerei|Bäckerei', 'Erfarung|Erfahrung'].map(p => L(...p.split('|')).tip + '/' + L(...p.split('|')).urteil).join(), 'yazim/fast,yazim/fast,yazim/fast,yazim/fast,yazim/fast', 'yazım: 4+ harfte 1 harf küçük hata');
+  eq(['Kinderheit|Kindheit', 'ubedings|unbedingt', 'Teknologie|Technologie', 'intressant|interessant', 'Mindheit|Minderheit'].map(p => L(...p.split('|')).tip).join(), 'yazim,yazim,yazim,yazim,yazim', 'yazım: 8+ harfte 2 harf');
+  eq(L('Gerechkeit', 'Gerechtigkeit').tip + ' ' + L('Gerihn', 'Gehirn').tip, 'yazim yazim', 'yazım: 13+ harfte 3 harf; aynı harfler başka sırada (5+ harf)');
+  eq(L('Tad', 'Tag').tip + ' ' + L('Zeichnung', 'Zeichen').tip + ' ' + L('Mahnung', 'Behauptung').tip, 'yanlis yanlis yanlis', 'yazım: 3 harfli kelime / başka kelime yanlış kalır');
+  // 5.12 doğrulama (kör kontrol): 2 harf farkında yazılan da ≥ 8 harf olmalı; fark kelimenin son parçasına toplanmışsa (son ≤ 3 harf) yazım değil
+  eq([['Bundeswa', 'Bundestag'], ['stätzen', 'schätzen'], ['Wissenscha', 'Wissenschaft']].map(p => G.yazimUzak(p[0], p[1])).join(), '0,0,0', 'yazım: Bundeswa / stätzen / yarım kelime hoşgörü dışı');
+  eq(L('Bundeswa', 'Bundestag').urteil + ' ' + L('stätzen', 'schätzen').urteil, 'falsch falsch', 'yazım: son parçası tutmayan / kısa kelimede 2 harf yanlış kalır');
+  eq([['Botenschaft', 'Botschaft'], ['Geselchaft', 'Gesellschaft'], ['Gleichbereitgung', 'Gleichberechtigung']].map(p => G.yazimUzak(p[0], p[1])).join(), '2,2,3', 'yazım: uzun kelimede 2–3 harf hoşgörüsü sürüyor');
+  eq([['Abeilng', 'Abteilung'], ['Erlaubniiis', 'Erlaubnis'], ['Dokumennnt', 'Dokument']].map(p => G.yazimUzak(p[0], p[1])).join(), '2,2,2', 'yazım: yalnız harf atlama / çiftleme kısa yazılsa da hoşgörü içinde');
+  // 5.12 doğrulama (yanlış kabul avı): önek değişimi başka kelime (yazım değil; tek harfse karışma), karışma gerçek tek harf + aynı baş harf
+  eq([['abmelden', 'anmelden'], ['Vortrag', 'Vertrag'], ['entladen', 'einladen'], ['ausschalten', 'anschalten']].map(p => String(G.kelimeSinifi(p[0], p[1]))).join(), 'karisma,karisma,null,null', 'önek değişimi: tek harf karışma, iki harf başka kelime');
+  eq([['rauchen', 'brauchen'], ['Ente', 'Rente'], ['Rose', 'Größe']].map(p => String(G.karisma(p[0], p[1]))).join(), 'false,false,false', 'karışma: baş harf farklı / umlaut katlamasıyla tek harf sayılmaz');
+  eq(String(G.kelimeSinifi('legen', 'liegen')) + ' ' + String(G.kelimeSinifi('außer', 'außen')), 'karisma karisma', 'karışma: liegen / legen, außen / außer sürüyor');
+  eq(L('U Bahn', 'U-Bahn').urteil, 'fast', 'tire yerine boşluk küçük hata (yazım)');
+  eq(BO('der Abbildung', 'Abbildung', 'Schau dir diese _____ an.', 'die').split(':')[0] + ' ' + BO('die Abbildung', 'Abbildung', 'Schau dir diese _____ an.', 'die').split(':')[0] + ' ' + BO('der Abbildung', 'Abbildung', 'Das sieht man auf _____.', 'die').split(':')[0],
+    'fast richtig richtig', 'bosPruef: belirleyici varken yalnız sözlük artikeli doğru; belirleyici yokken hâl biçimi de');
+  eq(BO('das Mahnung', 'Mahnung', 'Ich habe eine sehr teure _____ bekommen.', 'die'), 'fast:cumleFast:fazla artikel', 'bosPruef: cinsiyete uymayan artikel + isim → küçük hata');
+  eq(BO('die Mahnung', 'Mahnung', 'Gestern kam _____ mit der Post.', 'die').split(':')[0], 'richtig', 'bosPruef: belirleyicisiz boşlukta artikel + isim doğru');
   eq(BO('die Mahnung', 'Mahnung', 'Gestern habe ich _____ bekommen.', 'die'), 'richtig:dogru:', 'bosPruef: belirleyici yok + uyan artikel → doğru');
   eq(BO('das Mahnung', 'Mahnung', 'Gestern habe ich _____ bekommen.', 'die'), 'fast:cumleFast:fazla artikel', 'bosPruef: belirleyici yok + uymayan artikel → fazla artikel');
   eq(BO('den Kindern', 'Kindern', 'Ich helfe _____ gern.', ['das', 'Pl']), 'richtig:dogru:', 'bosPruef: çoğul boşluk + çoğul artikel doğru');
@@ -401,7 +421,7 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   // dinle: noktalama / büyük harf yok sayılır; tek harf yazım fast; dass/das gibi kısa kelime yanlış
   const dn2 = U(39), dn1 = U(37);
   eq(Gr.pruef(dn2, 'ich hoffe dass das wetter morgen schön ist').urteil, 'richtig', 'dinle: noktalama ve harf büyüklüğü');
-  eq(Gr.pruef(dn2, 'Ich hoffe, das das Wetter morgen schön ist.').urteil, 'falsch', 'dinle: das/dass yanlış');
+  eq(Gr.pruef(dn2, 'Ich hoffe, das das Wetter morgen schön ist.').urteil, 'fast', 'dinle: das/dass küçük hata (5.12: bir harf; tür 14.11\'den beri seçilmiyor)');
   eq(Gr.pruef(dn2, 'Ich hoffe, dass das Wetter morgen schon ist.').urteil, 'fast', 'dinle: umlaut fast');
   eq(Gr.pruef(dn1, 'Ich bin müde, weil ich gestern lange gearbetet habe').urteil, 'fast', 'dinle: uzun kelimede tek harf → fast');
   eq(Gr.pruef(dn1, 'Ich bin müde, weil ich gestern lange gearbeitet hab').urteil, 'falsch', 'dinle: hab/habe çekim → falsch');

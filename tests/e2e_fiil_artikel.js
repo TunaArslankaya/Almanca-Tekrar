@@ -224,6 +224,9 @@ const ok = (kosul, ad, m) => { if (!kosul) hata(ad, m); };
   await devam();
   // turda kuyruğa koyma (log'da çift varsa)
   if (cift.n) {
+    // tur bittiyse (yukarıdaki doğrudan sorular adımı tüketir) yeni tur: ayır kuyruğu turun içinde sınanır
+    await p.evaluate(() => { const T = window.__tekrar; if (!T.ot || (T.ot.adim || 0) > (T.ot.boy || 12) - 5 || (T.aktuell && T.aktuell.typ === 'turSonu')) T.starte('akis', 12); });
+    await p.waitForTimeout(300);
     const k = await p.evaluate(() => { const T = window.__tekrar; T.S.gs4 && (T.S.gs4.ayir = 0); T.S.log = T.S.log.filter(e => e.modus !== 'ayir'); return { koy: T.ayirKoy(), k: T.ot.kuyruk.filter(x => x.neden === 'ayir').length }; });
     console.log(`ayirKoy: ${JSON.stringify(k)}`);
     ok(k.koy && k.k === 1, 'ayir', `kuyruk: ${JSON.stringify(k)}`);

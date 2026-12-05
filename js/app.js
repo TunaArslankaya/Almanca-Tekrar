@@ -552,7 +552,7 @@
   function sec() {
     const ot = session.ot, m = session.modus, f = FILTER[m] || FILTER.akis;
     ot.boy = buTurBoyu(); ot.klavyesiz = m === 'blitz';
-    ot.filtre = id => gueltig(id + ':x') && f(id) && !(ot.yoklamaErt || []).some(x => x.id === id);   // ertelenen: bu turda partiye girmez (19.11)
+    ot.filtre = id => gueltig(id + ':x') && f(id);
     ot.odak = m !== 'akis'; ot.zayif = m === 'zayif'; ot.gramVar = gramVarMi(ot);   // gramer sorusu yalnız ana turda (Kern.sec adım 5 / 10)
     // karışan çift: turda en çok 1; vadeli birikmede yok (Kern.sec o.yukKis, 12.11: tur vadeli tekrara kalsın)
     if (m === 'akis' && !ot.ayirVar && !ot.yukKis && (ot.adim || 0) >= 4 && (ot.adim || 0) <= (ot.boy || 12) - 2) ayirKoy(ot);
@@ -567,9 +567,11 @@
     if (m === 'zayif' && r && r.zor) r = zorsuz(r, ot);
     // Zayıflar: vadesi gelmemiş zayıflar da sorulur (R'si en düşük önce; aynı öğe turda aralıklı; hafıza günde tek yazım kuralıyla)
     if (m === 'zayif' && r.tur === 'bitti') {
-      const t = now(), son = (ot.gecmis || []).slice(-(Kern.ARA - 1)).map(x => x.id);
+      // 5.12 (doğrulama): "göster → sor" burada da: bu turda sorulan (sonuç paneli doğrusunu gösterdi), bugün hatırlatma kartı gösterilen
+      // ve tanıtım kartı az önce gösterilen öğe yedek soruya girmez (zayıf az ise tur erken biter)
+      const t = now(), g4 = Kern.gun4(t), son = (ot.gecmis || []).map(x => x.id);
       const R0 = id => { const it = S.items[id]; return it.m && it.m.S ? Kern.R(it.m, t) : it.art && it.art.S ? Kern.R(it.art, t) : 0; };
-      const ad = Object.keys(S.items).filter(id => ot.filtre(id) && !son.includes(id) && !Kern.askidaMi(S.items[id]) && ((S.items[id].m && S.items[id].m.S) || (kind(id) === 'n' && S.items[id].art && S.items[id].art.S))).sort((a, b) => R0(a) - R0(b));
+      const ad = Object.keys(S.items).filter(id => ot.filtre(id) && !son.includes(id) && S.items[id].rtGun !== g4 && !Kern.gosterimYakin(S.items[id], t) && !Kern.askidaMi(S.items[id]) && ((S.items[id].m && S.items[id].m.S) || (kind(id) === 'n' && S.items[id].art && S.items[id].art.S))).sort((a, b) => R0(a) - R0(b));
       for (const id of ad) {
         const it = S.items[id];
         if (!(it.m && it.m.S)) return { tur: 'art', kaynak: 'zayif', id, b: 0, bicim: 'artikel', R: R0(id) };
@@ -727,7 +729,8 @@
     const say = c.say, ekle = (a, b) => { const m = say[a] = say[a] || {}; m[b] = (m[b] || 0) + 1; };
     for (let i = j + 1; i < L.length; i++) {
       const e = L[i];
-      if (!e || e.ergebnis !== 'falsch' || !e.antwort || !KAR_MODUS.has(e.modus)) continue;
+      // 5.12: tek harfle başka kelime (küçük hata 'karışma: …') de karışan çifttir (ayır sorusu, çeldirici, aynı gün sormama)
+      if (!e || !(e.ergebnis === 'falsch' || (e.ergebnis === 'fast' && /karışma:/.test(e.notiz || ''))) || !e.antwort || !KAR_MODUS.has(e.modus)) continue;
       const own = String(e.id || '').split(':')[0];
       if (!ogeVar(own)) continue;
       let x = null; try { x = karismaBul(e.antwort, own); } catch (err) { x = null; }
@@ -945,6 +948,8 @@
         if (!nw) return;
         const ks2 = ['N', 'A', 'D', 'G'].filter(k => AO_DEF[n.art][k] === f && G.np(n, k, { det: 'def' })[1] === nw);
         if (!ks2.length) return;   // çoğul ya da başka isim
+        // 5.12 (denetim d9): n-Deklination isimde ekli biçim çoğulla aynı (den Gedanken / die Gedanken): boşlukta tekil mi çoğul mu belli olmaz
+        if (n.weak && nw !== n.lemma) return;
         const onceki = i > 0 ? aoTemiz(tk[i - 1]).toLowerCase() : '';
         let kas = ks2;
         if (AO_PREP_K[onceki]) kas = ks2.filter(k => k === AO_PREP_K[onceki]);
@@ -1045,8 +1050,11 @@
     const ornek = shuffle(ad.filter(bilir)).concat(shuffle(ad.filter(x => !bilir(x)).sort((a, b) => (b.frek || 0) - (a.frek || 0) || b.tier - a.tier).slice(0, 8))).slice(0, adet);
     return { kural: kopfK ? `son parça: ${n.kopf[0]}` : `-${r[0]}`, kopfK, r, ornek };
   }
-  // ---------- artikel kural kartı (15.11, E11): Kern sel.kuralKart (art.lapses ≥ 5) → flaştan önce kural + kanca + aynı kuraldan 3 örnek ----------
-  // ≥ 3 sn açık (KURAL_KART_MS), Devam'la bekleyen flaş (ot.bekleyen) gelir; isim başına günde bir (gs4().kk). Log: art;<id>;…;neu;notiz bicim:kuralKart.
+  // ---------- artikel kural kartı (15.11, E11): artikeli çok karışan isim (Kern sel.kuralKart: art.lapses ≥ 5) → kural + kanca + aynı kuraldan 3 örnek ----------
+  // 5.12 (Tuna: "gösteriyor, hemen sonra soruyor"): kart artık sorudan ÖNCE değil; artikel önce kartsız sorulur (gerçek sınav) ve yalnız
+  // YANLIŞSA cevaptan sonra kart gelir (cevapIsle: ot.kartSonra), ardından soru yok. (19.11–5.12: 48/48 kartın sorusu 0 ara soruyla, 46'sı
+  // doğru ve hepsi hafızaya a3 yazıldı; kartlı isimlerin artikeli kartsız hiç sınanmamıştı.) ≥ 3 sn açık (KURAL_KART_MS); isim başına
+  // günde bir (gs4().kk). Log: art;<id>;…;neu;notiz bicim:kuralKart.
   const KURAL_KART_MS = 3000;
   function frageKuralKart(id) {
     const n = byId[id]; if (!n) return null;
@@ -1060,18 +1068,18 @@
     const a = n.plOnly ? 'pl' : n.art;
     const q = { typ: 'tanit', id, kisa: true, kuralKart: true, kural: ko ? ko.kural : '', ornekIds: ko ? ko.ornek.map(x => x.id) : [], start: now(), kilit: true, kilitT0: now(), kilitMs: KURAL_KART_MS };
     return Object.assign(q, {
-      html: `<div class="q-ust kural-kart"><div class="tur"><span class="yeni">artikel kuralı</span><span>bu ismin artikeli sık karışıyor · önce kurala bak</span></div>
+      html: `<div class="q-ust kural-kart"><div class="tur"><span class="yeni">artikel kuralı</span><span>bu ismin artikeli sık karışıyor · kurala bir bak (bugün yeniden sormayacağım)</span></div>
         <div class="art-band art-${a}">${n.plOnly ? 'die · çoğul' : n.art}</div>
         <div class="tanit-bas"><span class="kelime">${artHTML(n)}</span>${sesBtn(label(id))}<span class="tr">${esc(kurzTr(n.tr))}</span></div>
         ${kural}${ornek}${kancaHTML(id)}</div>
         <div class="q-alt">${devamKilitli(q, 'act', 'tanit-devam')}</div>`,
     });
   }
-  function kuralKartGoster(sel) {
+  function kuralKartGoster(id) {
     const ot = session.ot, gs = gs4(), kk = gs.kk = gs.kk || [];
-    if (!ot || !byId[sel.id] || kk.includes(sel.id)) return false;
-    const kq = frageKuralKart(sel.id); if (!kq) return false;
-    kk.push(sel.id); aktuell = kq; ot.bekleyen = { sel, kart: kq }; render(kq);
+    if (!ot || !byId[id] || kk.includes(id)) return false;
+    const kq = frageKuralKart(id); if (!kq) return false;
+    kk.push(id); aktuell = kq; render(kq);
     return true;
   }
   function artSetKur(q, ergebnis) {
@@ -1080,7 +1088,11 @@
     if (!(q.bicim === 'artikel' || q.bicim === 'artOb') || (q.sel && q.sel.neden === 'artset')) return false;
     const adet = Math.min(3, (ot.boy || 12) - (ot.adim || 0));
     if (adet < 2) return false;
-    const ko = kuralOrnekleri(n, adet, ot.filtre);
+    // 5.12 (doğrulama): "göster → sor": bu turda sorulan, anlamı / artikeli bugün cevaplanan (sonuç paneli artikeli gösterdi), bugün
+    // tanıtılan, hatırlatma ya da kural kartı gösterilen isim mini sete girmez
+    const g4 = Kern.gun4(now()), gor = new Set((ot.gecmis || []).map(x => x.id)), kkL = gs4().kk || [];
+    const taze = id => { const it = S.items[id]; return !(gor.has(id) || kkL.includes(id) || (it && ((it.m && it.m.gun === g4) || (it.art && it.art.gun === g4) || it.rtGun === g4 || (it.tanit && Kern.gun4(it.tanit) === g4)))); };
+    const ko = kuralOrnekleri(n, adet, id => (!ot.filtre || ot.filtre(id)) && taze(id));
     if (!ko) return false;
     const sec = ko.ornek, kural = ko.kural;
     if (sec.length < 2) return false;
@@ -1152,7 +1164,10 @@
     if ((gs.ayir || 0) >= AYIR_GUN) return false;
     const sinir = tag(now() - AYIR_ARA * DAY), son = {};
     for (let i = S.log.length - 1; i >= 0 && i >= S.log.length - 3000; i--) { const e = S.log[i]; if (e.modus === 'ayir' && e.zeit >= sinir) { const [a, b] = String(e.id).split('~'); son[a < b ? a + '~' + b : b + '~' + a] = 1; } }
-    const bilir = id => !!(S.items[id] && !Kern.askidaMi(S.items[id]) && (S.items[id].tanit || S.items[id].a1 || (S.items[id].m && S.items[id].m.S)));
+    // 5.12 (doğrulama): bu turda sorulan, bugün kartı gösterilen / tanıtılan öğe ayır sorusuna girmez ("göster → sor")
+    const g4 = Kern.gun4(now()), gor = new Set((ot.gecmis || []).map(x => x.id));
+    const bilir = id => !!(S.items[id] && !Kern.askidaMi(S.items[id]) && (S.items[id].tanit || S.items[id].a1 || (S.items[id].m && S.items[id].m.S))
+      && !gor.has(id) && S.items[id].rtGun !== g4 && !(S.items[id].tanit && Kern.gun4(S.items[id].tanit) === g4));
     const c = ayirCiftleri().find(p => p.n >= AYIR_N && !son[p.k] && bilir(p.a) && bilir(p.b) && (!ot.filtre || (ot.filtre(p.a) && ot.filtre(p.b))));
     if (!c) return false;
     const [hedef, diger] = Math.random() < 0.5 ? [c.a, c.b] : [c.b, c.a];
@@ -1219,7 +1234,7 @@
     return bsp[0] ? { de: bsp[0], tr: '' } : null;
   }
   // girdi ve odak yok: artikel bandı, lemma + çoğul, tek cümle + Türkçesi, kural çipi; fiilde kalıp (+A) ve Perfekt,
-  // düzensiz fiilde 3 form (formGesehen); varsa kanca. Devam + küçük "Biliyorum, sonra sor" (yoklama YOKLAMA_ARA soru sonra; ön testi
+  // düzensiz fiilde 3 form (formGesehen); varsa kanca. Devam + küçük "Biliyorum · yarın sor" (5.12: ertesi gün ön testle; ön testi
   // bilemediği kelimenin tanıtımında yok: opts.yoklamaDan, 19.11 — az önce sorulup bilinemedi).
   // kisa: uzun süredir görülmeyen öğe (R < 0,35) ya da yarım öğe: hatırlatma
   function frageTanit(id, opts) {
@@ -1254,9 +1269,9 @@
     // S6: kart en az 4 sn (hatırlatma 2,5 sn) ve kelimenin sesi bitene dek açık kalır (kilit render'da kurulur: tanitKilit)
     const q = { typ: 'tanit', id, kisa: !!opts.kisa, yoklamaDan: !!opts.yoklamaDan, start: now(), kilit: true, kilitT0: now(), kilitMs: opts.kisa ? TANIT_KISA_MS : TANIT_MIN_MS };
     return Object.assign(q, {
-      html: `<div class="q-ust"><div class="tur"><span class="yeni">${opts.kisa ? 'hatırlatma' : 'yeni kelime'}</span><span>${opts.kisa ? 'kısa bir bakış, birazdan sorulacak' : 'tanış'}</span></div>
+      html: `<div class="q-ust"><div class="tur"><span class="yeni">${opts.kisa ? 'hatırlatma' : 'yeni kelime'}</span><span>${opts.hatirlat ? 'kısa bir bakış · bu turda sormuyorum (en erken akşam tekrarında ya da yarın)' : opts.kisa ? 'kısa bir bakış · bu turda sormayacağım' : S.einst.ilkSoru === 'yarin' ? 'tanış · bugün sormayacağım, ilk sorusu yarın' : 'tanış · bu turda sormayacağım'}</span></div>
         ${kopf}${chips}${formlar}${satz}${cekim}${kancaHTML(id)}</div>
-        <div class="q-alt">${devamKilitli(q, 'act', 'tanit-devam')}${opts.kisa || opts.yoklamaDan ? '' : '<div class="alt-sira" style="justify-content:center"><button class="btn mini bilmiyorum" data-act="tanit-sor" type="button">Biliyorum, sonra sor</button></div>'}</div>`,
+        <div class="q-alt">${devamKilitli(q, 'act', 'tanit-devam')}${opts.kisa || opts.yoklamaDan ? '' : '<div class="alt-sira" style="justify-content:center"><button class="btn mini bilmiyorum" data-act="tanit-sor" type="button" title="Kartı gördüğün gün sormak ölçmez: yarın tanıtımsız sorarım; bilirsen yeni kelime hakkından düşmez">Biliyorum · yarın sor</button></div>'}</div>`,
     });
   }
   // tam çekim: Präsens (6 kişi), Präteritum, Perfekt; dönüşlüde zamirle
@@ -1313,9 +1328,12 @@
     return _sifat.has(kok) || _sifat.has(kok + 'e') || (/h$/.test(kok) && _sifat.has(kok.slice(0, -1) + 'ch')) || (/[lr]$/.test(kok) && _sifat.has(kok.slice(0, -1) + 'e' + kok.slice(-1)));   // hohes → hoch, dunkle → dunkel, teure → teuer
   };
   // boşluklu cümle; cevabı ele veren parçalar gizli (isimde öndeki artikel / iyelik + sıfat eki, kaynaşmış edat açılır; fiilde edat)
-  function yazBosluk(id, de) {
+  const yazBosluk = (id, de) => { const x = yazBosluk0(id, de); return x ? x.text : null; };
+  // { text, art }: art = boşluktan önce gizlenen belirleyici (isim: der / einer / im …; pruefWort "cümledeki hâli" için), yoksa null
+  function yazBosluk0(id, de) {
     const l = wortLuecke(id, de);
     if (!l || l.n !== 1) return null;
+    let artGizli = null;
     const k = kind(id), a = l.answer.toLowerCase();
     if (!(k === 'n' ? l.answer === byId[id].lemma && !byId[id].plOnly : k === 'v' ? a === vById[id].inf.toLowerCase() : a === wById[id].de.toLowerCase())) return null;
     const toks = l.text.split(' '), i = toks.findIndex(t => t.includes('_____'));
@@ -1327,13 +1345,13 @@
       const sifat = ekli && ((j >= 1 && (ART_RE.test(_temizK(toks[j - 1])) || KAYNAS[_temizK(toks[j - 1]).toLowerCase()])) || sifatMi(_temizK(toks[j])));
       if (sifat) { gizle(j, _temizK(toks[j]).replace(/(e|en|em|er|es)$/, '…')); j--; }
       const c = j >= 0 ? _temizK(toks[j]) : '';
-      if (ART_RE.test(c)) gizle(j, '…');
-      else if (KAYNAS[c.toLowerCase()]) { const e = KAYNAS[c.toLowerCase()]; gizle(j, (/^[A-ZÄÖÜ]/.test(c) ? e[0].toUpperCase() + e.slice(1) : e) + ' …'); }
+      if (ART_RE.test(c)) { artGizli = c; gizle(j, '…'); }
+      else if (KAYNAS[c.toLowerCase()]) { artGizli = c; const e = KAYNAS[c.toLowerCase()]; gizle(j, (/^[A-ZÄÖÜ]/.test(c) ? e[0].toUpperCase() + e.slice(1) : e) + ' …'); }
     } else if (k === 'v') {
       const ps = new Set(vById[id].obj.filter(o => o.p).map(o => o.p.toLowerCase()));
       toks.forEach((t, j) => { const lc = _temizK(t).toLowerCase(); if (j !== i && (ps.has(lc) || (KAYNAS[lc] && ps.has(KAYNAS[lc])))) gizle(j, '…'); });
     }
-    return toks.join(' ');
+    return { text: toks.join(' '), art: artGizli };
   }
   // boşluklu cümlede cevap kelimesi başka yerde açıkça geçiyorsa (… oder sogar mehrere Wohnungen; warme Luft) ipucu cümlesi olmaz (6.11 denetim)
   const lemmaGorunur = (id, text) => { const l = String(lemmaOf(id) || '').replace(/^sich\s+/, '').split(/\s+/)[0]; if (!l || l.length < 3) return false; const k = l.toLowerCase().slice(0, Math.max(3, l.length - 2)); return String(text).toLowerCase().split(/[^\p{L}]+/u).some(w => w.length >= 3 && w.startsWith(k)); };
@@ -1344,8 +1362,10 @@
     const son = (S.ipTur || {})[id], m = kxSay(id), p = satzPool(id);
     // Türkçesiz örnek: fiilde yalnız Goethe örneği (okuma metninde aynı biçim başka anlam olabilir: scheinen), en çok 16 kelime
     const deUygun = x => x.de.split(/\s+/).length <= 16 && (kind(id) !== 'v' || x.quelle === 'Goethe-Wortliste');
+    // 5.12 (denetim: "Wir _____ uns, dass …" → wundern, edat cümlede yokken "edat" yanlışı): edatlı fiilde yalnız edatı içeren (gizlenen) cümle
+    const edatli = kind(id) === 'v' && vById[id].obj.some(o => o.p);
     const aday = tur => (tur === 'trcumle' ? p.own.filter(x => x.tr) : p.extra.filter(deUygun)).filter(x => kxSerbest(m, x.de))
-      .map(x => ({ de: x.de, tr: x.tr, quelle: x.quelle, capraz: x.capraz, text: yazBosluk(id, x.de) })).filter(o => o.text && !lemmaGorunur(id, o.text));
+      .map(x => { const yb = yazBosluk0(id, x.de); return { de: x.de, tr: x.tr, quelle: x.quelle, capraz: x.capraz, text: yb && yb.text, artGizli: yb && yb.art }; }).filter(o => o.text && !lemmaGorunur(id, o.text) && (!edatli || /…/.test(o.text)));
     if (sade) { const x = kxSec(id, aday('trcumle'), null, m); return x ? Object.assign({ tur: 'trcumle', anlam: kurzTr(maskTr(trOf(id), lemmaOf(id))) }, x) : { tur: 'tr', sade: true }; }
     const i0 = IPUCU_TUR.indexOf(son);
     for (const tur of IPUCU_TUR.slice(i0 + 1).concat(IPUCU_TUR.slice(0, i0 + 1))) {
@@ -1371,13 +1391,13 @@
       ipGizli: lv === 0 ? basHarfHTML(n.lemma) : null,
       syn: inp => synTreffer(syn, inp),
       ziel: (n.plOnly ? 'die ' : n.art + ' ') + n.lemma, input: true, placeholder: 'z. B. der Bahnhof',
-      pruef: inp => pruefWort(n, inp),
+      pruef: inp => pruefWort(n, inp, ip.text ? { cumle: ip.text, artGizli: ip.artGizli } : null),
       loesungHTML: () => `${artHTML(n)}${n.plf && !n.plOnly ? ` <span class="soluk">· Pl. die ${esc(n.plf)}</span>` : ''}${ip.de ? `<div class="soluk">${deHTML(ip.de)}</div>` : ''}`,
       erkl: () => [regelHTML(n)].concat((n.bsp || []).slice(0, 1).map(b => 'Örnek: ' + deHTML(b))).filter(Boolean),
     }, ipAlan(ip, n.tr));
   }
   // isim: kelime (yazım hoşgörüsüyle) ve artikel ayrı değerlendirilir → kelime ✓ artikel ✗ = m3 / a1 (fast)
-  function pruefWort(n, inp) {
+  function pruefWort(n, inp, ctx) {
     const art = n.plOnly ? 'die' : n.art, ziel = art + ' ' + n.lemma;
     let t = G.norm(inp).split(' ').filter(Boolean);
     let ekTag = null;
@@ -1402,6 +1422,8 @@
     const kelime = artIn || belirsiz || ayir ? t.slice(1).join(' ') : t.join(' ');
     let r = G.pruefen(kelime, n.lemma, n.alt || [], { lemma: true });
     const ganz = G.pruefen(inp, ziel);
+    // 5.12: -mann isminin -leute çoğulu (der Feuerwehrleute ← der Feuerwehrmann): kelime biliniyor, tekil istenmişti
+    if (r.tip === 'yanlis' && /mann$/.test(n.lemma) && aeEsit(kelime, n.lemma.replace(/mann$/, 'leute'))) r = Object.assign({}, r, { tip: 'cekim', tags: [`çoğul yazdın: tekil ${art} ${n.lemma}`] });
     // doğru isim, yanlış biçim (der Schmerzen → der Schmerz): G.pruefen lemma 'cekim' → fast (m2), artikel ayrıca değerlendirilir
     if (r.tip === 'yanlis') return { urteil: 'falsch', tip: 'yanlis', tags: ['kelime yanlış'], diff: ganz.diff, ziel };
     // doğru çoğul (die Vorurteile): Almancası doğru, yalnız tekil istenmişti → çekim (fast); die çoğulun artikeli, cinsiyet sınanmadı
@@ -1412,8 +1434,25 @@
     if (ekTag && r.tip === 'dogru') r = Object.assign({}, r, { tip: 'yazim', tags: [ekTag] });
     if (artYazim && artIn === art && r.tip === 'dogru') r = Object.assign({}, r, { tip: 'yazim', tags: [artNot] });
     else if (artNot) r = Object.assign({}, r, { tags: (r.tags || []).concat(artNot) });
-    const artikel = n.plOnly || cogul ? null : { sinandi: true, dogru: artIn === art, verilen: artVerilen, dogrusu: art, eksik: !artIn };
-    const artOk = !artikel || artikel.dogru;
+    let artikel = n.plOnly || cogul ? null : { sinandi: true, dogru: artIn === art, verilen: artVerilen, dogrusu: art, eksik: !artIn };
+    // 5.12 (denetim): cümleli soruda (a) boşluktan önce artikel yeri yokken ("Viele _____") artikelsiz cevap artikel hatası değil;
+    // (b) cümlede gizlenen belirleyicinin aynısı yazıldıysa ("in … _____" → der Technologie) cümledeki hâlidir: cinsiyet sınanmadı
+    if (artikel && !artikel.dogru && ctx && ctx.cumle) {
+      const on = String(ctx.cumle).split(/_{3,}/)[0].trim().split(/\s+/).pop() || '';
+      const yeriVar = /…/.test(on) || /^(…|\.\.\.)$/.test(on);
+      const ilk = (t.length > 1 ? t[0] : '').toLowerCase();
+      if (!artVerilen && !belirsiz && !yeriVar) artikel = null;
+      else if (ctx.artGizli && ilk && ilk === String(ctx.artGizli).toLowerCase() && /^(der|den|dem|des)$/.test(ilk)) {
+        artikel = null;
+        r = Object.assign({}, r, { tags: (r.tags || []).filter(x => x !== artNot).concat(`bilgi: cümledeki hâli (${ilk}) · sözlük biçimi ${art} ${n.lemma}`) });
+      }
+    }
+    // 5.12 doğrulama: yalnız çoğul isimde (die Eltern) çoğula uymayan artikel (das / dem / des; cümlesiz soruda der) küçük hata
+    // (artikel hafızası tutulmaz; den / cümlede der çoğulun hâl biçimi)
+    const plArt = n.plOnly && t.length > 1 ? t[0].toLowerCase() : '';
+    const plYanlis = /^(das|dem|des)$/.test(plArt) || (plArt === 'der' && !(ctx && ctx.cumle));
+    if (plYanlis) r = Object.assign({}, r, { tags: (r.tags || []).concat(`artikel ${plArt} → die`) });
+    const artOk = (!artikel || artikel.dogru) && !plYanlis;
     return { urteil: r.tip === 'dogru' && artOk ? 'richtig' : 'fast', tip: r.tip, artikel, tags: r.tags.filter(x => x !== 'groß/klein' || r.tip !== 'dogru'), diff: ganz.diff, ziel };
   }
 
@@ -1428,7 +1467,12 @@
       ipGizli: lv === 0 ? basHarfHTML(w.de) : null,
       ziel: w.de, input: true, placeholder: 'Almanca kelime',
       // 4.12: Türkçesi edatı söylüyorsa ("(von + D: -den)") kelime + edat da doğru (abhängig von, enttäuscht von: falsch sayılıyordu)
-      pruef: inp => G.pruefen(inp, w.de, [w.de.replace(/ … /g, ' ').replace(/…/g, '')].concat((String(w.tr).match(/\((\p{L}+) \+ [ADG]\b/gu) || []).map(m => w.de + ' ' + m.slice(1).split(' ')[0])), { lemma: true }),
+      pruef: inp => {
+        // 5.12: araya virgül / üç nokta (zwar, aber ← zwar … aber) ve ayrı yazım (genau so ← genauso) hata değil
+        let x = String(inp || '').replace(/[,;]|\.{2,}|…/g, ' ').replace(/\s+/g, ' ').trim();
+        if (!/\s/.test(w.de.trim()) && /\s/.test(x) && x.replace(/\s+/g, '').toLowerCase() === w.de.trim().toLowerCase()) x = w.de.trim();
+        return G.pruefen(x, w.de, [w.de.replace(/ … /g, ' ').replace(/…/g, '')].concat((String(w.tr).match(/\((\p{L}+) \+ [ADG]\b/gu) || []).map(m => w.de + ' ' + m.slice(1).split(' ')[0])), { lemma: true });
+      },
       loesungHTML: () => `<b>${esc(w.de)}</b>${ip.de ? `<div class="soluk">${deHTML(ip.de)}</div>` : ''}`,
       erkl: () => (w.bsp || []).slice(0, 1).map(b => 'Örnek: ' + deHTML(b)),
     }, ipAlan(ip, w.tr));
@@ -1448,7 +1492,7 @@
       ipGizli: lv === 0 ? basHarfHTML(v.inf || v.anz) : null,
       ziel: v.anz + (v.obj.length ? ' (' + G.objMuster(v) + ')' : ''), input: true,
       placeholder: preps.length ? 'z. B. warten auf A' : 'Almanca fiil',
-      pruef: inp => pruefAbr(v, inp),
+      pruef: inp => pruefAbr(v, inp, false, ip.text ? { cumle: ip.text } : null),
       loesungHTML: () => `<b>${esc(v.anz)}</b>${v.obj.length ? ` <span class="chip vurgu">${esc(objGoster(v))}</span>` : ''}${ip.de ? `<div class="soluk">${deHTML(ip.de)}</div>` : ''}`,
       erkl: () => [(v.refl === 'D' ? 'Dativ dönüşlü: <b>mir / dir / sich</b>' : v.refl ? 'Dönüşlü fiil: <b>mich / dich / sich / uns / euch</b>' : ''), hallerTR(v)].concat(v.bsp && v.bsp[0] ? ['Örnek: ' + deHTML(v.bsp[0])] : [], [kalipZeile(v.id)]).filter(Boolean),
     }, ipAlan(ip, v.tr));
@@ -1494,6 +1538,59 @@
     return null;
   }
 
+  // 5.12 (denetim: "resmî kurum" → das Amt, "sinirlenmek" → sich ärgern über, "ilaç" → die Medizin düz yanlış sayılıyordu): yakın anlamlı
+  // kelimeler daten/anlamdas.js'te (elle; window.ANLAMDAS = [['Behörde', 'Amt'], …], sözlük biçimi: artikelsiz, sich / edatsız).
+  // Aranan yerine gruptaki başka kelime (yazım / umlaut / çekim hoşgörüsüyle) yazılırsa yanlış sayılmaz: "tekrar dene"; yine
+  // bulunamazsa küçük hata 'eş anlamlı' (not 2). anlamdasBul → eşleşen kelime (gösterim için) | null
+  let _anl = null, _anlZ = null;
+  const anK = x => String(x || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  function anlamdasOf(id, zayif) {
+    if (zayif) {
+      if (!_anlZ) { _anlZ = new Map(); (window.ANLAMDAS_ZAYIF || []).forEach(g => (g || []).forEach(w => { const k = anK(w), m = _anlZ.get(k) || _anlZ.set(k, []).get(k); g.forEach(x => { if (anK(x) !== k && !m.includes(x)) m.push(x); }); })); }
+      let l0 = ''; try { l0 = String(lemmaOf(id) || ''); } catch (e) { return []; }
+      return _anlZ.get(anK(l0.replace(/^sich(\(D\))?\s+/, ''))) || [];
+    }
+    if (!_anl) {
+      _anl = new Map();
+      (window.ANLAMDAS || []).forEach(g => (g || []).forEach(w => { const k = anK(w), m = _anl.get(k) || _anl.set(k, []).get(k); g.forEach(x => { if (anK(x) !== k && !m.includes(x)) m.push(x); }); }));
+      Object.keys(ES_CIFT).forEach(a => ES_CIFT[a].forEach(b => { [[a, b], [b, a]].forEach(([x, y]) => { const m = _anl.get(anK(x)) || _anl.set(anK(x), []).get(anK(x)); if (!m.includes(y)) m.push(y); }); }));
+    }
+    let lem = ''; try { lem = String(lemmaOf(id) || ''); } catch (e) { return []; }
+    return _anl.get(anK(lem.replace(/^sich(\(D\))?\s+/, '').replace(/…/g, ' '))) || [];
+  }
+  function anlamdasBul(id, inp, zayif) {
+    const liste = anlamdasOf(id, zayif); if (!liste.length) return null;
+    const tok = G.norm(String(inp || '').replace(/\+/g, ' ')).replace(/[.,!?;:„“"()…]/g, ' ').split(/\s+/).filter(Boolean);
+    const cek = tok.filter(w => !/^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|sich|a|d|akk|dat)$/i.test(w) && !EDATLAR.includes(w.toLowerCase()));
+    const aday = [...new Set([cek.join(' '), tok.join(' ')].filter(Boolean))];
+    const hedef = String(lemmaOf(id) || '').replace(/^sich(\(D\))?\s+/, '');
+    for (const c of aday) for (const x of liste) {
+      if (anK(c) === anK(x)) return x;
+      if (/\s/.test(c) || /\s/.test(x)) continue;
+      // hedefin kendi biçimi / yazım hatası anlamdaş sayılmaz (önce kendi kontrolü)
+      const kh = G.kelimeSinifi(c, hedef); if (kh && kh !== 'karisma') continue;
+      const k = G.kelimeSinifi(c, x);
+      // yazım hoşgörüsü dar: tek harf, ya da baş ve son harf tutuyorsa (Gesparach → Gespräch; beschaffen ≠ schaffen)
+      if (k === 'yazim' && !(G.yazimUzak(c, x) === 1 || (c[0].toLowerCase() === x[0].toLowerCase() && c.slice(-1) === x.slice(-1)))) continue;
+      if (k && k !== 'karisma') return x;
+    }
+    return null;
+  }
+  // anlamdaş "tekrar dene" hangi sorularda: tek kelime / kalıp yazma, ön test, cümlede boşluk (tam cümle, kök, artikel, metin değil)
+  const ANL_BICIM = new Set(['yaz0', 'yaz', 'yoklama', 'kalip', 'bos0', 'bos']);
+  function synBul(q, input) {
+    if (!q || q.voll || q.artFrage || q.modus === 'stamm' || !q.id) return null;
+    let x = null;
+    try { x = (q.syn && q.syn(input)) || null; } catch (e) { x = null; }
+    if (x || !ANL_BICIM.has(q.bicimSor || q.bicim) || !gueltig(q.id + ':x')) return x;
+    try { x = anlamdasBul(q.id, input); } catch (e) { x = null; }
+    if (!x && /^bos/.test(q.bicimSor || q.bicim || '') && esAnlamli(input, q.id)) x = String(input).trim();
+    // zayıf çift (Erde / Welt): tekrar dene hakkı var, küçük hataya çevrilmez (q.synZayif)
+    if (!x) { try { x = anlamdasBul(q.id, input, true); } catch (e) { x = null; } if (x) q.synZayif = true; }
+    else q.synZayif = false;
+    return x;
+  }
+
   // kalıp sorusunda tam cümle yazıldıysa (12.11, Tuna kalıp yerine cümleyi çeviriyordu): cümleden fiil + edat (+ sich) çıkarılır.
   // Fiilin çekimli / mastar / Partizip biçimi bulunmazsa null (normal kontrol). Ayrılabilen fiilde sondaki önek (melde … an) edat sayılmaz;
   // edattan hemen sonraki zamir (auf mich) dönüşlü zamir sayılmaz; gereken edatlar cümlede varsa öbür edatlar (am Wochenende) yok sayılır.
@@ -1522,7 +1619,9 @@
   }
   // fiil (§4.2): hâl (A/D) yanlış → m2 · edat ya da sich yanlış / eksik → m1 · mastar eki eksik → m3 (+0,7) · yazım → m3 (+0,7)
   // kalip: kalıp sorusu (tam cümle yazıldıysa kalıp cümleden çıkarılır, etiket 'tam cümle')
-  function pruefAbr(v, inp, kalip) {
+  // ctx.cumle (5.12, denetim): cümleli yazma sorusunda dönüşlü zamir cümlede basılıysa (Wir _____ uns …) sich eksikliği, edat cümlede
+  // gizlenmemişse (… yok: zu + mastar yapısı) edat eksikliği hata değil; yanlış edat / fazla sich yine hata
+  function pruefAbr(v, inp, kalip, ctx) {
     if (kalip) {
       const r0 = pruefAbr(v, inp);
       // kalıp tanındıysa (doğru ya da hâl / yazım / mastar küçük hatası) ya da hâl yazıldıysa (bei D, + Akk) cümle değil
@@ -1556,7 +1655,15 @@
       if (cr.tip !== 'yanlis' || mastar) {
         const uPrep = out.map(w => w.toLowerCase()).filter(w => EDATLAR.includes(w) && !coreZl.includes(w));
         const sichU = out.some(w => /^sich$/i.test(w)), sichZ = ZT.includes('sich');
-        if (preps.some(p => !uPrep.includes(p.p)) || uPrep.some(p => !zPrep.has(p))) { tip = 'edat'; tags = [`edat: ${preps.map(p => p.p + ' + ' + (p.k === 'A' ? 'Akk' : 'Dat')).join(', ') || 'edatsız'}`]; }
+        const cm = ctx && ctx.cumle ? String(ctx.cumle).toLowerCase() : '', cmT = cm.split(/[^a-zäöüß…]+/).filter(Boolean);
+        const sichBasili = !!cm && cmT.some(w => KL_REFL.has(w)), edatGizli = !cm || cmT.includes('…');
+        const eksikEdat = preps.some(p => !uPrep.includes(p.p)), yanlisEdat = uPrep.some(p => !zPrep.has(p));
+        const edatSerbest = eksikEdat && !yanlisEdat && !edatGizli, sichSerbest = sichZ && !sichU && sichBasili;
+        if (cm && (edatSerbest || !eksikEdat) && !yanlisEdat && (sichSerbest || sichU === sichZ) && (edatSerbest || sichSerbest)) {
+          tip = mastar ? 'mastar' : cr.tip; tags = mastar ? [] : cr.tags.slice();
+          tags.push('bilgi: sözlük biçimi ' + ziel);
+        }
+        else if (preps.some(p => !uPrep.includes(p.p)) || uPrep.some(p => !zPrep.has(p))) { tip = 'edat'; tags = [`edat: ${preps.map(p => p.p + ' + ' + (p.k === 'A' ? 'Akk' : 'Dat')).join(', ') || 'edatsız'}`]; }
         else if (sichU !== sichZ) { tip = 'donuslu'; tags = [sichZ ? 'sich eksik' : 'sich fazla']; }
         else if (mastar) { tip = 'mastar'; tags = []; }
         else { tip = cr.tip; tags = cr.tags.slice(); }
@@ -1567,11 +1674,13 @@
       const ZT = ziel.split(' '), coreZ = ZT.filter(w => w !== 'sich' && !zPrep.has(w)), coreU = out.filter(w => !/^sich$/i.test(w) && !EDATLAR.includes(w.toLowerCase()));
       const sonU = (coreU[coreU.length - 1] || '').toLowerCase(), sonZ = (coreZ[coreZ.length - 1] || '').toLowerCase();
       if (coreU.length === coreZ.length && sonU.length >= 3 && (sonU + 'n' === sonZ || sonU + 'en' === sonZ)) { tip = 'mastar'; tags = []; }
+      // 5.12: fiilin çekimli biçimi (Könnten ← können, wartet ← warten): kelime doğru, mastar istenmişti
+      else if (coreU.length === coreZ.length && coreU.length && typeof G.aileAyni === 'function' && G.aileAyni(coreU[coreU.length - 1], v.inf)) { tip = 'mastar'; tags = ['mastar: ' + v.inf]; }
     }
     if (['dogru', 'yazim', 'umlaut', 'mastar'].includes(tip)) {
       preps.forEach(p => { if (kas[p.p] && kas[p.p] !== p.k) { tip = 'hal'; tags.push(`hâl: ${p.p} + ${p.k === 'A' ? 'Akk' : 'Dat'}`); } });
     }
-    const urteil = tip === 'dogru' ? 'richtig' : ['yazim', 'umlaut', 'mastar', 'hal', 'cekim'].includes(tip) ? 'fast' : 'falsch';
+    const urteil = tip === 'dogru' ? 'richtig' : ['yazim', 'umlaut', 'mastar', 'hal', 'cekim', 'karisma'].includes(tip) ? 'fast' : 'falsch';
     return { urteil, tip, tags, diff: ganz.diff, ziel };
   }
 
@@ -1650,7 +1759,9 @@
       const n = byId[id], ls = [n.lemma, n.plf].filter(Boolean);
       // dişil türev (Chef → Chefin, Lehrer → Lehrerin, Cousin → Cousine) başka kelimedir: boşluk olmaz
       const disil = (c, l) => c !== n.plf && (c === l + 'in' || (/in$/.test(l) && c === l + 'e'));
-      const ok = c => ls.some(l => c === l || (c.startsWith(l) && c.length - l.length <= 2 && !disil(c, l)));
+      // 5.12: -er'li kişi türevi (Politik → Politiker, Musik → Musiker) başka kelimedir (çoğulu -er olan isim plf'ten eşleşir: Kinder)
+      const kisi = (c, l) => c !== n.plf && !(n.plf && c.startsWith(n.plf)) && (c === l + 'er' || c === l + 'ern' || c === l + 'ers');
+      const ok = c => ls.some(l => c === l || (c.startsWith(l) && c.length - l.length <= 2 && !disil(c, l) && !kisi(c, l)));
       const i = toks.findIndex(t => ok(clean(t)));
       return i < 0 ? null : bosalt([[i, i]]);
     }
@@ -1783,10 +1894,30 @@
     const cogul = String(n.plf || '').split('/').map(x => x.trim()).filter(Boolean).flatMap(x => [x, /[ns]$/.test(x) ? x : x + 'n']).map(lk);
     return [].concat(tekil.includes(lk(c)) || !cogul.includes(lk(c)) ? [n.art] : [], cogul.includes(lk(c)) ? ['Pl'] : []);
   }
-  function ifadeBosPruef(id, inp, cevap, cumle) {
+  // 5.12 (denetim K1): cümlenin kabul edilen alternatifleri (x.alts) boşlukta da geçerli: alternatif cümle boşluğun önü ve arkasıyla aynıysa
+  // ortadaki parça (en çok 3 kelime) boşluğun ikinci doğru cevabıdır (unterschrieben / unterzeichnet); başka yerde ayrılan alternatif sayılmaz
+  function bosAlts(cumle, cevap, alts) {
+    const p = String(cumle || '').split('_____');
+    if (p.length !== 2 || !alts || !alts.length) return [];
+    // kelime kelime: boşluktan önceki ve sonraki kelimeler alternatifte aynen durmalı (harf harf değil: "Mein _____" ≠ "Meine Cousine")
+    const tk = x => G.norm(String(x)).replace(/[.,!?;:]/g, ' ').split(/\s+/).filter(Boolean), esit = (a, b) => a.length === b.length && a.every((w, i) => w.toLowerCase() === b[i].toLowerCase());
+    const on = tk(p[0]), ark = tk(p[1]), c = tk(cevap).map(w => w.toLowerCase()), out = [];
+    alts.forEach(a => {
+      const t = tk(a), k = t.length - on.length - ark.length;
+      if (k < 1 || k > 3 || !esit(t.slice(0, on.length), on) || !esit(ark.length ? t.slice(-ark.length) : [], ark)) return;
+      const orta = t.slice(on.length, on.length + k);
+      // asıl cevabı içeren uzun biçim (der Erlaubnis, Art und Weise) alternatif değil: artikel + isim kuralı ayrıca var
+      if (orta.some(w => c.includes(w.toLowerCase()))) return;
+      const o = orta.join(' ');
+      if (!out.includes(o)) out.push(o);
+    });
+    return out;
+  }
+  function ifadeBosPruef(id, inp, cevap, cumle, alts) {
     const w = kind(id) === 'w' ? wById[id] : null, cok = !!w && /[\s…]/.test(w.de.trim());
     const temiz = cok ? String(inp).replace(/\s*(…|\.\.\.)\s*/g, ' ').trim() : inp;
-    const r = G.bosPruef(temiz, cevap, null, cumle ? { cumle, art: bosArt(id, cevap) } : null);
+    const ba = bosAlts(cumle, cevap, alts);
+    const r = G.bosPruef(temiz, cevap, ba.length ? ba : null, cumle ? { cumle, art: bosArt(id, cevap) } : null);
     if (!cok || r.urteil !== 'falsch') return r;
     const tk = s => G.norm(String(s)).toLowerCase().replace(/[.,!?;:]/g, ' ').split(/\s+/).filter(Boolean);
     const u = tk(temiz), ifade = new Set(tk(w.de.replace(/…/g, ' '))), c = tk(cevap);
@@ -1803,7 +1934,7 @@
         ${lv === 0 && hinweisHTML ? ipGizliYer('İpucu: kelime') : ''}${l.n > 1 ? '<div class="soluk">2 boşluk: sırayla, aralarına boşluk koyarak yaz.</div>' : ''}`,
       ziel: l.answer, input: true, placeholder: 'boşluktaki kelime(ler)', kontext: x.de, modus, lvGercek: Math.min(lv, 1),
       ipGizli: lv === 0 && hinweisHTML ? `<div class="chips">${hinweisHTML}</div>` : null,
-      pruef: inp => ifadeBosPruef(id, inp, l.answer, l.text),
+      pruef: inp => ifadeBosPruef(id, inp, l.answer, l.text, x.alts),
       loesungHTML: () => deHTML(x.de),
       erkl: () => [`${deItemHTML(id)}: ${esc(trOf(id))}`],
       frageText: l.text,
@@ -1989,19 +2120,39 @@
     if (v.pre && t.length > 1 && t[t.length - 1].toLowerCase() === v.pre) t = t.slice(0, -1);   // ayrılan önek (fährt … ab) yazıldıysa
     const ht = G.norm(hedef).split(' ').filter(w => w && !/^sich$/i.test(w));
     // yazım / umlaut farkı ancak yazılan sözlükte başka bir biçim değilse küçük hata (fährst ← fährt, konnte ← könnte: başka biçim → yanlış)
-    const tags = [], derece = (r, u) => {
+    // 5.12 (denetim d9; Tuna: "1 harf yanlış diye hata veriyor"): kökte sınanan şey kökün ünlüsü ve Partizip eki (-en / -t). Bunlar tutuyorsa
+    // küçük hata: Partizip + sıfat eki (gebrachten ← gebracht: 'fazla ek'), eksik ge- (wandt ← gewandt), gerçek biçim olmayan tek harf
+    // kayması (durfter ← durfte). Sıkı kalanlar: mastar kökünün ünlüsüyle yazmak (geschreiben ← geschrieben, fahr ← fährt: 'ünlü değişimi'),
+    // -en ↔ -t eki (gewenden ← gewendet, gefundet ← gefunden), sözlükteki başka biçim (gabt, durften, gewunden).
+    const kokInf = (() => { const b = String(v.base || v.inf || '').replace(/^sich\s+/, '').toLowerCase(), k = (v.pre && b.startsWith(v.pre) ? b.slice(v.pre.length) : b).replace(/e?n$/, ''); return k.length >= 3 ? k : ''; })();
+    const unluYok = (w, h) => !!kokInf && w.includes(kokInf) && !h.includes(kokInf);
+    const ekKok = x => x.replace(/(en|et|n|t)$/, ''), ekDegisti = (w, h) => w !== h && ekKok(w) === ekKok(h) && /(en|n)$/.test(w) !== /(en|n)$/.test(h);
+    const tags = [], derece = (r, u, hStr) => {
       if (r.tip === 'dogru') return 0;
-      if (r.tip !== 'yazim' && r.tip !== 'umlaut') return 2;
-      const w = String(u || '').toLowerCase();
-      if (w && ht.join(' ').toLowerCase() !== w && (K2_BICIM.has(w) || (r.tip === 'yazim' && !/\s/.test(w) && lexSet().has(w)))) { if (K2_BICIM.has(w)) tags.push('biçim karıştı: Konjunktiv II'); return 2; }
-      return 1;
+      const w = String(u || '').toLowerCase(), h = String(hStr || ht.join(' ')).toLowerCase(), tekKelime = !!w && !/\s/.test(w) && !/\s/.test(h);
+      if (r.tip === 'yazim' || r.tip === 'umlaut') {
+        if (w && ht.join(' ').toLowerCase() !== w && (K2_BICIM.has(w) || (r.tip === 'yazim' && !/\s/.test(w) && lexSet().has(w)))) { if (K2_BICIM.has(w)) tags.push('biçim karıştı: Konjunktiv II'); return 2; }
+        if (r.tip === 'yazim' && tekKelime && (unluYok(w, h) || ekDegisti(w, h))) { tags.push(unluYok(w, h) ? 'ünlü değişimi' : 'Partizip eki'); return 2; }
+        // 5.12 doğrulama: kökte umlaut da sınanan ünlüdür: mastarın ünlüsüyle yazmak (fahrt ← fährt; gebt ← gibt gibi yanlış) ya da olmayan
+        // umlautu eklemek (gedürft ← gedurft) yanlış. Kökün kendi umlautunu düşürmek (gehort ← gehört: klavye) küçük hata kalır.
+        if (r.tip === 'umlaut' && tekKelime && (unluYok(w, h) || [...w].some((c, i) => /[äöü]/.test(c) && h[i] && !/[äöü]/.test(h[i])))) { tags.push('ünlü değişimi'); return 2; }
+        return 1;
+      }
+      if (!tekKelime) return 2;
+      const p2Soru = tur !== 'fin';
+      if (p2Soru && new RegExp('^' + h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(e|en|er|es|em)$').test(w)) { tags.push('fazla ek'); return 1; }
+      if (lexSet().has(w) || K2_BICIM.has(w) || unluYok(w, h) || ekDegisti(w, h)) return 2;
+      const on = v.pre && h.startsWith(v.pre + 'ge') ? v.pre : '';
+      if (p2Soru && h.startsWith(on + 'ge') && w === on + h.slice(on.length + 2) && w.length >= 4) { tags.push('ge- eksik'); return 1; }
+      if (h.length >= 5 && G.yazimUzak(w, h) === 1) return 1;
+      return 2;
     };
     let yanlis = 0, govde = t;
     if (tur === 'perf') {
       const hAux = ht[0].toLowerCase(), hP2 = ht.slice(1).join(' ');
       const uAux = t[0] && auxLemma(t[0].toLowerCase()) ? t[0].toLowerCase() : null;
       govde = uAux ? t.slice(1) : t;
-      yanlis = derece(G.pruefen(govde.join(' '), hP2, [], { lemma: true }), govde.join(' '));
+      yanlis = derece(G.pruefen(govde.join(' '), hP2, [], { lemma: true }), govde.join(' '), hP2);
       if (yanlis) tags.push(`Partizip: ${hP2}`);
       if (!uAux) { yanlis = Math.max(yanlis, 1); tags.push(`yardımcı fiil eksik: ${hAux}`); }
       else if (uAux !== hAux && !(auxAlt && auxLemma(uAux) === auxAlt && auxLemma(hAux) !== auxAlt)) {
@@ -2264,7 +2415,7 @@
     // fast 'çekim', başına artikel → fast 'fazla artikel' (isimde de fiilde de en çok küçük hata), başka kelime (Zugx, Zucker) → yanlış;
     // ae / oe / ue / ss tam doğru, umlaut eksik → 'umlaut'; isim küçük harfle (artikel atılmış hâliyle bakılır) → fast 'büyük harf'
     let r = leer ? { urteil: 'falsch', tags: ['boş / rastgele'] } : bosA(input, l.form, null, l.id);
-    if (!leer && r.urteil === 'falsch') { const r2 = uPruef(input, l.form, null, l.id); if (r2.cekim) r = { urteil: 'fast', tip: 'cekim', tags: ['çekim'] }; else if (r2.esAnlam) r = { urteil: 'fast', tip: 'cumleYapi', tags: ['eş anlamlı'] }; }
+    if (!leer && r.urteil === 'falsch') { const r2 = uPruef(input, l.form, null, l.id); if (r2.cekim) r = { urteil: 'fast', tip: 'cekim', tags: ['çekim'] }; else if (r2.karisma) r = { urteil: 'fast', tip: 'karisma', tags: [r2.hinweis] }; else if (r2.esAnlam) r = { urteil: 'fast', tip: 'cumleYapi', tags: ['eş anlamlı'] }; }
     // yanlışta "artikel/çekim" (ilk üç harfi aynı başka kelime: Zugx) yanıltıcı: farklı kelime
     if (!leer && r.urteil === 'falsch') { const t2 = (r.tags || []).filter(x => !['artikel/çekim', 'yazım', 'umlaut/ß', 'groß/klein'].includes(x)); r = Object.assign({}, r, { tags: t2.length ? t2 : ['farklı'] }); }
     q.erg[q.i] = { urteil: r.urteil, input };
@@ -2581,13 +2732,17 @@
   const U_ART = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines) /;
   function uPruef(eingabe, ziel, alts, id) {
     const r = uPruef0(eingabe, ziel, alts);
+    // 5.12 (denetim): cümle başındaki küçük harfli kelime (manche ← Manche) hata değil; isimde küçük harf küçük hata kalır
+    if (r.u === 'fast' && r.hinweis === 'büyük/küçük harf' && id && kind(id) !== 'n' && !/^[A-ZÄÖÜ]/.test(lemmaOf(id) || '')) return { u: 'richtig', hinweis: '' };
+    // sözlük biçimi (artikel + isim) boşlukta da doğru, artikel ismin cinsiyetine uyuyorsa
+    if (r.u === 'fast' && r.fazlaArt && id && kind(id) === 'n') { const a = bosArt(id, ziel), ad = String(eingabe || '').trim().split(/\s+/)[0]; if (a && G.artUyar && G.artUyar(a, ad)) return { u: 'richtig', hinweis: '' }; }
     if (r.u !== 'falsch' || !id) return r;
     const w = String(eingabe || '').trim();
     if (w.length >= 3 && !/\s/.test(w)) {
       const fi = formIdx(), bul = fi.get(w) || fi.get(w.toLowerCase()) || fi.get(w.charAt(0).toUpperCase() + w.slice(1));
       if (bul === id) return { u: 'fast', hinweis: 'çekim: ' + ziel, cekim: true };
     }
-    if (esAnlamli(w, id)) return { u: 'fast', hinweis: 'eş anlamlı: ' + ziel, esAnlam: true };
+    if (esAnlamli(w, id) || anlamdasBul(id, w)) return { u: 'fast', hinweis: 'eş anlamlı: ' + ziel, esAnlam: true };
     return r;
   }
   // 15.11 (D10): metin boşluğunda geçerli eş anlamlı (warm yerine heiß, Änderung yerine Veränderung) küçük hata, anlam hafızası çökmesin.
@@ -2646,6 +2801,7 @@
         if (k === 'umlaut') return { u: 'fast', hinweis: 'umlaut: ' + ziel, umlaut: true };
         if (k === 'yazim') return { u: 'fast', hinweis: 'yazım: ' + ziel };
         if (k === 'cekim') return { u: 'fast', hinweis: 'çekim: ' + ziel, cekim: true };
+        if (k === 'karisma') return { u: 'fast', hinweis: `karışma: „${w1}“ başka kelime`, karisma: true };
       }
       if (![ziel].concat(alts || []).some(c0 => /\s/.test(String(c0).trim()))) return { u: 'falsch', hinweis: '' };
     }
@@ -3064,7 +3220,7 @@
         if (r.u === 'fast' && r.hinweis === 'büyük/küçük harf' && b.ti === 0) r = { u: 'richtig', hinweis: '' };
         // 15.11: fazla artikel (die Luft) yazım değil: cumleFast (m3, 'yazım' etiketi eklenmez; G.bosPruef ile aynı);
         // eş anlamlı (warm yerine heiß): küçük hata m2 (Kern tipi cumleYapi: m2 fast, etiket eklemez; etiket 'eş anlamlı: …')
-        const tip = !w ? 'bilmiyorum' : r.u === 'richtig' ? 'dogru' : r.u === 'fast' ? (r.cekim ? 'cekim' : r.umlaut ? 'umlaut' : r.fazlaArt ? 'cumleFast' : r.esAnlam ? 'cumleYapi' : 'yazim') : 'yanlis';
+        const tip = !w ? 'bilmiyorum' : r.u === 'richtig' ? 'dogru' : r.u === 'fast' ? (r.cekim ? 'cekim' : r.karisma ? 'karisma' : r.umlaut ? 'umlaut' : r.fazlaArt ? 'cumleFast' : r.esAnlam ? 'cumleYapi' : 'yazim') : 'yanlis';
         if (r.esAnlam) (q.esAnlam = q.esAnlam || {})[i] = w;
         const satz = (q.saetze[b.si] || {}).satz || '';
         const qq = { id: b.id, sel: { b: 3 }, bicim: 'metin', typ: Kern.eskiTur(b.id, 'metin'), antwort: w, ziel: b.form, frageText: satz.replace(b.form, '_____'), modus: 'luecke' };
@@ -3454,9 +3610,9 @@
     if (session.modus === 'cumle') { aktuell = { typ: 'cumle' }; Cumle.yenile(); Cumle.render(); tastatur(); return; }
     const m = session.modus;
     if (!session.tur || session.tur.bitti) { turBaslat(); session.tur.mod = m; }
-    // 19.11: tur biterken partinin kalan kartları (ön testi bilemediği kelimenin tanıtımı) ve "Biliyorum, sonra sor" denen kelime yarım kalmaz
+    // 19.11: tur biterken partinin kalan kartları (ön testi bilemediği kelimenin tanıtımı) yarım kalmaz; 5.12: artikel kural kartı da
     const sonda = turBitti(), ot0 = session.ot;
-    if (sonda && !(ot0 && ((ot0.tanitSira || []).length || ertHazir('son') >= 0))) { turSonuRender(); return; }
+    if (sonda && !(ot0 && ((ot0.tanitSira || []).length || ot0.kartSonra))) { turSonuRender(); return; }
     hinweisRender();
     $('#durum-satiri').innerHTML = '';
     if (m === 'paket') {
@@ -3467,22 +3623,20 @@
     const ot = session.ot;
     // partinin sıradaki tanıtım / yoklama kartı
     if (ot.tanitSira && ot.tanitSira.length) { tanitGoster(); return; }
-    // tanıtımda "Biliyorum, sonra sor" denen öğe: sırası geldiyse (tur biterken hemen) tanıtımsız yoklama
-    if (ertYoklama(sonda ? 'son' : 0)) return;
+    // 5.12: artikeli çok karışan ismin (sel.kuralKart) artikel sorusu yanlış cevaplandı: kural kartı şimdi (cevaptan sonra; ardından soru yok)
+    if (ot.kartSonra) { const kid = ot.kartSonra; ot.kartSonra = null; if (kuralKartGoster(kid)) return; }
     if (sonda) { turSonuRender(); return; }
-    // yeniden tanıtılan öğenin bekleyen sorusu: yalnız o tanıtım kartının hemen ardından (14.11: kart başka soruyla değiştiyse —
-    // test soruGoster, bölüm değişimi — bayat seçim sonraki zeige'de oturum kuyruğunun (artset, ayır, yanlış tekrarı) önüne geçiyordu)
-    if (ot.bekleyen) { const s = ot.bekleyen; ot.bekleyen = null; if (s.kart === aktuell) { const q = frage(s.sel); if (q) { aktuell = q; render(q); return; } } }
     for (let i = 0; i < 5; i++) {
       const sel = sec();
       if (sel.tur === 'parti') { partiKur(sel); tanitGoster(); return; }
       if (sel.tur === 'metin') { ot.metin = true; const q = metinKur(sel); if (q) { aktuell = q; render(q); return; } continue; }
       if (sel.tur === 'gram') { const q = gramTurFrage(sel); if (q) { aktuell = q; gramTurRender(q); return; } ot.gramYok = true; continue; }
-      if (sel.tur === 'bitti') { if (ertYoklama('hemen')) return; return leerGoster(sel); }   // soracak başka şey yok: ertelenen kelime şimdi
-      // uzun süredir görülmeyen (R < 0,35): önce kısa yeniden tanıtım
-      if (sel.yenidenTanit && sel.tur === 'm') { aktuell = frageTanit(sel.id, { kisa: true }); ot.bekleyen = { sel, kart: aktuell }; render(aktuell); return; }
-      // 15.11 (E11): artikeli çok karışan isim (Kern sel.kuralKart): önce kural kartı (isim başına günde bir), Devam'la flaş
-      if (sel.kuralKart && sel.tur === 'art' && kuralKartGoster(sel)) return;
+      if (sel.tur === 'bitti') return leerGoster(sel);
+      // 5.12 "göster → sor" kuralı: hatırlatma kartı (uzun süredir görülmeyen R < 0,35 / zayıf çekirdek / takılan) yalnız karttır;
+      // öğe bugün sorulmaz (Kern: it.rtGun), sorusu ertesi gün kartsız gelir
+      if (sel.tur === 'hatirlat') { aktuell = Object.assign(frageTanit(sel.id, { kisa: true, hatirlat: true }), { hatirlat: sel }); render(aktuell); return; }
+      // "Biliyorum · yarın sor" denen kelime (Kern: it.iddia): ertesi gün tanıtımsız ön test; bilemezse tanıtım kartı (cevapIsle)
+      if (sel.tur === 'iddia') { ot.tanitSira = [{ id: sel.id, yoklama: true, iddia: true }]; ot.partiIds = []; tanitGoster(); return; }
       const q = frage(sel);
       if (q) { aktuell = q; render(q); return; }
       // bu öğeden soru üretilemedi: aralık kuralıyla bu turda yeniden seçilmesin
@@ -3490,19 +3644,19 @@
     }
     leerGoster({ tur: 'bitti' });
   }
-  // "Biliyorum, sonra sor" ile ertelenenler (ot.yoklamaErt): tanıtılmış / hafızaya girmiş olan atılır. mod 0: sırası gelen (adım ≥ at);
-  // 'son' (tur boyu doldu): en az ERT_MIN cevap önce ertelenmiş olan hemen, daha yenisi bırakılır (kelime yeni kalır: sonraki partide ön testle);
-  // 'hemen' (soracak başka şey kalmadı): beklemeden — tur "şimdilik bu kadar" diye bitip kelime kaybolmasın. Dönen: sorulacak sıra (yoksa −1)
-  function ertHazir(mod) {
-    const ot = session.ot; if (!ot || !ot.yoklamaErt || !ot.yoklamaErt.length) return -1;
-    const n = session.tur ? session.tur.n : 0, adim = ot.adim || 0;
-    ot.yoklamaErt = ot.yoklamaErt.filter(x => { const it = S.items[x.id]; return !(it && (it.tanit || (it.m && it.m.S))) && !(mod === 'son' && x.at > adim && n - (x.n0 || 0) < ERT_MIN); });
-    return ot.yoklamaErt.findIndex(x => mod || x.at <= adim);
+  // 5.12: bugün tanıtılıp ilk sorusu sonraya bırakılan kelimeler (az önce görüleni sormak ezber değil: başka turda ve ≥ 10 dk sonra, yoksa yarın)
+  function ilkBilgi() {
+    const d = Kern.ilkDurum(S, now()); if (!d.bugun) return '';
+    const sa = t => { const x = new Date(t); return String(x.getHours()).padStart(2, '0') + ':' + String(x.getMinutes()).padStart(2, '0'); };
+    return ` Bugün tanıştığın ${d.bugun} kelimeyi bilerek bekletiyorum (az önce gördüğünü sormak ezber olmaz): ilk sorusu ${d.enErken != null ? (d.enErken > now() ? saatEk(sa(d.enErken), 'dan') + ' sonraki turda' : 'bir sonraki turda') + ', bugün dönmezsen yarın' : 'yarın'}.`;
   }
-  function ertYoklama(mod) {
-    const i = ertHazir(mod); if (i < 0) return false;
-    const ot = session.ot, x = ot.yoklamaErt.splice(i, 1)[0];
-    ot.partiIds = []; aktuell = Object.assign(frageYoklama(x.id, 'tanit'), { start: now() }); render(aktuell); return true;
+  // Türkçe ek saatin okunuşuna göre: "08:10" → 08:10'dan / 08:10'da, "08:05" → 'ten / 'te, "13:00" → 'ten (on üç), "08:40" → 'tan (kırk)
+  function saatEk(hhmm, ek) {
+    const p = String(hhmm).split(':').map(Number), n = p[1] ? p[1] : p[0];
+    const BIR = ['', 'e', 'e', 'E', 'E', 'E', 'a', 'e', 'e', 'a'];   // bir iki üç dört beş altı yedi sekiz dokuz (büyük harf: sert ünsüzle biter)
+    const ON = { 0: 'a', 10: 'a', 20: 'e', 30: 'a', 40: 'A', 50: 'e' };   // sıfır on yirmi otuz kırk elli
+    const k = (n % 10 ? BIR[n % 10] : ON[n]) || 'e';
+    return hhmm + "'" + (k === 'E' || k === 'A' ? 't' : 'd') + k.toLowerCase() + (ek === 'dan' ? 'n' : '');
   }
   // sırada soru yok: turda cevap varsa tur sonu ("şimdilik bu kadar" + günde bir "+3 yeni"), yoksa boş ekran
   function leerGoster(sel) {
@@ -3516,7 +3670,7 @@
     else if (m === 'aksam') msg = `<div class="buyuk">Akşam tekrarı: şimdilik bu kadar</div><div class="soluk">Sabah öğrendiklerinin hepsini bu akşam sordum. Yarın sabah görüşürüz.</div><div class="sira"><button class="btn" data-git="ana" type="button">Ana sayfa</button></div>`;
     else if (m === 'paket') msg = `<div class="buyuk">Şu an paket tekrarı yok.</div><div class="soluk">${PAKETE.some(p => !S.pakete[p.id]) ? 'Yeni paket yarın açılır.' : 'Claude\'a "yeni paket yaz" de; zayıf kelimelerinden yeni sahneler yazar.'} Sıradaki: ${naechsteFaelligkeit()}.</div><div class="sira"><button class="btn" data-git="ana" type="button">Ana sayfa</button></div>`;
     else msg = `<div class="buyuk">${esc(MODI[m].ad)}: şimdilik bu kadar</div>
-        <div class="soluk">Bu bölümde şu an sırası gelen kelime yok. Sıradaki tekrar: ${naechsteFaelligkeit()}.</div>
+        <div class="soluk">Bu bölümde şu an sırası gelen kelime yok. Sıradaki tekrar: ${naechsteFaelligkeit()}.${ilkBilgi()}</div>
         <div class="sira">${teklif ? '<button class="btn ana" data-act="ek-yeni" type="button">+3 yeni kelime <kbd>Enter</kbd></button>' : ''}<button class="btn" data-git="ana" type="button">Ana sayfa</button></div>`;
     kart.innerHTML = `<div class="bos">${msg}</div>`;
     tastatur();
@@ -3534,7 +3688,7 @@
   }
   function tanitGoster() {
     const ot = session.ot, x = ot.tanitSira[0];
-    aktuell = x.yoklama ? Object.assign(frageYoklama(x.id, 'parti'), { start: now() }) : frageTanit(x.id, { kisa: !!(S.items[x.id] && S.items[x.id].yarim && S.items[x.id].seit && !S.items[x.id].tanit), yoklamaDan: !!x.yoklamaDan });
+    aktuell = x.yoklama ? Object.assign(frageYoklama(x.id, x.iddia ? 'iddia' : 'parti'), { start: now() }) : frageTanit(x.id, { kisa: !!(S.items[x.id] && S.items[x.id].yarim && S.items[x.id].seit && !S.items[x.id].tanit), yoklamaDan: !!x.yoklamaDan });
     render(aktuell);
   }
   // tanıtım bitti: öğe kaydı (kotaya sayılır; yarım öğe sayılmaz), 'yeni;neu' satırı; parti bittiyse mini sorular kuyruğa
@@ -3547,9 +3701,18 @@
         notiz: `bicim:kuralKart${q.kural ? ' | kural:' + q.kural : ''}${q.ornekIds.length ? ' | örnek:' + q.ornekIds.join(',') : ''}${KANCA[id] ? ' | kanca' : ''} | sek:${Math.round((t - q.start) / 1000)}` });
       zeige(); return;
     }
-    if (q.kisa && !(ot.tanitSira && ot.tanitSira.length && ot.tanitSira[0].id === id)) { zeige(); return; }   // yeniden tanıtım: bekleyen soru
-    const it = S.items[id], yarim = !!(it && it.yarim && !it.tanit);
+    if (q.kisa && !(ot.tanitSira && ot.tanitSira.length && ot.tanitSira[0].id === id)) {
+      // hatırlatma kartı: yalnız kart (5.12; soru ertesi gün kartsız). Log: akt;hatirlat:<öğe>
+      const hs = q.hatirlat || {};
+      logEintrag({ modus: 'akt', id: 'hatirlat:' + id, item: label(id), frage: 'hatırlatma kartı', antwort: '', ergebnis: 'gosterildi', loesung: trOf(id),
+        notiz: `kaynak:${hs.kaynak || ''}${hs.R != null ? ' | R:' + f2(hs.R) : ''}${KANCA[id] ? ' | kanca' : ''} | sek:${Math.round((t - q.start) / 1000)}` });
+      save(); zeige(); return;
+    }
+    // yarım: listeden / okumadan eklenmiş ya da tanıtılıp hiç sorulmadan süresi dolmuş (5.12: Kern.yeniSira onu yarım sayar; yeniden
+    // tanıtım kotadan düşmez, günlük yarım sınırına sayılır: yarimGun)
+    const it = S.items[id], yarim = !!(it && it.yarim && !(it.m && it.m.S));
     const yeni = S.items[id] = Object.assign(it || { seit: t, quelle: session.modus }, { tanit: t, yarim: 1 });
+    delete yeni.iddia;
     if (yarim) yeni.yarimGun = g; else yeni.yeni4 = g;
     if (session.tur) session.tur.neu.push(id);
     const d = heute(); if (kind(id) === 'v') d.neuV = (d.neuV || 0) + 1; else d.neuN = (d.neuN || 0) + 1;
@@ -3565,20 +3728,17 @@
     save();
     if (!sessiz) zeige();
   }
-  // "Biliyorum, sonra sor": kelime ekranda göründüğü için yoklama hemen açılmaz (gördüğünü yazmak bilmek değil);
-  // tanıtım kaydedilmez, öğe partiden çıkar ve YOKLAMA_ARA soru sonra tanıtımsız sorulur. Yanlışsa tanıtım o zaman gelir.
-  // Tur o kadar sürmezse öğe yeni kalır (sonraki partide yeniden gelir).
-  // 19.11 (Tuna: "Biliyorum, sonra sor deyince atıyor, sonra tekrar aynısı oluyor"): 8 soruluk erteleme 12'lik turda neredeyse hiç
-  // sırasına gelmiyordu; tekrar sırası boşken tur hemen "şimdilik bu kadar" diye bitiyor (kelime sorulmadan kayboluyordu) ve kelime yeni
-  // kaldığı için aynı turun sonraki partisinde yine tanıtılıyordu. Şimdi: 5 soru sonra; ertelenen kelime bu turda partiye girmez
-  // (sec: ot.filtre); soracak başka şey kalmayınca hemen, tur boyu dolunca en az ERT_MIN cevap önce ertelenmişse sorulur (ertHazir).
-  const YOKLAMA_ARA = 5, ERT_MIN = 2;
+  // "Biliyorum · yarın sor" (5.12; eskiden 5 soru sonra aynı turda ön test: kelime az önce kartta görülmüştü): kelime tanıtılmış sayılmaz
+  // (kotadan düşmez), `iddia` işaretiyle bekler; en erken ERTESİ GÜN tanıtımsız ön testle sorulur (Kern.sec tur 'iddia'). Bilirse
+  // "zaten biliyordun" (S 8,3, hakkından düşmez); bilemezse tanıtım kartı gelir ve normal yeni kelime olur. Log: yeni;<öğe>;…;iddia.
   function tanitSor() {
     const q = aktuell; if (!q || q.typ !== 'tanit' || q.kisa || q.yoklamaDan) return;
     const ot = session.ot;
     if (!ot || !ot.tanitSira || !ot.tanitSira.length || ot.tanitSira[0].id !== q.id) return;
-    (ot.yoklamaErt = ot.yoklamaErt || []).push({ id: q.id, at: (ot.adim || 0) + YOKLAMA_ARA, n0: session.tur ? session.tur.n : 0 });
-    session.notCip = 'tamam, birazdan soracağım';
+    const t = now(), it = S.items[q.id];
+    S.items[q.id] = Object.assign(it || { seit: t, quelle: session.modus }, { tanit: t, iddia: 1 });
+    logEintrag({ modus: 'yeni', id: q.id, item: label(q.id), frage: 'tanıtım', antwort: '', ergebnis: 'iddia', loesung: trOf(q.id), notiz: `basamak:B0 | bicim:tanit | not:- | biliyorum | sek:${Math.round((t - q.start) / 1000)}` });
+    session.notCip = `${label(q.id)}: tamam, yarın tanıtımsız soracağım`;   // çip sonraki kartın üstünde görünür: hangi kelime olduğu yazsın
     partiIlerle();
   }
 
@@ -3699,9 +3859,11 @@
     const info = [];
     const s = q.sel || {};
     if (session.notCip) { info.push(`<span class="chip vurgu">${esc(session.notCip)}</span>`); session.notCip = null; }
-    if (s.neden === 'ikinci') info.push('<span class="chip vurgu">bugün öğrendin: hatırla</span>');
-    else if (s.neden === 'mini') info.push('<span class="chip vurgu">az önce tanıştın</span>');
-    else if (s.neden === 'yanlis') info.push('<span class="chip">tekrar: az önce yanlış</span>');
+    if (s.neden === 'ilk') {
+      // ilk hatırlama: tanıtım kartından sonraki ilk soru (başka turda ve ≥ 10 dk sonra, yoksa ertesi gün)
+      const tn = S.items[q.id] && S.items[q.id].tanit, dk = tn ? Math.round((now() - tn) / 60000) : 0, gf = tn ? Math.round((Date.parse(tag() + 'T12:00:00') - Date.parse(tag(tn) + 'T12:00:00')) / DAY) : 0;
+      info.push(`<span class="chip vurgu">ilk hatırlama · ${gf >= 2 ? gf + ' gün önce' : gf === 1 ? 'dün' : dk >= 90 ? Math.round(dk / 60) + ' saat önce' : dk + ' dk önce'} tanıştın</span>`);
+    }
     else if (s.neden === 'artset') info.push(`<span class="chip vurgu">aynı kural: ${esc((s._k && s._k.kural) || '')} → ?</span>`);
     else if (s.neden === 'ayir') info.push('<span class="chip vurgu">karıştırdıkların</span>');
     // seviye atlama anı (önceki cevaptan): çip + ayrı ses
@@ -3987,7 +4149,7 @@
     if (r.urteil === 'falsch' && id && esAnlamli(input, id)) r = Object.assign({}, r, { urteil: 'fast', tip: 'yazim', tags: ['eş anlamlı: aranan ' + String(ziel).trim()] });
     return r;
   }
-  const bosA = (input, ziel, alts, id) => bosSon(G.bosPruef(input, ziel, alts), input, ziel, id);
+  const bosA = (input, ziel, alts, id) => bosSon(G.bosPruef(input, ziel, alts, id && kind(id) === 'n' ? { art: bosArt(id, ziel) } : null), input, ziel, id);
   // auswerten'in son adımı: boşluk soruları (bos0 / bos / Goethe boşluğu) ve tam cümle (isim küçük harfle → küçük hata)
   function kontrolSon(q, r, input) {
     if (!r || q.yoklama) return r;
@@ -4064,14 +4226,68 @@
     if (q.lvGercek === 0) q.lvGercek = 1;
     q.ipucu = 0;
   }
+  // ön test kararı: kelime biliniyorsa 'yoklama' (bildi); yazım hatası yalnız tek harf farkıysa
+  function yoklamaTip(tip, input, ziel, weissNicht) {
+    const k = x => G.norm(String(x || '')).toLowerCase().replace(/\s*\(.*\)\s*$/, '').replace(/^(der|die|das|den|dem|des)\s+/, '').replace(/^sich\s+/, '').trim();
+    if (['dogru', 'umlaut', 'hal', 'mastar'].includes(tip)) return 'yoklama';
+    // 5.12: hoşgörü içindeki yazım hatası (uzun kelimede 2–3 harf: Geselchaft, Unifrom) ya da aynı kökün başka biçimi → "biliyordun" ama zayıf
+    // başlangıç (not 3: S 8,3 değil, birkaç gün sonra yeniden); tek harf uzaktaki BAŞKA kelime (karisma) bilinmiyor sayılır (tanıtılır)
+    if (tip === 'yazim') return Kern.lev(k(input), k(ziel)) <= 1 ? 'yoklama' : 'yoklamaYazim';
+    if (tip === 'cekim') return 'yoklamaYazim';
+    return weissNicht ? tip : 'yanlis';
+  }
+  // Yeniden notlama (5.12, tools/yeniden_not.js): log'daki bir yazarak cevabı BUGÜNKÜ kontrol kodundan geçirir (arayüz / hafıza yok).
+  // e: { modus, id ('n0499:wort'), bicim, frage, antwort, loesung }. Dönen: { ergebnis, tip, etiketler, m, a } | null (bu biçim oynatılamaz)
+  function yenidenNot(e) {
+    lexSet();   // canlıdaki gibi: sözlük ilk soruda kurulur (kurulmazsa yazım hoşgörüsü başka kelimeyi de yazım sayar)
+    const id = String(e.id || '').split(':')[0], b = e.bicim, inp = String(e.antwort || '');
+    let k = null; try { k = kind(id); } catch (x) { return null; }
+    if (!inp.trim() || !gueltig(id + ':x')) return null;
+    if (e.modus === 'refl' || e.modus === 'ndek' || /:(refl|ndek)$/.test(String(e.id))) return null;
+    let q = { id, bicim: b, antwort: inp, ziel: e.loesung }, r = null;
+    if (b === 'yaz0' || b === 'yaz' || b === 'yoklama') {
+      const fq = frageYaz(id, false, true);
+      // cümleli soru (frage: "anlam | … _____ …"): canlıdaki bağlam kuralları için cümle ve gizlenen belirleyici yeniden kurulur
+      const cm = (/ \| ([^|]*_____[^|]*)$/.exec(String(e.frage || '')) || [])[1] || null;
+      if (cm) {
+        let ag = null;
+        if (k === 'n') { try { const P = satzPool(id); for (const x of P.own.concat(P.extra)) { const yb = yazBosluk0(id, x.de); if (yb && yb.text === cm) { ag = yb.art; break; } } } catch (x) { ag = null; } }
+        fq.pruef = k === 'n' ? i2 => pruefWort(byId[id], i2, { cumle: cm, artGizli: ag }) : k === 'v' ? i2 => pruefAbr(vById[id], i2, false, { cumle: cm }) : fq.pruef;
+      }
+      q = Object.assign(fq, { id, bicim: b, antwort: inp, yoklama: b === 'yoklama' }); r = fq.pruef(inp);
+      if (r.urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
+    } else if (b === 'kalip') {
+      if (k !== 'v') return null; r = pruefAbr(vById[id], inp, true); q.ziel = r.ziel || e.loesung;
+      if (r.urteil !== 'richtig' && (synTreffer(synOf(id), inp) || anlamdasBul(id, inp))) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
+    }
+    else if (b === 'bos0' || b === 'bos') {
+      q.modus = e.modus;
+      r = /_____/.test(String(e.frage)) && !(e.modus === 'luecke' && k === 'v') ? ifadeBosPruef(id, inp, e.loesung, e.frage) : G.bosPruef(inp, e.loesung);
+      if (r.urteil !== 'richtig' && bosSon(r, inp, e.loesung, id).urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
+    } else if (b === 'metin') {
+      const u = uPruef(inp, e.loesung, null, id);
+      return { ergebnis: u.u, tip: u.cekim ? 'cekim' : u.karisma ? 'karisma' : u.esAnlam ? 'esanlam' : u.umlaut ? 'umlaut' : u.u === 'richtig' ? 'dogru' : u.u === 'fast' ? 'yazim' : 'yanlis', etiketler: u.hinweis ? [u.hinweis] : [] };
+    } else if (b === 'cumle') {
+      const havuz = (k === 'v' ? (SAETZE[id] || []).concat(SAETZE_REFL[id] || []) : NSAETZE[id] || []), x = havuz.find(y => y.de === e.loesung) || { de: e.loesung, tr: e.frage };
+      const tq = tamCumle(id, x, e.modus); q = Object.assign(tq, { id, bicim: b, antwort: inp }); r = tq.pruef(inp);
+    } else return null;
+    r = kontrolSon(q, r, inp);
+    let tip = tipAus(r, q);
+    if (r.tags && !r.cumle) r.tags = r.tags.map(t => t !== 'artikel/çekim' ? t : tip === 'yanlis' ? 'farklı kelime' : kind(id) === 'v' ? 'çekim' : kind(id) === 'n' ? 'artikel / ek' : 'ek').filter((t, i, a) => a.indexOf(t) === i);
+    if (q.yoklama) tip = yoklamaTip(tip, inp, q.ziel, false);
+    const n = notVerF({ bicim: b, tip, artikel: r.artikel || null, etiketler: (r.tags || []).filter(x => !/^bilgi/.test(x) && (r.cumle || !['yazım', 'umlaut', 'umlaut/ß'].includes(x))) });
+    return { ergebnis: n.ergebnis || 'falsch', tip, etiketler: n.etiketler || [], m: n.m, a: n.a, ziel: q.ziel };
+  }
   function auswerten(input, weissNicht) {
     const q = aktuell;
     if (!q || q.done) return;
     ipucuKapat(q);
     // anlamdaşı yazdıysa: yanlış sayma, tekrar sor (önce kendi cevabı: doğruysa anlamdaş kontrolüne hiç girme)
-    const syn = !weissNicht && q.syn && q.pruef(input).urteil !== 'richtig' && q.syn(input);
+    // 5.12: yakın anlamlılar da (daten/anlamdas.js; cümlede boşlukta eş anlamlı): en çok iki kez "tekrar dene"; sonra küçük hata 'eş anlamlı'
+    const syn = !weissNicht && (q.synN || 0) < 2 && q.pruef(input).urteil !== 'richtig' && synBul(q, input);
     if (syn) {
-      $('#sonuc').innerHTML = `<div class="sonuc fast"><div class="baslik">≈ ${esc(syn)} da bu anlama geliyor, ama aranan başka bir kelime. Tekrar dene.</div></div>`;
+      q.synN = (q.synN || 0) + 1; q.synSon = syn; q.synCevap = input;
+      $('#sonuc').innerHTML = `<div class="sonuc fast"><div class="baslik">≈ ${esc(syn)} da olur, ama aranan başka bir kelime. Tekrar dene${q.synN >= 2 ? ' (ya da Bilmiyorum)' : ''}.</div></div>`;
       const i = $('#cevap'); i.value = ''; i.focus();
       return;
     }
@@ -4088,8 +4304,9 @@
     q.res = res;
     // yoklama: kelime biliniyorsa (yazım / umlaut / hâl dahil) "zaten biliyorsun"; değilse tanıtım
     // 4.12 (6 inceleme: "folgreich" → erfolgreich "biliyordun", S 8,3): ön testte yazım hatası yalnız tek harf farkıysa bilmek sayılır
-    const yoklamaYazimOk = () => { const k = x => G.norm(String(x || '')).toLowerCase().replace(/\s*\(.*\)\s*$/, '').replace(/^(der|die|das|den|dem|des)\s+/, '').replace(/^sich\s+/, '').trim(); return Kern.lev(k(input), k(q.ziel)) <= 1; };
-    if (q.yoklama) tip = ['dogru', 'umlaut', 'hal', 'mastar', 'cekim'].includes(tip) || (tip === 'yazim' && yoklamaYazimOk()) ? 'yoklama' : weissNicht ? tip : 'yanlis';
+    if (q.yoklama) tip = yoklamaTip(tip, input, q.ziel, weissNicht);
+    // 5.12: eş anlamlısını yazıp arananı bulamadı (tekrar dene'den sonra yanlış / bilmiyorum): anlamı biliyor → küçük hata (not 2); ön testte bilinmiyor
+    else if (q.synSon && !q.synZayif && ['yanlis', 'bilmiyorum', 'bos'].includes(tip)) { tip = 'esAnlam'; res.urteil = 'fast'; res.tags = [`eş anlamlı: „${q.synSon}“ yazdın`]; if (weissNicht || q.bos) q.antwort = q.synCevap || input; }
     // tam cümle (G.cumleKontrol): etiketler olduğu gibi log'a (yazım dahil); zor: ipucusuz zor soru (Kern.notVer: doğruysa not 4)
     const yardim = (q.yardim || []).length;
     const sonuc = { bicim: q.bicim, tip, artikel: res.artikel || null, etiketler: (res.tags || []).filter(x => !/^bilgi/.test(x) && (res.cumle || !['yazım', 'umlaut', 'umlaut/ß'].includes(x))), yanlis: res.yanlis, kokYanlis: res.kokYanlis,
@@ -4340,16 +4557,19 @@
     if (bicim === 'ayir') return ayirLog(q, sonuc, opt);   // ayırt etme: yalnız log (öğe hafızasına yazmaz)
     let not = yardimNot(notVerF(sonuc), sonuc);
     const artB = bicim === 'artikel' || bicim === 'artOb';
-    // ikinci hatırlama yazılmaz; 14.11 (D8): mini seçmeli kalktığından anlam hafızası henüz yoksa ikinci hatırlama ilk kalıcı yazımdır
-    if (sel.neden === 'ikinci' && !opt.zorla && S.items[id] && S.items[id].m && S.items[id].m.S) not = Object.assign({}, not, { m: null, a: null, k: null });
     if (q.yoklama && not.ergebnis === 'falsch') not = Object.assign({}, not, { m: null, a: null, k: null });   // bilinmeyen: tanıtım + mini kurar
     const it0 = S.items[id], vk = kind(id) === 'v' ? (S.kok || {})[(vById[id] || {}).base] : null;
     const anaH = artB ? it0 && it0.art : (bicim === 'kok' || bicim === 'kokSatz' || bicim === 'kokSec') ? vk : it0 && it0.m;
     let yazilabilir = not.m != null || not.a != null || not.k != null;
-    if (yazilabilir && (opt.yan || sel.neden === 'artset')) {   // artikel mini seti: yan kural (görmediği isim yazılmaz)
+    // 5.12: artikel mini seti hafızaya yazmaz (sonuç paneli kuralı az önce gösterdi: "-ung → die" görüp üç -ung ismine die demek
+    // kanıt değil); yalnız log
+    if (sel.neden === 'artset') yazilabilir = false;
+    if (yazilabilir && opt.yan) {   // yan kural (görmediği isim yazılmaz)
       const h = anaH;
       if (!(h && h.S) || !(h.due <= t || Kern.R(h, t) < 0.9)) yazilabilir = false;
     }
+    // 5.12: tanıtım kartından sonraki ilk saatlerdeki cevap (aynı gün ilk hatırlama) "ipucusuz bildiğin" / "oturan" sayılmaz
+    const gosterim = Kern.gosterimYakin(it0, t);
     let out = { yazildi: false };
     const m0 = it0 && it0.m, bm0 = m0 && m0.bm != null ? m0.bm : null, pk0 = m0 ? m0.pk || 0 : 0;   // D11: "oturan" için önceki hâl
     const aksam = session.modus === 'aksam' && !opt.yan;
@@ -4371,19 +4591,18 @@
     const parca = [], yaz = x => x && x.yazildi;
     // 15.11 (D11) görünür ilerleme: turda ipucusuz bildiğin (üretim biçimi, tam doğru, ipucusuz, itirazsız) ve "oturan"
     // (anlam hafızası yazıldı ve bm yükseldi ya da ilk kez ipucusuz üretim: pk 0 → ≥ 1)
-    if (ergebnis === 'richtig' && !ipuclu && !q.itiraz && ILERLEME_BICIM.has(bicim) && session.tur && !session.tur.bitti) { const l = session.tur.ipucsuz = session.tur.ipucsuz || []; if (!l.includes(id)) l.push(id); }
+    if (ergebnis === 'richtig' && !ipuclu && !q.itiraz && !gosterim && ILERLEME_BICIM.has(bicim) && session.tur && !session.tur.bitti) { const l = session.tur.ipucsuz = session.tur.ipucsuz || []; if (!l.includes(id)) l.push(id); }
     if (yaz(out.m) && it && it.m && ((bm0 != null && (it.m.bm || 0) > bm0) || (pk0 === 0 && (it.m.pk || 0) >= 1))) oturanEkle(id, t);
     if (yaz(out.m) && it && it.m && m0 && (m0.S || 0) >= COKUS.minS && (it.m.S || 0) < COKUS.oran * m0.S) it.m.cokT = t;   // E10: çöken (net oturan)
     if (yaz(out.m)) parca.push('m' + not.m); if (yaz(out.a)) parca.push('a' + not.a); if (yaz(out.k)) parca.push('k' + not.k);
     const ana = artB ? out.a : eski === 'stamm' ? out.k : out.m;
     const R0 = ana ? ana.R : anaH && anaH.S ? Kern.R(anaH, t) : null, S1 = ana ? ana.S : anaH && anaH.S ? anaH.S : null;
     const n = [`basamak:${artB ? 'A' : eski === 'stamm' ? 'K' : 'B' + (bYaz || q.b || 1)}`, `bicim:${bicim}`, `not:${parca.length ? parca.join(',') : '-'}`, `R:${f2(R0)}`, `S:${f1(S1)}`];
-    if (sel.neden === 'yanlis') n.push(`tekrar:${(sel.deneme || 2) - 1}`);
-    if (sel.neden === 'ikinci') n.push('ikinci');
-    if (sel.neden === 'mini') n.push('parti');
+    // ilk hatırlama: tanıtım kartından bu yana geçen süre (aynı gün dakika, sonraki günlerde gün)
+    if (sel.neden === 'ilk' && it0 && it0.tanit) { const gf = Math.round((Date.parse(tag(t) + 'T12:00:00') - Date.parse(tag(it0.tanit) + 'T12:00:00')) / DAY); n.push('ilk:' + (gf >= 1 ? gf + 'g' : Math.round((t - it0.tanit) / 60000) + 'dk')); }
     if (sel.neden === 'artset') n.push('artset' + (sel._k && sel._k.kural ? ':' + sel._k.kural : ''));
     if (bicim === 'artOb' && sonuc.kasus) n.push('hâl:' + sonuc.kasus.split('').map(k => AO_KASUS[k]).join('/'));
-    if (!parca.length && (not.m != null || not.a != null || not.k != null || sel.neden === 'ikinci')) n.push('hafıza:yazılmadı');
+    if (!parca.length && (not.m != null || not.a != null || not.k != null)) n.push('hafıza:yazılmadı');
     if (bicim === 'yoklama') n.push('yoklama');
     if (sel.kaynak === 'kurtarma') n.push('kurtarma');
     if (sel.kaynak === 'isinma') n.push('ısınma');
@@ -4415,13 +4634,13 @@
     return { not, out, ergebnis, kopf: n.slice(0, 5).join(' | ') + (n.includes('hafıza:yazılmadı') ? ' | hafıza:yazılmadı' : ''), sayilmadi: (not.etiketler || []).includes('sayılmadı') };
   }
 
-  // cevap işlendi: hafıza + gölge + log, sayaçlar (tur, gün, puan, seri), oturum kuyruğu (yanlış → 3–5 soru sonra), takılan kelime
+  // cevap işlendi: hafıza + gölge + log, sayaçlar (tur, gün, puan, seri), oturum (5.12: yanlıştan sonra aynı turda yeniden sorma yok), takılan kelime
   const KOK_BICIM = new Set(['kok', 'kokSatz', 'kokSec']);
   // sorulan biçimin merdiven basamağı (B1 seçmeli, B2 yazma, B3 cümlede / metinde boşluk, B4 tam cümle)
   const BICIM_B = { sec: 1, anla: 1, metinde: 1, yaz0: 2, yaz: 2, kalip: 2, yoklama: 2, bos0: 3, bos: 3, metin: 3, cumle: 4 };
   // yoklamada bildi: 'yeni;bekannt' satırı + bekannt bayrağı (cevapIsle ve açılıştaki bekleyenIsle'den)
   function yoklamaBildi(id, q, r, zeit) {
-    logEintrag({ modus: 'yeni', id, item: label(id), frage: 'yoklama', antwort: q.antwort || '', ergebnis: 'bekannt', loesung: trOf(id), notiz: `basamak:B2 | bicim:yoklama | not:${[r.out.m && r.out.m.yazildi ? 'm4' : '', r.out.a && r.out.a.yazildi ? 'a' + r.not.a : ''].filter(Boolean).join(',') || '-'} | yoklama${r.ergebnis === 'fast' ? ' | ' + (r.not.etiketler || []).filter(x => /^artikel/.test(x)).join(', ') : ''}` }, zeit);
+    logEintrag({ modus: 'yeni', id, item: label(id), frage: 'yoklama', antwort: q.antwort || '', ergebnis: 'bekannt', loesung: trOf(id), notiz: `basamak:B2 | bicim:yoklama | not:${[r.out.m && r.out.m.yazildi ? 'm' + (r.not.m || 4) : '', r.out.a && r.out.a.yazildi ? 'a' + r.not.a : ''].filter(Boolean).join(',') || '-'} | yoklama${r.ergebnis === 'fast' ? ' | ' + (r.not.etiketler || []).filter(x => /^artikel/.test(x)).join(', ') : ''}` }, zeit);
     if (S.items[id]) S.items[id].bekannt = true;
   }
   function cevapIsle(q, sonuc, sessiz) {
@@ -4435,11 +4654,11 @@
     q.ungezaehlt = r.sayilmadi;
     zaehlen(q, r.ergebnis);
     session.q++;
-    if (!q.mc && !q.artFrage) dikkatNotieren(r.ergebnis !== 'falsch', q.bos);
+    if (!q.mc && !q.artFrage && !(q.yoklama && r.ergebnis === 'falsch')) dikkatNotieren(r.ergebnis !== 'falsch', q.bos);   // ön testte bilinmeyen yeni kelime zorlanma değil
     if (!r.sayilmadi && q.bicim !== 'ayir') turKelime(id, r.ergebnis === 'richtig' ? 3 : r.ergebnis === 'fast' ? 2 : 1);
     if (tu) {
       const sel = q.sel || {};
-      if (!q.yoklama && sel.neden !== 'mini' && sel.neden !== 'ikinci' && !r.sayilmadi) { tu.tekrar = (tu.tekrar || 0) + 1; if (r.ergebnis !== 'falsch') tu.tekrarOk = (tu.tekrarOk || 0) + (r.ergebnis === 'richtig' ? 1 : 0.5); }
+      if (!q.yoklama && sel.neden !== 'ilk' && !r.sayilmadi) { tu.tekrar = (tu.tekrar || 0) + 1; if (r.ergebnis !== 'falsch') tu.tekrarOk = (tu.tekrarOk || 0) + (r.ergebnis === 'richtig' ? 1 : 0.5); }
       // "seviye atlayanlar" kutlaması yalnız tam doğru ve ipucusuz cevapta (ipuçlu küçük hatada seviye sesi yanıltıcı; 8.11)
       const ipucsuzDogru = r.ergebnis === 'richtig' && !((q.ipucu || 0) > 0) && q.bicim !== 'yaz0' && q.bicim !== 'bos0' && q.lvGercek !== 0 && !(q.sel && q.sel.kaynak === 'kuyruk');   // 4.12: kuyruk = doğrusu az önce görüldü
       if (ipucsuzDogru && r.out.seviyeSonra > r.out.seviyeOnce && r.out.seviyeOnce > 0) { tu.seviye.push(id); (session.seviyeCip = session.seviyeCip || []).push({ id, sv: r.out.seviyeSonra }); }
@@ -4450,9 +4669,12 @@
     if (q.yoklama) {
       // yoklama: doğruysa "zaten biliyorsun" (kotaya sayılmaz); yanlışsa tanıtım kartı gelir
       const bildi = r.ergebnis !== 'falsch' && !q.bos;
+      // 5.12 (doğrulama): "Biliyorum" ön testi (Kern.sec tur 'iddia') ilk hatırlama gibi oturuma işlenir: turda ≤ ILK.TUR, art arda değil
+      if (ot.tanitSira && ot.tanitSira[0] && ot.tanitSira[0].id === id && ot.tanitSira[0].iddia) Kern.oturumIsle(ot, { id, tur: 'm', bicim: 'yoklama', kaynak: 'ilk', neden: 'ilk' }, { ergebnis: r.ergebnis }, Math.random);
       if (bildi) {
         yoklamaBildi(id, q, r);
-        session.notCip = 'zaten biliyorsun ✓ · yeni kelime hakkından düşmedi';   // sonraki kartın durum satırında (flash zeige'de hemen gizlenirdi)
+        // sonraki kartın durum satırında (flash zeige'de hemen gizlenirdi); o kart başka kelimenin olduğu için çipte kelimenin adı yazar
+        session.notCip = `✓ ${label(id)}: ` + ((r.not.m || 4) >= 4 ? 'zaten biliyordun · yeni kelime hakkından düşmedi' : 'biliyorsun, yazımı oturmamış · birkaç gün sonra yine sorulacak');
         if (session.tur) (session.tur.bildi = session.tur.bildi || []).push(id);
         if (ot.tanitSira && ot.tanitSira.length && ot.tanitSira[0].id === id) { partiIlerle(sessiz); return; }
       } else if (ot.tanitSira && ot.tanitSira.length && ot.tanitSira[0].id === id) ot.tanitSira[0] = { id, yoklama: false, yoklamaDan: true };
@@ -4462,7 +4684,9 @@
     if (q.sel && ['m', 'art', 'kok'].includes(q.sel.tur)) {
       Kern.oturumIsle(ot, q.sel, { ergebnis: r.ergebnis }, Math.random);
       if (askidaMi(id) && ot.kuyruk) ot.kuyruk = ot.kuyruk.filter(k => k.id !== id);   // sonuç panelinde askıya alındı
-      else artSetKur(q, r.ergebnis);   // artikel yanlışı: aynı kuraldan mini set (turda bir)
+      // 5.12: artikeli çok karışan isim (sel.kuralKart) yanlışsa kural kartı cevaptan sonra (zeige: ot.kartSonra; mini set yerine)
+      else if (q.sel.kuralKart && q.sel.tur === 'art' && r.ergebnis === 'falsch' && !(gs4().kk || []).includes(id)) ot.kartSonra = id;
+      else artSetKur(q, r.ergebnis);   // artikel yanlışı: aynı kuraldan mini set (turda bir; hafızaya yazmaz)
       if (q.sel.tur === 'kok') { const gs = gs4(); gs.kok = (gs.kok || 0) + 1; if (q.sel.kaynak === 'yeniKok') gs.kokYeni = (gs.kokYeni || 0) + 1; }
     }
     save();
@@ -4909,7 +5133,7 @@
     const it = S.items[id]; if (!it || it.askida || kind(id) === 'p') return false;
     it.askida = { t: now(), neden: neden || 'el', log: 1 };
     askiLog(id, 'askida', it.askida.neden);
-    // turdaki bekleyen tekrarları da (yanlış sonrası kuyruk) bırak
+    // turdaki bekleyen soruları da (artikel mini seti, ayır) bırak
     if (session.ot && session.ot.kuyruk) session.ot.kuyruk = session.ot.kuyruk.filter(k => k.id !== id);
     save(); return true;
   }
@@ -5217,6 +5441,8 @@
       // 15.11 (D12): değer Tuna'nın seçimi, değiştirilmez; yalnız yükü söyleyen not
       satir('Tempo', 'hedef hatırlama: Rahat %80 · Dengeli %85 · Sıkı %90<br><span class="ret-not">0,90 aralıkları kısaltır; 0,85 tekrar yükünü ~%15 azaltır</span>', seg('ret', [[0.8, 'Rahat'], [0.85, 'Dengeli'], [0.9, 'Sıkı']], ret)),
       satir('Yeni kelime / gün', (() => { const kt = kota(); return `bugün ${kt.yapilan}${kt.sebep !== 'normal' && kt.q < yg ? ` · şu an günde ${kt.q} (${kt.sebep === 'göç' ? 'yeni düzenin ilk günleri' : kt.sebep === 'dönüş' ? 'aradan dönüş turu' : 'birikme / genç kelime çok'}); seçimin birikme eriyince geçerli` : ' · birikme varken kendiliğinden azalır'}`; })(), seg('yeni', [[4, '4'], [6, '6'], [8, '8'], [10, '10']], yg)),
+      // 5.12 (Tuna: "kelimeyi veriyor, hemen sonra soruyor"): tanıtılan kelime o turda sorulmaz; ilk sorusu aynı gün (başka turda, ≥ 10 dk sonra) ya da hep ertesi gün
+      satir('Yeni kelimenin ilk sorusu', 'tanıştığın turda sorulmaz · Aynı gün: başka turda ve en az 10 dk sonra (olmazsa yarın)', seg('ilksoru', [[1, 'Aynı gün'], [2, 'Yarın']], S.einst.ilkSoru === 'yarin' ? 2 : 1)),
       satir('Günlük hedef', `1 tur = ${turBoyu()} cevap · pazartesi 1 tur`, seg('hedef', [[2, '2 tur'], [3, '3 tur'], [4, '4 tur'], [5, '5 tur']], th)),
       satir('Tur uzunluğu', '', `<select id="a-tur" aria-label="Tur uzunluğu">${TUR_SECENEK.map(n => `<option value="${n}"${n === turBoyu() ? ' selected' : ''}>${n} cevap${n === 12 ? ' (önerilen)' : ''}</option>`).join('')}</select>`),
       // 8.11: doğru cevaptan sonra kendiliğinden geçiş süresi (S.einst.otoGecis; 0 = elle, Enter / Devam); panelde fare / dokunuş / Boşluk durdurur
@@ -5374,7 +5600,7 @@
     if (hedefOnce && SORU_MODI.has(session.modus) && session.modus !== 'aksam') gs4().bonus = (gs4().bonus || 0) + 1;   // akşam turu yeni getirmez
     session.tur = { n: 0, richtig: 0, fast: 0, falsch: 0, xp: 0, start: now(), w: {}, neu: [], seviye: [], takilan: [], tekrar: 0, tekrarOk: 0, hedefOnce, seriOnce: gunAktif(tag()) };
     // Kern.sec oturumu: 3+ gün aradan sonraki ilk turda yeni yok (dönüş turu)
-    session.ot = { adim: 0, boy: turBoyu(), kuyruk: [], gecmis: [], tanitSira: [], partiIds: [], donus: Kern.donusMu(S, now()) };
+    session.ot = { adim: 0, boy: turBoyu(), kuyruk: [], gecmis: [], tanitSira: [], partiIds: [], donus: Kern.donusMu(S, now()), bas: now() };   // bas: bu turda tanıtılan bu turda sorulmaz (Kern.ilkBekleyen)
     otRender();
   }
   // tur içinde görülen kelime: en kötü sonucu tutulur (özet: güçlenenler / tekrar gelecekler)
@@ -5382,24 +5608,11 @@
     const tu = session.tur; if (!tu || !id) return;
     tu.w[id] = tu.w[id] == null ? g : Math.min(tu.w[id], g);
   }
-  // tur boyu dolunca: aynı turda yeniden sorulacak yanlış kaldıysa tur en çok 3 cevap uzar (SPEC §4.4 "bir doğruya kadar"),
-  // bekleyen yanlışlar hemen sıraya alınır
-  const TUR_UZAT = 3;
+  // tur boyu dolunca biter (5.12: yanlışın aynı turda yeniden sorulması kalktı; eski "en çok 3 cevap uzatma" da)
   function turBitti() {
     const tu = session.tur;
     if (!tu || !SORU_MODI.has(session.modus)) return false;
-    const b = buTurBoyu();
-    if (tu.n < b) return false;
-    const ot = session.ot, bek = ot ? (ot.kuyruk || []).filter(k => k.neden === 'yanlis') : [];
-    // uzatmada bekleyen yanlışlar kalan yerlere sondan sığdırılır (tek yanlış: 2 soru sonra; iki yanlış: 14. ve 15.), her biri kendi sorusundan
-    // en az 1 soru sonra (yer + 2); hiçbiri sığmıyorsa tur biter (sonraki tura kalmaz, eski davranış)
-    if (bek.length && tu.n < b + TUR_UZAT) {
-      const a = ot.adim || 0, kalan = b + TUR_UZAT - tu.n, son = a + kalan - 1, sirali = bek.slice().sort((x, y) => x.at - y.at);
-      let sigan = 0;
-      sirali.forEach((k, i) => { const enErken = k.yer != null ? k.yer + 2 : a; k.at = Math.min(k.at, Math.max(a + Math.max(0, kalan - sirali.length) + i, enErken)); if (k.at <= son) sigan++; });
-      if (sigan) return false;
-    }
-    return true;
+    return tu.n >= buTurBoyu();
   }
   function otRender() {
     const tu = session.tur, b = buTurBoyu(), n = tu ? Math.min(tu.n, b) : 0;
@@ -5436,11 +5649,11 @@
     const tu = session.tur || { n: 0, richtig: 0, fast: 0, falsch: 0, xp: 0, start: now(), w: {}, neu: [], seviye: [], takilan: [], tekrar: 0, tekrarOk: 0 };
     tu.bitti = true;
     const dk = Math.max(1, Math.round((now() - tu.start) / 60000));
-    // doğruluk yalnız tekrarlardan (yeni kelimenin mini / ikinci soruları sayılmaz); tekrar yoksa "–"
+    // doğruluk yalnız tekrarlardan (yeni kelimenin ilk hatırlaması sayılmaz); tekrar yoksa "–"
     // tekrar sorusu yoksa (paket turu) bütün cevaplardan
     const oran = tu.tekrar ? Math.round(tu.tekrarOk / tu.tekrar * 100) : tu.n ? Math.round(((tu.richtig || 0) + 0.5 * (tu.fast || 0)) / tu.n * 100) : null;
     const yeniIds = [...new Set(tu.neu || [])], bildiIds = [...new Set(tu.bildi || [])], seviye = [...new Set(tu.seviye || [])], takilan = [...new Set(tu.takilan || [])], ipucsuz = [...new Set(tu.ipucsuz || [])];
-    const zor = Object.keys(tu.w).filter(id => tu.w[id] <= 1 && !takilan.includes(id));
+    const zor = Object.keys(tu.w).filter(id => tu.w[id] <= 1 && !takilan.includes(id) && !yeniIds.includes(id));   // ön testte bilinmeyip tanıtılan kelime yalnız "tanıştıkların"da
     const d = bugun(), z = ziel('akis'), turHedef = turHedefi(), turYapilan = Math.min(turHedef, turYapildi());
     const hedefYeni = !tu.hedefOnce && d.n >= z, seriYeni = !tu.seriOnce && gunAktif(tag());
     const seri = seriSay();
@@ -5457,7 +5670,7 @@
     let hatirlat = '';
     if (sebep !== 'leer' && tu.n && !gs.hatirlat) {
       gs.hatirlat = tag(); session.hatirlatSaat = sikSaat();
-      hatirlat = `<div class="ts-hatirlat" id="ts-hatirlat"><b>Yarın ${session.hatirlatSaat}'te hatırlatayım mı?</b><span class="soluk">En çok bu saatte çalışıyorsun. Takvimine her gün 10 dakikalık bir etkinlik eklenir.</span>
+      hatirlat = `<div class="ts-hatirlat" id="ts-hatirlat"><b>Yarın ${saatEk(session.hatirlatSaat, 'da')} hatırlatayım mı?</b><span class="soluk">En çok bu saatte çalışıyorsun. Takvimine her gün 10 dakikalık bir etkinlik eklenir.</span>
         <div class="sira" style="margin:0"><button class="btn" data-act="hatirlat-evet" type="button">Google Takvim'e ekle</button><button class="btn mini" data-act="hatirlat-hayir" type="button">Gerek yok</button></div>
         ${kurPrompt && !standalone() ? '<div class="sira" style="margin:0"><button class="btn" data-act="kur" type="button">📲 Ana ekrana ekle</button><span class="soluk">tam ekran, internetsiz de çalışır</span></div>' : ''}</div>`;
     }
@@ -5466,7 +5679,7 @@
       <div class="ts-baslik">${baslik}</div>
       ${hatirlat}
       ${aksamTur ? `<div class="soluk">${sebep === 'leer' ? 'Sabah öğrendiklerini bir kez daha hatırladın; uykuda yerine oturur.' : aksamKalan ? `${aksamKalan} kelime daha var: istersen bir tur daha, istersen yarın.` : 'Sabah öğrendiklerini bir kez daha hatırladın. Yarın sabah görüşürüz.'}</div>`
-        : sebep === 'leer' ? `<div class="soluk">Şu an sırası gelen tekrar yok.${teklif ? ' İstersen 3 yeni kelime daha öğren.' : ' Yarın yenileri gelir.'}</div>` : ''}
+        : sebep === 'leer' ? `<div class="soluk">Şu an sırası gelen tekrar yok.${teklif ? ' İstersen 3 yeni kelime daha öğren.' : ' Yarın yenileri gelir.'}${ilkBilgi()}</div>` : ''}
       <div class="ts-istat" style="grid-template-columns:repeat(3,1fr)">
         <div><b>${tu.n}</b><span>cevap</span></div>
         <div><b id="ts-dogruluk">${oran == null ? '–' : '%' + oran}</b><span>doğruluk</span></div>
@@ -5475,9 +5688,9 @@
       ${sebep === 'leer' && !tu.n ? '' : ilerlemeIstat(ipucsuz.length)}
       ${gr && gr.n ? `<div class="ts-grup"><div class="ts-et">gramer · ${gr.n} soru</div><div class="soluk">${gr.richtig} doğru${gr.fast ? ` · ${gr.fast} küçük hata` : ''}${gr.falsch ? ` · ${gr.falsch} yanlış (yakında tekrar)` : ''}</div></div>` : ''}
       ${grup(`seviye atlayanlar · ${seviye.length}`, seviye, 'altin')}
-      ${grup('tanıştıkların', yeniIds, 'yeni')}
+      ${grup(`tanıştıkların · ilk sorusu ${S.einst.ilkSoru === 'yarin' ? 'yarın' : 'en erken 10 dk sonra, başka turda (yoksa yarın)'}`, yeniIds, 'yeni')}
       ${grup(`zaten biliyordun · ${bildiIds.length} (hakkından düşmedi)`, bildiIds, 'iyi')}
-      ${grup('yakında tekrar', zor, 'kehribar')}
+      ${grup('yarın tekrar', zor, 'kehribar')}
       ${grup('takılanlar 🪝 (Claude kanca yazacak)', takilan, 'kehribar')}
       <div class="ts-seri${seriYeni ? ' yeni' : ''}">🔥 <b>${seri} gün</b>${seriYeni ? ' · bugün seriye sayıldı' : ''} · ${hedefYeni || d.n >= z ? `${turHedef}/${turHedef} tur ✓` : `${turYapilan}/${turHedef} tur`}${session.dondurucuKazandi ? ' · ❄️ bir seri dondurucu kazandın' : ''}</div>
       ${hedefYeni ? `<div class="ts-hedef ok">✓ Günlük hedef tamam. ${bonusYeni() > 0 ? 'Bundan sonraki turlar bonus: yeni kelime getirir.' : 'Bundan sonraki turlar bonus: tekrar (bugünkü yeni kelime kotası doldu).'}</div>` : ''}
@@ -6447,6 +6660,7 @@
     else if (ad === 'yeni') { S.ayar4.yeniGunluk = Math.max(2, Math.min(10, v || 6)); S.ayar4.secildi = true; }
     else if (ad === 'seshiz') { S.einst.sesHiz = SES_HIZLAR.includes(v) ? v : 0.9; sprich(SES_ORNEK); }
     else if (ad === 'otogecis') S.einst.otoGecis = OTO_SECENEK.includes(v) ? v : OTO_VARSAYILAN;
+    else if (ad === 'ilksoru') S.einst.ilkSoru = v === 2 ? 'yarin' : 'gun';
     else if (ad === 'gramsev') { const yeni = v === 2 ? 'B2' : 'B1'; if (S.einst.gramSeviye !== yeni) logEintrag({ modus: 'akt', id: 'gramSeviye', item: '', frage: '', antwort: yeni, ergebnis: 'ayar', loesung: '', notiz: '' }); S.einst.gramSeviye = yeni; }
     else if (ad === 'hedef') { S.ayar4.turHedef = Math.max(1, Math.min(8, v || 2)); S.ayar4.secildi = true; }
     save(); renderAyar();
@@ -6715,15 +6929,15 @@
   if (!$('#v-calis').hidden) zeige();
   ordnerLaden();
   window.__tekrar = { Kern: window.Kern, CODE_SURUM, get S() { return S; }, get aktuell() { return aktuell; }, starte: (m, boyu) => calisBasla(m, boyu), get tur() { return session.tur; }, get ot() { return session.ot; },
-    saat: ms => { saatOfs += +ms || 0; return now(); }, kota, aksamDurum, UNITE_IT: uById, satzPool, kontextSaetze, formIdx, aktSaetze, wortSuchen, kind, deHTML, gunOzeti, hafizaYaz, fvImSatz, ikinciIs, ifadeBosPruef, secTest: () => sec(), tag, zeitStr, logGun, faellig, gueltig, wortLuecke, uMainId, uKand, UNITEN, VERBEN, byId, wById, pById, G,
+    saat: ms => { saatOfs += +ms || 0; return now(); }, kota, aksamDurum, UNITE_IT: uById, satzPool, kontextSaetze, formIdx, aktSaetze, wortSuchen, kind, deHTML, gunOzeti, hafizaYaz, fvImSatz, ikinciIs, ifadeBosPruef, bosAlts, secTest: () => sec(), tag, zeitStr, logGun, faellig, gueltig, wortLuecke, uMainId, uKand, UNITEN, VERBEN, byId, wById, pById, G,
     toast, konfeti, mesajEkle, karismaTablosu, optionen, optionenDE, duzen1411, onarimSinif, ilerleme: () => Kern.ilerleme(S, now()),
     // test (cümle çeşitliliği): cümle seçimi, geçmiş, yazma ipucu türü, kök cümlesi
     satzWahl, tazeCumle, kxSay, kxEkle, yazIpucu, frageYaz, kokSatz: id => frageStammSatz(vById[id]),
     // test: Kern seçimi (sel) ile soruyu doğrudan çiz (artOb / kalip / ayir / kok …); ayirCiftleri, artSetKur
     soruGoster: sel => { const q = frage(Object.assign({ b: 0, tur: 'm', kaynak: 'test' }, sel)); if (!q) return null; aktuell = q; render(q); return { bicim: q.bicim, typ: q.typ, ziel: q.ziel, frageText: q.frageText }; },
-    // test: artikel kural kartı (sel.kuralKart) → Devam'la flaş; önce bir tur başlatılmış olmalı
+    // test: artikel kural kartı (5.12: cevaptan sonra, ardından soru yok); önce bir tur başlatılmış olmalı
     bonusYeni: () => bonusYeni(),
-    kuralKartAc: id => kuralKartGoster({ id, tur: 'art', kaynak: 'vadeli', b: 0, bicim: 'artikel', kuralKart: true }),
+    kuralKartAc: id => kuralKartGoster(id),
     ayirCiftleri: () => ayirCiftleri(), ayirKoy: () => { session.ot.ayirVar = false; return ayirKoy(session.ot); },
     // test: metin etkinliğini (art 'luecke') doğrudan aç; adaylar = hafızası olan öğeler (14.11: dikte kaldırıldı)
     metinAc: art => { const ad = Object.keys(S.items).filter(id => S.items[id].m && S.items[id].m.S && kind(id) !== 'p').slice(0, 40); const q = metinKur({ tur: 'metin', adaylar: ad }); if (!q || (art && q.art !== art)) return false; aktuell = q; render(q); return true; },
@@ -6736,7 +6950,7 @@
     // test (tests/e2e_not.js): cevap kontrolü ve kendiliğinden geçiş
     // test: turdaki gramer sorusunu doğrudan aç (önce bir tur başlatılmış olmalı)
     gramAc: () => { const ot = session.ot; if (!ot || !gramApi()) return false; let soru = null; try { soru = Gramer.turSorusu(now(), []); } catch (e) { soru = null; } if (!soru) return false; ot.gramSoru = soru; const q = gramTurFrage({ tur: 'gram', kaynak: 'test' }); if (!q) return false; aktuell = q; gramTurRender(q); return true; },
-    _not: { artObPruef: (id, inp, ziel, kasus) => artObPruef(byId[id], inp, ziel, kasus), uPruef, bosA, notVerF, otoMs,
+    _not: { artObPruef: (id, inp, ziel, kasus) => artObPruef(byId[id], inp, ziel, kasus), uPruef, bosA, notVerF, otoMs, yenidenNot, saatEk,
       pruefWort: (id, inp) => pruefWort(byId[id], inp), pruefAbr: (id, inp, kalip) => pruefAbr(vById[id], inp, kalip),
       stammTekPruef: (id, hedef, inp, tur, et, auxK) => stammTekPruef(vById[id], hedef, inp, tur, et, null, auxK), vById: id => vById[id] },
     _testOrdner: h => { ordner = h; return dateiSchreiben(true); } };

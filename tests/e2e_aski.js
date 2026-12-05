@@ -143,7 +143,8 @@ const klasor = process.argv[2] || null;
   ok(u.darf.u === 'falsch', 'darf yerine kann yanlış olmalı: ' + JSON.stringify(u.darf));
   ok(u.kalt.u === 'falsch', 'kalt yerine warm yanlış olmalı: ' + JSON.stringify(u.kalt));
   ok(u.haus.u === 'falsch', 'Wohnung yerine Haus yanlış olmalı (ilk anlam farklı): ' + JSON.stringify(u.haus));
-  ok(u.luft.u === 'fast' && u.luft.fazlaArt, 'die Luft: ' + JSON.stringify(u.luft));
+  // 5.12: sözlük biçimi (cinsiyete uyan artikel + isim) boşlukta da doğru (önce küçük hata 'fazla artikel')
+  ok(u.luft.u === 'richtig', 'die Luft: ' + JSON.stringify(u.luft));
   // Bugün → ikinci iş gramer kartı: Gramer.gunOnerisi (alfabetik ilk vadeli konu değil); tıklayınca Gramer o konuyla açılır
   const ii = await p.evaluate(() => { const G = window.Gramer, o = G && G.gunOnerisi ? G.gunOnerisi() : null; return { o, html: window.__tekrar.ikinciIs() }; });
   if (ii.o) {
@@ -165,13 +166,14 @@ const klasor = process.argv[2] || null;
     for (let k = 0; k < bl.length; k++) await p.fill(`.u-luecke[data-al="${k}"]`, k === j ? 'die ' + bl[k].form : bl[k].form);
     await p.click('[data-akt="pruef"]'); await p.waitForTimeout(150);
     const e = await p.evaluate(f => window.__tekrar.S.log.filter(e => e.modus === 'luecke' && e.antwort === 'die ' + f).pop(), bl[j].form);
-    ok(e && e.ergebnis === 'fast' && /fazla artikel/.test(e.notiz) && !/yazım/.test(e.notiz), 'metin fazla artikel log: ' + JSON.stringify(e));
+    // 5.12: 'die' ismin cinsiyetine (ya da çoğuluna) uyuyorsa doğru; uymuyorsa küçük hata 'fazla artikel' (yazım / yanlış değil)
+    ok(e && (e.ergebnis === 'richtig' || (e.ergebnis === 'fast' && /fazla artikel/.test(e.notiz))) && !/yazım/.test(e.notiz), 'metin artikel + isim log: ' + JSON.stringify(e));
     denendi = true;
   }
   ok(denendi, 'isim boşluklu metin bulunamadı');
   ok(!p.hatalar.length, 'sayfa hatası: ' + p.hatalar.join(' | '));
   await p.ctx.close();
-  // 7) E11: artikel kural kartı (Kern sel.kuralKart): kural + aynı kuraldan örnekler + kanca, ≥ 3 sn kilit, Devam → aynı ismin flaşı;
+  // 7) E11: artikel kural kartı (Kern sel.kuralKart): kural + aynı kuraldan örnekler + kanca, ≥ 3 sn kilit, Devam → başka soru (5.12: aynı isim sorulmaz);
   //    log art;neu;bicim:kuralKart; isim başına günde bir. Kuralsız isimde (Geduld) "kural yok" kutusu, örnek yok. Mobil + masaüstü.
   for (const mobil of [true, false]) {
     const ad = mobil ? 'mobil' : 'masaustu';
@@ -189,7 +191,8 @@ const klasor = process.argv[2] || null;
     await p2.waitForFunction(() => { const b = document.querySelector('#kart .devam-btn'); return b && !b.disabled; }, null, { timeout: 5000 }).catch(() => {});
     await p2.click('#kart .devam-btn'); await p2.waitForTimeout(200);
     const f = await D.durum(p2);
-    ok(f.art && f.id === disk, `[${ad}] kural kartından sonra aynı ismin flaşı gelmedi: ${JSON.stringify({ tur: f.tur, id: f.id, art: f.art })}`);
+    // 5.12 (göster → sor): kural kartı artikeli gösterdi; ardından aynı ismin sorusu GELMEZ (kart artık yanlış artikel cevabından sonra)
+    ok(f.id !== disk, `[${ad}] kural kartından hemen sonra aynı isim soruldu: ${JSON.stringify({ tur: f.tur, id: f.id, art: f.art })}`);
     const L = await p2.evaluate(id => window.__tekrar.S.log.filter(e => e.id === id && e.modus === 'art' && e.ergebnis === 'neu'), disk);
     ok(L.length === 1 && /^bicim:kuralKart \| kural:-ion/.test(L[0].notiz) && /örnek:/.test(L[0].notiz), `[${ad}] kural kartı log: ${JSON.stringify(L)}`);
     ok(!(await p2.evaluate(id => window.__tekrar.kuralKartAc(id), disk)), `[${ad}] aynı isim günde ikinci kez kural kartı`);

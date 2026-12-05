@@ -37,9 +37,16 @@ GOETHE_BSP_AUS = {
     "Warst du schon mal an der Nord/Ostsee?",   # "sehen" maddesine düşmüş: cümlede sehen yok
     "Ich stehe meist eher auf als mein Mann.",  # eher = daha erken; öğe "daha çok, daha ziyade"
 }
+# 5.12 (denetim: "Januar haben wir _____." ← "Ihr Schreiben vom 3. Januar haben wir erhalten."): PDF ayrıştırması sıra sayısındaki noktada
+# ("3. Januar") ya da satır sonunda cümleyi bölmüş; kalan parça (ay adıyla ya da küçük harfle başlayan) örnek cümle değil → atılır
+_AY = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember"
+_BSP_KESIK = re.compile(r"^(?:(?:%s)\b|[a-zäöüß])" % _AY)
+_kesik = 0
 for _e in goethe:
     if _e.get("bsp"):
-        _e["bsp"] = [GOETHE_BSP_FIX.get(b, b) for b in _e["bsp"] if b not in GOETHE_BSP_AUS]
+        _once = len(_e["bsp"])
+        _e["bsp"] = [GOETHE_BSP_FIX.get(b, b) for b in _e["bsp"] if b not in GOETHE_BSP_AUS and not _BSP_KESIK.match(b.strip())]
+        _kesik += _once - len(_e["bsp"])
 g_verbs = {}
 for e in goethe:
     if e["typ"] == "verb":

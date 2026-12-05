@@ -98,7 +98,7 @@ bedeuten | A | 2 | anlamına gelmek
 bedienen | A | 3 | (birine) hizmet etmek; (makineyi) kullanmak
 sich beeilen | - | 2 | acele etmek
 beenden | A | 2 | bitirmek, sona erdirmek
-sich befinden | - | 3 | bulunmak
+sich befinden | - | 3 | (bir yerde) bulunmak
 begegnen | D | 3 | (birine) rastlamak
 beginnen mit | mit+D | 1 | (bir şeye) başlamak
 begleiten | A | 3 | (birine) eşlik etmek
@@ -124,7 +124,7 @@ beruhigen | A | 3 | sakinleştirmek
 sich beruhigen | - | 3 | sakinleşmek
 beschädigen | A | 3 | (bir şeye) hasar vermek
 sich beschäftigen mit | mit+D | 3 | (bir şeyle) uğraşmak, ilgilenmek
-beschließen | A | 3 | karar vermek
+beschließen | A | 3 | (birlikte / resmî olarak) karar almak
 beschreiben | A | 2 | tarif etmek, betimlemek
 sich beschweren über | über+A | 2 | (bir şeyden) şikâyet etmek
 sich beschweren bei | bei+D | 3 | (birine) şikâyette bulunmak
@@ -209,7 +209,7 @@ enthalten | A | 3 | içermek
 entlassen | A | 3 | işten çıkarmak; taburcu etmek
 entscheiden | A | 3 | (bir şeye) karar vermek
 sich entscheiden für | für+A | 3 | (bir şeyde) karar kılmak, (bir şeyi) seçmek
-sich entschließen zu | zu+D | 3 | (bir şeye) karar vermek
+sich entschließen zu | zu+D | 3 | (bir şeyi yapmaya) kararını vermek
 entschuldigen | A | 2 | affetmek, mazur görmek
 sich entschuldigen bei für | bei+D für+A | 2 | (birinden bir şey için) özür dilemek
 entsorgen | A | 3 | (çöpü) atmak, bertaraf etmek
@@ -427,7 +427,7 @@ raten | D | 3 | (birine) tavsiye etmek; tahmin etmek
 rauchen | - | 1 | sigara içmek
 reagieren auf | auf+A | 3 | (bir şeye) tepki vermek
 realisieren | A | 3 | gerçekleştirmek
-rechnen mit | mit+D | 3 | (bir şeyi) hesaba katmak, beklemek
+rechnen mit | mit+D | 3 | (bir şeyi) hesaba katmak, (olacağını) öngörmek
 reden über | über+A | 2 | (bir şey hakkında) konuşmak
 reduzieren | A | 3 | azaltmak, indirmek
 regeln | A | 3 | düzenlemek, halletmek
@@ -703,6 +703,6 @@ beitreten | D | 3 | (bir kuruma) katılmak, üye olmak | tritt bei, trat bei, is
 führen zu | zu+D | 3 | -e yol açmak | führt, führte, hat geführt
 zulassen | A | 3 | izin vermek; (resmî) onaylamak | lässt zu, ließ zu, hat zugelassen
 würzen | A | 3 | baharatlamak | würzt, würzte, hat gewürzt
-sich(D) vornehmen | A | 3 | (bir şeyi yapmaya) karar vermek, niyet etmek | nimmt vor, nahm vor, hat vorgenommen
+sich(D) vornehmen | A | 3 | (bir şeyi yapmayı) kafasına koymak, niyet etmek | nimmt vor, nahm vor, hat vorgenommen
 sich(D) gönnen | A | 3 | (kendine bir şeyi) çok görmemek, kendini ödüllendirmek | gönnt, gönnte, hat gegönnt
 stärken | A | 3 | güçlendirmek | stärkt, stärkte, hat gestärkt

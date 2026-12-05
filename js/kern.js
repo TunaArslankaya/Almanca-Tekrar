@@ -103,11 +103,15 @@
   function guncelle(h, g, t, ret, c, opts) {
     opts = opts || {};
     ret = ret || 0.85;
-    const eski = h && h.S ? h : null;
+    // 5.12: geçici hafıza (h.gos: tanıtım kartından sonraki ilk saatlerde, aynı gün yazıldı) ilk GERÇEK cevapta (opts.ilkGercek: ertesi gün
+    // ya da ≥ 4 saat sonra) baştan kurulur: o cevap FSRS'in ilk notudur (S 2,3 → 3 gün). Yoksa aynı günkü hatırlama tam tekrar sayılıp
+    // ertesi günün tek doğrusu aralığı 9 güne çıkarıyordu (0 → 1 → 10 gün; şimdi 0 → 1 → 4 → 13).
+    const eski = h && h.S && !opts.ilkGercek ? h : null;
     const f = FSRS.review(eski || {}, g, t, ret, { c: g >= 2 ? (c || 0) : 0, uzun: true });
     if (eski && g >= 2 && opts.tavan) f.S = Math.min(f.S, Math.max(opts.tavan * eski.S, eski.S + 1));
     if (eski && g === 1 && opts.yumusak) f.S = Math.max(f.S, opts.yumusak * eski.S);
     const n = Object.assign({}, h || {}, { S: f.S, D: f.D, last: t, reps: f.reps, lapses: f.lapses, lastG: g });
+    if (opts.ilkGercek) delete n.gos;
     const pk0 = (h && h.pk) || 0;
     n.pk = pk0;
     if (opts.pkSay && g >= 3 && n.pkGun !== gun4(t)) { n.pk = pk0 + 1; n.pkGun = gun4(t); }
@@ -126,7 +130,7 @@
   }
 
   // §4.2 sonuç → not. sonuc: { bicim, tip, sure (ms), artikel: {sinandi, dogru, verilen, dogrusu, eksik}, etiketler[], yanlis (Stammform), kokYanlis }
-  // tip: dogru | yazim | mastar | umlaut | hal | edat | donuslu | cekim | cumleFast | cumleYanlis | yanlis | bos | goster | bilmiyorum | yoklama | flas | stamm
+  // tip: dogru | yazim | mastar | umlaut | hal | edat | donuslu | cekim | karisma | cumleFast | cumleYanlis | yanlis | bos | goster | bilmiyorum | yoklama | flas | stamm
   function notVer(sonuc) {
     const s = sonuc || {}, b = s.bicim, c = OFS[b] || 0, et = (s.etiketler || []).slice();
     const art = s.artikel || null;
@@ -152,6 +156,12 @@
         // kelime biliniyor; artikel yanlışsa log sözleşmesi: fast + 'artikel der → die' (yine de "zaten biliyorsun")
         if (art && art.sinandi && !art.dogru) { artEt(); return r(4, 1, 'fast', { c: 0 }); }
         return r(4, art && art.sinandi ? 4 : null, 'richtig', { c: 0 });
+      }
+      // 5.12: ön testte hoşgörü içinde yazım / biçim hatası: kelime biliniyor ama sağlam değil → not 3 (ilk hafıza kısa vadeli; tanıtım ve kota yok)
+      case 'yoklamaYazim': {
+        et.push('yoklama');
+        if (art && art.sinandi && !art.dogru) artEt();
+        return r(3, aNot(), 'fast', { c: 0 });
       }
     }
     // kök (çekim) sorusunda bilmiyorum / boş / göster: kök hafızası cezalanır, anlam hafızası değil
@@ -180,6 +190,10 @@
       case 'edat': et.unshift('edat'); return r(1, null, 'falsch');
       case 'donuslu': et.unshift('dönüşlü'); return r(1, null, 'falsch');
       case 'cekim': if (!et.length) et.push('çekim'); artEt(); return r(2, aNot(), 'fast', s.kokYanlis ? { k: 1 } : null);
+      // 5.12: tek harf uzaktaki BAŞKA kelime (Stadt ← Staat, reichen ← reihen): düz yanlış değil, küçük hata (m2: büyüme yok, lapse değil)
+      case 'karisma': if (!et.length) et.push('karışma'); artEt(); return r(2, aNot(), 'fast');
+      // 5.12: aranan yerine eş anlamlısını yazdı, "tekrar dene"den sonra da bulamadı: anlam biliniyor, kelime üretilemedi → not 2
+      case 'esAnlam': if (!et.length) et.push('eş anlamlı'); return r(2, null, 'fast');
       case 'cumleFast': return r(3, null, 'fast');
       case 'cumleYapi': return r(2, null, 'fast');   // fiil yeri / kelime sırası: kelimeler doğru ama yapı yanlış (26.10 denetim: m3 doğruyla aynıydı)
       case 'cumleYanlis': return r(1, null, 'falsch');
@@ -210,11 +224,45 @@
   // bos0 ipuçlu boşluk (kelime / fiil çipi ekranda): seviye atlatmaz (yaz0 gibi; 'bedava seviye yok')
   const BICIM_B = { sec: 1, anla: 1, metinde: 1, yaz0: 2, yaz: 2, kalip: 2, yoklama: 2, bos0: 3, bos: 3, metin: 3, cumle: 4 };
   const IPUCLU_BICIM = new Set(['yaz0', 'bos0']);
+  // 5.12 "göster → sor" kuralı: ekranda gösterilen öğe (tanıtım kartı, hatırlatma kartı, sonuç panelindeki doğrusu, artikel kural kartı)
+  // aynı turda sorulmaz. Tanıtılan kelimenin ilk sorusu ("ilk hatırlama", sec kaynak 'ilk'): en erken başka bir turda ve tanıtımdan
+  // ILK.MS sonra (S.einst.ilkSoru === 'yarin' ise aynı gün hiç), yoksa ertesi gün; ipucusuz (yaz0 / bos0'da harf ipucu düğmede).
+  // Tanıtımdan ILK.GUN günden fazla geçtiyse kelime yeniden tanıtılır (yeniSira: yarım). "Biliyorum" denen kelime (it.iddia) en erken
+  // ertesi gün ön testle sorulur (kartı gördüğü gün sormak ölçmez); süresi dolmaz.
+  const ILK = { MS: 10 * 60e3, TUR: 4, GUN: 3, GOSTERIM_SAAT: 4 };
+  const gosterimYakin = (it, t) => !!(it && it.tanit && gun4(it.tanit) === gun4(t) && t - it.tanit < ILK.GOSTERIM_SAAT * SAAT);
+  // tanıtılmış, anlam hafızası henüz yok: ilk sorusunu bekliyor (yeni sıraya / yarıma girmez)
+  const ilkAcik = (it, t) => !!(it && it.tanit && !(it.m && it.m.S) && !askidaMi(it) && !a1Mi(it)
+    && (it.iddia || t == null || gunFark(gun4(t), gun4(it.tanit)) <= ILK.GUN));
+  // şimdi sorulabilecek ilk hatırlamalar (en eski tanıtım önce). o: oturum (o.gosterilen: bu turda tanıtılanlar; o.bas: tur başı)
+  function ilkBekleyen(S, t, o) {
+    o = o || {};
+    const g = gun4(t), yarin = ((S.einst || {}).ilkSoru) === 'yarin', out = [];
+    Object.entries(S.items || {}).forEach(([id, it]) => {
+      if (!ilkAcik(it, t) || C.kind(id) === 'p' || (o.filtre && !o.filtre(id))) return;
+      const bugun = gun4(it.tanit) === g;
+      if (bugun && (it.iddia || yarin || t - it.tanit < ILK.MS || (o.gosterilen && o.gosterilen[id]) || (o.bas != null && it.tanit >= o.bas))) return;
+      out.push({ id, tanit: it.tanit, bugun, iddia: !!it.iddia });
+    });
+    return out.sort((a, b) => a.tanit - b.tanit);
+  }
+  // bugün tanıtılıp ilk sorusu sonraya kalanlar (arayüz: tur sonu / boş ekran bilgisi): { n, enErken (ms; aynı gün sorulabilecekse) }
+  function ilkDurum(S, t) {
+    const g = gun4(t), yarin = ((S.einst || {}).ilkSoru) === 'yarin';
+    const L = Object.values(S.items || {}).filter(it => ilkAcik(it, t));
+    const bugun = L.filter(it => gun4(it.tanit) === g && !it.iddia);
+    return { n: L.length, bugun: bugun.length, iddia: L.filter(it => it.iddia).length,
+      enErken: !yarin && bugun.length ? Math.min.apply(null, bugun.map(it => it.tanit + ILK.MS)) : null };
+  }
   function uygula(S, id, not, t, opts) {
     opts = opts || {};
     const it = S.items[id] = S.items[id] || { seit: t };
     const ret = (S.einst && S.einst.ret) || 0.85, g = gun4(t), out = { yazildi: false, aksam: false, seviyeOnce: seviye(it, id) };
     const yeniGun = opts.yeniGun != null ? opts.yeniGun : !!(it.tanit && gun4(it.tanit) === g);
+    // 5.12 (Tuna: "kelimeyi veriyor, hemen sonra soruyor; bunun ezberle ne alakası var"): tanıtım kartından sonraki ilk GÖSTERİM_SAAT saat
+    // içindeki cevap (aynı gün, sonraki turdaki ilk hatırlama) üretim kanıtı değil: pk artmaz, bm en çok 1, vade en geç yarın (yeniGun).
+    // Gerçek kanıt ertesi günün (ya da akşam turunun, ≥ 4 saat) ipucusuz cevabı.
+    const gosterim = gosterimYakin(it, t);
     const aksamM = !!opts.aksam && aksamHakki(S, id, t, opts, 'm'), aksamA = !!opts.aksam && aksamHakki(S, id, t, opts, 'art');
     const yaz = (h, not_, c, pkSay, aksamOk, kapisiz, ek) => {
       const once = R(h, t);
@@ -246,22 +294,23 @@
         // 8.11: yoklama ipucusuz yazmadır (B2) → bm 2, b 2 (önceden bm 0 kalıyordu: "zaten biliyorsun" denen kelime 7 gün sonra seçmeliye düşüyordu)
         const f = FSRS.review({}, 4, t, ret);
         x = { h: Object.assign({}, it.m || {}, { S: f.S, D: f.D, last: t, due: Math.min(t + FSRS.intervalDays(f.S, ret) * DAY, t + 14 * DAY), reps: 1, lapses: 0, lastG: 4, pk: 1, pkGun: g, gun: g, bm: 2, b: 2 }), r: { R: 0, S: f.S, yazildi: true } };
-        out.yazildi = true;
+        out.yazildi = true; delete it.iddia;
       } else {
-        // 12.11: bugün yeniden tanıtım kartı gösterilmiş öğenin (sec: it.rtGun) günün ilk kalıcı cevabı kartın hemen ardından gelir: büyüme az
-        const rtC = it.rtGun === g && it.m && it.m.S && it.m.gun !== g ? RT_OFS : 0;
+        // 5.12: hatırlatma kartından sonra aynı gün soru yok (sec: it.rtGun; akşam turu ≥ 8 saat sonra hariç): eski kart ofseti (rtC) kalktı
         // 15.11 (E2): büyüme tavanı; güçlü öğede yumuşak düşüş
         // (S ≥ 21, pk ≥ 1 → ×0,4; ipucusuz kanıtlı S ≥ 7 → ×0,25: S 10 → 1,5 düşüşü haftalarca döngü yapıyordu)
         const yum = hm && hm.S >= YUMUSAK.S && (hm.pk || 0) >= YUMUSAK.pk ? YUMUSAK.kat : hm && hm.S >= YUMUSAK7.S && kanitli(hm) ? YUMUSAK7.kat : 0;
         const ipCevap = !!opts.ipucu || IPUCLU_BICIM.has(not.bicim);
-        x = yaz(it.m, not.m, (not.c || 0) + rtC, PK_BICIM.has(not.bicim) && !opts.ipucu, aksamM, false, { tavan: ipCevap ? BUYUME_TAVAN_IPUCLU : BUYUME_TAVAN, yumusak: yum, retAralik: retAnlam(ret) });
+        x = yaz(it.m, not.m, (not.c || 0), PK_BICIM.has(not.bicim) && !opts.ipucu && !gosterim, aksamM, false, { tavan: ipCevap ? BUYUME_TAVAN_IPUCLU : BUYUME_TAVAN, yumusak: yum, retAralik: retAnlam(ret), ilkGercek: !!(hm && hm.gos) && !gosterim });
       }
       const hOnce = it.m;
       it.m = x.h; out.m = x.r;
       // etkin basamak (8.11): seçimin basamağı sorulan biçiminkini aşmaz; ipuçlu biçim (yaz0, bos0) seviye atlatmaz
       const bB = BICIM_B[not.bicim], bEtkin = opts.b && bB ? Math.min(opts.b, bB) : opts.b, ipuclu = !!opts.ipucu || IPUCLU_BICIM.has(not.bicim);
       if (x.r.yazildi) {
-        delete it.m.dogrula; delete it.yarim;
+        delete it.m.dogrula; delete it.yarim; delete it.iddia;
+        // 5.12: karttan sonraki ilk saatlerde yazılan İLK hafıza geçicidir (gos): sonraki gerçek cevap onu baştan kurar (guncelle: ilkGercek)
+        if (gosterim && !(hOnce && hOnce.S)) it.m.gos = 1; else if (!gosterim) delete it.m.gos;
         // basamak kapısı: doğru ve ipucusuz cevap bm'yi o basamağa çıkarır; vade bm aralığını aşmaz
         const h = it.m;
         if (h.bm == null) h.bm = hOnce && hOnce.S ? bmBaslat(hOnce) : 0;
@@ -269,7 +318,7 @@
         // 14.11 (D7): yalnız artikel hatası (kelime doğru) da anlamda tam doğru sayılır (artikel hafızası ayrıca a1 alır)
         const tamDogru = not.m >= 3 && (not.ergebnis === 'richtig' || !!not.yalnizArt) && !ipuclu && !opts.itiraz;
         const bm0 = h.bm;
-        if (tamDogru && bEtkin) h.bm = Math.max(h.bm, bEtkin);
+        if (tamDogru && bEtkin) h.bm = Math.max(h.bm, gosterim ? Math.min(bEtkin, 1) : bEtkin);
         // 14.11 (D4): çok güçlü öğe (S ≥ 30, lapses ≤ 1) ipucusuz tam doğruda en üst basamağa (60 g); merdiveni basamak basamak çıkmaz
         if (tamDogru && bEtkin && (h.S || 0) >= GUCLU_UST.S && (h.lapses || 0) <= GUCLU_UST.lapses) h.bm = Math.max(h.bm, ustBasamak(id));
         if (h.bm > bm0) h.bmT = t;
@@ -278,7 +327,7 @@
         if (not.m === 1 && hOnce && (hOnce.S || 0) >= 21) h.cokT = t;
         // 15.11 (E4): lapse zamanları (son 30 gün; giriş ölçütü). lz'siz eski hafızada ilk lapse'le başlar (öncesi bilinmiyor: eski sayılır)
         // E1: metin boşluğu yanlışı takılan girişine sayılmaz (Tuna'nın metin boşluğu başarısı R 0,9'da %42: zayıf unutma kanıtı)
-        if (not.m === 1 && not.bicim !== 'metin') h.lz = (Array.isArray(h.lz) ? h.lz : []).filter(x => x > t - TAKILAN.GUN * DAY).concat(t);
+        if (not.m === 1 && not.bicim !== 'metin' && !gosterim) h.lz = (Array.isArray(h.lz) ? h.lz : []).filter(x => x > t - TAKILAN.GUN * DAY).concat(t);
         else if (Array.isArray(h.lz)) h.lz = h.lz.filter(x => x > t - TAKILAN.GUN * DAY);
         // takılan öğeden çıkış: iki ayrı günde doğru (günde tek kalıcı yazım: her yazım ayrı gün; 15.11: ipuçlu doğru da sayılır, seçmeli
         // sayılmaz); yanlış / küçük hata sıfırlar
@@ -287,7 +336,7 @@
           else if (not.m <= 2) h.tkD = 0;
         }
         // art arda doğru kalıcı yazım (zor soru kapısı): doğru ve ipucusuz +1, yanlış / fast (not < 3) 0, ipuçlu doğru değiştirmez
-        h.ds = not.m < 3 ? 0 : opts.ipucu ? dsOf(hOnce) : dsOf(hOnce) + 1;
+        h.ds = not.m < 3 ? 0 : opts.ipucu || gosterim ? dsOf(hOnce) : dsOf(hOnce) + 1;
         if (not.m >= 2 && h.S) h.due = Math.max(t, Math.min(h.due, h.last + bmAralik(h, id) * DAY));
         // S4 (6.11): seçmeli doğrusu üretim kanıtı değil: pk 0 öğede vade en çok t + 3 gün (yazmada R 0,90 beklenip gerçek %53 idi)
         if (SECMELI.has(not.bicim) && (h.pk || 0) === 0 && h.S) h.due = Math.max(t, Math.min(h.due, t + SECMELI_VADE * DAY));
@@ -299,7 +348,10 @@
       if (bEtkin) it.m.b = bEtkin;
     }
     if (not.a != null && C.kind(id) === 'n' && !C.plOnly(id)) {
-      const x = yaz(it.art, not.a, not.ca, false, aksamA, true);
+      // 5.12 (doğrulama): geçici hafıza artikelde de (kart artikeli gösterdi): gösterim penceresindeki ilk yazım gos, sonraki gerçek cevap ilk not
+      const aOnce = it.art;
+      const x = yaz(it.art, not.a, not.ca, false, aksamA, true, { ilkGercek: !!(aOnce && aOnce.gos) && !gosterim });
+      if (x.r.yazildi) { if (gosterim && !(aOnce && aOnce.S)) x.h.gos = 1; else if (!gosterim) delete x.h.gos; }
       // 14.11 (D7): art arda doğru artikel yazımı (dsA): art S ≥ 21 ve son 3 doğru → artikel anlama bağlanır (ayrı flaş yok)
       if (x.r.yazildi) { const a0 = it.art; x.h.dsA = not.a >= 3 ? ((a0 && a0.S ? (a0.dsA != null ? a0.dsA : (a0.lastG || 0) >= 3 ? 1 : 0) : 0) + 1) : 0; }
       it.art = x.h; out.a = x.r;
@@ -454,12 +506,26 @@
     Object.entries(S.items || {}).forEach(([id, it]) => {
       if (filtre && !filtre(id)) return;
       if (C.kind(id) === 'p' || askidaMi(it)) return;   // 14.11 (D2): askıdaki öğe hiçbir vadeli listesine girmez
+      // 5.12 "göster → sor": bugün hatırlatma kartı gösterilen öğe (it.rtGun) bugün sorulmaz; anlamı bugün cevaplanan ismin (sonuç paneli
+      // artikeli gösterdi) ya da bugün tanıtılan ismin artikeli bugün sorulmaz
+      const g = gun4(t);
+      if (it.rtGun === g) return;
       if (it.m && it.m.S && it.m.due <= t) out.push({ id, tur: 'm', R: R(it.m, t), due: it.m.due });
-      else if (it.art && it.art.S && it.art.due <= t && artUygun(it, id, t)) out.push({ id, tur: 'art', R: R(it.art, t), due: it.art.due });
+      else if (it.art && it.art.S && it.art.due <= t && artUygun(it, id, t) && !(it.m && it.m.gun === g) && !(it.tanit && gun4(it.tanit) === g)) out.push({ id, tur: 'art', R: R(it.art, t), due: it.art.due });
     });
+    let _kk = null;
+    const kartKok = () => {
+      if (_kk) return _kk;
+      const gk = gun4(t); _kk = new Set();
+      Object.entries(S.items || {}).forEach(([id, it]) => { if (it && (it.rtGun === gk || (it.tanit && gun4(it.tanit) === gk)) && C.kind(id) === 'v') _kk.add(C.base(id)); });
+      return _kk;
+    };
     Object.entries(S.kok || {}).forEach(([bs, k]) => {
       // düzenli fiilin kökü sorulmaz (8.11: göçten / Partizip hatasından S.kok'a düşen beruhigen, rasieren, stellen … kök sorusu alıyordu)
       if (!k.S || k.due > t || !k.ornek || (filtre && !filtre(k.ornek)) || !kokUygun(k.ornek) || askidaMi((S.items || {})[k.ornek])) return;
+      // 5.12 (doğrulama): kartı (hatırlatma / tanıtım: üç biçim + Perfekt) bugün gösterilen fiilin kökü bugün sorulmaz (aynı kökün
+      // başka fiili de: abfahren kartı fahren'in biçimlerini gösterir)
+      if (kartKok().has(bs)) return;
       out.push({ id: k.ornek, tur: 'kok', base: bs, R: R(k, t), due: k.due });
     });
     return out;
@@ -565,6 +631,9 @@
     const h = it && it.m;
     if (!h || !h.S || (h.lastG || 3) < 3 || C.kind(id) === 'p') return false;
     if (it.tanit && h.last && gun4(it.tanit) === gun4(h.last)) return false;   // tanıtım günü emekli olmaz
+    // 5.12: kartla öğretilen (ön testte bilemediği) kelime tek doğru cevapla emekli olmaz: ilk kalıcı cevap artık ertesi günün ipucusuz
+    // ilk hatırlaması olabiliyor (pk 1, bm 2) ve A2 kelime bir kez yazılınca 60 gün kayboluyordu; en az iki kalıcı cevap
+    if (it.tanit && (h.reps || 0) < 2) return false;
     let tier = 3; try { tier = C.tierOf(id); } catch (e) { return false; }
     // ipucusuz doğru kanıtı (pk ≥ 1 / bm ≥ 2) yalnız takılmamış öğede (lapses ≤ 1): S 2'de iki kez düşmüş Apotheke emekli olmaz
     // 15.11 (E7): A1 (tier 1) öğede son cevabın doğru olması yeter (kommen, können: ipuçlu doğrularla kanıt hiç birikmiyordu)
@@ -850,8 +919,9 @@
   // sınıfına göre (onem 1 → 2; aynı sınıfta B1 önce, sonra onemP); nadir (onem 3, korunmayan) yeni sıraya girmez — aktif ünite,
   // okurken bakılan ve Tuna'nın elle eklediği (yarım) kelimeler hariç. Önem alanı yoksa eski sıra (frek, Goethe sırası, her 3. fiil).
   // 18.11: kurs listesi (quellen/kurs_kelimeler.txt) hepsinin önünde.
-  function yeniSira(S) {
-    const yarim = Object.keys(S.items || {}).filter(id => S.items[id].yarim && !a1Mi(S.items[id]) && !askidaMi(S.items[id]) && !(S.items[id].m && S.items[id].m.S));
+  function yeniSira(S, t) {
+    // 5.12: tanıtılmış, ilk sorusunu bekleyen öğe (ilkAcik) yeniden tanıtılmaz; ILK.GUN günden eski tanıtım yarım sayılır (kart yeniden)
+    const yarim = Object.keys(S.items || {}).filter(id => (S.items[id].yarim || S.items[id].tanit) && !a1Mi(S.items[id]) && !askidaMi(S.items[id]) && !(S.items[id].m && S.items[id].m.S) && !ilkAcik(S.items[id], t));
     const onde = new Set();
     const ilk = [].concat(C.lesenWort() || [], C.uniteSira() || []).filter(id => !S.items[id]);
     ilk.forEach(id => onde.add(id));
@@ -875,7 +945,7 @@
     while (un.length || sk.length) unSik.push(unSik.length % 3 === 2 && sk.length ? sk.shift() : un.length ? un.shift() : sk.shift());
     const g = new Set(), out = [];
     // 18.11: Tuna'nın kurs listesi en başta (yarımdan da önce; kursBekleyen: yeni ya da yarım, askıda değil)
-    kursBekleyen(S).concat(yarim, lw, unSik, karisik).forEach(id => { if (!g.has(id)) { g.add(id); out.push(id); } });
+    kursBekleyen(S).filter(id => !ilkAcik((S.items || {})[id], t)).concat(yarim, lw, unSik, karisik).forEach(id => { if (!g.has(id)) { g.add(id); out.push(id); } });
     return out;
   }
   function lev(a, b) {
@@ -922,10 +992,10 @@
     const yHak = Math.max(0, Math.min(opts.yarimHak == null ? YARIM_GUN : opts.yarimHak, (opts.yarimGunluk == null ? YARIM_GUN : opts.yarimGunluk) - bugunYarim(S, t)));
     let yeniSay = 0, yarimSay = 0;
     const kotadan = !!opts.yarimKotadan, dolu = () => yeniSay + (kotadan ? yarimSay : 0) >= n;
-    for (const id of yeniSira(S)) {
+    for (const id of yeniSira(S, t)) {
       if (dolu() && (kotadan || yarimSay >= yHak)) break;
       if (opts.filtre && !opts.filtre(id)) continue;
-      const yarim = !!(S.items[id] && S.items[id].yarim);
+      const yarim = !!(S.items[id] && (S.items[id].yarim || S.items[id].tanit));
       if (yarim ? (yarimSay >= yHak || (kotadan && dolu())) : dolu()) continue;
       if (!karismaOk(id, bugun.concat(sec))) continue;
       sec.push(id);
@@ -957,8 +1027,13 @@
   function aksamAdaylar(S, t, opts) {
     opts = opts || {};
     const g = gun4(t), yanlis = new Set(opts.yanlis || []), haric = new Set(opts.haric || []), out = [];
+    const yarin = ((S.einst || {}).ilkSoru) === 'yarin';
     Object.entries(S.items || {}).forEach(([id, it]) => {
       if (C.kind(id) === 'p' || haric.has(id) || askidaMi(it) || (opts.filtre && !opts.filtre(id))) return;
+      // 5.12 (doğrulama): "ilk sorusu yarın" ayarında bugün tanıtılıp hiç sorulmamış kelime akşam turuna da girmez
+      if (yarin && it.tanit && gun4(it.tanit) === g && !(it.m && it.m.S)) return;
+      // 5.12 "göster → sor": az önce (< 4 saat) hatırlatma kartı gösterilen ya da tanıtılan öğe akşam turuna girmez
+      if ((it.rtT && t - it.rtT < ILK.GOSTERIM_SAAT * SAAT) || gosterimYakin(it, t) || it.iddia) return;
       const h = it.m && it.m.S ? it.m : null, r = h ? R(h, t) : 0;
       let neden = null;
       if (it.tanit && gun4(it.tanit) === g) neden = 'yeni';
@@ -985,6 +1060,9 @@
       if (sorulan.has(id) || (o.filtre && !o.filtre(id))) continue;
       const it = S.items[id]; if (!it) continue;
       const yeni = !!(it.tanit && gun4(it.tanit) === g), r = R(it.m, t);
+      // 5.12: bugün tanıtılıp henüz sorulmamış öğe (anlam hafızası yok): akşam turu onun ilk hatırlaması (yaz0: harf ipucu düğmede)
+      const ilk = yeni && !(it.m && it.m.S);
+      if (ilk && !o.klavyesiz) return { tur: 'm', kaynak: 'aksam', neden: 'ilk', id, b: 2, bicim: cumleIciMi(id) && C.tazeCumle(id) ? 'bos0' : 'yaz0', uretec: null, R: 0 };
       if (yeni && !o.klavyesiz && rnd() < AKSAM.YAZ0) return { tur: 'm', kaynak: 'aksam', id, b: 2, bicim: 'yaz0', uretec: null, R: r };
       const bs = basamak(it, { id, t, klavyesiz: o.klavyesiz }, rnd);
       const bc = bicimSec(it, bs.b, { id, t, ipuclu: bs.ipuclu }, rnd, sonBicim) || bicimSec(it, bs.b, { id, t, ipuclu: bs.ipuclu }, rnd, []);
@@ -1036,11 +1114,11 @@
   // uygulamanın gramer sorusu hazırlığı (gramVarMi) için: bu adımda bir gramer penceresi var mı (sorulmuş olsa da)
   const gramPencere = o => { const a = o.adim || 0; return o.yukKis || GRAM_ADIM.length === 1 ? a >= GRAM_ADIM[0] && a <= (o.boy || 12) - 2 : GRAM_ADIM.some(x => a >= x && a <= x + 2); };
   // zayıf çekirdek (12.11: 11.11'de 7 dakikada 7 leech; das Einwohnermeldeamt üç kez üst üste yaz0 yanlış): lapses ≥ 3 ya da D ≥ 9,
-  // S < 7 ve R < 0,8 olan vadeli / kurtarma öğesi önce kısa yeniden tanıtım kartıyla (yenidenTanit) gelir; günde en çok RT_GUN kart
-  // (R < 0,35 kuralı ayrı, sınırsız). Kartın ardından gelen kalıcı cevap tanımaya yakındır: büyüme ofseti +RT_OFS (uygula; bm zaten
-  // ipuçlu biçimde değişmez)
+  // S < 7 ve R < 0,8 olan vadeli / kurtarma öğesi sorulmak yerine kısa hatırlatma kartıyla gelir (sel.tur 'hatirlat'); günde en çok RT_GUN kart.
+  // 5.12: kart yalnız karttır — öğe o gün sorulmaz, sorusu ertesi gün kartsız gelir (eskiden kartın hemen ardından soruluyordu: 5/5 olayda
+  // 0 ara soru, ipucusuz sayılıp pk / bm yükseltiyordu)
   // 14.11 (D5): yeniden tanıtım kartı (R < 0,35 dahil) turda en çok RT_TUR, günde en çok RT_GUN (3 turda 5 kart tekrar hissini artırıyordu)
-  const RT_GUN = 2, RT_TUR = 1, RT_OFS = 1;
+  const RT_GUN = 2, RT_TUR = 1;
   const cekirdekMi = (h, r) => !!(h && h.S) && h.S < 7 && r < VAD_DUSUK && ((h.lapses || 0) >= 3 || (h.D || 0) >= 9);
   function sec(durum, oturum, t, rnd) {
     rnd = rnd || Math.random;
@@ -1049,7 +1127,11 @@
     const yakin = id => sonIds.includes(id);
     const g = gun4(t);
     // 14.11 (D5): yeniden tanıtım kartı turda ≤ RT_TUR, günde ≤ RT_GUN
-    const rtIzin = () => !o.klavyesiz && gecmis.filter(x => x.rt).length < RT_TUR && Object.values(S.items).filter(x => x.rtGun === g).length < RT_GUN;
+    // 5.12: kart yalnız karttır (sel.tur 'hatirlat'): öğe o gün sorulmaz (vadeliler: it.rtGun), sorusu ertesi gün kartsız gelir
+    // (kart, karttan sonra en az bir cevap verilmişse yeniden gösterilebilir: it.rtT > m.last iken kart yok)
+    const rtIzin = () => !o.klavyesiz && (o.rtN || 0) < RT_TUR && Object.values(S.items).filter(x => x.rtGun === g).length < RT_GUN;
+    const kartOk = it => it.rtGun !== g && !(it.rtT && it.m && (it.m.last || 0) < it.rtT);
+    const kartSec = (id, kaynak, r) => { const it = S.items[id]; it.rtGun = g; it.rtT = t; o.rtN = (o.rtN || 0) + 1; return { tur: 'hatirlat', id, kaynak, R: r }; };
     // 14.11 (D5): karışan çift aynı gün sorulmaz (eben / eher art arda): öbürü bugün yazıldı, bugün tanıtıldı ya da bu turda soruldu
     const karisikBugun = id => (C.karisan(id) || []).some(x => { const o2 = S.items[x]; return (o2 && ((o2.m && o2.m.gun === g) || (o2.tanit && gun4(o2.tanit) === g))) || gecmis.some(y => y.id === x); });
     const m1 = (id, kaynak, bag) => {
@@ -1060,25 +1142,28 @@
       if (!bc && bs.zor) { bs = basamak(it, Object.assign({ id, t, klavyesiz: o.klavyesiz }, bag, { zorOk: false }), rnd); bc = bicimSec(it, bs.b, { id, t, ipuclu: bs.ipuclu }, rnd, sonBicim); }
       if (!bc) return null;
       const r = R(it.m, t);
-      const izin = rtIzin();
-      let rt = bs.yenidenTanit && izin && it.rtGun !== g;
-      // zayıf çekirdek: vadeli / kurtarma sorusundan önce kısa yeniden tanıtım (turda RT_TUR, günde RT_GUN öğe, öğe başına günde bir)
-      if (!rt && izin && (kaynak === 'vadeli' || kaynak === 'kurtarma') && it.rtGun !== g && cekirdekMi(it.m, r)) rt = true;
-      // gün işareti öğede: günlük sınır ve kartın ardından gelen cevabın büyüme ofseti (uygula)
-      if (rt && it.rtGun !== g) it.rtGun = g;
-      const x = { tur: 'm', id, kaynak, b: bs.b, bicim: bc.bicim, uretec: bc.uretec, yenidenTanit: rt, R: r };
+      const izin = rtIzin() && kartOk(it);
+      let rt = bs.yenidenTanit && izin;
+      // zayıf çekirdek: vadeli / kurtarma sorusu yerine kısa hatırlatma kartı (turda RT_TUR, günde RT_GUN öğe); soru ertesi gün
+      if (!rt && izin && (kaynak === 'vadeli' || kaynak === 'kurtarma') && cekirdekMi(it.m, r)) rt = true;
+      if (rt) return kartSec(id, kaynak, r);
+      const x = { tur: 'm', id, kaynak, b: bs.b, bicim: bc.bicim, uretec: bc.uretec, R: r };
       if (kanitli(it.m)) x.kanit = true;   // 15.11 (E5): yanlışta yeniden sorma ipucusuz
       // zor soru: sel.zor (sözleşme §1), bNormal = merdivenin vereceği basamak (log: zor)
       if (bs.zor) Object.assign(x, { zor: true, bNormal: bs.bNormal });
       return x;
     };
-    // 1) oturum kuyruğu: yanlış (yeniden sorma), mini, ikinci; ilk gelen ilk çıkar
+    // 1) oturum kuyruğu (5.12'den beri yalnız artikel mini seti ve ayır); ilk gelen ilk çıkar
     const kuyrukSec = kq => {
       const it = S.items[kq.id] || {}, bc = kq.bicim ? { bicim: kq.bicim, uretec: null } : bicimSec(it, kq.b || 1, { id: kq.id, t, ipuclu: (kq.b || 1) === 2 }, rnd, []);
       // artikel kuyruğu (artikel mini seti, artOb) 'art' sayılır: turda artikel sınırı (ART_TUR) ve art arda flaş kuralı onları da görür (6.11 denetim)
-      return Object.assign({ tur: bc.bicim === 'artikel' || bc.bicim === 'artOb' ? 'art' : 'm', kaynak: 'kuyruk', neden: kq.neden, id: kq.id, b: kq.b || 1, bicim: bc.bicim, uretec: bc.uretec, deneme: kq.deneme || 1, R: R(it.m, t), _k: kq },
-        kq.yenidenTanit && rtIzin() ? { yenidenTanit: true } : null);   // eski kuyruk girdisi: kart sınırı (14.11) geçerli
+      return { tur: bc.bicim === 'artikel' || bc.bicim === 'artOb' ? 'art' : 'm', kaynak: 'kuyruk', neden: kq.neden, id: kq.id, b: kq.b || 1, bicim: bc.bicim, uretec: bc.uretec, deneme: kq.deneme || 1, R: R(it.m, t), _k: kq };
     };
+    // 5.12 ilk hatırlama: tanıtılmış, henüz sorulmamış öğe (ilkBekleyen: başka turda ve ≥ ILK.MS sonra, yoksa ertesi gün). İpucusuz
+    // (yaz0 / bos0: harf ipucu düğmede, açılmazsa ipucusuz sayılır); klavyesiz turda seçmeli. "Biliyorum" denen (iddia): ön test (tur 'iddia').
+    const ilkSecim = x => x.iddia ? { tur: 'iddia', kaynak: 'ilk', id: x.id }
+      : { tur: 'm', kaynak: 'ilk', neden: 'ilk', id: x.id, b: o.klavyesiz ? 1 : 2, bicim: o.klavyesiz ? 'sec' : cumleIciMi(x.id) && C.tazeCumle(x.id) ? 'bos0' : 'yaz0', uretec: null, R: 0, ayniGun: x.bugun };
+    const ilkL = () => ilkBekleyen(S, t, o).filter(x => !yakin(x.id) && !(x.iddia && o.klavyesiz));
     // 15.11 (E11): artikel mini seti (artset) turdaki artikel sınırına sayılır: turda artikel (flaş + artOb + artset) en çok ART_TUR + 1;
     // sınır dolunca bekleyen artset soruları atılır (turda 4–5 artikel oluyordu)
     if ((o.kuyruk || []).some(k => k.neden === 'artset') && gecmis.filter(x => x.tur === 'art').length >= ART_TUR_TOP) o.kuyruk = o.kuyruk.filter(k => k.neden !== 'artset');
@@ -1099,6 +1184,10 @@
     };
     // 2) yeni parti: turda bir kez, 3 ≤ adım ≤ boy − 7
     if (!o.parti && adim >= 3 && adim <= boy - 7) { const p = partiAc(); if (p) return p; }
+    // 2a) ilk hatırlama: turda en çok ILK.TUR, art arda değil, turun ilk sorusu değil (kalanı 7. adımda: başka malzeme yoksa)
+    if (adim >= 1 && gecmis.filter(x => x.ilk).length < ILK.TUR && !(gecmis.length && gecmis[gecmis.length - 1].ilk)) {
+      const il = ilkL()[0]; if (il) return ilkSecim(il);
+    }
     // 2b) gramer sorusu (B1 sprinti, sözleşme S3): ana turda adım 5 ve 10 (sırası gelmiş kuyruk / parti önce gelirse en çok
     //     2 adım kayar: pencere 5–7, 10–12), pencere başına 1, turda en çok 2; o.gramVar === true ise (uygulama: Gramer.turSorusu bir soru verdi).
     //     Klavyesiz / akşam (yukarıda döndü) / momentum (art arda 2 yanlış) turunda yok; ısınma (adım < 3) zaten dışarıda.
@@ -1116,7 +1205,7 @@
     if (!o.metin && !o.klavyesiz && adim >= 8 && adim <= boy - 3 && (gs.metin || 0) < 3) {
       // 14.11: askıdaki, takılan, emekli, bugün zaten sorulmuş (aynı öğe günde ≤ 2) ve karışan çifti bugün sorulmuş öğe boşluk olmaz
       const ad = Object.keys(S.items).filter(id => { const it = S.items[id], h = it.m; return h && h.S >= 1.5 && (h.bm != null ? h.bm : bmBaslat(h)) >= 2 && (h.due <= t || R(h, t) < 0.9) && !yakin(id) && C.kind(id) !== 'p' && (!o.filtre || o.filtre(id))
-        && !askidaMi(it) && !takildiMi(h) && !h.emk && h.gun !== g && !karisikBugun(id); })
+        && !askidaMi(it) && !takildiMi(h) && !h.emk && h.gun !== g && it.rtGun !== g && !karisikBugun(id); })
         .sort((a, b) => (S.items[b].m.due <= t) - (S.items[a].m.due <= t) || R(S.items[b].m, t) - R(S.items[a].m, t));   // vadeliler önce
       if (ad.length >= 2) return { tur: 'metin', kaynak: 'metin', adaylar: ad.slice(0, 8) };
     }
@@ -1129,11 +1218,12 @@
       const tk = vadeliler(S, t, o.filtre).filter(v => v.tur === 'm' && !yakin(v.id) && takildiMi(S.items[v.id].m) && !karisikBugun(v.id)).sort((a, b) => a.due - b.due)[0];
       if (tk) {
         const it = S.items[tk.id], h = it.m, taze = C.tazeCumle(tk.id);
-        const sonYanlis = (h.lastG || 3) <= 2, rt = sonYanlis && it.rtGun !== g && rtIzin();
-        if (rt) it.rtGun = g;
+        const sonYanlis = (h.lastG || 3) <= 2, rt = sonYanlis && kartOk(it) && rtIzin();
         it.tkGun = g;
+        // 5.12: kart ise yalnız kart (takılan yuvası bu turda doldu); sorusu ertesi gün kartsız, ipuçlu
+        if (rt) { o.takilan = true; return kartSec(tk.id, 'takilan', tk.R); }
         const bicim = sonYanlis ? (taze ? 'bos0' : 'yaz0') : (taze || cumleIciMi(tk.id) ? 'bos' : 'yaz');
-        return { tur: 'm', id: tk.id, kaynak: 'takilan', b: 2, bicim: cumleIciMi(tk.id) && bicim === 'yaz0' ? 'bos0' : bicim, uretec: null, yenidenTanit: rt, R: tk.R };
+        return { tur: 'm', id: tk.id, kaynak: 'takilan', b: 2, bicim: cumleIciMi(tk.id) && bicim === 'yaz0' ? 'bos0' : bicim, uretec: null, R: tk.R };
       }
     }
     // 4) kurtarma: turda bir, adım ≥ 6; R < 0,6 ya da 3 gündür bekleyen vadeli öğelerden R'si en düşük; B2 yaz0 (S4; tanıtım günü / ilk tekrarda B1)
@@ -1211,12 +1301,13 @@
     //    sırasını beklemeden (son 2 sorudaki öğe hariç); yoksa tur biter (+3 yeni teklifi günde bir, birikme yoksa üç)
     //    (önceki partinin mini / ikinci soruları bitmeden yeni parti açılmaz: ikinci hatırlama tanıtımdan ≤ 6 soru sonra kalsın)
     //    Malzeme yokken (yalnız bekleyen kuyruk) son sorulan öğe dışındaki en erken kuyruk sorusu sırasını beklemeden gelir.
+    // 5.12: önce bekleyen ilk hatırlamalar (tur sınırı ve "art arda değil" kuralı burada yok; "bu turda gösterilmedi / ≥ ILK.MS" kuralı var)
+    { const il = ilkL()[0]; if (il) return ilkSecim(il); }
     const son1 = gecmis.length ? gecmis[gecmis.length - 1].id : null;
     const bekleyen = (o.kuyruk || []).filter(k => !o.filtre || o.filtre(k.id));
-    if (!bekleyen.some(k => k.neden === 'ikinci' || k.neden === 'mini')) { const p = partiAc(); if (p) return p; }
+    { const p = partiAc(); if (p) return p; }
     const bek = bekleyen.filter(k => k.id !== son1).sort((a, b) => a.at - b.at)[0];
     if (bek) return kuyrukSec(bek);
-    { const p = partiAc(); if (p) return p; }
     // "+3 yeni" teklifi: günde bir; birikme sıfırsa (tekrarlar günü gününe) günde üç kez
     const teklifSay = +gs.ekYeniTeklif || 0, teklifHak = kt.birikme <= kt.kap / 4 ? 3 : 1;   // sayaç kabulde artar (ekYeniAl)
     return { tur: 'bitti', kaynak: 'bitti', teklif: teklifSay < teklifHak ? '+3' : null };
@@ -1228,40 +1319,22 @@
     const i = o.kuyruk.indexOf(secim._k); if (i >= 0) o.kuyruk.splice(i, 1);
     o.adim = (o.adim || 0) + 1;
     o.gecmis.push(Object.assign({ id: secim.id, bicim: secim.bicim, tur: secim.tur }, secim.zor ? { zor: true } : null, secim.tur === 'gram' ? { a: o.adim - 1 } : null,
-      secim.kaynak === 'vadeli' && secim.tur === 'm' ? Object.assign({ vk: secim.R < VAD_DUSUK ? 'z' : 'g' }, secim.az ? { az: true } : null) : null, secim.yenidenTanit ? { rt: true } : null));
+      secim.kaynak === 'vadeli' && secim.tur === 'm' ? Object.assign({ vk: secim.R < VAD_DUSUK ? 'z' : 'g' }, secim.az ? { az: true } : null) : null, secim.neden === 'ilk' ? { ilk: true } : null));
     if (secim.kaynak === 'kurtarma') o.kurtarma = true;
     if (secim.kaynak === 'takilan') o.takilan = true;
     const yanlis = sonuc && sonuc.ergebnis === 'falsch';
     o.yanlisSeri = yanlis ? (o.yanlisSeri || 0) + 1 : 0;
-    // S4 (6.11): yanlış sonrası yeniden sorma üretimde kalır: deneme 2 ve 3 yaz0 (ipuçlu yazma; eskiden bir alt basamak / seçmeli:
-    // tekrarların 122/131'i seçmeliydi, düzeltme tanıma düzeyinde kalıyordu). Klavyesiz turda seçmeli.
-    // 6.11 denetim: öğe başına turda en çok 2 yeniden sorma; bekleyen sorusu (yanlış tekrarı ya da yeni kelimenin ikinci hatırlaması) varsa
-    // yenisi eklenmez (yeni kelime aynı turda 6 kez, ikisi art arda soruluyordu); son deneme en az 3 soru sonra
-    // 14.11 (D5, "aynı öğe günde ≤ 2"): yanlıştan sonra turda yalnız BİR yeniden sorma (3. deneme yok; 9.11 Einwohnermeldeamt ✗ ✗ ✗);
-    // yeni kelimenin ikinci hatırlaması (tanıtım + bir hatırlama = turda 2 kez) ve bu turda yeniden tanıtım kartı almış öğe yeniden sorulmaz.
-    // Kiplik edatı / bağlaç cümlede ipuçlu boşlukla (bos0) yeniden sorulur.
-    if (yanlis && secim.tur === 'm') {
-      const d = secim.deneme || 1, ci = cumleIciMi(secim.id);
-      // 15.11 (E5): ipucusuz kanıtı olan öğe (sel.kanit) yeniden sormada da ipucusuz
-      const bk = o.klavyesiz ? { b: 1, bicim: 'sec' } : ci ? { b: 2, bicim: secim.kanit ? 'bos' : 'bos0' } : { b: 2, bicim: secim.kanit ? 'yaz' : 'yaz0' };
-      const tn = o.tekrarN = o.tekrarN || {}, n = tn[secim.id] || 0, bekleyen = o.kuyruk.some(k => k.id === secim.id && (k.neden === 'yanlis' || k.neden === 'ikinci'));
-      const kartli = o.gecmis.some(x => x.id === secim.id && x.rt);
-      if (n < 1 && d < 2 && !bekleyen && !kartli && secim.neden !== 'ikinci') {
-        tn[secim.id] = n + 1;
-        o.kuyruk.push(Object.assign({ id: secim.id, neden: 'yanlis', at: o.adim + 3 + Math.floor(rnd() * 3), yer: o.adim - 1, deneme: 2 }, bk));
-      }
-    }
+    // 5.12 (Tuna: "kelimeyi veriyor, hemen sonra soruyor"): yanlıştan sonra aynı turda yeniden sorma YOK (sonuç paneli doğrusunu az önce
+    // gösterdi; 19.11–5.12: yeniden sormaların %78'i doğru, ertesi güne faydası ölçülemedi). Vade zaten yarın: gerçek sınav ertesi gün.
     return o;
   }
-  // parti başladı: tanıtımlar (sayılmaz) art arda; karışık sırayla ≥ 4 soru sonra ikinci hatırlama (yaz0; günün ilk kalıcı anlam yazımı).
-  // 14.11 (D8): tanıtımın hemen ardındaki mini seçmeli kalktı (9–14.11'de 22'de 22 doğru: bilgi vermiyor, yalnız tekrar hissi);
-  // yeni kelime turda en çok 2 kez: tanıtım + ikinci hatırlama (yanlışsa aynı turda yeniden sorulmaz)
-  function partiBasladi(o, ids, rnd) {
-    rnd = rnd || Math.random;
-    o.parti = true; o.kuyruk = o.kuyruk || [];
-    const a = o.adim || 0, karisik = ids.slice();
-    for (let i = karisik.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [karisik[i], karisik[j]] = [karisik[j], karisik[i]]; }
-    karisik.forEach((id, i) => o.kuyruk.push({ id, neden: 'ikinci', at: a + 4 + i, b: 2, bicim: o.klavyesiz ? 'sec' : cumleIciMi(id) && C.tazeCumle(id) ? 'bos0' : 'yaz0', deneme: 1 }));
+  // parti başladı: tanıtım kartları art arda (sayılmaz). 5.12: tanıtılan kelime bu turda SORULMAZ (eski "ikinci hatırlama" 4–5 soru /
+  // ~1 dk sonra geliyordu: kısa süreli bellekten kopya; ertesi günün ipucusuz cevabını öngörmüyordu). İlk sorusu ilk hatırlama yuvasında
+  // (sec 2a: başka turda ve ≥ ILK.MS sonra, yoksa ertesi gün). o.gosterilen: bu turda tanıtılanlar.
+  function partiBasladi(o, ids) {
+    o.kuyruk = o.kuyruk || [];
+    o.gosterilen = o.gosterilen || {};
+    (ids || []).forEach(id => { o.gosterilen[id] = 1; });
     return o;
   }
 
@@ -1511,9 +1584,14 @@
     her('karten', sonra);
     her('items', (a, b) => {
       const x = Object.assign({}, b, a);
+      // 5.12 (doğrulama): gösterim alanları son olaydan (yerel eski değer uzaktaki bugünkü kartı / tanıtımı ezmesin): hatırlatma kartı
+      // (rtGun / rtT) ve tanıtım (tanit; yarim / iddia / yeni4 / yarimGun o kopyadan)
+      const al = (kaynak, ks) => ks.forEach(k => { if (kaynak[k] === undefined) delete x[k]; else x[k] = kaynak[k]; });
+      if (String(a.rtGun || '') !== String(b.rtGun || '') || (a.rtT || 0) !== (b.rtT || 0)) al(String(b.rtGun || '') > String(a.rtGun || '') || (b.rtT || 0) > (a.rtT || 0) ? b : a, ['rtGun', 'rtT']);
+      if ((a.tanit || 0) !== (b.tanit || 0)) al((b.tanit || 0) > (a.tanit || 0) ? b : a, ['tanit', 'yarim', 'iddia', 'yeni4', 'yarimGun']);
       x.m = sonra(a.m, b.m); x.art = sonra(a.art, b.art);
       if (!x.m) x.m = a.m === undefined ? b.m : a.m;
-      if (x.m && x.m.S) delete x.yarim;
+      if (x.m && x.m.S) { delete x.yarim; delete x.iddia; }
       x.fehlTage = [...new Set([...(b.fehlTage || []), ...(a.fehlTage || [])])].sort();
       if (a.leech || b.leech) x.leech = true;
       if (a.seit || b.seit) x.seit = Math.min(a.seit || Infinity, b.seit || Infinity);
@@ -1716,7 +1794,7 @@
     ONEMLI_TABAN, ART_BAGLI, ART_TAKILAN, GUCLU_UST, PK_KAPI_S, HIZLI_MS, BAGLAM_S, ART_TUR_TOP, HIZLI_KAPI, BUYUME_TAVAN, BUYUME_TAVAN_IPUCLU, OFS, YUMUSAK, ART_TUR, RT_TUR, onemOf, onemPOf, nadirMi, onemVar, ilerleme, onemliListe,
     init, get ctx() { return C; },
     DAY, OFS, KISMI, PK_BICIM, SECMELI, SECMELI_VADE, ARA, GRAM_ADIM, VAD_DUSUK, secmeliSerbest, edatliObj,
-    KAL, retAnlam, Rgercek, YUMUSAK7, GUCLU, gucluMu, kanitli, ZAYIF_PAY, AZ_PAY, azOnemMi, yukKisMi, yuvaAcik, gramPencere, RT_GUN, RT_OFS, cekirdekMi,
+    KAL, retAnlam, Rgercek, YUMUSAK7, GUCLU, gucluMu, kanitli, ZAYIF_PAY, AZ_PAY, azOnemMi, yukKisMi, yuvaAcik, gramPencere, RT_GUN, RT_TUR, cekirdekMi, ILK, ilkAcik, ilkBekleyen, ilkDurum, gosterimYakin,
     gun4, gunBas4, ertesiGun4, R, wRet, lev, tohum,
     guncelle, notVer, uygula, seviye, basamak, bicimSec,
     vadeliler, kota, donusMu, yeniSira, karismaOk, yeniParti, sec, oturumIsle, partiBasladi, yazimMi,

@@ -125,7 +125,7 @@ der Pate, -n | 3 | (gönüllü) destekçi; vaftiz babası
 das Vorhaben, - | 3 | plan, niyet
 der Behördengang, ¨-e | 3 | resmi daireye gidiş
 das Einwohnermeldeamt, ¨-er | 3 | adres kayıt dairesi
-die Anfrage, -n | 3 | (resmî) soru, talep
+die Anfrage, -n | 3 | (resmî) bilgi talebi, soru
 der Dolmetscher, - | 3 | (sözlü) tercüman
 die Demokratie, -n | 3 | demokrasi
 die Meinungsfreiheit | 3 | ifade özgürlüğü

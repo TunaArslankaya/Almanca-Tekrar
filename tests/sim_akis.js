@@ -1,4 +1,7 @@
-// v5 akış simülasyonu (Playwright gerekir): node tests/sim_akis.js [zustand.json] [gün=14] [K=36] [δ=-0.4] [tohum=3]
+// v5 akış simülasyonu (Playwright gerekir): node tests/sim_akis.js [zustand.json] [gün=14] [K] [δ=-0.4] [tohum=3]
+// K (günlük cevap) verilmezse kayıttaki gerçek tempo (5.12): uygulamanın kapasite() hesabı gibi günlük hedef ya da son 7 çalışılan günün
+// cevap ortalaması (büyük olan, ≤ 150), 12'nin katına yuvarlanır. Eski sabit 36, Tuna'nın temposu ~100 olduğundan beri gerçeği göstermiyordu
+// (yük 124 / gün, 36 cevapla her akışta birikme büyür); eski senaryo için K'yi elle ver (… 14 36).
 // GRAM=0: turdaki gramer yuvası kapalı (varsayılan açık: o.gramVar, cevap tur adımına sayılır, hafızaya yazmaz; birikmede turda 1).
 // 12.11: tohum başına 14 günde bm artışı (seviye atlama: yalnız ipucusuz, tam doğru cevap), anlam sorularında ipucusuz / ipuçlu pay,
 // GUN + 1. günün vadeli anlam sayısı ve yeniden tanıtım kartı sayısı yazdırılır.
@@ -16,13 +19,26 @@ const fs = require('fs');
 
 const arg = process.argv.slice(2);
 const dosya = path.resolve(__dirname, '..', arg[0] || 'log/zustand.json');
-const GUN = +(arg[1] || 14), K = +(arg[2] || 36), TOHUM = +(arg[4] || 3), GRAM = process.env.GRAM !== '0';
+const GUN = +(arg[1] || 14), TOHUM = +(arg[4] || 3), GRAM = process.env.GRAM !== '0';
+let K = +(arg[2] || 0);
+// kayıttaki tempo: son günden önceki 7 takvim gününde çalışılan günlerin cevap ortalaması (js/app.js kapasite())
+function tempoK(z) {
+  const tg = z.tage || {}, son = Object.keys(tg).sort().pop();
+  if (!son) return 36;
+  const ns = [];
+  for (let i = 1; i <= 7; i++) { const g = new Date(Date.parse(son + 'T12:00:00') - i * 864e5).toISOString().slice(0, 10), n = (tg[g] && tg[g].n) || 0; if (n > 0) ns.push(n); }
+  const tempo = ns.length ? ns.reduce((a, b) => a + b, 0) / ns.length : 0, hedef = (((z.ayar4 || {}).turHedef) || 2) * (((z.einst || {}).tur) || 12);
+  return Math.max(36, Math.round(Math.max(hedef, Math.min(150, tempo)) / 12) * 12);
+}
 // 15.11 (E1): Tuna'nın log'undan kalibre başarı modeli (25.10–14.11, v5 satırları, sistem notu m ≥ 3; σ(logit R + δ) en çok olabilirlik):
 // seçmeli +0,9 · ipuçlu (yaz0 / bos0) −1,2 · ipucusuz (yaz / bos / cumle / kalip) −1,6 · metin boşluğu −2,6 · artikel flaşı −0,7 · artOb −0,1 ·
 // kök −1,3 · yeni kelimenin ikinci hatırlaması %70 · gramer %66. KAL=0: eski iyimser model (δ arg[3], varsayılan −0,4; ipuçlu δ + 0,2).
 const KAL = process.env.KAL !== '0', DELTA = +(arg[3] || (KAL ? -1.6 : -0.4));
-const KD = KAL ? { sec: 0.9, ipl: -1.2, ipsz: DELTA, metin: -2.6, art: -0.7, artOb: -0.1, kok: -1.3, ikinci: 0.70, yeni: 0.70, gram: 0.66 }
-  : { sec: 0.5, ipl: DELTA + 0.2, ipsz: DELTA, metin: DELTA, art: -0.2, artOb: -0.2, kok: DELTA, ikinci: 0.8, yeni: 0.85, gram: 0.7 };
+// 5.12: tanıtılan kelime aynı turda sorulmaz; ilk hatırlama (kaynak 'ilk') aynı gün (başka turda, ≥ 10 dk sonra) ilkGun, ertesi gün(ler)
+// ilkYarin olasılığıyla doğru (ipucu düğmesi açılırsa +0,1). Dayanak (19.11–5.12 log): tanıtımdan 6+ soru sonra %69 (ipuçlu), ipucu
+// kapalı %56; aynı gün hiç sorulmayanın ertesi gün ilk cevabı %46 (ipuçlu / seçmeli biçimlerde) → ipucusuz ~%40 varsayımı.
+const KD = KAL ? { sec: 0.9, ipl: -1.2, ipsz: DELTA, metin: -2.6, art: -0.7, artOb: -0.1, kok: -1.3, ilkGun: 0.60, ilkYarin: 0.40, yeni: 0.70, gram: 0.66 }
+  : { sec: 0.5, ipl: DELTA + 0.2, ipsz: DELTA, metin: DELTA, art: -0.2, artOb: -0.2, kok: DELTA, ilkGun: 0.75, ilkYarin: 0.6, yeni: 0.85, gram: 0.7 };
 
 // ';' ayırıcılı, tırnaklı alanlı CSV (log.csv)
 function csvOku(t) {
@@ -49,7 +65,7 @@ async function simule(p, o) {
     const sonuc = [];
     for (let tohum = 1; tohum <= o.TOHUM; tohum++) {
       const S = JSON.parse(JSON.stringify(S0)), rnd = Kr.tohum(tohum * 7919);
-      const gunler = [], yazim = {}, ihlal = [], top = { bmArt: 0, ipsz: 0, ipl: 0, mSay: 0, rt: 0, gram: 0, cevap: 0, vadGercek: 0, takilan: 0, gun3: 0, gunOge: 0, gunMax: 0, tur3: 0, turMax: 0, yeniGor: 0, yeniSay: 0, yeniOnemli: 0, yoyoU: 0, yoyoD: 0, hizli4: 0, art: 0, bildi: 0 };
+      const gunler = [], yazim = {}, ihlal = [], top = { ilkGun: 0, ilkGunOk: 0, ilkYarin: 0, ilkYarinOk: 0, ilkAra: 0, gosterSor: 0, bmArt: 0, ipsz: 0, ipl: 0, mSay: 0, rt: 0, gram: 0, cevap: 0, vadGercek: 0, takilan: 0, gun3: 0, gunOge: 0, gunMax: 0, tur3: 0, turMax: 0, yeniGor: 0, yeniSay: 0, yeniOnemli: 0, yoyoU: 0, yoyoD: 0, hizli4: 0, art: 0, bildi: 0 };
       // 15.11: takılan havuzu (gün başı), yo-yo (tek kalıcı yazımda anlam S ×10 artış (S ≥ 5'ten) / ×0,2 düşüş (S ≥ 7'den))
       top.takBas = Kr.ilerleme(S, Kr.gunBas4(Date.now()) + 15 * 3600000).takilan;
       const yoyo = (S0, S1) => { if (!(S0 > 0) || !(S1 > 0)) return; if (S0 >= 5 && S1 >= 10 * S0) top.yoyoU++; if (S0 >= 7 && S1 <= 0.2 * S0) top.yoyoD++; };
@@ -72,13 +88,16 @@ async function simule(p, o) {
         const pay = { sec: 0, yaz: 0, cum: 0, met: 0, art: 0, kok: 0 };
         const payOf = b => /^(sec|anla|metinde)$/.test(b) ? 'sec' : /^(yaz0|yaz|kalip|yoklama)$/.test(b) ? 'yaz' : /^(bos0|bos|cumle)$/.test(b) ? 'cum' : /^(artikel|artOb)$/.test(b) ? 'art' : /^kok/.test(b) ? 'kok' : null;
         for (let tur = 0; tur < Math.ceil(o.K / 12); tur++) {
-          const ot = { adim: 0, boy: 12, kuyruk: [], gecmis: [], filtre, gramVar: o.GRAM }, tExp = {};
+          const ot = { adim: 0, boy: 12, kuyruk: [], gecmis: [], filtre, gramVar: o.GRAM, bas: t }, tExp = {}, tGoster = {};   // tGoster: bu turda kartı / paneli gösterilenler
           let n = 0, guard = 0;
           while (n < 12 && cevap < o.K && guard++ < 80) {
             // 14.11: günün cevap sayısı (ısınma yalnız günün ilk 3 cevabında; önceden simde her turun başı ısınmaydı)
             S.tage = S.tage || {}; S.tage[g] = Object.assign({}, S.tage[g], { n: cevap });
             const sel = Kr.sec(durum, ot, t, rnd);
             if (sel.tur === 'bitti') break;
+            // 5.12: hatırlatma kartı yalnız karttır (cevap değil); öğe bugün sorulmaz
+            if (sel.tur === 'hatirlat') { top.rt++; gor(sel.id, tExp); tGoster[sel.id] = 1; t += 6000; continue; }
+            if (sel.tur === 'iddia') { delete S.items[sel.id].iddia; continue; }
             if (sel.tur === 'gram') { Kr.oturumIsle(ot, sel, { ergebnis: rnd() < KD.gram ? 'richtig' : 'falsch' }, rnd); n++; cevap++; top.gram++; t += 30000; continue; }
             if (sel.tur === 'parti') {
               const ids = [];
@@ -87,11 +106,11 @@ async function simule(p, o) {
                 // kelimede 10/11). Bilinmeyen ön test de bir cevap, ardından tanıtım
                 if ((sel.yoklama || []).includes(id)) {
                   n++; cevap++; ot.adim++;
-                  if (rnd() < o.YOK_P) { Kr.uygula(S, id, Kr.notVer({ bicim: 'yoklama', tip: 'yoklama' }), t, {}); top.bildi = (top.bildi || 0) + 1; return; }
+                  if (rnd() < o.YOK_P) { Kr.uygula(S, id, Kr.notVer({ bicim: 'yoklama', tip: 'yoklama' }), t, {}); top.bildi = (top.bildi || 0) + 1; (top.bildiIds = top.bildiIds || {})[id] = 1; return; }
                 }
                 const it = S.items[id], yarim = !!(it && it.yarim);
                 S.items[id] = Object.assign(it || { seit: t }, { tanit: t, yarim: 1 }, yarim ? { yarimGun: g } : { yeni4: g });
-                ids.push(id); yeni++; yeniIds.push(id); gor(id, tExp); if (Kr.onemOf(id) === 1) top.yeniOnemli++;
+                ids.push(id); yeni++; yeniIds.push(id); gor(id, tExp); tGoster[id] = 1; t += 8000; if (Kr.onemOf(id) === 1) top.yeniOnemli++;
               });
               Kr.partiBasladi(ot, ids, rnd);
               ot.yoklama = (ot.yoklama || 0) + (sel.yoklama || []).length; gs.yoklama += (sel.yoklama || []).length;
@@ -115,33 +134,39 @@ async function simule(p, o) {
               continue;
             }
             const it = S.items[sel.id] || {};
-            let p, sonuc;
+            let p, sonuc, ilkTur = null;
             // 4.12: harf ipucu gizli düğmede; Tuna IP_AC olasılığıyla açar (varsayılan 0,5), açmazsa ipucusuz biçim (yaz0 → yaz, bos0 → bos)
             let bic = sel.bicim;
             if (sel.tur === 'm' && /^(yaz0|bos0)$/.test(bic) && !(rnd() < o.IP_AC)) bic = bic === 'yaz0' ? 'yaz' : 'bos';
             if (sel.tur === 'art') { top.art++; p = it.art && it.art.S ? sig(logit(kirp(Kr.R(it.art, t))) + (sel.bicim === 'artOb' ? KD.artOb : KD.art)) : 0.6; const ok = rnd() < p; sonuc = { bicim: sel.bicim, tip: 'flas', dogru: ok, sure: 2000 }; }
             else if (sel.tur === 'kok') { const kk = S.kok[sel.base] || {}; p = kk.S ? sig(logit(kirp(Kr.R(kk, t))) + KD.kok) : 0.6; sonuc = { bicim: sel.bicim, tip: 'stamm', yanlis: rnd() < p ? 0 : 2 }; }
             else {
-              const yeniOge = !(it.m && it.m.S) || sel.neden === 'mini' || sel.neden === 'ikinci';
+              const yeniOge = !(it.m && it.m.S);
               const off = /^(sec|anla|metinde)$/.test(bic) ? KD.sec : /0$/.test(bic) ? KD.ipl : KD.ipsz;
-              p = yeniOge ? (sel.neden === 'ikinci' ? KD.ikinci : KD.yeni) : sig(logit(kirp(Kr.R(it.m, t))) + off);
+              const ilkBugun = sel.neden === 'ilk' && it.tanit && Kr.gun4(it.tanit) === g;
+              // geçici hafızalı (m.gos: aynı gün hatırlandı) öğenin ertesi günkü ilk gerçek cevabı: R modeli değil, ilk hatırlama olasılığı (+0,1: aynı gün bir kez üretti)
+              const gos = !!(it.m && it.m.gos) && !ilkBugun && sel.neden !== 'ilk';
+              ilkTur = sel.neden === 'ilk' ? (ilkBugun ? 'ilkGun' : 'ilkYarin') : gos ? 'ilkYarin' : null;
+              p = ilkTur ? (ilkTur === 'ilkGun' ? KD.ilkGun : KD.ilkYarin + (gos ? 0.1 : 0)) + (/0$/.test(bic) ? 0.1 : 0) + (/^(sec|anla|metinde)$/.test(bic) ? 0.25 : 0) : yeniOge ? KD.yeni : sig(logit(kirp(Kr.R(it.m, t))) + off);
+              if (ilkTur) { top[ilkTur]++; if (ilkBugun) top.ilkAra += (t - it.tanit) / 60000; }
               const ok = rnd() < p, n_ = T.byId[sel.id] && !T.byId[sel.id].plOnly;
               const artSinandi = n_ && (sel.bicim === 'sec' || /^yaz/.test(sel.bicim));
               // cevap süresi: Tuna'nın ipucusuz doğrularının ~%70'i ≤ 6 sn (D6 hızlı not 4)
               sonuc = { bicim: bic, tip: ok ? 'dogru' : 'yanlis', sure: rnd() < 0.7 ? 4000 : 9000, zor: !!sel.zor, artikel: artSinandi && ok ? { sinandi: true, dogru: rnd() < (it.art && it.art.S ? sig(logit(kirp(Kr.R(it.art, t))) + KD.art) : 0.6), verilen: 'der', dogrusu: T.byId[sel.id].art } : null };
             }
             let not = Kr.notVer(sonuc);
-            if (sel.neden === 'ikinci') not = Object.assign({}, not, { m: null, a: null, k: null });
+            if (ilkTur && not.m >= 3) top[ilkTur + 'Ok']++;
+            // "göster → sor" ihlali: bu turda kartı / sonuç panelinde doğrusu gösterilen öğe aynı turda yeniden soruldu
+            if (tGoster[sel.id]) top.gosterSor++;
             const bm0 = (it.m && it.m.bm) || 0, S0 = it.m && it.m.S;
             if (not.hizli && not.m === 4) top.hizli4++;
             const out = Kr.uygula(S, sel.id, not, t, { b: sel.b, ipucu: /^(yaz0|bos0)$/.test(bic) });
             if (out.m && out.m.yazildi) yoyo(S0, S.items[sel.id].m.S);
-            gor(sel.id, tExp); if (sel.yenidenTanit) gor(sel.id, tExp);
+            gor(sel.id, tExp);
             if (GERCEK.has(sel.kaynak)) top.vadGercek++;
             if (sel.kaynak === 'takilan') top.takilan++;
             if (sel.tur === 'm') {
               top.mSay++; if (IPSZ.test(bic)) top.ipsz++; else if (IPL.test(bic)) top.ipl++;
-              if (sel.yenidenTanit) top.rt++;
               if (((S.items[sel.id].m && S.items[sel.id].m.bm) || 0) > bm0) top.bmArt++;
             }
             ['m', 'a', 'k'].forEach(x => { if (out[x] && out[x].yazildi) { const kk = d + '|' + (x === 'k' ? sel.base : sel.id) + '|' + x; yazim[kk] = (yazim[kk] || 0) + 1; if (yazim[kk] > 1) ihlal.push(kk); } });
@@ -150,23 +175,31 @@ async function simule(p, o) {
             const kat = sel.tur + ':' + (sel.neden || sel.kaynak) + ':' + sel.bicim; kats[kat] = (kats[kat] || 0) + 1;
             { const pk = payOf(sel.bicim); if (pk) pay[pk]++; }
             Kr.oturumIsle(ot, sel, { ergebnis: erg }, rnd);
+            if (erg !== 'richtig' && sel.tur !== 'kok') tGoster[sel.id] = 1;   // sonuç paneli doğrusunu (isimde artikeliyle) gösterdi
             if (sel.tur === 'kok') gs.kok++;
             n++; cevap++;
-            if (sel.neden !== 'mini' && sel.neden !== 'ikinci') { tekrar++; if (erg !== 'falsch') dogru++; }
+            if (sel.neden !== 'ilk') { tekrar++; if (erg !== 'falsch') dogru++; }
             t += 15000;
           }
-          t += 10 * 60000;
+          t += o.TUR_ARA;   // turlar arası (5.12: varsayılan 1 dk — Tuna turları art arda çözüyor; eskiden 10 dk)
           Object.values(tExp).forEach(c => { if (c >= 3) top.tur3++; top.turMax = Math.max(top.turMax, c); });
         }
         top.cevap += cevap;
         Object.values(gExp).forEach(c => { top.gunOge++; if (c >= 3) top.gun3++; top.gunMax = Math.max(top.gunMax, c); });
         yeniIds.forEach(id => { top.yeniSay++; top.yeniGor += gExp[id] || 0; });
         const mVad = Kr.vadeliler(S, t, filtre).filter(v => v.tur === 'm').length, aVad = Kr.vadeliler(S, t, filtre).filter(v => v.tur === 'art').length;
-        gunler.push({ d, vadeli, takG, zor, zorDogru, q: kt.q, sebep: kt.sebep, yeni, cevap, pay, dogru: tekrar ? Math.round(dogru / tekrar * 100) : null, kats: o.DBG ? kats : null, son: o.DBG ? [mVad, aVad] : null });
+        gunler.push({ genc: kt.genc, birikme: kt.birikme, d, vadeli, takG, zor, zorDogru, q: kt.q, sebep: kt.sebep, yeni, cevap, pay, dogru: tekrar ? Math.round(dogru / tekrar * 100) : null, kats: o.DBG ? kats : null, son: o.DBG ? [mVad, aVad] : null });
       }
       top.vadSon = Kr.vadeliler(S, bas + o.GUN * DAY, filtre).filter(v => v.tur === 'm').length;
       top.vadSonArt = Kr.vadeliler(S, bas + o.GUN * DAY, filtre).filter(v => v.tur === 'art').length;
+      // 15. gün vadelinin bileşimi (5.12): başlangıçta hafızada olan · bu sürede tanıtılan · ön testte bilinen (ilk tekrarı ≤ 14 g: 2. hafta dalgası)
+      { const vs = Kr.vadeliler(S, bas + o.GUN * DAY, filtre).filter(v => v.tur === 'm').map(v => v.id), bi = top.bildiIds || {};
+        top.vadBildi = vs.filter(id => bi[id]).length; top.vadEski = vs.filter(id => !bi[id] && S0.items[id] && S0.items[id].m && S0.items[id].m.S).length; top.vadYeni = vs.length - top.vadBildi - top.vadEski; delete top.bildiIds; }
       top.askiSon = Object.values(S.items).filter(it => it.askida).length;
+      if (o.DBG) { const hy = h => h && h.S ? 1 / Math.min(60, Math.max(1, 1.9 * h.S)) : 0, dg = { eski: [0, 0, 0, 0, 0, 0], yeni: [0, 0, 0, 0, 0, 0] };
+        Object.entries(S.items).forEach(([id, it]) => { if (!(it.m && it.m.S) || it.askida) return; const g = S0.items[id] && S0.items[id].m && S0.items[id].m.S ? 'eski' : 'yeni', x = dg[g];
+          x[0]++; x[1] += hy(it.m) + hy(it.art); x[it.m.S < 2 ? 2 : it.m.S < 7 ? 3 : it.m.S < 21 ? 4 : 5]++; });
+        top.sonDag = dg; }
       top.takSon = Kr.ilerleme(S, bas + o.GUN * DAY).takilan;
       // havuz sınırının askıya aldıkları (E4: sebep takildi) ve bunların önemli (onem 1) olanları
       const tkA = Object.entries(S.items).filter(([, it]) => it.askida && it.askida.sebep === 'takildi');
@@ -182,6 +215,7 @@ async function simule(p, o) {
   if (!b) { console.log('Playwright yok, atlandı.'); process.exit(0); }
   if (!fs.existsSync(dosya)) { console.log('durum dosyası yok:', dosya); process.exit(0); }
   const Z = fs.readFileSync(dosya, 'utf8');
+  if (!K) { K = tempoK(JSON.parse(Z)); console.log(`K verilmedi: kayıttaki tempo → günde ${K} cevap`); }
   const p = await D.sayfa(b, { zustand: Z });
   await p.waitForTimeout(400);
   // 14.11: gerçek log (yanındaki log.csv, son 3000 satır) uygulamaya verilir ve açılış düzenlemesi (Kern.duzen1411: metin boşluğu onarımı)
@@ -201,7 +235,7 @@ async function simule(p, o) {
     if (ilk) console.log(`açılışta: askıda ${ilk.askida} (oto ${ilk.askiOto}) · emekli ${ilk.emekli} · takılan ${ilk.takilan} · vadeli anlam ${ilk.vadeli} / artikel ${ilk.vadeliArt} · ipucusuz bilinen ${ilk.ipucusuz} · önemli ${ilk.onemli.n}'den bilinen ${ilk.onemli.bilinen}`);
   }
   console.log(`başarı modeli: ${KAL ? 'kalibre (Tuna log)' : 'eski'} ${JSON.stringify(KD)}`);
-  const r = await simule(p, { GUN, K, DELTA, TOHUM, GRAM, KD, DBG: !!process.env.DBG, YOK_P: process.env.YOK_P != null ? +process.env.YOK_P : 0.6, IP_AC: process.env.IP_AC != null ? +process.env.IP_AC : 0.5 });
+  const r = await simule(p, { GUN, K, DELTA, TOHUM, GRAM, KD, DBG: !!process.env.DBG, YOK_P: process.env.YOK_P != null ? +process.env.YOK_P : 0.6, IP_AC: process.env.IP_AC != null ? +process.env.IP_AC : 0.5, TUR_ARA: (process.env.TUR_ARA != null ? +process.env.TUR_ARA : 1) * 60000 });
   const fehler = [];
   // Yük ölçütleri tohumların ORTALAMASI üzerinden: tek tohumun 7. gün değeri gürültülü (aynı kodda 10 tohumda 57–81;
   // HEAD'de bile 10 tohumun 5'i tek başına ölçütü aşıyordu). Tohum başına değerler yazdırılır; kota ve yazım kuralı tohum başına.
@@ -209,19 +243,26 @@ async function simule(p, o) {
   r.forEach(x => {
     console.log(`tohum ${x.tohum}: gün · vadeli · takılan · kota (sebep) · yeni · cevap · doğruluk · zor soru (doğru) · pay %: seçmeli / yazma / cümle / metin / artikel`);
     const yz = (a, c) => c ? Math.round(a / c * 100) : 0;
-    x.gunler.forEach(g => console.log(`  ${String(g.d + 1).padStart(2)}  ${String(g.vadeli).padStart(3)}  ${String(g.takG).padStart(2)}  ${g.q} (${g.sebep})  ${g.yeni}  ${g.cevap}  ${g.dogru == null ? '–' : '%' + g.dogru}  ${g.zor} (${g.zorDogru})  ${['sec', 'yaz', 'cum', 'met', 'art'].map(k => yz(g.pay[k], g.cevap)).join('/')}${g.kats ? '  ' + JSON.stringify(g.kats) + ' gün sonu m/art vadeli ' + g.son : ''}`));
+    x.gunler.forEach(g => console.log(`  ${String(g.d + 1).padStart(2)}  ${String(g.vadeli).padStart(3)}  ${String(g.takG).padStart(2)}  ${g.q} (${g.sebep} g${g.genc} b${g.birikme})  ${g.yeni}  ${g.cevap}  ${g.dogru == null ? '–' : '%' + g.dogru}  ${g.zor} (${g.zorDogru})  ${['sec', 'yaz', 'cum', 'met', 'art'].map(k => yz(g.pay[k], g.cevap)).join('/')}${g.kats ? '  ' + JSON.stringify(g.kats) + ' gün sonu m/art vadeli ' + g.son : ''}`));
     x.gunler.forEach(g => { if (!g.q) fehler.push(`tohum ${x.tohum}: ${g.d + 1}. gün kota 0`); });
     if (x.ihlal.length) fehler.push(`tohum ${x.tohum}: günde ikinci kalıcı yazım: ${x.ihlal.slice(0, 5).join(', ')}`);
   });
   const gunSay = Math.min(...r.map(x => x.gunler.length));
   const v = Array.from({ length: gunSay }, (_, d) => ort(r.map(x => x.gunler[d].vadeli)));
   console.log(`ortalama vadeli: ${v.map(x => x.toFixed(1)).join(' ')}`);
+  if (process.env.DBG) ['eski', 'yeni'].forEach(g => { const m = i => (r.reduce((a, x) => a + x.top.sonDag[g][i], 0) / r.length); console.log(`son durum (${g === 'eski' ? 'baştan beri hafızada' : 'bu sürede giren'}): öğe ${m(0).toFixed(0)} · günlük yük ${m(1).toFixed(1)} · S<2 ${m(2).toFixed(0)} · 2–7 ${m(3).toFixed(0)} · 7–21 ${m(4).toFixed(0)} · ≥21 ${m(5).toFixed(0)}`); });
+  if (process.env.DBG) { const kt = {}; r.forEach(x => x.gunler.forEach(g => Object.entries(g.kats || {}).forEach(([k, n]) => { const kk = k.split(':').slice(0, 2).join(':'); kt[kk] = (kt[kk] || 0) + n / r.length; }))); console.log('kaynak dağılımı (tohum ortalaması, cevap): ' + Object.entries(kt).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n.toFixed(0)}`).join(' · ')); }
+  // gerçek birikme: dünden kalan vadeli (Kern.kota birikme: vade < bugünün 04:00'ü; takılan ve askı hariç). 5.12'den beri yanlış cevap ve
+  // geçici ilk hatırlama "yarın 04:00"e yazıldığından oturum başındaki vadeli sayısı bugünün işini de içerir: büyüme ölçütü birikmeden
+  const vb = Array.from({ length: gunSay }, (_, d) => ort(r.map(x => x.gunler[d].birikme)));
+  console.log(`ortalama birikme (dünden kalan): ${vb.map(x => x.toFixed(0)).join(' ')}`);
   {
     const tp = k => ort(r.map(x => x.top[k]));
-    console.log(`seviye (tohum ortalaması, ${GUN} gün): bm artışı ${tp('bmArt').toFixed(1)} (metin boşluğundan ${(r.reduce((a, x) => a + (x.top.bmMetin || 0), 0) / r.length).toFixed(1)}) · anlam sorusu ${tp('mSay').toFixed(0)}: ipucusuz %${(100 * tp('ipsz') / (tp('mSay') || 1)).toFixed(0)} · ipuçlu %${(100 * tp('ipl') / (tp('mSay') || 1)).toFixed(0)} · yeniden tanıtım ${tp('rt').toFixed(1)} · gramer ${tp('gram').toFixed(0)} · ${GUN + 1}. gün vadeli anlam ${tp('vadSon').toFixed(0)} (artikel ${tp('vadSonArt').toFixed(0)})`);
+    console.log(`seviye (tohum ortalaması, ${GUN} gün): bm artışı ${tp('bmArt').toFixed(1)} (metin boşluğundan ${(r.reduce((a, x) => a + (x.top.bmMetin || 0), 0) / r.length).toFixed(1)}) · anlam sorusu ${tp('mSay').toFixed(0)}: ipucusuz %${(100 * tp('ipsz') / (tp('mSay') || 1)).toFixed(0)} · ipuçlu %${(100 * tp('ipl') / (tp('mSay') || 1)).toFixed(0)} · yeniden tanıtım ${tp('rt').toFixed(1)} · gramer ${tp('gram').toFixed(0)} · ${GUN + 1}. gün vadeli anlam ${tp('vadSon').toFixed(0)} (artikel ${tp('vadSonArt').toFixed(0)}) = baştan beri hafızada ${tp('vadEski').toFixed(0)} + bu sürede tanıtılan ${tp('vadYeni').toFixed(0)} + ön testte bilinen ${tp('vadBildi').toFixed(0)}`);
     // 14.11 ölçüleri: gerçek vadeli tekrar payı (vadeli / kurtarma / ısınma / momentum / takılan yuvası / vadeli metin boşluğu), askı, takılan yuvası,
     // aynı öğe günde ≥ 3 kez görülen (öğe-gün) payı ve en çok, turda ≥ 3 kez (öğe-tur) sayısı, yeni kelimenin ilk gününde görülme ortalaması
     console.log(`15.11 (tohum ortalaması, ${GUN} gün): yeni ${tp('yeniSay').toFixed(1)} · ön testte bildi ${tp('bildi').toFixed(1)} (önemli ${tp('yeniOnemli').toFixed(1)}; günde ${(tp('yeniOnemli') / GUN).toFixed(1)}) · takılan ${tp('takBas').toFixed(0)} → ${tp('takSon').toFixed(1)} · yo-yo ↑${tp('yoyoU').toFixed(1)} ↓${tp('yoyoD').toFixed(1)} · hızlı not 4: ${tp('hizli4').toFixed(1)} · artikel payı %${(100 * tp('art') / (tp('cevap') || 1)).toFixed(1)}`);
+    console.log(`5.12 göster → sor (tohum ortalaması): aynı turda gösterilip sorulan ${tp('gosterSor').toFixed(1)} · ilk hatırlama aynı gün ${tp('ilkGun').toFixed(1)} (doğru %${(100 * tp('ilkGunOk') / (tp('ilkGun') || 1)).toFixed(0)}, karttan ortalama ${(tp('ilkAra') / (tp('ilkGun') || 1)).toFixed(0)} dk sonra) · ertesi gün(ler) ${tp('ilkYarin').toFixed(1)} (doğru %${(100 * tp('ilkYarinOk') / (tp('ilkYarin') || 1)).toFixed(0)}) · hatırlatma kartı ${tp('rt').toFixed(1)}`);
     console.log(`takılan askısı (havuz sınırı): ${tp('askiTak').toFixed(1)} (önemli ${tp('askiTak1').toFixed(1)})`);
     console.log(`tekrar (tohum ortalaması): gerçek vadeli tekrar %${(100 * tp('vadGercek') / (tp('cevap') || 1)).toFixed(0)} · askıda ${tp('aski').toFixed(0)} → ${tp('askiSon').toFixed(0)} · takılan yuvası ${tp('takilan').toFixed(1)} · aynı öğe günde ≥ 3: %${(100 * tp('gun3') / (tp('gunOge') || 1)).toFixed(1)} (en çok ${Math.max(...r.map(x => x.top.gunMax))}) · turda ≥ 3: ${tp('tur3').toFixed(1)} (en çok ${Math.max(...r.map(x => x.top.turMax))}) · yeni kelime ilk gün ${(tp('yeniGor') / (tp('yeniSay') || 1)).toFixed(1)} kez (${tp('yeniSay').toFixed(0)} yeni)`);
   }
@@ -241,7 +282,15 @@ async function simule(p, o) {
   console.log(`başlangıç günlük yükü ≈ ${yuk.toFixed(1)} (K=${K})${asiri ? ': kapasite aşılıyor, büyüme ölçütü' : ''}`);
   // birikme inmeli (7. gün ≤ 0,8 × başlangıç): yalnız günlük yük kapasitenin altındayken anlamlı
   if (!asiri && v.length >= 7 && v[0] > denge && v[6] > 0.8 * v[0]) fehler.push(`ortalama: 7. gün vadeli ${v[6].toFixed(1)} > 0,8 × ${v[0].toFixed(1)}`);
-  if (asiri && v.length >= 14 && v[13] > 1.1 * v[7]) fehler.push(`ortalama: yük > K iken 2. haftada büyüme: 8. gün ${v[7].toFixed(1)} → 14. gün ${v[13].toFixed(1)}`);
+  // 5.12: yük > K iken ölçüt gerçek birikmeden (dünden kalan): 2. haftanın son 3 gününde ortalama ≤ bir günlük kapasite (K). Eski ölçüt
+  // (oturum başı vadeli, 14. gün ≤ 1,1 × 8. gün) bilgi olarak yazılır: o sayı artık bugünün 04:00'e yazılmış işini de içeriyor (yanlış cevap ve
+  // geçici ilk hatırlama "yarın 04:00"), ve eski akışın simi tanıtılan kelimelerin çoğuna hafıza yazmadığı için (m:ikinci 29 / 109 tanıtım)
+  // yeni kelime yükünü eksik sayıyordu (14 gün sonunda bu sürede giren öğelerin günlük yükü 8,8; dürüst akışta 42,5).
+  if (asiri && vb.length >= 14) {
+    const son3 = (vb[11] + vb[12] + vb[13]) / 3;
+    console.log(`birikme (dünden kalan) son 3 gün ortalaması ${son3.toFixed(1)} · bir günlük kapasite ${K} · oturum başı vadeli 8. gün ${v[7].toFixed(1)} → 14. gün ${v[13].toFixed(1)} (× ${(v[13] / v[7]).toFixed(2)})`);
+    if (son3 > K) fehler.push(`ortalama: yük > K iken birikme bir günlük kapasiteyi aşıyor: son 3 gün ${son3.toFixed(1)} > ${K}`);
+  }
   // yankı dalgası: ilk günlerde cevaplanan kartlar 8–12 gün sonra birlikte döner (+15–25, sonra iner); büyüme sayılmaz.
   // Büyüme ölçütü: ikinci haftanın (8–14. gün) ortalaması başlangıcı aşmasın, son gün başlangıcı aşmasın
   if (!asiri && v.length >= 14 && ort(v.slice(7, 14)) > tavan) fehler.push(`ortalama: 2. hafta ortalama vadeli ${ort(v.slice(7, 14)).toFixed(0)} > tavan ${tavan.toFixed(0)}`);

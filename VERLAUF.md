@@ -585,3 +585,14 @@ Son incelenen log satırı değişmedi (bu not uygulama değişikliği).
 - Eklenen: wort_saetze 5 (Bereich, Unterstützung, Studio, Gebiet, Möglichkeit) + saetze 5 (liefern, zerstören, ablehnen, sich wenden an, sich verlaufen) + glossen 10. DW metninden yeni, emin olunan Goethe B1 kelimesi eklenmedi.
 - bilmiyorum / lesen-wort / leech / cumle / ceviri satırı yok.
 Son incelenen log satırı: 2026-12-04 23:24:30
+
+**2026-12-05 (Tuna: "kelimeyi veriyor hemen sonra soruyor, bunun ezberle ne alakası var" + "1 harf yanlış diye hatalar veriyor; cevaplarım + doğru yanıtlar + soruları karşılaştır")**
+- Akış ("göster → sor"): gösterilen şey aynı turda sorulmaz. Yeni kelimenin ilk sorusu başka turda ve ≥ 10 dk sonra (olmazsa yarın; Ayarlar'dan "Yarın"); o cevap kanıt sayılmaz (geçici hafıza), asıl ilk not ertesi gün. Yanlıştan sonra aynı turda yeniden sorma yok. Hatırlatma kartı yalnız kart (soru ertesi gün). Artikel kural kartı yalnız yanlıştan sonra. "Biliyorum · yarın sor" ertesi gün ön testle sınanır.
+- Not: 25.10'dan beri 2252 yazarak cevap bugünkü kurallarla yeniden notlandı (`tools/yeniden_not.js`); 9 denetçi 873'ünü tek tek okudu (cevap + doğrusu + soru). 143 karar yumuşadı (yanlış → küçük hata 68, yanlış → "tekrar dene" 40, küçük → doğru 21, yanlış → doğru 14), 6 karar bilerek sertleşti.
+  Kurallar: yazım hoşgörüsü kelime uzadıkça genişler; tek harfle başka kelime olan cevap (liegen / legen) "karışma" küçük hatası; yakın anlamlı → "tekrar dene"; boşlukta artikel + isim doğru; kök sorusunda sıfat eki / eksik ge- küçük hata, gövde ünlüsü ve -en ↔ -t katı; gramerde konu dışı tek hata küçük hata.
+- İçerik: 2 ajan anlam / cümle / alternatif düzeltti; Goethe örneklerinden 48 kırpık cümle parçası çıkarıldı.
+- Doğrulama (4 ajan): akış denetimi 8 kaçak buldu (Zayıflar'da kart → hemen soru, karttan sonra kök / metin boşluğu, artikel mini seti, artikelde geçici hafıza, yeniden tanıtım kotası, cihaz birleştirme …), kör not kontrolü 353 karardan 26'sına itiraz etti (Bundeswa, stätzen, zayıf anlamdaş, TeKaMoLo), yanlış kabul avı 7 kural açığı buldu (boşlukta yanlış cinsiyetli artikel doğru sayılıyordu, önek değişimi, karışma çok geniş, kökte umlaut); doğrulananlar düzeltildi, testleri eklendi.
+  Kara kutu oynatma (24 gün, 158 tur, 1738 kart): aynı turda göster → sor 0; akşam turunun "Yarın" ayarını dinlememesi, sonraki karta taşan "zaten biliyorsun" çipi, "08:10'ten" eki, ön test yanlışlarının "zorlanıyorsun" uyarısı üretmesi düzeltildi.
+- Sim (kayıttaki tempo, günde 96 cevap, 14 gün): aynı turda göster → sor 0; yeni kelime 54 + ön testte bilinen 87; seviye atlama (bm) 225 → 302; dünden kalan birikme ≈ 40–60 (yarım günlük iş). Sim ölçütü gerçek birikmeye bağlandı, varsayılan K kayıttaki tempo (eski sabit 36).
+- Ayrıntı CLAUDE.md "5.12 göster → sor" ve "5.12 not denetimi"; raporlar `arastirma/2026-12-05-goster-sor/`.
+Son incelenen log satırı değişmedi (bu not uygulama değişikliği).
