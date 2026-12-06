@@ -6894,3 +6894,13 @@
 2026-12-06 22:28:03;gram;g:temporal:106;temporal/nachdem;Nachdem du die Tabletten ___ ___, musst du viel trinken. (nehmen · Perfekt);"genommen ; hattest";falsch;"genommen ; hast";tur:akis | tür:luecke | z:2 | ghost:1 | sek:15
 2026-12-06 22:28:21;abr;v089:abr;beantragen;(resmî bir şey için) başvurmak;melden an;fast;beantragen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.90 | S:69.7 | kurtarma | eş anlamlı: „sich wenden an“ yazdın | sek:13 | ipucu:2 | ipucu-tür:tr
 2026-12-06 22:28:28;prod;w0037:prod;ausreichend;yeterli | Ich habe nicht _____ geschlafen und bin heute sehr müde.;ausreichend;richtig;ausreichend;basamak:B2 | bicim:yaz | not:m3 | R:0.74 | S:1.3 | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-06 22:28:36;ayir;v231~v191;erledigen ~ einsetzen;halletmek;einsetzen;falsch;erledigen;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-06 22:28:39;wort;n0179:wort;der Blitz;şimşek;der Blitz;richtig;der Blitz;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:3.7 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-06 22:28:46;nsatz;n0813:nsatz;die Mühe;Danke, aber das ist doch nicht nötig. Mach dir keine _____!;Sorge;falsch;Mühe;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:15.4 | düzeltti | farklı | sek:4 | ipucu:1
+2026-12-06 22:28:49;satz;v630:satz;wachsen;Was in einem Land gegessen wird, hängt meistens davon ab, welche Pflanzen dort _____ und welche Tiere dort gehalten werden.;wachsen;richtig;wachsen;basamak:B2 | bicim:bos | not:m4 | R:0.91 | S:12.1 | sek:3 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-06 22:28:49;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:2 | yanlış:5 | puan:79 | dk:2 | yeni:0 | seviye+:1 | tekrar:11 | ipucusuz:3 | gram:0/1
+2026-12-06 22:28:54;art;n1442:art;der Zustand;ohne ___ Zustand [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.61 | S:0.0 | hâl:Akk | artikel das → den | sek:2
+2026-12-06 22:28:54;leech;n1442;der Zustand;hâl, durum (bir şeyin);;takiliyor;;günler:2026-12-03,2026-12-04,2026-12-06
+2026-12-06 22:28:58;art;n1442;der Zustand;kural kartı;;neu;der Zustand;bicim:kuralKart | sek:3
+2026-12-06 22:29:08;satz;v626:satz;vorschlagen;Der Trainer hat _____, dass wir zweimal pro Woche trainieren.;vorgeschalgen;fast;vorgeschlagen;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:14.1 | zor | kısmi | yazım | sek:7 | ipucu:1
+2026-12-06 22:29:13;abr;v256:abr;feststellen;tespit etmek;feststellen;richtig;feststellen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:3.6 | sek:5 | ipucu:2 | ipucu-tür:tr
