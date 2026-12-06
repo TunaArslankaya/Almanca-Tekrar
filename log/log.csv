@@ -6837,3 +6837,5 @@
 2026-12-05 20:10:31;nsatz;w0541:nsatz;wegen;_____ Nebels konnte unser Flugzeug nicht landen.;Wegen des;falsch;Wegen;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:5.2 | düzeltti | farklı | sek:7 | ipucu:1
 2026-12-05 20:10:37;prod;w0329:prod;mitten;ortasında (mitten in) | „Wir erleben jetzt, dass wir _____ im menschengemachten Klimawandel sind“, sagt Umweltminister Carsten Schneider (SPD).;mitte;falsch;mitten;basamak:B2 | bicim:yaz | not:- | R:1.00 | S:0.8 | tekrar:1 | hafıza:yazılmadı | düzeltti | farklı | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
 2026-12-05 20:10:37;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:6 | küçük:2 | yanlış:7 | puan:97 | dk:2 | yeni:2 | seviye+:1 | tekrar:10 | ipucusuz:3 | gram:1/1
+2026-12-06 11:26:04;prod;w0541:prod;wegen;yüzünden (+ Gen);wegen;richtig;wegen;basamak:B2 | bicim:yaz | not:m4 | R:0.98 | S:6.6 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-06 11:26:13;wort;n0083:wort;der Ausdruck;ifade;die Mahnung;falsch;der Ausdruck;basamak:B2 | bicim:yaz | not:m1 | R:0.96 | S:0.6 | ısınma | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-tür:tr
