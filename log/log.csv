@@ -6839,3 +6839,31 @@
 2026-12-05 20:10:37;tur;akis;Çalış;;;bitti;;cevap:15 | doğru:6 | küçük:2 | yanlış:7 | puan:97 | dk:2 | yeni:2 | seviye+:1 | tekrar:10 | ipucusuz:3 | gram:1/1
 2026-12-06 11:26:04;prod;w0541:prod;wegen;yüzünden (+ Gen);wegen;richtig;wegen;basamak:B2 | bicim:yaz | not:m4 | R:0.98 | S:6.6 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
 2026-12-06 11:26:13;wort;n0083:wort;der Ausdruck;ifade;die Mahnung;falsch;der Ausdruck;basamak:B2 | bicim:yaz | not:m1 | R:0.96 | S:0.6 | ısınma | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-06 11:26:18;abr;v633:abr;warnen vor;(birini bir şeye karşı) uyarmak;warnen auf;falsch;warnen vor (Akk, vor + Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.93 | S:1.0 | ısınma | düzeltti | edat, edat: vor + Dat | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-06 11:26:27;wort;n0126:wort;der Bau;inşaat, yapı | Wir protestieren gegen … _____ der Autobahn.;bauen;falsch;der Bau;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 11:26:31;yeni;n0126;der Bau;tanıtım;;neu;inşaat, yapı;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 11:26:39;prod;w0131:prod;einzeln;tek tek, ayrı ayrı;einzel;fast;einzeln;basamak:B2 | bicim:yoklama | not:m3 | R:0.00 | S:2.3 | yoklama | çekim | sek:5 | ipucu:2
+2026-12-06 11:26:39;yeni;w0131;einzeln;yoklama;einzel;bekannt;tek tek, ayrı ayrı;basamak:B2 | bicim:yoklama | not:m3 | yoklama | 
+2026-12-06 11:26:48;wort;n0511:wort;der Handel;ticaret | … _____ mit Computern ist ein gutes Geschäft.;Dier;falsch;der Handel;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 11:26:52;yeni;n0511;der Handel;tanıtım;;neu;ticaret;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 11:27:02;wort;n1305:wort;der Vergleich;karşılaştırma;der Vergleich;richtig;der Vergleich;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.96 | S:5.7 | sek:10 | ipucu:2 | ipucu-tür:tr
+2026-12-06 11:27:04;art;n0767:art;das Material;Material;das;richtig;das Material;basamak:A | bicim:artikel | not:a3 | R:0.73 | S:0.4 | sek:2
+2026-12-06 11:27:13;gram;g:zweiteilig:62;zweiteilig/kontrast;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;hata yok;richtig;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;tur:akis | tür:fehler | z:1 | sek:8
+2026-12-06 11:27:16;akt;hatirlat:x1550;die Gerechtigkeit;hatırlatma kartı;;gosterildi;adalet;kaynak:takilan | R:0.56 | sek:3
+2026-12-06 11:27:24;wort;n0300:wort;die Entwicklung;gelişme;die Entwicklung;richtig;die Entwicklung;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.86 | S:12.2 | kurtarma | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-06 11:27:37;art;n1180:art;die Tafel;Kannst du bitte ___ Tafel abwischen, bevor der Unterricht anfängt? [Nom/Akk];der;falsch;die;basamak:A | bicim:artOb | not:a1 | R:0.80 | S:0.7 | hâl:Nom/Akk | artikel der → die | sek:11
+2026-12-06 11:27:49;prod;w0039:prod;außen;dışarıda, dışta | Wir haben das Schloss nur von _____ gesehen.;außer;fast;außen;basamak:B2 | bicim:yaz | not:m2 | R:0.73 | S:0.4 | karışma: „außer“ başka kelime | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-06 11:27:49;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:2 | yanlış:5 | puan:72 | dk:2 | yeni:2 | seviye+:1 | tekrar:8 | ipucusuz:3 | gram:1/1 | bildi:1
+2026-12-06 11:27:54;art;x1460:art;das Missverständnis;für ___ Missverständnis [Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:11.7 | hâl:Akk | sek:3
+2026-12-06 11:27:56;akt;hatirlat:n0168;die Beziehung;hatırlatma kartı;;gosterildi;ilişki;kaynak:vadeli | R:0.76 | sek:3
+2026-12-06 11:28:18;wort;n1145:wort;der Stoff;"kumaş; madde; konu | … _____ für die Prüfung ist ziemlich umfangreich.";das Gebiet;falsch;der Stoff;basamak:B2 | bicim:yaz | not:m1 | R:0.77 | S:0.2 | düzeltti | kelime yanlış | sek:18 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-06 11:28:21;wort;n0499:wort;der Hafen;liman;der Hafen;richtig;der Hafen;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:5.7 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-06 11:28:29;wort;n0450:wort;die Generation;kuşak | … jünger… _____ nutzt das Internet jeden Tag.;a;falsch;die Generation;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-06 11:28:33;yeni;n0450;die Generation;tanıtım;;neu;kuşak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 11:28:52;wort;n1208:wort;das Tempo;hız, tempo | Hier darfst du nur _____ 30 fahren.;pro Stunde;falsch;das Tempo;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:16 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 11:28:56;yeni;n1208;das Tempo;tanıtım;;neu;hız, tempo;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 11:29:10;wort;n1198:wort;die Technologie;teknoloji | Große Fortschritte gab es in … _____.;der Technolohie;fast;die Technologie;basamak:B2 | bicim:yaz | not:m3 | R:0.96 | S:4.0 | kısmi | yazım | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 11:29:16;art;n0207:art;die Burg;Von ___ Burg hat man eine schöne Aussicht. [Dat];dem;falsch;der;basamak:A | bicim:artOb | not:a1 | R:0.89 | S:1.2 | hâl:Dat | artikel dem → der | sek:3
+2026-12-06 11:29:20;art;n0207;die Burg;kural kartı;;neu;die Burg;bicim:kuralKart | kanca | sek:3
+2026-12-06 11:29:39;leech;g:plusquamperfekt:kontrast;Plusquamperfekt / Hangisi önce oldu? Präteritum / Perfekt / Plusquamperfekt;;;takiliyor;;gramer
+2026-12-06 11:29:39;gram;g:plusquamperfekt:99;plusquamperfekt/kontrast;Als ich zur Bäckerei kam, ___ sie schon ___. (schließen · Plusquamperfekt);"ware ; geschloßen";falsch;"hatte ; geschlossen";tur:akis | tür:luecke | z:2 | ghost:0 | sek:14
