@@ -6904,3 +6904,21 @@
 2026-12-06 22:28:58;art;n1442;der Zustand;kural kartı;;neu;der Zustand;bicim:kuralKart | sek:3
 2026-12-06 22:29:08;satz;v626:satz;vorschlagen;Der Trainer hat _____, dass wir zweimal pro Woche trainieren.;vorgeschalgen;fast;vorgeschlagen;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:14.1 | zor | kısmi | yazım | sek:7 | ipucu:1
 2026-12-06 22:29:13;abr;v256:abr;feststellen;tespit etmek;feststellen;richtig;feststellen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:3.6 | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-06 22:31:06;abr;v112:abr;benötigen;(bir şeye) ihtiyaç duymak | Sagen Sie Bescheid, wenn Sie noch etwas _____.;notwenden;falsch;benötigen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:16 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 22:31:10;yeni;v112;benötigen;tanıtım;;neu;(bir şeye) ihtiyaç duymak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 22:31:18;wort;n0339:wort;das Fahrzeug;taşıt | Wem gehört … _____?;das Auto;falsch;das Fahrzeug;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 22:31:23;yeni;n0339;das Fahrzeug;tanıtım;;neu;taşıt;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 22:31:24;art;n0208:art;der Bürger;Bürger;der;richtig;der Bürger;basamak:A | bicim:artikel | not:a3 | R:0.66 | S:1.9 | sek:1
+2026-12-06 22:31:32;nsatz;n0678:nsatz;der Krieg;Damit möchte er die Botschaft vermitteln: Die Ukraine ist mitten im _____, und er vertritt damit die Menschen aus seinem Land.;der Krieg;richtig;Krieg;basamak:B2 | bicim:bos | not:m3 | R:0.91 | S:21.9 | kapı:14g | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-06 22:31:41;gram;g:temporal:102;temporal/nachdem;Nachdem wir den Film gesehen ___, gingen wir nach Hause.;hatten;richtig;hatten;tur:akis | tür:wahl | z:1 | sek:8
+2026-12-06 22:31:50;wort;n0972:wort;die Regel;kural | Es gibt … _____ ohne Ausnahme.;die Regel;richtig;die Regel;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.91 | S:3.6 | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-06 22:31:59;nsatz;n1354:nsatz;die Wahrheit;Ich habe ihm nicht die _____ gesagt, weil ich ihn nicht verletzen wollte.;wahrheit;fast;Wahrheit;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:23.7 | kısmi | yazım, büyük harf | sek:6 | ipucu:1
+2026-12-06 22:32:08;luecke;w0054:nsatz;beliebt;Er ist eine _____ Figur in der Kunst und hat eine enge Verbindung zur Geschichte und Politik Deutschlands – sowohl positiv als auch negativ.;beliebt;fast;beliebte;basamak:B3 | bicim:metin | not:m2 | R:0.91 | S:51.8 | kaynak:dw79969942 | çekim: beliebte
+2026-12-06 22:32:08;luecke;n0691:nsatz;die Kunst;Er ist eine beliebte Figur in der _____ und hat eine enge Verbindung zur Geschichte und Politik Deutschlands – sowohl positiv als auch negativ.;Kunst;richtig;Kunst;basamak:B3 | bicim:metin | not:m3 | R:0.91 | S:10.4 | kaynak:dw79969942
+2026-12-06 22:32:08;akt;luecke:dw79969942;metinde boşluk;Er ist eine beliebte Figur in der Kunst und hat eine enge Verbindung zur Geschichte und Politik Deutschlands – sowohl positiv als auch negativ.;beliebt / Kunst;fast;beliebte / Kunst;puan:2/2 | boşluk:2
+2026-12-06 22:32:11;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:3 | yanlış:3 | puan:95 | dk:3 | yeni:2 | seviye+:2 | tekrar:9 | ipucusuz:4 | gram:1/1
+2026-12-06 22:32:18;art;n1348:art;der Vorteil;ohne ___ Vorteil [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.70 | S:0.1 | hâl:Akk | artikel das → den | sek:3
+2026-12-06 22:32:20;wort;n1228:wort;der Tod;ölüm;der Tod;richtig;der Tod;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:13.8 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-06 22:32:39;nsatz;w0266:nsatz;jedoch;Expertinnen warnen _____ vor den Risiken.;auf;fast;jedoch;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:36.0 | eş anlamlı: „allerdings“ yazdın | sek:15 | ipucu:1
+2026-12-06 22:32:44;wort;n1175:wort;das Symbol;sembol;das Symbol;richtig;das Symbol;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:3 | ipucu:2
+2026-12-06 22:32:44;yeni;n1175;das Symbol;yoklama;das Symbol;bekannt;sembol;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
