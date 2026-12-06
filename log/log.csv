@@ -6936,3 +6936,16 @@
 2026-12-06 22:34:41;art;n0928:art;der Preis;Im Second-Hand-Laden kann man manchmal über ___ Preis verhandeln. [Akk];den;richtig;den;basamak:A | bicim:artOb | not:a3 | R:0.78 | S:14.5 | hâl:Akk | sek:7
 2026-12-06 22:34:46;nsatz;w0274:nsatz;kaum;Fast jedes Smartphone hat eine ziemlich gute Kamera, darum kauft sich _____ noch jemand eine Kompaktkamera.;kaum;richtig;kaum;basamak:B2 | bicim:bos | not:m4 | R:0.91 | S:13.4 | sek:4 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-06 22:34:52;nsatz;n0341:nsatz;der Fall;In bestimmten _____ kann der Arzt Medikamente verschreiben, die helfen.;Fall;fast;Fällen;basamak:B3 | bicim:bos | not:m2 | R:0.90 | S:13.2 | çekim | sek:3 | ipucu:1
+2026-12-06 22:34:58;abr;v615:abr;vertreten;"temsil etmek; (birine) vekâlet etmek";as;falsch;vertreten (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:2 | ipucu:2
+2026-12-06 22:35:02;yeni;v615;vertreten;tanıtım;;neu;"temsil etmek; (birine) vekâlet etmek";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-06 22:35:10;nsatz;w0326:nsatz;mindestens;Ein guter Fernsehapparat kostet _____ 500 Euro.;mindestens;richtig;mindestens;basamak:B3 | bicim:bos | not:m3 | R:0.90 | S:36.0 | sek:7 | ipucu:1
+2026-12-06 22:35:24;nsatz;n0448:nsatz;die Gemeinschaft;Sport im Verein stärkt das Gefühl der _____.;Solidäritat;falsch;Gemeinschaft;basamak:B2 | bicim:bos | not:m1 | R:0.90 | S:1.2 | düzeltti | farklı | sek:11 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-06 22:35:24;leech;n0448;die Gemeinschaft;topluluk;;takiliyor;;günler:2026-11-01,2026-11-08,2026-12-06
+2026-12-06 22:35:30;gram;g:vergleich:12;vergleich/nicht-so;Mein Zimmer ist doppelt so ___ wie deins. (groß);groß;richtig;groß;tur:akis | tür:luecke | z:2 | sek:5
+2026-12-06 22:35:35;satz;v518:satz;teilen;Deutschland war noch bis zum Jahr 1990 in zwei Staaten _____.;verteilen;falsch;geteilt;basamak:B3 | bicim:bos | not:m1 | R:0.90 | S:2.5 | düzeltti | farklı | sek:3 | ipucu:1
+2026-12-06 22:35:52;nsatz;w0171:nsatz;folgend;Das _____ Beispiel zeigt, wie man den Antrag richtig ausfüllt.;Der;falsch;folgende;basamak:B3 | bicim:bos | not:m1 | R:0.90 | S:3.4 | düzeltti | farklı | sek:14 | ipucu:1
+2026-12-06 22:36:09;nsatz;w0625:nsatz;ehrenamtlich;Seit dem Sommer engagiere ich mich _____ in einem Sprachcafé.;Pat;falsch;ehrenamtlich;basamak:B2 | bicim:bos | not:m1 | R:0.92 | S:1.4 | düzeltti | farklı | sek:13 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-06 22:36:16;wort;x1571:wort;die Anfrage;(resmî) bilgi talebi, soru | Vielen Dank für … _____, wir antworten Ihnen innerhalb von drei Tagen.;die Anfrage;richtig;die Anfrage;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.91 | S:7.5 | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-06 22:36:26;abr;v701:abr;sich(D) gönnen;(kendine bir şeyi) çok görmemek, kendini ödüllendirmek;sich gewöhnen an;falsch;sich(D) gönnen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.6 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-06 22:36:26;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-06 22:36:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:90 | dk:2 | yeni:1 | seviye+:3 | tekrar:10 | ipucusuz:3 | gram:1/1
