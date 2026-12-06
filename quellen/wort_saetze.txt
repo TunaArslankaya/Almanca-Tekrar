@@ -3626,3 +3626,11 @@ n1287 | die Unterstützung | Danke für deine Unterstützung beim Umzug! | Taş�
 n1165 | das Studio | Mein Bruder arbeitet in einem Fotostudio. | Erkek kardeşim bir fotoğraf stüdyosunda çalışıyor.
 n0426 | das Gebiet | In diesem Gebiet gibt es viele Seen. | Bu bölgede çok göl var.
 n0807 | die Möglichkeit | Es gibt noch eine andere Möglichkeit. | Başka bir imkân daha var.
+n0450 | die Generation | Die junge Generation nutzt das Internet jeden Tag. | Genç kuşak interneti her gün kullanıyor.
+n0083 | der Ausdruck | Diesen Ausdruck habe ich noch nie gehört. | Bu ifadeyi daha önce hiç duymadım.
+n0126 | der Bau | Der Bau der neuen Brücke dauert zwei Jahre. | Yeni köprünün inşası iki yıl sürüyor.
+n0511 | der Handel | Der Handel mit dem Ausland ist für das Land wichtig. | Yurt dışıyla ticaret ülke için önemli.
+n1208 | das Tempo | In der Stadt darfst du nur Tempo 30 fahren. | Şehirde sadece 30 hızla gidebilirsin.
+n1305 | der Vergleich | Im Vergleich zu München ist Bremen klein. | München ile karşılaştırıldığında Bremen küçük.
+w0039 | außen | Das Haus sieht von außen sehr schön aus. | Ev dışarıdan çok güzel görünüyor.
+w0329 | mitten | Das Café liegt mitten in der Stadt. | Kafe şehrin tam ortasında.

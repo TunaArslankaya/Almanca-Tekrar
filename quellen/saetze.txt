@@ -1418,3 +1418,5 @@ v662 | Das Feuer hat das ganze Haus zerstört. | Yangın bütün evi yok etti.
 v008 | Ich muss das Angebot leider ablehnen. | Maalesef teklifi reddetmek zorundayım.
 v642 | Wenden Sie sich bitte an das Büro im ersten Stock. | Lütfen birinci kattaki ofise başvurun.
 v590 | Wir haben uns im Wald verlaufen. | Ormanda yolumuzu kaybettik.
+v633 | Der Arzt warnt die Patienten vor dem Rauchen. | Doktor hastaları sigaradan uyarıyor.
+v319 | Der Lehrer weist die Schüler auf den Fehler hin. | Öğretmen öğrencilere hatayı gösteriyor.

@@ -596,3 +596,10 @@ Son incelenen log satırı: 2026-12-04 23:24:30
 - Sim (kayıttaki tempo, günde 96 cevap, 14 gün): aynı turda göster → sor 0; yeni kelime 54 + ön testte bilinen 87; seviye atlama (bm) 225 → 302; dünden kalan birikme ≈ 40–60 (yarım günlük iş). Sim ölçütü gerçek birikmeye bağlandı, varsayılan K kayıttaki tempo (eski sabit 36).
 - Ayrıntı CLAUDE.md "5.12 göster → sor" ve "5.12 not denetimi"; raporlar `arastirma/2026-12-05-goster-sor/`.
 Son incelenen log satırı değişmedi (bu not uygulama değişikliği).
+
+**2026-12-06 (gece işi, otomatik)**
+- Log 4.12 23:24 sonrası ~45 yanlış / fast satırı `daten/feedback.js`'e eklendi: yoklamada bilinmeyenler (der Ausdruck, der Bau, der Handel, das Tempo, der Vergleich, die Generation, die Technologie), benzer kelime karışması (nun / eben / solange, außen / außer, mitten / mitteln, mehrere / manche, Stoff / Gebiet), edat (warnen vor, hinweisen auf), artikel (das Material, die Tafel, von der Burg), kök (gewandt), Perfekt (übernommen, gestiegen), Plusquamperfekt (hatte geschlossen).
+- Sistem hatası: w0115 „durchschnittlich“ (yazdığı zaten doğru, fast sayılmış), w0587 „zwar, aber“ (içerik doğru, yalnız biçim).
+- Leech: mehrere, steigen, gramer plusquamperfekt/kontrast. `bilmiyorum`: die Generation (yoklama).
+- Eklenen: wort_saetze 8 + saetze 2 + saetze_refl 1 + glossen 11. Kanca yazılmadı. DW metninden ek kelime seçilmedi.
+Son incelenen log satırı: 2026-12-06 11:29:39

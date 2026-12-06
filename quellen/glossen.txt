@@ -5352,3 +5352,14 @@ Ich muss das Angebot leider ablehnen. | das Angebot = teklif; leider = maalesef;
 Wenden Sie sich bitte an das Büro im ersten Stock. | das Büro = ofis; der Stock = kat; erste = birinci
 Wir haben uns im Wald verlaufen. | der Wald = orman
 Wir haben gestern das Werk besichtigt. | besichtigen = gezmek, görmek
+Die junge Generation nutzt das Internet jeden Tag. | nutzen = kullanmak
+Diesen Ausdruck habe ich noch nie gehört. | der Ausdruck = ifade
+Der Bau der neuen Brücke dauert zwei Jahre. | die Brücke = köprü; dauern = sürmek
+Der Handel mit dem Ausland ist für das Land wichtig. | das Ausland = yurt dışı; wichtig = önemli
+In der Stadt darfst du nur Tempo 30 fahren. | dürfen = izinli olmak
+Im Vergleich zu München ist Bremen klein. | klein = küçük
+Das Haus sieht von außen sehr schön aus. | aussehen = görünmek
+Das Café liegt mitten in der Stadt. | liegen = bulunmak
+Der Arzt warnt die Patienten vor dem Rauchen. | der Patient = hasta; das Rauchen = sigara içme
+Der Lehrer weist die Schüler auf den Fehler hin. | der Fehler = hata
+Ich beschäftige mich gern mit Musik. | die Musik = müzik
