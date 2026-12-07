@@ -6953,3 +6953,28 @@
 2026-12-07 20:36:26;nsatz;n0813:nsatz;die Mühe;Die _____ hat sich gelohnt: Ich habe die Prüfung bestanden.;Mühe;richtig;Mühe;basamak:B3 | bicim:bos | not:m4 | R:0.99 | S:18.4 | ısınma | sek:4 | ipucu:1
 2026-12-07 20:36:35;abr;v112:abr;benötigen;(bir şeye) ihtiyaç duymak;bedürfen;falsch;benötigen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-07 20:36:40;prod;w0171:prod;folgend;aşağıdaki, sonraki;folgende;fast;folgend;basamak:B2 | bicim:yaz | not:m2 | R:0.96 | S:3.7 | ısınma | çekim | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:36:49;prod;w0487:prod;üblich;olağan | In Deutschland ist es _____, früh zu Abend zu essen.;beliebt;falsch;üblich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:36:53;yeni;w0487;üblich;tanıtım;;neu;olağan;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:37:03;abr;v076:abr;ausschließen;dışlamak, hariç tutmak | Das kann ich nicht _____.;unmöglich;falsch;ausschließen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:37:07;yeni;v076;ausschließen;tanıtım;;neu;dışlamak, hariç tutmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:37:15;prod;w0376:prod;öffentlich;kamusal, halka açık;öfnnen;falsch;öffentlich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:5 | ipucu:2
+2026-12-07 20:37:19;yeni;w0376;öffentlich;tanıtım;;neu;kamusal, halka açık;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:37:28;wort;n0339:wort;das Fahrzeug;taşıt | Das Fahrrad ist … _____, das nur durch menschliche Muskelkraft angetrieben wird.;Fahrzeug;fast;das Fahrzeug;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.00 | S:2.3 | ilk:1g | artikel eksik | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-07 20:37:39;wort;n0168:wort;die Beziehung;ilişki;das Umgamg;falsch;die Beziehung;basamak:B2 | bicim:yaz | not:m1 | R:0.72 | S:0.2 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:37:39;leech;n0168;die Beziehung;ilişki;;takiliyor;;günler:2026-11-30,2026-12-03,2026-12-07
+2026-12-07 20:37:49;wort;n1440:wort;der Zuschauer;seyirci | Dieser Platz liegt meistens etwas höher, damit … _____ gut sehen können, was dort gezeigt wird.;Zuschauer;fast;der Zuschauer;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.00 | S:2.3 | ilk:1g | artikel eksik | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-07 20:38:09;gram;g:temporal:73;temporal/sobald-solange;solange / du / noch / müde / bist / solltest / du / nicht / Auto fahren;solange du müde bist solltest du noch nicht Auto fahren;falsch;Solange du noch müde bist, solltest du nicht Auto fahren.;tur:akis | tür:ordnen | z:2 | fiil yeri | kelime sırası | ghost:1 | sek:15
+2026-12-07 20:38:18;abr;v615:abr;vertreten;"temsil etmek; (birine) vekâlet etmek";verta;falsch;vertreten (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:38:35;nsatz;x1550:nsatz;die Gerechtigkeit;Im Unterricht haben wir über _____ zwischen Männern und Frauen diskutiert.;die Gleichberechtigung;falsch;Gerechtigkeit;basamak:B2 | bicim:bos | not:m1 | R:0.55 | S:0.2 | düzeltti | farklı | sek:12 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-07 20:38:35;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:1 | küçük:3 | yanlış:8 | puan:51 | dk:2 | yeni:3 | seviye+:1 | tekrar:4 | ipucusuz:1 | gram:0/1
+2026-12-07 20:38:40;akt;hatirlat:n1145;der Stoff;hatırlatma kartı;;gosterildi;"kumaş; madde; konu";kaynak:vadeli | R:0.75 | sek:3
+2026-12-07 20:38:43;erk;n0511:erk;der Handel;Dank des Hafens haben hier wie in Hamburg viele Kaufleute schon im Mittelalter ihren Handel getrieben.;ticaret;richtig;ticaret;basamak:B1 | bicim:metinde | not:m3 | R:0.77 | S:1.2 | şık:n0510/n0756/n0238 | çeldirici:biçim/biçim/karışma | sek:3
+2026-12-07 20:38:50;abr;v518:abr;teilen;paylaşmak, bölmek | Wir _____ uns eine Wohnung.;teilen;richtig;teilen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:4.4 | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:38:56;wort;n1208:wort;das Tempo;hız, tempo;die Tempo;fast;das Tempo;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.95 | S:5.8 | artikel die → das | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:39:09;wort;n0787:wort;die Methode;yöntem | Weißt du … gut… _____, um schnell gut Deutsch zu lernen?;das Art;falsch;die Methode;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:39:13;yeni;n0787;die Methode;tanıtım;;neu;yöntem;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:39:43;wort;n0743:wort;der Lohn;ücret, maaş | Sie bekommen … _____ immer am Ende des Monats.;a;falsch;der Lohn;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:27 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-07 20:39:47;yeni;n0743;der Lohn;tanıtım;;neu;ücret, maaş;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:39:54;wort;n1089:wort;der Sitz;"koltuk; merkez";der Gebiet;falsch;der Sitz;basamak:B2 | bicim:yaz | not:m1 | R:0.78 | S:0.4 | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:39:54;leech;n1089;der Sitz;"koltuk; merkez";;takiliyor;;günler:2026-11-18,2026-12-03,2026-12-07
+2026-12-07 20:40:01;wort;n0450:wort;die Generation;kuşak;die Generation;richtig;die Generation;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.95 | S:5.8 | sek:6 | ipucu:2 | ipucu-tür:tr
