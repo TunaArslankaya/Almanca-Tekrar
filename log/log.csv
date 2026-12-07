@@ -7008,3 +7008,29 @@
 2026-12-07 20:43:08;abr;v142:abr;beweisen;kanıtlamak;überweisen;falsch;beweisen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.3 | düzeltti | sek:4 | ipucu:2 | ipucu-tür:tr
 2026-12-07 20:43:15;abr;v559:abr;unterrichten;ders vermek;lehrern;falsch;unterrichten (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
 2026-12-07 20:43:19;yeni;v559;unterrichten;tanıtım;;neu;ders vermek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:43:25;art;n1000:art;das Risiko;___ Risiko ist bei dieser Anlage hoch. [Nom/Akk];Das;richtig;Das;basamak:A | bicim:artOb | not:a3 | R:0.76 | S:1.1 | hâl:Nom/Akk | sek:5
+2026-12-07 20:43:29;wort;x1576:wort;der Bundestag;Federal Meclis;der Bundestag;richtig;der Bundestag;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.77 | S:1.7 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:43:31;ayir;w0595~v177;eigen ~ sich eignen für;kendi (-ne ait);eigen;richtig;eigen;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-07 20:43:55;gram;g:adjektiv:69;adjektiv/plural;Bremen'de birçok güzel park var.;Es gibt viele schönen Park in Bremen.;falsch;In Bremen gibt es viele schöne Parks.;tur:akis | tür:ceviri | z:2 | artikel/çekim | ghost:1 | sek:15
+2026-12-07 20:44:02;wort;n0772:wort;die Medizin;"tıp; ilaç | Mein Sohn will _____ studieren.";die Medizin;richtig;die Medizin;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.86 | S:9.6 | kurtarma | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-07 20:44:22;lesen-wort;w0469;tatsächlich;Kampf gegen rechts – mit dem Markenrecht;;bekannt;gerçekten de;
+2026-12-07 20:44:23;lesen-wort;w0596;kommerziell;Kampf gegen rechts – mit dem Markenrecht;;neu;ticari;
+2026-12-07 20:44:25;lesen-wort;v400;nutzen;Kampf gegen rechts – mit dem Markenrecht;;bekannt;kullanmak, yararlanmak;
+2026-12-07 20:44:26;lesen-wort;v643;werden;Kampf gegen rechts – mit dem Markenrecht;;bekannt;olmak (… hâline gelmek);
+2026-12-07 20:44:27;lesen-wort;v585;verkaufen;Kampf gegen rechts – mit dem Markenrecht;;neu;(birine bir şey) satmak;
+2026-12-07 20:44:31;lesen-wort;w0327;mit;Kampf gegen rechts – mit dem Markenrecht;;neu;ile (+ D);
+2026-12-07 20:44:41;luecke;v443:satz;schaffen;„Aber letztlich ging es darum, ein Bewusstsein dafür zu _____, dass es diese Codes gibt – sowohl in der Öffentlichkeit als auch in der Politik.“;schaffen;richtig;schaffen;basamak:B3 | bicim:metin | not:m3 | R:0.89 | S:34.5 | kaynak:dw77949684
+2026-12-07 20:44:41;luecke;w0252:nsatz;innerhalb;Da neue Markenzeichen _____ von fünf Jahren tatsächlich kommerziell genutzt werden müssen, verkaufen die Kampagnen-Macher nun selbst Artikel – zum Beispiel ein Sweatshirt mit dem durchgestrichenen Code „HKN KRZ“;a;falsch;innerhalb;basamak:B3 | bicim:metin | not:m1 | R:0.90 | S:2.1 | kaynak:dw77949684
+2026-12-07 20:44:44;akt;luecke:dw77949684;metinde boşluk;„Aber letztlich ging es darum, ein Bewusstsein dafür zu schaffen, dass es diese Codes gibt – sowohl in der Öffentlichkeit als auch in der Politik.“ Da neue Markenzeichen innerhalb von fünf Jahren tatsächlich kommerziell genutzt werden müssen, verkaufen die Kampagnen-Macher nun selbst Artikel – zum B;schaffen / a;falsch;schaffen / innerhalb;puan:1/2 | boşluk:2 | düzeltti
+2026-12-07 20:44:54;abr;v550:abr;umgehen mit;Stresle nasıl başa çıkıyorsun? | (bir şeyle / biriyle) başa çıkmak, davranmak;umgehen;falsch;umgehen mit (mit + Dat);basamak:B2 | bicim:kalip | not:m1 | R:0.91 | S:0.3 | düzeltti | edat, edat: mit + Dat | sek:6 | ipucu:2
+2026-12-07 20:44:54;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:76 | dk:2 | yeni:1 | seviye+:2 | tekrar:10 | ipucusuz:5 | gram:0/1
+2026-12-07 20:44:58;art;n0767:art;das Material;mit ___ Material [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.80 | S:1.6 | hâl:Dat | sek:3
+2026-12-07 20:45:11;abr;v294:abr;sich gewöhnen an;havaya alışmak | (bir şeye) alışmak;sich gewöhnen um;falsch;sich gewöhnen an (an + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.91 | S:0.8 | düzeltti | edat, edat: an + Akk | sek:7 | ipucu:2
+2026-12-07 20:45:14;prod;w0118:prod;ebenfalls;aynı şekilde, keza;ebenfalls;richtig;ebenfalls;basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:1.6 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:45:15;art;n1198:art;die Technologie;Technologie;die;richtig;die Technologie;basamak:A | bicim:artikel | not:a3 | R:0.91 | S:7.7 | sek:1
+2026-12-07 20:45:20;satz;v378:satz;löschen;Du kannst die Datei _____. Ich brauche sie nicht mehr.;löschen;richtig;löschen;basamak:B3 | bicim:bos | not:m4 | R:0.92 | S:48.1 | zor | sek:4 | ipucu:1
+2026-12-07 20:45:48;gram;g:zweiteilig:35;zweiteilig/entweder;Seni ya bugün ya da yarın ararım.;Ich rufe dich heute oder morgen.;falsch;Ich rufe dich entweder heute oder morgen an.;tur:akis | tür:ceviri | z:2 | edat | eksik kelime | sek:16
+2026-12-07 20:46:03;nsatz;w0259:nsatz;inzwischen;Die Zeitung hat ihre Behauptung _____ korrigiert.;übrigs;falsch;inzwischen;basamak:B2 | bicim:bos | not:m1 | R:0.86 | S:0.9 | kurtarma | düzeltti | farklı | sek:12 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-07 20:46:07;prod;w0625:prod;ehrenamtlich;gönüllü (karşılıksız);ehrenamtlich;richtig;ehrenamtlich;basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:2.4 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:46:16;wort;n0448:wort;die Gemeinschaft;topluluk;die Gemeischaft;fast;die Gemeinschaft;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.91 | S:1.5 | kısmi | yazım | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:46:41;wort;n0969:wort;das Referat;sunum ödevi | Ich muss bis Freitag … _____ über Umweltschutz vorbereiten.;das Referat;richtig;das Referat;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.92 | S:4.5 | sek:23 | ipucu:2 | ipucu-tür:trcumle
