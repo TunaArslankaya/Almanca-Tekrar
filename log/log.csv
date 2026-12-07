@@ -6949,3 +6949,7 @@
 2026-12-06 22:36:26;abr;v701:abr;sich(D) gönnen;(kendine bir şeyi) çok görmemek, kendini ödüllendirmek;sich gewöhnen an;falsch;sich(D) gönnen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.6 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-06 22:36:26;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
 2026-12-06 22:36:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:90 | dk:2 | yeni:1 | seviye+:3 | tekrar:10 | ipucusuz:3 | gram:1/1
+2026-12-07 20:36:16;gram;g:negation;Negation: nicht, kein, nicht … sondern;oto;;acildi;;b1:5
+2026-12-07 20:36:26;nsatz;n0813:nsatz;die Mühe;Die _____ hat sich gelohnt: Ich habe die Prüfung bestanden.;Mühe;richtig;Mühe;basamak:B3 | bicim:bos | not:m4 | R:0.99 | S:18.4 | ısınma | sek:4 | ipucu:1
+2026-12-07 20:36:35;abr;v112:abr;benötigen;(bir şeye) ihtiyaç duymak;bedürfen;falsch;benötigen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:36:40;prod;w0171:prod;folgend;aşağıdaki, sonraki;folgende;fast;folgend;basamak:B2 | bicim:yaz | not:m2 | R:0.96 | S:3.7 | ısınma | çekim | sek:2 | ipucu:2 | ipucu-tür:tr
