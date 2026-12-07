@@ -6978,3 +6978,33 @@
 2026-12-07 20:39:54;wort;n1089:wort;der Sitz;"koltuk; merkez";der Gebiet;falsch;der Sitz;basamak:B2 | bicim:yaz | not:m1 | R:0.78 | S:0.4 | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-07 20:39:54;leech;n1089;der Sitz;"koltuk; merkez";;takiliyor;;günler:2026-11-18,2026-12-03,2026-12-07
 2026-12-07 20:40:01;wort;n0450:wort;die Generation;kuşak;die Generation;richtig;die Generation;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.95 | S:5.8 | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:40:16;gram;g:negation:74;negation/mittelfeld;Wir haben dem Vermieter die Miete noch nicht bezahlt.;hata yok;richtig;Wir haben dem Vermieter die Miete noch nicht bezahlt.;tur:akis | tür:fehler | z:1 | sek:15
+2026-12-07 20:40:28;satz;v584:satz;verhindern;Der Regen hat das Spiel _____.;beschloßen;falsch;verhindert;basamak:B2 | bicim:bos | not:m1 | R:0.64 | S:0.4 | düzeltti | farklı | sek:8 | ipucu:1
+2026-12-07 20:40:32;abr;v221:abr;erhöhen;artırmak, yükseltmek;steigen;falsch;erhöhen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.79 | S:0.4 | kurtarma | düzeltti | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:40:32;leech;v221;erhöhen;artırmak, yükseltmek;;takiliyor;;günler:2026-11-22,2026-12-03,2026-12-07
+2026-12-07 20:40:35;wort;n0126:wort;der Bau;inşaat, yapı;der Bau;richtig;der Bau;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.95 | S:5.8 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:40:48;nsatz;w0227:nsatz;häufig;Wie _____ fährt der Bus zur Universität?;oft;fast;häufig;basamak:B3 | bicim:bos | not:m2 | R:0.93 | S:52.5 | zor | eş anlamlı: „oft“ yazdın | sek:10 | ipucu:1
+2026-12-07 20:40:48;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:2 | yanlış:5 | puan:76 | dk:2 | yeni:2 | seviye+:0 | tekrar:9 | ipucusuz:3 | gram:1/1
+2026-12-07 20:40:52;akt;hatirlat:v121;sich beschäftigen mit;hatırlatma kartı;;gosterildi;(bir şeyle) uğraşmak, ilgilenmek;kaynak:vadeli | R:0.79 | sek:3
+2026-12-07 20:41:00;prod;w0368:prod;nun;şimdi, artık | Im Unterricht behandelt man _____ neben globaler Geschichte auch intensiver die Geschichte Tansanias – auf Swahili.;nun;richtig;nun;basamak:B2 | bicim:yaz | not:m3 | R:0.79 | S:1.5 | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-07 20:41:06;wort;n1407:wort;das Zeichen;işaret | Solche _____ nennt man die Mimik.;das Zeichnen;fast;das Zeichen;basamak:B2 | bicim:yaz | not:m2,a3 | R:0.92 | S:3.8 | karışma: „Zeichnen“ başka kelime | sek:4 | ipucu:2 | ipucu-tür:decumle
+2026-12-07 20:41:13;satz;v437:satz;retten;Eine Organspende hätte ihr das Leben _____ können.;rennen;falsch;retten;basamak:B3 | bicim:bos | not:m1 | R:0.92 | S:1.9 | düzeltti | farklı | sek:4 | ipucu:1
+2026-12-07 20:41:13;leech;v437;retten;kurtarmak;;takiliyor;;günler:2026-11-16,2026-11-17,2026-12-07
+2026-12-07 20:41:21;wort;n0770:wort;die Medien;medya (çoğul);die Media;fast;die Medien;basamak:B2 | bicim:yoklama | not:m3 | R:0.00 | S:2.3 | yoklama | çekim | sek:5 | ipucu:2
+2026-12-07 20:41:21;yeni;n0770;die Medien;yoklama;die Media;bekannt;medya (çoğul);basamak:B2 | bicim:yoklama | not:m3 | yoklama | 
+2026-12-07 20:41:32;wort;n0385:wort;die Forschung;araştırma | Er arbeitet in … _____.;Rescheceieren;falsch;die Forschung;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:41:36;yeni;n0385;die Forschung;tanıtım;;neu;araştırma;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-07 20:41:45;wort;n0665:wort;der Kranke;hasta (erkek) | _____ brauchen viel Ruhe.;der Krank;fast;der Kranke;basamak:B2 | bicim:yoklama | not:m3,a3 | R:0.00 | S:2.3 | yoklama | çekim | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:41:45;yeni;n0665;der Kranke;yoklama;der Krank;bekannt;hasta (erkek);basamak:B2 | bicim:yoklama | not:m3,a3 | yoklama | 
+2026-12-07 20:41:50;abr;v658:abr;zählen;saymak;zählen;richtig;zählen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.79 | S:2.6 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:41:56;prod;w0480:prod;trotz;-e rağmen (+ Gen) | _____ der Kälte sind viele Menschen zum Weihnachtsmarkt gegangen.;Trotz;richtig;trotz;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:18.9 | kapı:14g | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:42:13;gram;g:adjektiv:75;adjektiv/bestimmt;Yeni öğretmeni seviyor musun?;Magst du den neuen Lehrer?;richtig;Magst du den neuen Lehrer?;tur:akis | tür:ceviri | z:2 | sek:15
+2026-12-07 20:42:37;nsatz;n0322:nsatz;die Erziehung;Meine Eltern haben bei meiner _____ immer viel Wert auf Ehrlichkeit gelegt.;Wachsen;falsch;Erziehung;basamak:B2 | bicim:bos | not:m1 | R:0.62 | S:0.3 | düzeltti | farklı | sek:21 | ipucu:1
+2026-12-07 20:42:45;prod;w0081:prod;dagegen;buna karşı | Die Sympathieträger des Turniers waren _____ die WM-Neulinge – zum Beispiel Curaçao.;dagegn;fast;dagegen;basamak:B2 | bicim:yaz | not:m3 | R:0.85 | S:5.4 | kurtarma | kısmi | yazım | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-07 20:42:50;nsatz;w0533:nsatz;während;_____ der Prüfung dürfen wir unsere Handys nicht benutzen.;Während;richtig;Während;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:45.0 | sek:4 | ipucu:1
+2026-12-07 20:42:50;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:4 | yanlış:3 | puan:92 | dk:2 | yeni:1 | seviye+:3 | tekrar:8 | ipucusuz:4 | gram:1/1 | bildi:2
+2026-12-07 20:42:57;prod;w0039:prod;außen;dışarıda, dışta | Die neuen Bedrohungen von _____ machen es aber notwendig, dass die Bundeswehr eine größere Truppe bekommt.;außen;richtig;außen;basamak:B2 | bicim:yaz | not:m4 | R:0.79 | S:1.3 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-07 20:43:02;wort;n0047:wort;der Antrag;başvuru, dilekçe | … _____ müssen Sie bis Ende des Monats abgeben.;der Antrag;richtig;der Antrag;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:3.6 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:43:08;abr;v142:abr;beweisen;kanıtlamak;überweisen;falsch;beweisen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.3 | düzeltti | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:43:15;abr;v559:abr;unterrichten;ders vermek;lehrern;falsch;unterrichten (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
+2026-12-07 20:43:19;yeni;v559;unterrichten;tanıtım;;neu;ders vermek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
