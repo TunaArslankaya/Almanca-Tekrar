@@ -603,3 +603,9 @@ Son incelenen log satırı değişmedi (bu not uygulama değişikliği).
 - Leech: mehrere, steigen, gramer plusquamperfekt/kontrast. `bilmiyorum`: die Generation (yoklama).
 - Eklenen: wort_saetze 8 + saetze 2 + saetze_refl 1 + glossen 11. Kanca yazılmadı. DW metninden ek kelime seçilmedi.
 Son incelenen log satırı: 2026-12-06 11:29:39
+
+**2026-12-07 (gece işi, otomatik)**
+- Log 6.12 11:29 sonrası 82 satır; 35 yanlış / fast satırı `daten/feedback.js`'e eklendi (kurtarma, yoklama, kök / boşluk / artikel / karışan kelimeler: entfernen, beweisen–überweisen, vorschlagen, verletzen–verzichten, gönnen, Zuschauer–Schauer, Gemeinschaft).
+- Leech: begeistert, der Zustand (ohne + Akk: den), die Gemeinschaft. Sistem hatası yok; itiraz yok. Artikel: das Tempo, der Wetterbericht, der Bereich.
+- DW sözlüğünden Goethe listesinde yalnız das Bedürfnis var (zaten 7 cümlesi var): yeni cümle eklenmedi. Kanca yazılmadı.
+Son incelenen log satırı: 2026-12-06 22:36:26
