@@ -7166,3 +7166,11 @@
 2026-12-08 14:34:22;nsatz;w0469:nsatz;tatsächlich;in den 1990er-Jahren „I’ve Got the Power“ sangen, verstanden manche Deutsche _____ „Agathe Bauer“ und hatten sehr viel Spaß mit dem Missverständnis.;tatsächlich;richtig;tatsächlich;basamak:B2 | bicim:bos | not:m3 | R:0.93 | S:14.3 | sek:7 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-08 14:34:27;nsatz;n0688:nsatz;die Kultur;Namen haben viel mit einer _____ zu tun.;die Kultur;richtig;Kultur;basamak:B3 | bicim:bos | not:m4 | R:0.92 | S:51.8 | sek:4 | ipucu:1
 2026-12-08 14:34:37;nsatz;w0452:nsatz;sozial;Die Fotos stellen sie später in die _____ Medien.;sosial;fast;sozialen;basamak:B3 | bicim:bos | not:m2 | R:0.92 | S:41.9 | çekim | sek:8 | ipucu:1
+2026-12-08 14:34:45;wort;n1315:wort;der Verlust;kayıp;der Scahtten;falsch;der Verlust;basamak:B2 | bicim:yaz | not:m1 | R:0.92 | S:1.0 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-08 14:34:45;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:3 | küçük:3 | yanlış:6 | puan:78 | dk:2 | yeni:1 | seviye+:2 | tekrar:10 | ipucusuz:2 | gram:1/1
+2026-12-08 23:29:38;art;n0469:art;die Gewalt;ohne ___ Gewalt [Akk];das;falsch;die;basamak:A | bicim:artOb | not:a1 | R:0.91 | S:0.6 | hâl:Akk | artikel das → die | sek:3
+2026-12-08 23:29:38;leech;n0469;die Gewalt;şiddet;;takiliyor;;günler:2026-11-20,2026-11-22,2026-12-08
+2026-12-08 23:29:41;art;n0469;die Gewalt;kural kartı;;neu;die Gewalt;bicim:kuralKart | sek:3
+2026-12-08 23:29:45;abr;v203:abr;enthalten;içermek;enthalten;richtig;enthalten (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:541dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:29:51;abr;v633:abr;warnen vor;(birini bir şeye karşı) uyarmak;warnen auf;falsch;warnen vor (Akk, vor + Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.80 | S:0.1 | düzeltti | edat, edat: vor + Dat | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:29:51;leech;v633;warnen vor;(birini bir şeye karşı) uyarmak;;takiliyor;;günler:2026-12-06,2026-12-07,2026-12-08
