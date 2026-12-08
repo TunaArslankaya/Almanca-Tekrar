@@ -7174,3 +7174,31 @@
 2026-12-08 23:29:45;abr;v203:abr;enthalten;içermek;enthalten;richtig;enthalten (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:541dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-08 23:29:51;abr;v633:abr;warnen vor;(birini bir şeye karşı) uyarmak;warnen auf;falsch;warnen vor (Akk, vor + Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.80 | S:0.1 | düzeltti | edat, edat: vor + Dat | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-08 23:29:51;leech;v633;warnen vor;(birini bir şeye karşı) uyarmak;;takiliyor;;günler:2026-12-06,2026-12-07,2026-12-08
+2026-12-08 23:30:00;wort;n0570:wort;die Intelligenz;zekâ;die Intelligent;fast;die Intelligenz;basamak:B2 | bicim:yoklama | not:m3,a3 | R:0.00 | S:2.3 | yoklama | çekim | sek:7 | ipucu:2
+2026-12-08 23:30:00;yeni;n0570;die Intelligenz;yoklama;die Intelligent;bekannt;zekâ;basamak:B2 | bicim:yoklama | not:m3,a3 | yoklama | 
+2026-12-08 23:30:08;abr;v187:abr;einnehmen;(ilaç) almak | Wie muss ich die Tropfen _____?;benutzen;falsch;einnehmen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 23:30:12;yeni;v187;einnehmen;tanıtım;;neu;(ilaç) almak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 23:31:07;wort;n0325:wort;der Experte;uzman;der ;falsch;der Experte;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:542dk | düzeltti | kelime yanlış | sek:51 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:31:11;satz;v529:satz;treiben;Ich _____ dreimal pro Woche Sport.;treibe;richtig;treibe;basamak:B2 | bicim:bos | not:m4 | R:0.95 | S:35.4 | sek:3 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-08 23:31:14;prod;w0552:prod;wertvoll;değerli;wertvoll;richtig;wertvoll;basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:541dk | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:31:27;gram;g:vergleich:126;vergleich/kontrast;Wenn ich letztes Jahr in Berlin war, habe ich meinen Onkel besucht.;hata yok;falsch;Als ich letztes Jahr in Berlin war, habe ich meinen Onkel besucht.;tur:akis | tür:fehler | z:2 | hatayı görmedi | ghost:1 | sek:8
+2026-12-08 23:31:44;abr;v181:abr;beeinflussen;etkilemek;beziehen;falsch;beeinflussen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:538dk | düzeltti | sek:14 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:31:49;luecke;w0118:nsatz;ebenfalls;Die Wirtschaft leidet _____ unter der Situation: So dürfen Frachtschiffe bei so geringen Pegelständen nur mit stark reduzierter Fracht oder gar nicht mehr fahren.;ebenfalls;richtig;ebenfalls;basamak:B3 | bicim:metin | not:m3 | R:0.92 | S:2.3 | kaynak:dw78322784
+2026-12-08 23:31:49;luecke;w0368:nsatz;nun;Die Politik hat _____ reagiert: In vielen Städten dürfen Privatpersonen kein Wasser mehr aus Flüssen entnehmen.;jetzt;fast;nun;basamak:B3 | bicim:metin | not:m2 | R:0.92 | S:2.2 | kaynak:dw78322784 | eş anlamlı
+2026-12-08 23:31:49;akt;luecke:dw78322784;metinde boşluk;Die Wirtschaft leidet ebenfalls unter der Situation: So dürfen Frachtschiffe bei so geringen Pegelständen nur mit stark reduzierter Fracht oder gar nicht mehr fahren. Die Politik hat nun reagiert: In vielen Städten dürfen Privatpersonen kein Wasser mehr aus Flüssen entnehmen. Und man diskutiert darü;ebenfalls / jetzt;fast;ebenfalls / nun;puan:2/2 | boşluk:2
+2026-12-08 23:31:52;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:2 | yanlış:6 | puan:70 | dk:2 | yeni:1 | seviye+:2 | tekrar:5 | ipucusuz:4 | gram:0/1 | bildi:1
+2026-12-08 23:31:57;art;n0926:art;die Praxis;___ Praxis ist heute geschlossen, deshalb muss ich morgen noch einmal anrufen. [Nom/Akk];die;richtig;Die;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:8.0 | hâl:Nom/Akk | sek:4
+2026-12-08 23:32:01;prod;w0067:prod;bisher;şimdiye kadar;bisher;richtig;bisher;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:26.8 | kapı:14g | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:32:05;prod;w0627:prod;übrig;artan, kalan | Ist noch etwas zu essen _____?;übrig;richtig;übrig;basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:17.0 | kapı:14g | sek:3 | ipucu:2 | ipucu-tür:decumle
+2026-12-08 23:32:15;prod;w0330:prod;mittlerweile;bu arada, artık;übrigs;falsch;mittlerweile;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:4 | ipucu:2
+2026-12-08 23:32:20;yeni;w0330;mittlerweile;tanıtım;;neu;bu arada, artık;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 23:32:27;wort;n0818:wort;die Münze;madeni para;das Bargeld;falsch;die Münze;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:4 | ipucu:2
+2026-12-08 23:32:32;yeni;n0818;die Münze;tanıtım;;neu;madeni para;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 23:32:43;wort;n0931:wort;das Produkt;ürün | An … _____ besteht großer Bedarf.;die Artikel;falsch;das Produkt;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 23:32:47;yeni;n0931;das Produkt;tanıtım;;neu;ürün;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 23:32:49;art;n0182:art;das Blut;wegen ___ Blutes [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.83 | S:7.6 | hâl:Gen | sek:2
+2026-12-08 23:33:00;abr;v701:abr;sich(D) gönnen;(kendine bir şeyi) çok görmemek, kendini ödüllendirmek;sich gewöhnen um;falsch;sich(D) gönnen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.79 | S:0.2 | düzeltti | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:33:00;leech;v701;sich(D) gönnen;(kendine bir şeyi) çok görmemek, kendini ödüllendirmek;;takiliyor;;günler:2026-12-01,2026-12-06,2026-12-08
+2026-12-08 23:33:06;gram;g:zweiteilig:113;zweiteilig/sowohl;Für den Kuchen brauchen wir ___ Eier als auch Mehl.;sowohl;richtig;sowohl;tur:akis | tür:wahl | z:1 | sek:6
+2026-12-08 23:33:14;wort;x1554:wort;die Solidarität;dayanışma;die Solidäritat;fast;die Solidarität;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.86 | S:8.2 | kurtarma | umlaut | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:33:21;nsatz;n0400:nsatz;die Freundschaft;Die Freunde können die _____ auch beenden.;Freundschaft;richtig;Freundschaft;basamak:B3 | bicim:bos | not:m3 | R:0.92 | S:51.8 | sek:6 | ipucu:1
