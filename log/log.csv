@@ -7084,3 +7084,28 @@
 2026-12-07 20:52:27;wort;n0083:wort;der Ausdruck;ifade | Machen Sie doch bitte … _____ von der E-Mail.;der Druck;falsch;der Ausdruck;basamak:B2 | bicim:yaz | not:m1 | R:0.83 | S:0.2 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-tür:trcumle
 2026-12-07 20:52:34;art;n1372:art;der Wert;___ Wert meines alten Autos ist sehr gering. [Nom];Die;falsch;Der;basamak:A | bicim:artOb | not:a1 | R:0.90 | S:1.2 | hâl:Nom | artikel die → der | sek:5
 2026-12-07 20:52:34;leech;n1372;der Wert;değer;;takiliyor;;günler:2026-10-18,2026-10-30,2026-12-07
+2026-12-07 20:52:42;wort;n0496:wort;die Gymnastik;jimnastik | Weil ich den ganzen Tag sitze, mache ich abends zehn Minuten _____.;die Gymnastik;richtig;die Gymnastik;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:23.9 | kapı:14g | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:52:49;gram;g:konjunktiv2-verg:26;konjunktiv2-verg/reue;___ ich doch mehr für die Prüfung gelernt! (haben);Hätte;richtig;Hätte;tur:akis | tür:luecke | z:1 | sek:6
+2026-12-07 20:53:12;wort;x1557:wort;das Vorurteil;önyargı | … _____ ist oft schwer zu ändern.;qa;falsch;das Vorurteil;basamak:B2 | bicim:yaz | not:m1 | R:0.89 | S:2.9 | kurtarma | düzeltti | kelime yanlış | sek:19 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:53:16;prod;w0329:prod;mitten;ortasında (mitten in);mitten;richtig;mitten;basamak:B2 | bicim:yaz | not:m4 | R:0.83 | S:2.0 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:53:23;abr;v282:abr;gebrauchen;kullanmak | Das kann ich gut _____.;gebrauchen;richtig;gebrauchen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.82 | S:1.9 | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-07 20:53:26;abr;v559:abr;unterrichten;ders vermek;unterrichten;richtig;unterrichten (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:10dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:53:36;abr;v674:abr;zwingen zu;(birini bir şeye) zorlamak;sich zwingen zu;falsch;zwingen zu (Akk, zu + Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.81 | S:0.4 | düzeltti | dönüşlü, sich fazla | sek:8 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:53:36;leech;v674;zwingen zu;(birini bir şeye) zorlamak;;takiliyor;;günler:2026-12-01,2026-12-03,2026-12-07
+2026-12-07 20:53:50;stamm;v142:stamm;beweisen;beweisen — Perfekt;beweiste;falsch;bewiesen;basamak:K | bicim:kokSatz | not:k1 | R:0.88 | S:0.9 | kök:beweisen | Partizip: bewiesen | sek:11
+2026-12-07 20:53:50;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:86 | dk:2 | yeni:0 | seviye+:3 | tekrar:10 | ipucusuz:4 | gram:1/1
+2026-12-07 20:53:58;art;n0536:art;der Himmel;Nach dem Gewitter war ___ Himmel wieder klar. [Nom];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:32.2 | hâl:Nom | sek:7
+2026-12-07 20:54:06;abr;v700:abr;sich(D) vornehmen;(bir şeyi yapmayı) kafasına koymak, niyet etmek;sich vornehmen;richtig;sich(D) vornehmen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.87 | S:3.1 | sek:7 | ipucu:2 | ipucu-tür:tr
+2026-12-07 20:54:09;wort;n0137:wort;die Behörde;resmî kurum;die Behörde;richtig;die Behörde;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.84 | S:3.6 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-07 20:54:11;art;n0973:art;der Regen;wegen ___ Regens [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:9.4 | hâl:Gen | sek:1
+2026-12-07 20:54:14;stamm;v642:stamm;sich wenden an;wenden — Perfekt;gewandt;richtig;gewandt;basamak:K | bicim:kokSatz | not:k3 | R:0.80 | S:1.4 | kök:wenden | sek:3
+2026-12-07 20:54:26;gram;g:konjunktiv2-verg:11;konjunktiv2-verg/formen;Das Konzert gestern ___ dir bestimmt ___. (gefallen);"hätte ; gefallt";falsch;"hätte ; gefallen";tur:akis | tür:luecke | z:2 | ghost:1 | sek:8
+2026-12-07 20:54:40;prod;w0640:prod;ausgewogen;dengeli (beslenme, oran) | Der Artikel ist sehr _____ und zeigt beide Seiten.;balanced;falsch;ausgewogen;basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:0.7 | düzeltti | farklı | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-07 20:54:41;leech;w0640;ausgewogen;dengeli (beslenme, oran);;takiliyor;;günler:2026-11-19,2026-11-27,2026-12-07
+2026-12-07 20:54:41;tur;akis;Çalış;;;leer;;cevap:7 | doğru:5 | küçük:0 | yanlış:2 | puan:60 | dk:1 | yeni:0 | seviye+:2 | tekrar:6 | ipucusuz:2 | gram:0/1
+2026-12-07 20:54:46;gram;g:konjunktiv2-verg;Konjunktiv II der Vergangenheit: hätte gemacht, wäre gefahren;tanıtım;;neu;;oto
+2026-12-08 14:28:24;wort;x1557:wort;das Vorurteil;önyargı;das Vorurteil;richtig;das Vorurteil;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.97 | S:3.5 | ısınma | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-08 14:28:27;abr;v559:abr;unterrichten;ders vermek;unterrichten;richtig;unterrichten (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.96 | S:2.3 | ısınma | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:28:31;wort;n0743:wort;der Lohn;ücret, maaş;der Lohn;richtig;der Lohn;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:2.3 | ısınma | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:28:38;abr;v203:abr;enthalten;içermek;trinken;falsch;enthalten (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
+2026-12-08 14:28:43;yeni;v203;enthalten;tanıtım;;neu;içermek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
