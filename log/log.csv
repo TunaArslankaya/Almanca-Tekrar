@@ -7109,3 +7109,33 @@
 2026-12-08 14:28:31;wort;n0743:wort;der Lohn;ücret, maaş;der Lohn;richtig;der Lohn;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:2.3 | ısınma | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-08 14:28:38;abr;v203:abr;enthalten;içermek;trinken;falsch;enthalten (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
 2026-12-08 14:28:43;yeni;v203;enthalten;tanıtım;;neu;içermek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 14:28:59;wort;n0325:wort;der Experte;uzman | Ich verstehe ein bisschen was von Computern. Aber ich bin … _____.;der Proffesionel;falsch;der Experte;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:14 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 14:29:03;yeni;n0325;der Experte;tanıtım;;neu;uzman;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 14:29:13;abr;v263:abr;fordern;talep etmek | Die Arbeitnehmer _____ mehr Geld.;fordern;richtig;fordern (Akk);basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 14:29:13;yeni;v263;fordern;yoklama;fordern;bekannt;talep etmek;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-08 14:29:16;art;n1208:art;das Tempo;Tempo;das;richtig;das Tempo;basamak:A | bicim:artikel | not:a3 | R:0.72 | S:0.4 | sek:3
+2026-12-08 14:29:23;ayir;w0119~w0117;eher ~ eben;daha çok, daha ziyade;eben;falsch;eher;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:4
+2026-12-08 14:29:32;gram;g:temporal:8;temporal/bevor;Bevor ich zur Uni ___, frühstücke ich. (gehen);gehe;richtig;gehe;tur:akis | tür:luecke | z:2 | sek:9
+2026-12-08 14:29:35;akt;hatirlat:v560;unterscheiden;hatırlatma kartı;;gosterildi;ayırt etmek;kaynak:takilan | R:0.43 | sek:3
+2026-12-08 14:29:46;wort;x1551:wort;die Gleichberechtigung;hak eşitliği (kadın–erkek eşitliği) | Im Kurs haben wir über … _____ in der Arbeitswelt diskutiert.;die Gleichberechtigung;richtig;die Gleichberechtigung;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.77 | S:2.5 | kurtarma | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-08 14:29:50;art;n0339:art;das Fahrzeug;Wem gehört ___ Fahrzeug? [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.79 | S:1.7 | hâl:Nom/Akk | sek:4
+2026-12-08 14:29:53;wort;n1145:wort;der Stoff;"kumaş; madde; konu";der Stoff;richtig;der Stoff;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.71 | S:1.2 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:29:53;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:0 | yanlış:3 | puan:95 | dk:2 | yeni:2 | seviye+:3 | tekrar:8 | ipucusuz:6 | gram:1/1 | bildi:1
+2026-12-08 14:29:58;art;n1374:art;das Wetter;Ich habe Radio gehört. ___ Wetter soll schön werden. [Nom/Akk];Das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:13.9 | hâl:Nom/Akk | sek:4
+2026-12-08 14:30:07;abr;v121:abr;sich beschäftigen mit;Dönem ödevimde Kuzey Almanya'daki iklimi ele alıyorum. | (bir şeyle) uğraşmak, ilgilenmek;sich beschäftigen mit;richtig;sich beschäftigen mit (mit + Dat);basamak:B2 | bicim:kalip | not:m3 | R:0.76 | S:1.5 | sek:8 | ipucu:2
+2026-12-08 14:30:13;wort;n0787:wort;die Methode;yöntem | Weißt du … gut… _____, um schnell gut Deutsch zu lernen?;die Methode;richtig;die Methode;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:2.3 | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-08 14:30:19;prod;w0552:prod;wertvoll;değerli;die Werte;falsch;wertvoll;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:4 | ipucu:2
+2026-12-08 14:30:23;yeni;w0552;wertvoll;tanıtım;;neu;değerli;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 14:30:30;abr;v261:abr;fließen;akmak;flißen;richtig;fließen;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:5 | ipucu:2
+2026-12-08 14:30:30;yeni;v261;fließen;yoklama;flißen;bekannt;akmak;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-08 14:30:37;prod;w0376:prod;öffentlich;kamusal, halka açık | Weitere 200.000 Wohnungen sind _____ gefördert.;offentlich;fast;öffentlich;basamak:B2 | bicim:yaz | not:m3 | R:0.96 | S:2.3 | umlaut | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-08 14:30:41;art;n0383:art;die Form;mit ___ Form [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:8.0 | hâl:Dat | sek:3
+2026-12-08 14:30:45;gram;g:negation:7;negation/kein-nicht;ich / brauche / heute / kein Auto;ich brauche heute kein Auto;richtig;Ich brauche heute kein Auto.;tur:akis | tür:ordnen | z:1 | sek:4
+2026-12-08 14:30:48;akt;hatirlat:w0117;eben;hatırlatma kartı;;gosterildi;"az önce; işte";kaynak:takilan | R:0.48 | kanca | sek:3
+2026-12-08 14:30:52;abr;v662:abr;zerstören;yok etmek, tahrip etmek;zerstören;richtig;zerstören (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.79 | S:2.6 | kurtarma | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:30:58;bed;v112:bed;benötigen;(bir şeye) ihtiyaç duymak;benötigen;richtig;benötigen;basamak:B1 | bicim:sec | not:m3 | R:0.79 | S:0.6 | şık:v688/v119/v113 | çeldirici:biçim/biçim/biçim | sek:6
+2026-12-08 14:31:02;prod;w0487:prod;üblich;olağan;üblich;richtig;üblich;basamak:B2 | bicim:yaz | not:m4 | R:0.96 | S:2.3 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:31:16;abr;v400:abr;nutzen;kullanmak, yararlanmak | Du solltest die Chance _____ und im Sommer ein Praktikum machen.;veras;falsch;nutzen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.96 | S:2.1 | düzeltti | sek:11 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 14:31:16;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:1 | yanlış:2 | puan:100 | dk:1 | yeni:1 | seviye+:3 | tekrar:9 | ipucusuz:5 | gram:1/1 | bildi:1
+2026-12-08 14:31:20;art;n0433:art;die Geduld;mit ___ Geduld [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.83 | S:5.9 | hâl:Dat | sek:3
+2026-12-08 14:31:26;bed;v615:bed;vertreten;temsil etmek;treten;falsch;vertreten;basamak:B1 | bicim:sec | not:m1 | R:0.79 | S:0.1 | şık:v138/v592/v531 | çeldirici:biçim/biçim/biçim | sek:3
