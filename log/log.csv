@@ -7202,3 +7202,33 @@
 2026-12-08 23:33:06;gram;g:zweiteilig:113;zweiteilig/sowohl;Für den Kuchen brauchen wir ___ Eier als auch Mehl.;sowohl;richtig;sowohl;tur:akis | tür:wahl | z:1 | sek:6
 2026-12-08 23:33:14;wort;x1554:wort;die Solidarität;dayanışma;die Solidäritat;fast;die Solidarität;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.86 | S:8.2 | kurtarma | umlaut | sek:5 | ipucu:2 | ipucu-tür:tr
 2026-12-08 23:33:21;nsatz;n0400:nsatz;die Freundschaft;Die Freunde können die _____ auch beenden.;Freundschaft;richtig;Freundschaft;basamak:B3 | bicim:bos | not:m3 | R:0.92 | S:51.8 | sek:6 | ipucu:1
+2026-12-08 23:33:27;abr;v015:abr;achten auf;(bir şeye) dikkat etmek;aachten auf;fast;achten auf (auf + Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.92 | S:13.1 | kısmi | yazım | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:33:27;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:2 | yanlış:4 | puan:90 | dk:2 | yeni:3 | seviye+:3 | tekrar:8 | ipucusuz:3 | gram:1/1
+2026-12-08 23:33:32;art;n0232:art;der Gedanke;Schon ___ Gedanke an die Prüfung macht mich ganz nervös. [Nom];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.59 | S:1.1 | hâl:Nom | sek:5
+2026-12-08 23:33:38;nsatz;w0132:nsatz;einzig;Die USA waren als _____ Land gegen den Vorschlag.;einzig;fast;einziges;basamak:B2 | bicim:bos | not:m2 | R:0.91 | S:8.6 | kapı:7g | çekim | sek:2 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-08 23:33:44;wort;n0800:wort;das Mittel;"araç; ilaç";die Mittel;fast;das Mittel;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.91 | S:10.2 | artikel die → das | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:33:49;art;n0552:art;der Humor;mit ___ Humor [Dat];der;falsch;dem;basamak:A | bicim:artOb | not:a1 | R:0.64 | S:0.2 | hâl:Dat | artikel der → dem | sek:3
+2026-12-08 23:33:51;art;n0102:art;der Autor;Autor;der;richtig;der Autor;basamak:A | bicim:artikel | not:- | R:- | S:- | artset:-or | hafıza:yazılmadı | sek:1
+2026-12-08 23:34:01;gram;g:vergleich:40;vergleich/je-desto;Je früher wir losfahren, desto weniger Stau wir haben.;haben.;richtig;Je früher wir losfahren, desto weniger Stau haben wir.;tur:akis | tür:fehler | z:2 | sek:9
+2026-12-08 23:34:15;wort;x1555:wort;die Würde;onur, (insan) haysiyeti | Arbeitslosigkeit verletzt oft … _____ der Menschen.;die Wert;falsch;die Würde;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:9.5 | düzeltti | kelime yanlış | sek:11 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 23:34:23;nsatz;n1003:nsatz;der Roman;Ich lese gern _____.;Gedicht;falsch;Romane;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:21.5 | düzeltti | farklı | sek:4 | ipucu:1
+2026-12-08 23:34:41;wort;n0028:wort;die Änderung;değişiklik;Anderung;fast;die Änderung;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.94 | S:20.3 | kapı:14g | umlaut, artikel eksik | sek:14 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:34:46;prod;w0039:prod;außen;dışarıda, dışta;außer;fast;außen;basamak:B2 | bicim:yaz | not:m2 | R:0.91 | S:2.0 | karışma: „außer“ başka kelime | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:35:08;nsatz;n0380:nsatz;die Folge;Die _____ des Unfalls waren schlimm.;Sorge;fast;Folgen;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:21.7 | kapı:14g | eş anlamlı: „ergebnis“ yazdın | sek:17 | ipucu:1
+2026-12-08 23:35:26;nsatz;w0138:nsatz;entlang;Der Radweg führt direkt am Fluss _____ bis in die Innenstadt.;entlang;richtig;entlang;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:29.7 | zor | sek:17 | ipucu:1
+2026-12-08 23:35:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:5 | yanlış:3 | puan:88 | dk:2 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:1 | gram:1/1
+2026-12-08 23:35:34;art;n1082:art;der Service;___ Service in diesem Café ist sehr freundlich, deshalb lerne ich oft hier. [Nom];Das;falsch;Der;basamak:A | bicim:artOb | not:a1 | R:0.73 | S:0.4 | hâl:Nom | artikel das → der | sek:3
+2026-12-08 23:35:38;art;n1082;der Service;kural kartı;;neu;der Service;bicim:kuralKart | kanca | sek:4
+2026-12-08 23:35:42;abr;v373:abr;liefern;teslim etmek (sipariş) | Wir _____ Ihnen die Möbel nächste Woche.;liefern;richtig;liefern (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:8.5 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-08 23:35:50;wort;n0511:wort;der Handel;ticaret;der Wahler;falsch;der Handel;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.4 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:35:51;art;n1440:art;der Zuschauer;Zuschauer;der;richtig;der Zuschauer;basamak:A | bicim:artikel | not:a3 | R:0.75 | S:1.4 | sek:1
+2026-12-08 23:35:59;wort;n0146:wort;der Bereich;alan;das Gebiet;falsch;der Bereich;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.8 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:36:10;gram;g:negation:59;negation/doch;Hast du keinen Hunger? – ___, ich habe sogar großen Hunger.;Doch;richtig;Doch;tur:akis | tür:luecke | z:2 | sek:11
+2026-12-08 23:36:18;nsatz;w0154:nsatz;extrem;Diese sagen eine hohe Wahrscheinlichkeit für _____ El-Niño-Ereignisse in den 2030er-Jahren voraus.;sehr;falsch;extreme;basamak:B2 | bicim:bos | not:m1 | R:0.91 | S:0.8 | düzeltti | farklı | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-08 23:36:26;wort;n0962:wort;die Reaktion;tepki;die Erziehung;falsch;die Reaktion;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.8 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 23:36:26;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-08 23:36:29;wort;x1503:wort;die Erwartung;beklenti;die Erwartung;richtig;die Erwartung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.94 | S:18.6 | kapı:14g | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:36:34;prod;w0384:prod;per;ile, yoluyla (per E-Mail);damit;falsch;per;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:1.0 | düzeltti | farklı | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-08 23:36:40;nsatz;n0798:nsatz;das Mitglied;Im Mittelalter war die Stadt _____ in der Hanse, einem mächtigen Verein von Kaufleuten und Städten.;das Mitglied;richtig;Mitglied;basamak:B2 | bicim:bos | not:m4 | R:0.91 | S:13.6 | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-08 23:36:45;wort;n0807:wort;die Möglichkeit;imkân | Es gibt noch … ander… _____.;die Möglichkeit;richtig;die Möglichkeit;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.90 | S:8.4 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 23:36:45;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:0 | yanlış:6 | puan:78 | dk:1 | yeni:0 | seviye+:3 | tekrar:11 | ipucusuz:4 | gram:1/1
