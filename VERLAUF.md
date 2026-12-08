@@ -609,3 +609,11 @@ Son incelenen log satırı: 2026-12-06 11:29:39
 - Leech: begeistert, der Zustand (ohne + Akk: den), die Gemeinschaft. Sistem hatası yok; itiraz yok. Artikel: das Tempo, der Wetterbericht, der Bereich.
 - DW sözlüğünden Goethe listesinde yalnız das Bedürfnis var (zaten 7 cümlesi var): yeni cümle eklenmedi. Kanca yazılmadı.
 Son incelenen log satırı: 2026-12-06 22:36:26
+
+**2026-12-08 (gece işi, otomatik)**
+- Log 6.12 22:36 sonrası 74 yanlış / fast satırı `daten/feedback.js`'e eklendi (7.12 akşam + 8.12 öğleden sonra): yoklamada bilinmeyenler (benötigen, ausschließen, enthalten, der Experte, der Lohn [bilmiyorum], die Forschung, das Gesetz), edat (warnen vor, umgehen mit, sich gewöhnen an, sich einigen auf), önek karışması (beweisen–überweisen, vertreten–treten), artikel (der Vorteil, der Wert, der Wetterbericht, das Tempo, das Mittel dem), gramer (temporal sıra, adjektiv çoğul, entweder … oder).
+- Sistem hataları: n0083 „die Mahnung“ (eş anlamlı etiketi yanlış), v586 „vorlagen“ (yazım değil başka fiil, fazla cömert). Eş anlamlı küçük hatalar: oft / häufig, besonders / vor allem. Itiraz yok.
+- Leech (8): die Beziehung, der Sitz, erhöhen, retten, die Minderheit, der Wert, zwingen zu, der Vorteil → `daten/kancalar.js`. `dikkat` cok-yanlis 2 kez (7.12 20:48, 8.12 14:34): yanlış oranı yüksek, kısaca not.
+- DW metni (Markenrecht) sözlüğünden yeni kelime seçilmedi; onun yerine yanlış yapılan kelimelere eklendi: wort_saetze 7 (Experte, Gesetz, Mut, Forschung, Ausdruck, wertvoll, Lohn) + saetze 9 (erhöhen, retten, beweisen, verlangen, benötigen, zwingen zu, beeinflussen, ausschließen, enthalten) + glossen 16.
+- lesen-wort: kommerziell, verkaufen, mit (neu). cumle satırı yok. Yoklamada bildi → sonra yanlış: yok.
+Son incelenen log satırı: 2026-12-08 14:34:37

@@ -3634,3 +3634,10 @@ n1208 | das Tempo | In der Stadt darfst du nur Tempo 30 fahren. | Şehirde sadec
 n1305 | der Vergleich | Im Vergleich zu München ist Bremen klein. | München ile karşılaştırıldığında Bremen küçük.
 w0039 | außen | Das Haus sieht von außen sehr schön aus. | Ev dışarıdan çok güzel görünüyor.
 w0329 | mitten | Das Café liegt mitten in der Stadt. | Kafe şehrin tam ortasında.
+n0325 | der Experte | Ein Experte erklärt uns, wie man Energie spart. | Bir uzman bize enerjinin nasıl tasarruf edildiğini açıklıyor.
+n0464 | das Gesetz | In Deutschland gilt das Gesetz für alle Menschen gleich. | Almanya'da yasa herkes için aynı geçerlidir.
+n0825 | der Mut | Es braucht viel Mut, allein in ein anderes Land zu ziehen. | Tek başına başka bir ülkeye taşınmak çok cesaret ister.
+n0385 | die Forschung | Die Forschung an der Universität Bremen ist sehr bekannt. | Bremen Üniversitesi'ndeki araştırma çok tanınmış.
+n0083 | der Ausdruck | Dieser Ausdruck ist in der Umgangssprache sehr häufig. | Bu ifade günlük dilde çok sık kullanılır.
+w0552 | wertvoll | Der alte Ring meiner Oma ist sehr wertvoll. | Büyükannemin eski yüzüğü çok değerli.
+n0743 | der Lohn | Der Lohn kommt am Ende des Monats auf mein Konto. | Maaş ayın sonunda hesabıma yatıyor.

@@ -127,4 +127,12 @@ window.KANCA = {
   n0426: "das Gebiet = bölge, alan (auf diesem Gebiet = bu alanda); das Gesetz = kanun (setzen = koymak); ikisi de das (yeşil harita)",
   w0037: "ausreichend = yeterli: aus + reichen (yetmek); ausgewogen = dengeli (gewogen = tartılmış: iyi tartılmış beslenme)",
   w0640: "ausgewogen = dengeli (eine ausgewogene Ernährung): gewogen = tartılmış, iki kefe eşit; ausreichend = yeterli (reichen = yetmek)",
+  n0168: "die Beziehung = ilişki: be-ZIEH-ung, ziehen = çekmek; iki kişi birbirini çeker. -ung → die (kırmızı). Umgang ile karıştırma.",
+  n1089: "der Sitz = koltuk, merkez: İngilizce sit; sitzen = oturmak. Eril, mavi.",
+  v221: "erhöhen = yükseltmek, artırmak: er-HÖH-en, Höhe = yükseklik; yüksek yapmak. steigen kendiliğinden çıkar, erhöhen birisi artırır.",
+  v437: "retten = kurtarmak (Rettungswagen = ambulans); rennen = koşmak ile karışıyor: rennen koşar, retten kurtarır.",
+  n0795: "die Minderheit = azınlık: minder = daha az (İngilizce minor), -heit → die (kırmızı).",
+  n1372: "der Wert = değer (wertvoll = değerli, die Werte = değerler); eril, mavi.",
+  v674: "zwingen zu = birini bir şeye zorlamak: sich yok, jemanden zwingen (Akk) + zu + Dat. Kendini zorlamak = sich zwingen zu.",
+  n1348: "der Vorteil = avantaj, Nachteil = dezavantaj: ikisi de der (mavi). Akk: den Vorteil, Nom: der Vorteil.",
 };

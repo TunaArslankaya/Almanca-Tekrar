@@ -5363,3 +5363,19 @@ Das Café liegt mitten in der Stadt. | liegen = bulunmak
 Der Arzt warnt die Patienten vor dem Rauchen. | der Patient = hasta; das Rauchen = sigara içme
 Der Lehrer weist die Schüler auf den Fehler hin. | der Fehler = hata
 Ich beschäftige mich gern mit Musik. | die Musik = müzik
+Ein Experte erklärt uns, wie man Energie spart. | die Energie = enerji; sparen = tasarruf etmek; erklären = açıklamak
+In Deutschland gilt das Gesetz für alle Menschen gleich. | gelten = geçerli olmak; gleich = aynı
+Es braucht viel Mut, allein in ein anderes Land zu ziehen. | ziehen = taşınmak; das Land = ülke; allein = tek başına
+Die Forschung an der Universität Bremen ist sehr bekannt. | bekannt = tanınmış
+Dieser Ausdruck ist in der Umgangssprache sehr häufig. | die Umgangssprache = günlük konuşma dili; häufig = sık
+Der alte Ring meiner Oma ist sehr wertvoll. | der Ring = yüzük; die Oma = büyükanne
+Der Lohn kommt am Ende des Monats auf mein Konto. | das Konto = hesap; das Ende = son; der Monat = ay
+Die Firma will die Preise im nächsten Jahr erhöhen. | die Firma = şirket; der Preis = fiyat
+Der Feuerwehrmann hat das Kind aus dem Haus gerettet. | der Feuerwehrmann = itfaiyeci; das Kind = çocuk
+Der Test beweist, dass die Methode funktioniert. | der Test = test; die Methode = yöntem; funktionieren = işlemek
+Der Verkäufer verlangt für das Fahrrad 200 Euro. | der Verkäufer = satıcı; das Fahrrad = bisiklet
+Für die Anmeldung benötigen Sie Ihren Pass. | die Anmeldung = kayıt; der Pass = pasaport
+Niemand darf dich zu dieser Entscheidung zwingen. | niemand = hiç kimse; die Entscheidung = karar; dürfen = izinli olmak
+Das Wetter beeinflusst meine Laune. | das Wetter = hava durumu; die Laune = ruh hâli
+Die Ärztin schließt eine Krankheit aus. | die Ärztin = doktor (kadın); die Krankheit = hastalık
+Diese Suppe enthält kein Fleisch. | die Suppe = çorba; das Fleisch = et
