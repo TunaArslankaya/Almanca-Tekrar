@@ -7139,3 +7139,30 @@
 2026-12-08 14:31:16;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:1 | yanlış:2 | puan:100 | dk:1 | yeni:1 | seviye+:3 | tekrar:9 | ipucusuz:5 | gram:1/1 | bildi:1
 2026-12-08 14:31:20;art;n0433:art;die Geduld;mit ___ Geduld [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.83 | S:5.9 | hâl:Dat | sek:3
 2026-12-08 14:31:26;bed;v615:bed;vertreten;temsil etmek;treten;falsch;vertreten;basamak:B1 | bicim:sec | not:m1 | R:0.79 | S:0.1 | şık:v138/v592/v531 | çeldirici:biçim/biçim/biçim | sek:3
+2026-12-08 14:31:30;prod;w0262:prod;je … desto;ne kadar … o kadar;je desto;richtig;je … desto;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:3.8 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 14:31:33;yeni;w0451;sowohl … als auch;tanıtım;;iddia;hem … hem de;basamak:B0 | bicim:tanit | not:- | biliyorum | sek:3
+2026-12-08 14:31:42;prod;w0252:prod;innerhalb;içinde (süre ya da yer, + Gen) | Die Südafrikanerin Coral Hart hat die KI _____ eines Jahres über 200 Romane generieren lassen.;während;falsch;innerhalb;basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.5 | düzeltti | farklı | sek:6 | ipucu:2 | ipucu-tür:decumle
+2026-12-08 14:31:45;art;n1442:art;der Zustand;mit ___ Zustand [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.58 | S:0.3 | hâl:Dat | sek:2
+2026-12-08 14:31:53;gram;g:temporal:12;temporal/nachdem;Nachdem ich die Hausaufgaben gemacht ___, ging ich ins Kino. (haben);hatte;richtig;hatte;tur:akis | tür:luecke | z:2 | ghost:2 | sek:8
+2026-12-08 14:32:09;nsatz;w0522:nsatz;vor allem;Grüßen Sie alle von mir, _____ Frau Meier.;besonders;fast;vor allem;basamak:B2 | bicim:bos | not:m2 | R:0.65 | S:1.8 | eş anlamlı: „besonders“ yazdın | sek:12 | ipucu:1
+2026-12-08 14:32:20;wort;n0464:wort;das Gesetz;kanun | Viele Menschen haben gegen … _____ protestiert.;das Gerecht;falsch;das Gesetz;basamak:B2 | bicim:yaz | not:m1 | R:0.85 | S:0.8 | kurtarma | düzeltti | kelime yanlış | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-08 14:32:23;bed;v076:bed;ausschließen;dışlamak, hariç tutmak;ausschließen;richtig;ausschließen;basamak:B1 | bicim:sec | not:m3 | R:0.80 | S:2.3 | şık:v455/v122/v077 | çeldirici:biçim/biçim/biçim | sek:3
+2026-12-08 14:32:25;erk;n0385:erk;die Forschung;araştırma;die Forschung;richtig;die Forschung;basamak:B1 | bicim:sec | not:m3 | R:0.93 | S:2.3 | şık:n1343/n0383/n0381 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-08 14:32:32;abr;v691:abr;herausfinden;bulup çıkarmak, öğrenmek;feststellen;falsch;herausfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.93 | S:1.6 | düzeltti | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-08 14:32:54;wort;n0083:wort;der Ausdruck;ifade | Darum braucht man dafür auch … englisch… _____ Marketing: Etwas wird auf dem Markt angeboten.;die Mahnung;fast;der Ausdruck;basamak:B2 | bicim:yaz | not:m2 | R:0.80 | S:0.6 | eş anlamlı: „die Aussage“ yazdın | sek:20 | ipucu:2 | ipucu-tür:decumle
+2026-12-08 14:32:54;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:2 | yanlış:4 | puan:77 | dk:2 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:1 | gram:1/1
+2026-12-08 14:33:00;art;n1348:art;der Vorteil;für ___ Vorteil [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.67 | S:0.0 | hâl:Akk | artikel das → den | sek:2
+2026-12-08 14:33:00;leech;n1348;der Vorteil;avantaj;;takiliyor;;günler:2026-12-06,2026-12-07,2026-12-08
+2026-12-08 14:33:08;wort;n0825:wort;der Mut;cesaret | Sie dürfen … _____ nicht verlieren.;der Mud;falsch;der Mut;basamak:B2 | bicim:yaz | not:m1 | R:0.93 | S:0.3 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-08 14:33:19;wort;n0795:wort;die Minderheit;azınlık | … _____ der Schüler fährt mit dem Fahrrad.;die Mindheit;fast;die Minderheit;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.95 | S:2.1 | kısmi | yazım | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-08 14:33:25;abr;v181:abr;beeinflussen;etkilemek;wirken;falsch;beeinflussen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2
+2026-12-08 14:33:29;yeni;v181;beeinflussen;tanıtım;;neu;etkilemek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-08 14:33:38;art;n1375:art;der Wetterbericht;Bevor ich mit dem Fahrrad zur Uni fahre, lese ich immer ___ Wetterbericht in der App. [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.77 | S:0.2 | hâl:Akk | artikel das → den | sek:6
+2026-12-08 14:33:41;art;n1375;der Wetterbericht;kural kartı;;neu;der Wetterbericht;bicim:kuralKart | kural:son parça: Bericht | örnek:n0148 | kanca | sek:3
+2026-12-08 14:33:50;abr;v586:abr;verlangen;talep etmek | Wie viel _____ Sie für das Auto?;vorlagen;fast;verlangen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.93 | S:1.9 | kısmi | yazım | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-08 14:34:08;gram;g:konjunktiv2-verg:2;konjunktiv2-verg/formen;Ich ___ dir gern geholfen, aber ich war nicht in Bremen. (haben oder sein?);hätte;richtig;hätte;tur:akis | tür:luecke | z:1 | sek:17
+2026-12-08 14:34:14;abr;v146:abr;bieten;(birine bir şey) sunmak, teklif etmek;vorschlgen;falsch;bieten (Dat, Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.86 | S:1.1 | kurtarma | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-08 14:34:14;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-08 14:34:22;nsatz;w0469:nsatz;tatsächlich;in den 1990er-Jahren „I’ve Got the Power“ sangen, verstanden manche Deutsche _____ „Agathe Bauer“ und hatten sehr viel Spaß mit dem Missverständnis.;tatsächlich;richtig;tatsächlich;basamak:B2 | bicim:bos | not:m3 | R:0.93 | S:14.3 | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-08 14:34:27;nsatz;n0688:nsatz;die Kultur;Namen haben viel mit einer _____ zu tun.;die Kultur;richtig;Kultur;basamak:B3 | bicim:bos | not:m4 | R:0.92 | S:51.8 | sek:4 | ipucu:1
+2026-12-08 14:34:37;nsatz;w0452:nsatz;sozial;Die Fotos stellen sie später in die _____ Medien.;sosial;fast;sozialen;basamak:B3 | bicim:bos | not:m2 | R:0.92 | S:41.9 | çekim | sek:8 | ipucu:1
