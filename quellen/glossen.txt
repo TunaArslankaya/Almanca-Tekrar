@@ -5379,3 +5379,17 @@ Niemand darf dich zu dieser Entscheidung zwingen. | niemand = hiç kimse; die En
 Das Wetter beeinflusst meine Laune. | das Wetter = hava durumu; die Laune = ruh hâli
 Die Ärztin schließt eine Krankheit aus. | die Ärztin = doktor (kadın); die Krankheit = hastalık
 Diese Suppe enthält kein Fleisch. | die Suppe = çorba; das Fleisch = et
+Für die Erstattung brauchen Sie einen Beleg. | die Erstattung = geri ödeme; brauchen = ihtiyacı olmak
+Der Kampf gegen den Klimawandel ist wichtig. | der Klimawandel = iklim değişikliği; wichtig = önemli
+Nach der Krankheit hatte ich keine Kraft mehr. | die Krankheit = hastalık; keine … mehr = artık … yok
+Sag mir bitte die Wahrheit. | sagen = söylemek; bitte = lütfen
+Ein Experte erklärt uns das Problem. | erklären = açıklamak; das Problem = sorun
+Für den Automaten brauche ich eine Münze. | der Automat = otomat; brauchen = ihtiyacı olmak
+Dieses Produkt ist sehr beliebt. | beliebt = sevilen, rağbet gören; sehr = çok
+Ich wohne mittlerweile seit drei Jahren in Bremen. | wohnen = oturmak; seit = -den beri
+Das Haus ist außen weiß. | das Haus = ev; weiß = beyaz
+Ich schicke dir das Dokument per E-Mail. | schicken = göndermek; das Dokument = belge
+Ich arbeite im Bereich Gesundheit. | arbeiten = çalışmak; die Gesundheit = sağlık
+Der Politiker hat dem Experten nicht widersprochen. | der Politiker = politikacı; der Experte = uzman
+Nach der Prüfung gönne ich mir ein Eis. | die Prüfung = sınav; das Eis = dondurma
+Du hast viel gearbeitet, gönn dir eine Pause. | arbeiten = çalışmak; die Pause = mola

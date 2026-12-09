@@ -365,3 +365,5 @@ v294 | Gewöhnst du dich langsam an die deutsche Sprache? | Yavaş yavaş Almanc
 v629 | Kannst du dir vorstellen, im Ausland zu leben? | Yurt dışında yaşamayı hayal edebiliyor musun?
 v629 | Ich kann mir das gut vorstellen. | Bunu çok iyi hayal edebiliyorum.
 v121 | Ich beschäftige mich gern mit Musik. | Müzikle uğraşmayı severim.
+v701 | Nach der Prüfung gönne ich mir ein Eis. | Sınavdan sonra kendime bir dondurma ısmarlıyorum.
+v701 | Du hast viel gearbeitet, gönn dir eine Pause. | Çok çalıştın, kendine bir mola ver.

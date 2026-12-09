@@ -134,5 +134,8 @@ window.KANCA = {
   n0795: "die Minderheit = azınlık: minder = daha az (İngilizce minor), -heit → die (kırmızı).",
   n1372: "der Wert = değer (wertvoll = değerli, die Werte = değerler); eril, mavi.",
   v674: "zwingen zu = birini bir şeye zorlamak: sich yok, jemanden zwingen (Akk) + zu + Dat. Kendini zorlamak = sich zwingen zu.",
+  n0469: "die Gewalt = şiddet: ohne + Akk → ohne die Gewalt. -t ile bitse de die; kural yok, ezberle: şiddet kırmızı (die).",
+  v633: "warnen vor = uyarmak: Warnung = uyarı; 'vor' + Dativ: Ich warne dich vor dem Hund. auf değil, vor!",
+  v701: "sich(D) gönnen = kendine bir şeyi çok görmemek: 'gönül' sesine benzer, gönlünü hoş tut; mir / dir (Dativ) + Akk.",
   n1348: "der Vorteil = avantaj, Nachteil = dezavantaj: ikisi de der (mavi). Akk: den Vorteil, Nom: der Vorteil.",
 };

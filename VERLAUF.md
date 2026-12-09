@@ -617,3 +617,11 @@ Son incelenen log satırı: 2026-12-06 22:36:26
 - DW metni (Markenrecht) sözlüğünden yeni kelime seçilmedi; onun yerine yanlış yapılan kelimelere eklendi: wort_saetze 7 (Experte, Gesetz, Mut, Forschung, Ausdruck, wertvoll, Lohn) + saetze 9 (erhöhen, retten, beweisen, verlangen, benötigen, zwingen zu, beeinflussen, ausschließen, enthalten) + glossen 16.
 - lesen-wort: kommerziell, verkaufen, mit (neu). cumle satırı yok. Yoklamada bildi → sonra yanlış: yok.
 Son incelenen log satırı: 2026-12-08 14:34:37
+
+**2026-12-09 (gece işi, otomatik)**
+- Log 8.12 14:34 sonrası (23:29–23:36, 64 satır, 5 tur): 26 yanlış / fast satırı `daten/feedback.js`'e eklendi (warnen vor, einnehmen, beeinflussen, sich gönnen, yoklamada bilinmeyenler: Experte, Münze, Produkt, mittlerweile; Wert–Würde, Gebiet–Bereich, außen–außer, Mittel artikeli, Solidarität umlaut vb.). Gramer: vergleich als/wenn (hata görmedi).
+- Sistem hatası: n0380 „die Folge“ (Sorge yazdı: başka kelime, etiket „ergebnis yazdın“ yanlış, fast değil falsch olmalıydı). Itiraz yok. Artikel (artOb) yanlışları toplu: die Gewalt (ohne + Akk), der Humor (mit dem), der Service (der).
+- Leech: die Gewalt, warnen vor, sich(D) gönnen → `daten/kancalar.js`. `dikkat` cok-yanlis (8.12 23:36): son 8'de 5 yanlış, kısaca not. Yoklamada bilip sonra yanlış: n0570 Intelligenz (yoklamada çekim hatasıyla bildi sayıldı).
+- DW metni (Kampf um die Wahrheit) sözlüğünden Goethe'de: der Beleg, der Kampf, die Kraft, die Wahrheit, widersprechen → cümle + gloss; yanlış yapılan kelimelere de: Experte, Münze, Produkt, mittlerweile, außen, per, Bereich, sich gönnen (2, refl). Toplam 11 wort_saetze + 1 saetze + 2 saetze_refl + 14 glossen.
+- lesen-wort, cumle, ceviri satırı yok.
+Son incelenen log satırı: 2026-12-08 23:36:45

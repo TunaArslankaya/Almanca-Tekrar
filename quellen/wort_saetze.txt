@@ -3641,3 +3641,14 @@ n0385 | die Forschung | Die Forschung an der Universität Bremen ist sehr bekann
 n0083 | der Ausdruck | Dieser Ausdruck ist in der Umgangssprache sehr häufig. | Bu ifade günlük dilde çok sık kullanılır.
 w0552 | wertvoll | Der alte Ring meiner Oma ist sehr wertvoll. | Büyükannemin eski yüzüğü çok değerli.
 n0743 | der Lohn | Der Lohn kommt am Ende des Monats auf mein Konto. | Maaş ayın sonunda hesabıma yatıyor.
+n0143 | der Beleg | Für die Erstattung brauchen Sie einen Beleg. | Geri ödeme için bir belgeye (makbuza) ihtiyacınız var.
+n0589 | der Kampf | Der Kampf gegen den Klimawandel ist wichtig. | İklim değişikliğiyle mücadele önemli.
+n0662 | die Kraft | Nach der Krankheit hatte ich keine Kraft mehr. | Hastalıktan sonra artık gücüm kalmamıştı.
+n1354 | die Wahrheit | Sag mir bitte die Wahrheit. | Lütfen bana doğruyu söyle.
+n0325 | der Experte | Ein Experte erklärt uns das Problem. | Bir uzman bize sorunu açıklıyor.
+n0818 | die Münze | Für den Automaten brauche ich eine Münze. | Otomat için bir bozuk paraya ihtiyacım var.
+n0931 | das Produkt | Dieses Produkt ist sehr beliebt. | Bu ürün çok sevilen bir ürün.
+w0330 | mittlerweile | Ich wohne mittlerweile seit drei Jahren in Bremen. | Artık üç yıldır Bremen'de yaşıyorum.
+w0039 | außen | Das Haus ist außen weiß. | Ev dışarıdan beyaz.
+w0384 | per | Ich schicke dir das Dokument per E-Mail. | Belgeyi sana e-postayla gönderiyorum.
+n0146 | der Bereich | Ich arbeite im Bereich Gesundheit. | Sağlık alanında çalışıyorum.
