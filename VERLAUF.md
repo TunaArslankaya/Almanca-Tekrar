@@ -625,3 +625,10 @@ Son incelenen log satırı: 2026-12-08 14:34:37
 - DW metni (Kampf um die Wahrheit) sözlüğünden Goethe'de: der Beleg, der Kampf, die Kraft, die Wahrheit, widersprechen → cümle + gloss; yanlış yapılan kelimelere de: Experte, Münze, Produkt, mittlerweile, außen, per, Bereich, sich gönnen (2, refl). Toplam 11 wort_saetze + 1 saetze + 2 saetze_refl + 14 glossen.
 - lesen-wort, cumle, ceviri satırı yok.
 Son incelenen log satırı: 2026-12-08 23:36:45
+
+**2026-12-10 (gece işi, otomatik)**
+- Log 8.12 23:36 sonrası 162 satır (9.12 akşam + 10.12 16:15–16:34); ~67 yanlış / fast satırı `daten/feedback.js`'e eklendi: yoklamada bilinmeyenler (die Qualität [bilmiyorum], die Herkunft [bilmiyorum], geeignet, Studie, Lehre, Wirtschaft, Mode), kelime karışmaları (eher / eben / mittlerweile, geeignet / eigen, Forschung / Forderung, Gericht / gerecht, werden / wenden), edat (abhängen von, hinweisen auf, sich gewöhnen an), artikel (das Tempo, ohne den Vorteil / Wetterbericht, mit dem Mittel), dönüşlü (du hast dich gestritten), gramer (adjektiv çoğul, vergleich so … wie, zweiteilig, wortbildung).
+- `öneri:` itirazları: w0064 bevor haklı (Türkçe özne belirtmiyor): wort_saetze'ye ` || Bevor ich gehe, …` alternatifi eklendi; g:zweiteilig:114 ve g:wortbildung:34 itirazları haksız (am Montag eksik, ihre ≠ deine).
+- Leech: vertreten, sich streiten mit, der Handel, der Ausdruck, sich gewöhnen an → `daten/kancalar.js`. `dikkat` cok-yanlis 2 kez (10.12 16:18, 16:22): son 8'de 5 yanlış, yoklamalar ağırlıkta, suçlamasız not.
+- Yoklamada bilip sonra yanlış: yok. cumle satırı yok. DW sözlüğü dünle aynı: yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-10 16:34:56

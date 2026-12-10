@@ -137,5 +137,10 @@ window.KANCA = {
   n0469: "die Gewalt = şiddet: ohne + Akk → ohne die Gewalt. -t ile bitse de die; kural yok, ezberle: şiddet kırmızı (die).",
   v633: "warnen vor = uyarmak: Warnung = uyarı; 'vor' + Dativ: Ich warne dich vor dem Hund. auf değil, vor!",
   v701: "sich(D) gönnen = kendine bir şeyi çok görmemek: 'gönül' sesine benzer, gönlünü hoş tut; mir / dir (Dativ) + Akk.",
+  v615: "vertreten = temsil etmek, vekâlet etmek: ver-treten, birinin yerine basmak; Vertreter = temsilci (der, mavi).",
+  v509: "sich streiten mit: sich = kendi aramızda; du → dich! Du hast dich mit der Schwester gestritten (gestritten: düzensiz).",
+  n0511: "der Handel = ticaret: 'handel' = el ile alışveriş (Hand + el); eril, mavi. Das Trauen / Wähler karışmasın.",
+  n0083: "der Ausdruck = ifade: dışarı (aus) basmak (drücken) = düşünceyi dışarı çıkarmak; eril, mavi.",
+  v294: "sich gewöhnen an + Akk = alışmak: 'an' = ona yaslanıp alışmak; um değil, an!",
   n1348: "der Vorteil = avantaj, Nachteil = dezavantaj: ikisi de der (mavi). Akk: den Vorteil, Nom: der Vorteil.",
 };

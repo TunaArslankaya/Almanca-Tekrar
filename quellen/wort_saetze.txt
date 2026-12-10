@@ -1793,7 +1793,7 @@ w0061 | besonders | Meine Eltern wollten uns mit dieser Reise eine ganz besonder
 w0062 | bestimmt | Das hat Nancy bestimmt nicht so gemeint. | Nancy bunu kesinlikle öyle kastetmemiştir.
 w0062 | bestimmt | Möchtest du ein bestimmtes Brot? | Belirli bir ekmek mi istiyorsun?
 w0063 | betrunken | Wenn Sie betrunken Auto fahren, verlieren Sie Ihren Führerschein. | Alkollü araba kullanırsanız ehliyetinizi kaybedersiniz.
-w0064 | bevor | Bevor wir gehen, möchte ich noch etwas essen. | Gitmeden önce bir şey daha yemek istiyorum.
+w0064 | bevor | Bevor wir gehen, möchte ich noch etwas essen. || Bevor ich gehe, möchte ich noch etwas essen. | Gitmeden önce bir şey daha yemek istiyorum.
 w0065 | billig | Dieses Buch ist nicht ganz billig. | Bu kitap pek de ucuz değil.
 w0066 | bis | Die Linie 8 fährt nur bis zum Hauptbahnhof. | 8 numaralı hat sadece Ana Gar'a kadar gidiyor.
 w0066 | bis | Bis wann können Sie bleiben? | Ne zamana kadar kalabilirsiniz?
