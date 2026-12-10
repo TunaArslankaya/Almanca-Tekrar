@@ -7421,3 +7421,25 @@
 2026-12-10 22:54:02;stamm;v142:stamm;beweisen;beweisen — Perfekt;bewiesen;richtig;bewiesen;basamak:K | bicim:kokSatz | not:k3 | R:0.80 | S:2.9 | kök:beweisen | sek:7
 2026-12-10 22:54:13;satz;v368:satz;sich(D) leisten;Wir haben uns einen schönen Urlaub _____.;wöhnen;falsch;geleistet;basamak:B2 | bicim:bos | not:m1 | R:0.92 | S:1.3 | düzeltti | farklı | sek:4 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-10 22:54:20;nsatz;n0383:nsatz;die Form;Der Dackel ist mehr als nur ein Hund mit einer besonderen _____.;die From;fast;Form;basamak:B2 | bicim:bos | not:m3 | R:0.92 | S:21.5 | kısmi | kapı:14g | yazım | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 22:54:26;luecke;v421:satz;raten;Ich möchte billig Urlaub machen. Was _____ Sie mir?;raten;richtig;raten;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:22.0 | sek:5 | ipucu:1
+2026-12-10 22:54:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:107 | dk:2 | yeni:0 | seviye+:3 | tekrar:9 | ipucusuz:5 | gram:1/1
+2026-12-10 22:54:33;wort;n1407:wort;das Zeichen;işaret;das Zeichnen;fast;das Zeichen;basamak:B2 | bicim:yaz | not:m2,a3 | R:0.91 | S:5.1 | karışma: „Zeichnen“ başka kelime | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-10 22:54:38;prod;w0171:prod;folgend;aşağıdaki, sonraki;folgende;fast;folgend;basamak:B2 | bicim:yaz | not:m2 | R:0.91 | S:4.7 | çekim | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-10 22:54:41;nsatz;w0109:nsatz;drüben;Von _____ hört man jeden Abend laute Musik.;drüben;richtig;drüben;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:12.5 | sek:3 | ipucu:1
+2026-12-10 22:54:52;nsatz;n0047:nsatz;der Antrag;Im Moment gibt es so viele _____, dass die Bearbeitung drei Monate dauert.;Antrage;fast;Anträge;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:4.4 | zor | umlaut | sek:8 | ipucu:1
+2026-12-10 22:54:56;nsatz;w0209:nsatz;glatt;Fahr heute lieber mit dem Bus, die Radwege sind wegen des Eises sehr _____.;glatt;richtig;glatt;basamak:B2 | bicim:bos | not:m4 | R:0.94 | S:19.4 | kapı:14g | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 22:55:04;leech;g:adjektiv:plural;"Adjektivdeklination: mit bestimmtem, unbestimmtem und ohne Artikel / Çoğul: die / alle / keine / mein → -en; viele / einige / sayı → -e";;;takiliyor;;gramer
+2026-12-10 22:55:04;gram;g:adjektiv:63;adjektiv/plural;Ich habe leider keine ___ Fotos von der Reise. (gut);gutes;falsch;guten;tur:akis | tür:luecke | z:2 | ghost:0 | sek:3
+2026-12-10 22:55:13;wort;n1076:wort;das Semester;dönem (üniversite) | Letztes _____ habe ich neben dem Studium in einem Café gearbeitet.;Semestar;fast;das Semester;basamak:B2 | bicim:yaz | not:m3 | R:0.85 | S:5.4 | kurtarma | kısmi | yazım | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 22:55:18;abr;v689:abr;durchführen;gerçekleştirmek, yürütmek | Bevor wir das Experiment _____, müssen wir die Sicherheitsregeln lesen.;durchführen;richtig;durchführen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:21.0 | kapı:14g | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:55:23;nsatz;n0236:nsatz;der Dialekt;Im Alltag sprechen aber viele Leute einen _____.;der Dialekt;richtig;Dialekt;basamak:B2 | bicim:bos | not:m4 | R:0.92 | S:19.4 | kapı:14g | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 22:55:27;abr;v545:abr;übertreiben;abartmak | Man sollte beim Sport nicht _____.;übertreiben;richtig;übertreiben (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:9.2 | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:55:36;wort;n0137:wort;die Behörde;resmî kurum | … _____ ist für Ausländer zuständig.;die Behörde;richtig;die Behörde;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.91 | S:5.5 | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:55:38;art;n0798:art;das Mitglied;wegen ___ Mitglieds [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:31.8 | hâl:Gen | sek:1
+2026-12-10 22:55:38;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:4 | yanlış:1 | puan:115 | dk:1 | yeni:0 | seviye+:3 | tekrar:11 | ipucusuz:6 | gram:0/1
+2026-12-10 22:55:50;art;n0937:art;das Projekt;Weil das Geld fehlte, hat die Stadt ___ Projekt gestoppt. [Nom/Akk];stopped;falsch;das;basamak:A | bicim:artOb | not:a1 | R:0.90 | S:1.8 | hâl:Nom/Akk | artikel stopped → das | sek:8
+2026-12-10 22:55:50;leech;n0937;das Projekt;proje;;takiliyor;;günler:2026-10-07,2026-10-09,2026-12-10
+2026-12-10 22:56:02;wort;n0962:wort;die Reaktion;tepki | … _____ ist typisch für ihn.;die Emoiton;falsch;die Reaktion;basamak:B2 | bicim:yaz | not:m1 | R:0.83 | S:0.3 | düzeltti | kelime yanlış | sek:9 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 22:56:06;abr;v272:abr;frieren;"üşümek; donmak";frieren;richtig;frieren;basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:6.6 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-10 22:56:12;prod;w0154:prod;extrem;aşırı | Die Prüfung war _____ schwer.;sehr;falsch;extrem;basamak:B2 | bicim:yaz | not:m1 | R:0.83 | S:0.3 | düzeltti | farklı | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 22:56:20;art;n0341:art;der Fall;Für ___ Fall, dass es regnet, nehme ich einen Schirm mit. [Akk];der;fast;den;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:28.2 | hâl:Akk | hâl | sek:5
