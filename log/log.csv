@@ -7351,3 +7351,17 @@
 2026-12-10 16:27:50;art;n0767:art;das Material;mit ___ Material [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.86 | S:4.2 | hâl:Dat | sek:2
 2026-12-10 16:28:00;prod;w0187:prod;geeignet;uygun;eigen;falsch;geeignet;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:12dk | düzeltti | farklı | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-10 16:28:05;wort;n0617:wort;die Kindheit;çocukluk | Darüber hinaus ist … _____ auf dem Bauernhof aber auch gut für die Gesundheit.;die Kindheit;richtig;die Kindheit;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.90 | S:12.6 | sek:5 | ipucu:2 | ipucu-tür:decumle
+2026-12-10 16:29:30;wort;n0532:wort;die Herkunft;köken | Viele Leute fragen mich nach … _____.;a;falsch;die Herkunft;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-10 16:29:35;yeni;n0532;die Herkunft;tanıtım;;neu;köken;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-10 16:29:53;wort;n1160:wort;die Studie;araştırma, çalışma | Wir führen … _____ über Arbeitslosigkeit durch.;die Forsachen;falsch;die Studie;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:12 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:30:00;yeni;n1160;die Studie;tanıtım;;neu;araştırma, çalışma;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:7
+2026-12-10 16:30:05;wort;n0805:wort;die Mode;moda;die Mode;richtig;die Mode;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ilk:14dk | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:30:07;art;n1000:art;das Risiko;für ___ Risiko [Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.82 | S:2.2 | hâl:Akk | sek:2
+2026-12-10 16:30:13;gram;g:negation:77;negation/mittelfeld;ich / habe / dir / die Nachricht / noch nicht / geschickt;ich habe dir die Nachricht noch nicht geschickt;richtig;Ich habe dir die Nachricht noch nicht geschickt.;tur:akis | tür:ordnen | z:2 | sek:5
+2026-12-10 16:30:27;abr;v400:abr;nutzen;kullanmak, yararlanmak;nutzen;richtig;nutzen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.90 | S:4.0 | sek:13 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:30:34;satz;v700:satz;sich(D) vornehmen;Ich habe mir _____, mehr zu lesen.;vorgenommen;richtig;vorgenommen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:7.6 | zor | sek:6 | ipucu:1
+2026-12-10 16:30:42;nsatz;w0599:nsatz;eingespannt sein;Meine Mutter ist beruflich stark _____.;eingespannt;richtig;eingespannt;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:26.3 | zor | sek:8 | ipucu:1
+2026-12-10 16:30:56;wort;n0179:wort;der Blitz;şimşek | Was für ein Gewitter, hast du … _____ gesehen?;der Blizt;fast;der Blitz;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:4.6 | kısmi | yazım | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:30:56;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:107 | dk:3 | yeni:2 | seviye+:3 | tekrar:7 | ipucusuz:4 | gram:1/1
+2026-12-10 16:30:59;art;n0469:art;die Gewalt;wegen ___ Gewalt [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.81 | S:1.3 | hâl:Gen | sek:2
+2026-12-10 16:31:08;satz;v256:satz;feststellen;Dabei hat man _____: Sie haben bestimmte Krankheiten seltener als Stadtkinder.;feststellen;fast;festgestellt;basamak:B3 | bicim:bos | not:m2 | R:0.90 | S:4.7 | zor | çekim | sek:6 | ipucu:1
