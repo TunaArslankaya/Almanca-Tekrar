@@ -7392,3 +7392,21 @@
 2026-12-10 16:34:44;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:3 | yanlış:2 | puan:104 | dk:2 | yeni:0 | seviye+:3 | tekrar:10 | ipucusuz:5 | gram:0/1
 2026-12-10 16:34:47;art;n1442:art;der Zustand;mit ___ Zustand [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.72 | S:0.8 | hâl:Dat | sek:2
 2026-12-10 16:34:56;nsatz;n0350:nsatz;das Feld;Hinter dem Dorf liegt ein großes _____ mit Weizen.;das Gebiet;falsch;Feld;basamak:B2 | bicim:bos | not:m1 | R:0.86 | S:0.9 | düzeltti | farklı | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:36:44;abr;v167:abr;dienen;(birine / bir şeye) hizmet etmek, yaramak | Solche Kontakte _____ der Verbesserung der internationalen Beziehungen.;wie;falsch;dienen (Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.86 | S:0.9 | düzeltti | sek:102 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 16:36:51;wort;n0719:wort;die Lehre;çıraklık eğitimi | In Österreich und der Schweiz sagt man _____.;der Lehre;fast;die Lehre;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.00 | S:2.3 | ilk:11dk | artikel der → die | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-10 16:36:53;art;n0306:art;der Erfolg;Erfolg;der;richtig;der Erfolg;basamak:A | bicim:artikel | not:a3 | R:0.79 | S:6.0 | sek:2
+2026-12-10 16:36:59;abr;v681:abr;empfinden;hissetmek, duymak;erfühlen;falsch;empfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:11dk | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:37:05;gram;g:negation:122;negation/doch;Ben de sigara içmiyorum.;Ich rauche auch nicht;richtig;Ich rauche auch nicht.;tur:akis | tür:ceviri | z:2 | sek:6
+2026-12-10 16:37:16;satz;v565:satz;verursachen;Der Unfall hat einen langen Stau _____.;wegen;falsch;verursacht;basamak:B2 | bicim:bos | not:m1 | R:0.86 | S:0.9 | düzeltti | farklı | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:37:24;abr;v122:abr;beschließen;(birlikte / resmî olarak) karar almak;verienbaren;falsch;beschließen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.86 | S:0.9 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:37:24;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-10 16:37:30;nsatz;n1320:nsatz;die Versichertenkarte;Bitte legen Sie Ihre _____ an der Anmeldung vor.;die Versichertenkarte;richtig;Versichertenkarte;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:19.0 | sek:6 | ipucu:1
+2026-12-10 16:37:42;nsatz;n1369:nsatz;das Werk;Dieses _____ ist weltweit bekannt.;Male;falsch;Werk;basamak:B2 | bicim:bos | not:m1 | R:0.86 | S:0.9 | düzeltti | farklı | sek:9 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:37:46;wort;n1145:wort;der Stoff;"kumaş; madde; konu | Für das Kleid brauche ich zwei Meter _____.";der Stoff;richtig;der Stoff;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.86 | S:2.9 | sek:3 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:37:46;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:76 | dk:3 | yeni:0 | seviye+:2 | tekrar:9 | ipucusuz:2 | gram:1/1
+2026-12-10 16:37:49;erk;w0131:erk;einzeln;tek tek, ayrı ayrı;einzeln;richtig;einzeln;basamak:B1 | bicim:sec | not:m3 | R:0.85 | S:5.8 | şık:w0123/w0132/w0130 | çeldirici:biçim/karışma/biçim | sek:2
+2026-12-10 16:37:52;wort;n1315:wort;der Verlust;kayıp | Bei _____ der Karte rufen Sie bitte die Bank an.;Verlust;richtig;der Verlust;basamak:B2 | bicim:yaz | not:m4 | R:0.84 | S:2.5 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 16:38:00;wort;n0146:wort;der Bereich;alan | Ich möchte in … _____ Medizin arbeiten.;Art;falsch;der Bereich;basamak:B2 | bicim:yaz | not:m1 | R:0.84 | S:0.3 | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 16:38:00;leech;n0146;der Bereich;alan;;takiliyor;;günler:2026-12-06,2026-12-08,2026-12-10
+2026-12-10 16:38:11;nsatz;w0259:nsatz;inzwischen;Das Wort „Maus“ hat _____ zwei Bedeutungen.;jetzt;falsch;inzwischen;basamak:B2 | bicim:bos | not:m1 | R:0.81 | S:0.3 | düzeltti | farklı | sek:7 | ipucu:1
+2026-12-10 16:38:21;prod;w0115:prod;durchschnittlich;ortalama | Meine Noten im ersten Semester waren nur _____.;durchschnitlich;fast;durchschnittlich;basamak:B2 | bicim:yaz | not:m3 | R:0.89 | S:8.2 | kısmi | yazım | sek:7 | ipucu:2 | ipucu-tür:trcumle
