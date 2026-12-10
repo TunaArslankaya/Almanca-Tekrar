@@ -7320,3 +7320,11 @@
 2026-12-10 16:22:32;abr;v076:abr;ausschließen;dışlamak, hariç tutmak | Das kann man nicht ganz _____.;entfernen;falsch;ausschließen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.6 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-10 16:22:32;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
 2026-12-10 16:22:43;wort;n1383:wort;die Wirtschaft;ekonomi | In der Schule lernen die Kinder viel über _____ und Politik.;Schaft;falsch;die Wirtschaft;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:23:33;yeni;n1383;die Wirtschaft;tanıtım;;neu;ekonomi;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:50
+2026-12-10 16:23:41;nsatz;n1077:nsatz;das Seminar;Ich möchte dieses _____ unbedingt besuchen.;Seminer;fast;Seminar;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:13.6 | kısmi | yazım | sek:5 | ipucu:1
+2026-12-10 16:23:52;prod;w0487:prod;üblich;olağan | In Deutschland ist es _____, früh zu Abend zu essen.;beliebt;falsch;üblich;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.6 | düzeltti | farklı | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:24:06;gram;g:konjunktiv2-verg:45;konjunktiv2-verg/modal;Sie hätten den Antrag früher stellen müssen.;hata yok;richtig;Sie hätten den Antrag früher stellen müssen.;tur:akis | tür:fehler | z:2 | ghost:2 | sek:13
+2026-12-10 16:24:09;art;n0524:art;die Heimat;mit ___ Heimat [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:24.2 | hâl:Dat | sek:2
+2026-12-10 16:24:14;erk;n0818:erk;die Münze;Im Mittelalter war dies das Münzrecht, also das Recht, Münzen zu prägen, denn es gab damals noch keine Geldscheine.;madeni para;richtig;madeni para;basamak:B1 | bicim:metinde | not:m3 | R:0.79 | S:1.2 | şık:n0780/n0813/n0121 | çeldirici:biçim/biçim/karışma | sek:5
+2026-12-10 16:24:18;prod;w0376:prod;öffentlich;kamusal, halka açık;öffentlich;richtig;öffentlich;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:5.8 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:24:22;wort;n0787:wort;die Methode;yöntem;die Methode;richtig;die Methode;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:5.8 | sek:4 | ipucu:2 | ipucu-tür:tr
