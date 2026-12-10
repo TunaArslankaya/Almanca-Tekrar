@@ -7268,3 +7268,27 @@
 2026-12-10 16:15:39;nsatz;w0472:nsatz;tief;Gleichzeitig müssen die Materialien aber auch _____ Temperaturen und Frost standhalten.;tief;fast;tiefen;basamak:B2 | bicim:bos | not:m2 | R:0.94 | S:31.0 | ısınma | kapı:7g | çekim | sek:4 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-10 16:15:48;wort;n0931:wort;das Produkt;ürün;die Artikel;fast;das Produkt;basamak:B2 | bicim:yaz | not:m2 | R:0.00 | S:1.3 | ilk:2g | eş anlamlı: „Ware“ yazdın | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-10 16:15:53;abr;v662:abr;zerstören;yok etmek, tahrip etmek;zerstören;richtig;zerstören (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:6.2 | ısınma | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:16:02;wort;n0947:wort;die Qualität;kalite | Billige Geräte haben oft … schlecht… _____.;a;falsch;die Qualität;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:6 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-10 16:16:06;yeni;n0947;die Qualität;tanıtım;;neu;kalite;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-10 16:16:17;prod;w0187:prod;geeignet;uygun | Dieses Spiel ist nicht für Kinder unter drei Jahren _____.;eigen;falsch;geeignet;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:16:22;yeni;w0187;geeignet;tanıtım;;neu;uygun;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-10 16:16:30;wort;n0805:wort;die Mode;moda;die Fashion;falsch;die Mode;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2
+2026-12-10 16:16:34;yeni;n0805;die Mode;tanıtım;;neu;moda;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-10 16:16:47;abr;v004:abr;abhängen von;(bir şeye) bağlı olmak;abhängig von;falsch;abhängen von (von + Dat);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:16:52;art;n0800:art;das Mittel;mit ___ Mittel [Dat];der;falsch;dem;basamak:A | bicim:artOb | not:a1 | R:0.65 | S:0.1 | hâl:Dat | artikel der → dem | sek:3
+2026-12-10 16:16:56;art;n0800;das Mittel;kural kartı;;neu;das Mittel;bicim:kuralKart | kanca | sek:3
+2026-12-10 16:17:12;wort;x1484:wort;der Kommilitone;sınıf arkadaşı (üniversite) | … _____ aus Syrien hat mir erklärt, wie die Ausleihe in der Bibliothek funktioniert.;Der Komilitone;fast;der Kommilitone;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.91 | S:55.4 | kısmi | yazım | sek:13 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:17:17;gram;g:wortbildung:6;wortbildung/ung;Das Wohnung ist hell und ruhig.;Das;richtig;Die Wohnung ist hell und ruhig.;tur:akis | tür:fehler | z:1 | sek:4
+2026-12-10 16:17:48;satz;v560:satz;unterscheiden;Man _____ zwischen der Hochzeit und dem Hochzeitsfest, auch wenn man diese beiden Begriffe oft durcheinanderbringt.;verschieden;falsch;unterscheidet;basamak:B2 | bicim:bos | not:m1 | R:0.42 | S:0.0 | düzeltti | farklı | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:18:01;prod;w0199:prod;gerecht;adaletli | Lass uns den Kuchen _____ verteilen.;gerechtig;fast;gerecht;basamak:B2 | bicim:yaz | not:m2 | R:0.89 | S:20.6 | kurtarma | kapı:14g | çekim | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:18:01;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:2 | küçük:4 | yanlış:6 | puan:65 | dk:3 | yeni:3 | seviye+:0 | tekrar:6 | ipucusuz:1 | gram:1/1
+2026-12-10 16:18:07;art;n1208:art;das Tempo;Tempo;die;falsch;das Tempo;basamak:A | bicim:artikel | not:a1 | R:0.77 | S:0.2 | artikel die → das | sek:1
+2026-12-10 16:18:17;abr;v615:abr;vertreten;"temsil etmek; (birine) vekâlet etmek";begleiten;falsch;vertreten (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.62 | S:0.1 | düzeltti | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:18:17;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-10 16:18:17;leech;v615;vertreten;"temsil etmek; (birine) vekâlet etmek";;takiliyor;;günler:2026-12-07,2026-12-08,2026-12-10
+2026-12-10 16:18:42;akt;ceviri:w0064;bevor;Gitmeden önce bir şey daha yemek istiyorum.;Bevor wir gehen, möchte ich noch etwas essen.;kotu;;bicim:cumle
+2026-12-10 16:18:44;nsatz;w0064:nsatz;bevor;Gitmeden önce bir şey daha yemek istiyorum.;Bevor ich gehe, möchte ich noch etwas essen.;richtig;Bevor wir gehen, möchte ich noch etwas essen.;basamak:B4 | bicim:cumle | not:m3 | R:0.91 | S:51.8 | sek:17 | ipucu:2 | öneri:falsch
+2026-12-10 16:19:20;refl;v509:refl;sich streiten mit;sich streiten mit | sen · Perfekt | mit + die Schwester;Du hast sich mit der Schwester gestreitet;falsch;Du hast dich mit der Schwester gestritten.;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:17.6 | düzeltti | farklı kelime | sek:18 | ipucu:1
+2026-12-10 16:19:20;leech;v509;sich streiten mit;(biriyle) kavga etmek, tartışmak;;takiliyor;;günler:2026-10-08,2026-10-10,2026-12-10
+2026-12-10 16:19:23;nsatz;n0660:nsatz;die Kosten;Die _____ sind also gestiegen.;Kosten;richtig;Kosten;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:67.9 | sek:3 | ipucu:1
+2026-12-10 16:19:26;gram;g:temporal:64;temporal/sobald-solange;Solange es ___, bleiben wir drinnen. (regnen);regnet;richtig;regnet;tur:akis | tür:luecke | z:2 | ghost:2 | sek:3
