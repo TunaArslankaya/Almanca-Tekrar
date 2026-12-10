@@ -7365,3 +7365,20 @@
 2026-12-10 16:30:56;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:107 | dk:3 | yeni:2 | seviye+:3 | tekrar:7 | ipucusuz:4 | gram:1/1
 2026-12-10 16:30:59;art;n0469:art;die Gewalt;wegen ___ Gewalt [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.81 | S:1.3 | hâl:Gen | sek:2
 2026-12-10 16:31:08;satz;v256:satz;feststellen;Dabei hat man _____: Sie haben bestimmte Krankheiten seltener als Stadtkinder.;feststellen;fast;festgestellt;basamak:B3 | bicim:bos | not:m2 | R:0.90 | S:4.7 | zor | çekim | sek:6 | ipucu:1
+2026-12-10 16:31:39;abr;v586:abr;verlangen;talep etmek;varlgen;falsch;verlangen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.89 | S:0.5 | düzeltti | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:31:45;art;n1348:art;der Vorteil;ohne ___ Vorteil [Akk];der;fast;den;basamak:A | bicim:artOb | not:a3 | R:0.53 | S:0.2 | hâl:Akk | hâl | sek:3
+2026-12-10 16:31:47;ayir;v177~v184;sich eignen für ~ sich einigen auf;(bir şeye) uygun olmak;sich eignen für;richtig;sich eignen für;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-10 16:32:02;gram;g:wortbildung:34;wortbildung/ung;Davetin için çok teşekkürler!;Danke für ihre Einladung;richtig;Vielen Dank für deine Einladung!;tur:akis | tür:ceviri | z:1 | öneri:falsch | sek:8
+2026-12-10 16:32:10;wort;n0795:wort;die Minderheit;azınlık;die Mindheit;fast;die Minderheit;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:2.8 | kısmi | yazım | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:32:15;abr;v658:abr;zählen;saymak | Bitte _____ Sie das Wechselgeld sofort nach.;zählen;richtig;zählen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.89 | S:6.5 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:32:18;erk;n0665:erk;der Kranke;hasta (erkek);der Kranke;richtig;der Kranke;basamak:B1 | bicim:sec | not:m3 | R:0.89 | S:4.9 | şık:n0671/n0663/n0592 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-10 16:32:35;prod;w0522:prod;vor allem;özellikle, her şeyden önce | In Bremen regnet es viel, _____ im Herbst.;häufig;fast;vor allem;basamak:B2 | bicim:yaz | not:m2 | R:0.89 | S:2.5 | eş anlamlı: „besonders“ yazdın | sek:14 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:32:38;erk;n0770:erk;die Medien;Die Fotos stellen sie später in die sozialen Medien.;medya;richtig;medya (çoğul);basamak:B1 | bicim:metinde | not:m3 | R:0.89 | S:5.8 | şık:x1465/n0772/n0771 | çeldirici:biçim/biçim/biçim | sek:3
+2026-12-10 16:32:42;wort;n1440:wort;der Zuschauer;seyirci;der Zuschauer;richtig;der Zuschauer;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.89 | S:5.8 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:32:42;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:4 | yanlış:1 | puan:89 | dk:2 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:2 | gram:1/1
+2026-12-10 16:32:49;art;n1003:art;der Roman;___ neuen Roman habe ich in nur drei Tagen gelesen. [Akk];Den;richtig;Den;basamak:A | bicim:artOb | not:a3 | R:0.63 | S:1.6 | hâl:Akk | sek:7
+2026-12-10 16:32:55;wort;n0339:wort;das Fahrzeug;taşıt;das Fahrzeug;richtig;das Fahrzeug;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.89 | S:5.8 | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:33:09;abr;v121:abr;sich beschäftigen mit;(bir şeyle) uğraşmak, ilgilenmek;sich beshäftigen mit;fast;sich beschäftigen mit (mit + Dat);basamak:B2 | bicim:yaz | not:m3 | R:0.88 | S:2.2 | kısmi | yazım | sek:10 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:33:15;art;n1375:art;der Wetterbericht;ohne ___ Wetterbericht [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.67 | S:0.1 | hâl:Akk | artikel das → den | sek:3
+2026-12-10 16:33:18;art;n1375;der Wetterbericht;kural kartı;;neu;der Wetterbericht;bicim:kuralKart | kural:son parça: Bericht | örnek:n0148 | kanca | sek:3
+2026-12-10 16:33:23;prod;w0329:prod;mitten;ortasında (mitten in) | Das Café liegt _____ in der Stadt.;mitten;richtig;mitten;basamak:B2 | bicim:yaz | not:m4 | R:0.88 | S:4.7 | sek:5 | ipucu:2 | ipucu-tür:trcumle
