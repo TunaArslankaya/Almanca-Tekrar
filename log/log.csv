@@ -7328,3 +7328,16 @@
 2026-12-10 16:24:14;erk;n0818:erk;die Münze;Im Mittelalter war dies das Münzrecht, also das Recht, Münzen zu prägen, denn es gab damals noch keine Geldscheine.;madeni para;richtig;madeni para;basamak:B1 | bicim:metinde | not:m3 | R:0.79 | S:1.2 | şık:n0780/n0813/n0121 | çeldirici:biçim/biçim/karışma | sek:5
 2026-12-10 16:24:18;prod;w0376:prod;öffentlich;kamusal, halka açık;öffentlich;richtig;öffentlich;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:5.8 | sek:3 | ipucu:2 | ipucu-tür:tr
 2026-12-10 16:24:22;wort;n0787:wort;die Methode;yöntem;die Methode;richtig;die Methode;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:5.8 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:24:56;abr;v112:abr;benötigen;(bir şeye) ihtiyaç duymak | _____ Sie noch etwas?;Gebracuhen;fast;benötigen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.79 | S:1.6 | eş anlamlı: „brauchen“ yazdın | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 16:24:56;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:2 | yanlış:4 | puan:77 | dk:3 | yeni:1 | seviye+:1 | tekrar:10 | ipucusuz:2 | gram:1/1
+2026-12-10 16:24:59;art;n0948:art;die Quittung;für ___ Quittung [Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:15.0 | hâl:Akk | sek:2
+2026-12-10 16:25:10;wort;n0083:wort;der Ausdruck;ifade;die Mahnung;falsch;der Ausdruck;basamak:B2 | bicim:yaz | not:m1 | R:0.79 | S:0.2 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-10 16:25:10;leech;n0083;der Ausdruck;ifade;;takiliyor;;günler:2026-12-06,2026-12-07,2026-12-10
+2026-12-10 16:25:13;wort;n0743:wort;der Lohn;ücret, maaş | … _____ kommt am Ende des Monats auf mein Konto.;Der Lohn;richtig;der Lohn;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:5.8 | sek:3 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:25:32;wort;n0719:wort;die Lehre;çıraklık eğitimi | Mein Cousin will … dreijährig… _____ machen.;die Praxis;falsch;die Lehre;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:15 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:25:36;yeni;n0719;die Lehre;tanıtım;;neu;çıraklık eğitimi;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-10 16:25:44;abr;v681:abr;empfinden;hissetmek, duymak;hören;falsch;empfinden (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2
+2026-12-10 16:25:48;yeni;v681;empfinden;tanıtım;;neu;hissetmek, duymak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-10 16:25:54;nsatz;w0388:nsatz;politisch;Zu Beginn ihrer _____ Karriere trug sie oft dunkle Anzüge und wirkte darin ernst und kämpferisch.;politsch;fast;politischen;basamak:B2 | bicim:bos | not:m2 | R:0.91 | S:10.0 | kapı:7g | çekim | sek:3 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:25:57;art;n0371:art;die Flucht;für ___ Flucht [Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:3.6 | hâl:Akk | sek:2
+2026-12-10 16:26:00;gram;g:es-korrelat:22;es-korrelat/korrelat;___ ist schade, dass du nicht kommen kannst.;Es;richtig;Es;tur:akis | tür:luecke | z:2 | sek:2
