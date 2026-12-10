@@ -7249,3 +7249,22 @@
 2026-12-09 21:26:24;prod;w0451:prod;sowohl … als auch;hem … hem de;sowohl als auch;richtig;sowohl … als auch;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:7 | ipucu:2
 2026-12-09 21:26:24;yeni;w0451;sowohl … als auch;yoklama;sowohl als auch;bekannt;hem … hem de;basamak:B2 | bicim:yoklama | not:m4 | yoklama
 2026-12-09 21:26:30;wort;x1555:wort;die Würde;onur, (insan) haysiyeti | _____ man versuchen, alle Verbindungen von Computer zu Computer aufzumalen, könnte man kaum etwas erkennen.;die Würde;richtig;die Würde;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.99 | S:12.7 | ısınma | sek:5 | ipucu:2 | ipucu-tür:decumle
+2026-12-09 21:26:37;abr;v104:abr;behaupten;iddia etmek;behaupten;richtig;behaupten (Akk);basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:5 | ipucu:2
+2026-12-09 21:26:37;yeni;v104;behaupten;yoklama;behaupten;bekannt;iddia etmek;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-09 21:26:48;abr;v004:abr;abhängen von;(bir şeye) bağlı olmak;abhängig von;falsch;abhängen von (von + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2
+2026-12-09 21:26:52;yeni;v004;abhängen von;tanıtım;;neu;(bir şeye) bağlı olmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-09 21:27:07;prod;w0033:prod;ausgebildet;meslek eğitimi almış | Für diesen Beruf müssen Sie gut _____ sein.;ausbilden;fast;ausgebildet;basamak:B2 | bicim:yoklama | not:m3 | R:0.00 | S:2.3 | yoklama | çekim | sek:12 | ipucu:2 | ipucu-tür:trcumle
+2026-12-09 21:27:07;yeni;w0033;ausgebildet;yoklama;ausbilden;bekannt;meslek eğitimi almış;basamak:B2 | bicim:yoklama | not:m3 | yoklama | 
+2026-12-09 21:27:12;abr;v187:abr;einnehmen;(ilaç) almak;einnehmen;richtig;einnehmen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:1g | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-09 21:27:14;ayir;n1307~n1326;das Verhalten ~ das Vertrauen;davranış;das Verhalten;richtig;das Verhalten;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-09 21:27:20;prod;w0330:prod;mittlerweile;bu arada, artık;eher;falsch;mittlerweile;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-09 21:27:39;gram;g:konjunktiv2-verg:28;konjunktiv2-verg/reue;Wenn ich nur nicht so spät ___ ___! (losfahren);"losgefahrt ; wäre";fast;"losgefahren ; wäre";tur:akis | tür:luecke | z:2 | yazım | öneri:falsch | sek:13
+2026-12-09 21:27:47;wort;n0818:wort;die Münze;madeni para;das Bereichgeld;falsch;die Münze;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | kelime yanlış | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-09 21:27:55;luecke;v203:satz;enthalten;Dabei _____ sie wertvolle Rohstoffe.;enthalten;richtig;enthalten;basamak:B3 | bicim:metin | not:m3 | R:0.95 | S:5.8 | kaynak:dw79711839
+2026-12-09 21:27:55;luecke;w0552:nsatz;wertvoll;Dabei enthalten sie _____ Rohstoffe.;wertvoll;fast;wertvolle;basamak:B3 | bicim:metin | not:m2 | R:0.95 | S:5.1 | kaynak:dw79711839 | çekim: wertvolle
+2026-12-09 21:27:55;akt;luecke:dw79711839;metinde boşluk;Sie kosten wenig, gehen schnell kaputt und landen dann im Müll: Fast-Tech-Geräte. Dabei enthalten sie wertvolle Rohstoffe. Trotzdem wird weltweit nur ein kleiner Teil des Elektroschrotts recycelt.;enthalten / wertvoll;fast;enthalten / wertvolle;puan:2/2 | boşluk:2
+2026-12-09 21:27:58;tur;akis;Çalış;;;bitti;;cevap:13 | doğru:7 | küçük:3 | yanlış:3 | puan:97 | dk:2 | yeni:1 | seviye+:1 | tekrar:5 | ipucusuz:6 | gram:0/1 | bildi:3
+2026-12-10 16:15:27;gram;g:wortbildung;Wortbildung: -ung, -heit, -keit, -los, -bar, un-;oto;;acildi;;b1:6
+2026-12-10 16:15:39;nsatz;w0472:nsatz;tief;Gleichzeitig müssen die Materialien aber auch _____ Temperaturen und Frost standhalten.;tief;fast;tiefen;basamak:B2 | bicim:bos | not:m2 | R:0.94 | S:31.0 | ısınma | kapı:7g | çekim | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:15:48;wort;n0931:wort;das Produkt;ürün;die Artikel;fast;das Produkt;basamak:B2 | bicim:yaz | not:m2 | R:0.00 | S:1.3 | ilk:2g | eş anlamlı: „Ware“ yazdın | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-10 16:15:53;abr;v662:abr;zerstören;yok etmek, tahrip etmek;zerstören;richtig;zerstören (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:6.2 | ısınma | sek:4 | ipucu:2 | ipucu-tür:tr
