@@ -7382,3 +7382,13 @@
 2026-12-10 16:33:15;art;n1375:art;der Wetterbericht;ohne ___ Wetterbericht [Akk];das;falsch;den;basamak:A | bicim:artOb | not:a1 | R:0.67 | S:0.1 | hâl:Akk | artikel das → den | sek:3
 2026-12-10 16:33:18;art;n1375;der Wetterbericht;kural kartı;;neu;der Wetterbericht;bicim:kuralKart | kural:son parça: Bericht | örnek:n0148 | kanca | sek:3
 2026-12-10 16:33:23;prod;w0329:prod;mitten;ortasında (mitten in) | Das Café liegt _____ in der Stadt.;mitten;richtig;mitten;basamak:B2 | bicim:yaz | not:m4 | R:0.88 | S:4.7 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 16:33:58;gram;g:vergleich:53;vergleich/kontrast;Anna ist 20 Jahre alt. Ich bin auch 20 Jahre alt. → so … wie;Ich bin alt so wie Anna.;falsch;Anna ist so alt wie ich.;tur:akis | tür:umform | z:2 | kelime sırası | ghost:1 | sek:29
+2026-12-10 16:34:01;wort;n1383:wort;die Wirtschaft;ekonomi | Das hat schwere Folgen für Natur, _____ und die Wasserversorgung.;die Wirtschaft;richtig;die Wirtschaft;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ilk:10dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-10 16:34:03;prod;w0163:prod;fest;sağlam, sabit | An winzigen Schneekristallen frieren immer mehr Wassertröpfchen _____.;fest;richtig;fest;basamak:B2 | bicim:yaz | not:m4 | R:0.87 | S:11.8 | sek:2 | ipucu:2 | ipucu-tür:decumle
+2026-12-10 16:34:13;satz;v572:satz;verbinden;Sie sind falsch _____! Hier ist Müller, nicht Meyer.;verbinden;fast;verbunden;basamak:B2 | bicim:bos | not:m2 | R:0.87 | S:7.5 | çekim | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 16:34:34;satz;v282:satz;gebrauchen;„In einem reizüberfluteten Land“, wie Lefèvre es sagt, können eben alle ein wenig Ruhe _____.;gebrauchen;richtig;gebrauchen;basamak:B3 | bicim:bos | not:m4 | R:0.87 | S:4.7 | zor | sek:20 | ipucu:1
+2026-12-10 16:34:38;prod;w0384:prod;per;ile, yoluyla (per E-Mail) | Ich schicke dir das Dokument _____ E-Mail.;per;richtig;per;basamak:B2 | bicim:yaz | not:m4 | R:0.86 | S:2.6 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-10 16:34:44;satz;v643:satz;werden;Ich möchte Krankenpfleger _____.;wenden;fast;werden;basamak:B3 | bicim:bos | not:m2 | R:0.86 | S:40.7 | karışma: „wenden“ başka kelime | sek:2 | ipucu:1
+2026-12-10 16:34:44;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:3 | yanlış:2 | puan:104 | dk:2 | yeni:0 | seviye+:3 | tekrar:10 | ipucusuz:5 | gram:0/1
+2026-12-10 16:34:47;art;n1442:art;der Zustand;mit ___ Zustand [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.72 | S:0.8 | hâl:Dat | sek:2
+2026-12-10 16:34:56;nsatz;n0350:nsatz;das Feld;Hinter dem Dorf liegt ein großes _____ mit Weizen.;das Gebiet;falsch;Feld;basamak:B2 | bicim:bos | not:m1 | R:0.86 | S:0.9 | düzeltti | farklı | sek:5 | ipucu:1 | ipucu-düğme:açmadı
