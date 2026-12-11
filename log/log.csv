@@ -7553,3 +7553,31 @@
 2026-12-11 20:58:44;abr;v122:abr;beschließen;(birlikte / resmî olarak) karar almak;sich eignen ;falsch;beschließen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:0.3 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-11 20:58:56;gram;g:wortbildung:97;wortbildung/bar;die / beiden / Angebote / sind / gut / vergleichbar;die Angebote sind beiden gut vergleichbar;falsch;Die beiden Angebote sind gut vergleichbar.;tur:akis | tür:ordnen | z:2 | fiil yeri | kelime sırası | sek:9
 2026-12-11 20:59:00;abr;v605:abr;verschreiben;(birine ilaç) yazmak;verschreiben;richtig;verschreiben (Dat, Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:1.5 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-11 21:00:03;wort;n0350:wort;das Feld;"tarla; alan | Die Bauern arbeiten den ganzen Tag auf … _____.";der Gebiet;falsch;das Feld;basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:0.3 | düzeltti | kelime yanlış | sek:61 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-11 21:00:10;prod;w0039:prod;außen;dışarıda, dışta | Das Haus ist _____ weiß.;drüben;falsch;außen;basamak:B2 | bicim:yaz | not:m1 | R:0.87 | S:0.5 | düzeltti | farklı | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 21:00:10;leech;w0039;außen;dışarıda, dışta;;takiliyor;;günler:2026-12-04,2026-12-05,2026-12-11
+2026-12-11 21:00:24;prod;w0580:prod;zunächst;ilk önce;vor allem;falsch;zunächst;basamak:B2 | bicim:yaz | not:m1 | R:0.86 | S:0.8 | düzeltti | farklı | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-11 21:00:24;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:1 | yanlış:7 | puan:51 | dk:3 | yeni:2 | seviye+:0 | tekrar:9 | ipucusuz:1 | gram:0/1
+2026-12-11 21:00:25;art;n1315:art;der Verlust;Verlust;der;richtig;der Verlust;basamak:A | bicim:artikel | not:a3 | R:0.80 | S:15.4 | sek:1
+2026-12-11 21:00:29;prod;w0487:prod;üblich;olağan | Die Wohnungen sind in gemeinnütziger Hand, und die Miete ist rund 30 Prozent niedriger als _____.;üblich;richtig;üblich;basamak:B2 | bicim:yaz | not:m4 | R:0.85 | S:1.6 | sek:3 | ipucu:2 | ipucu-tür:decumle
+2026-12-11 21:00:39;abr;v076:abr;ausschließen;dışlamak, hariç tutmak;außen;falsch;ausschließen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.85 | S:0.2 | düzeltti | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 21:00:39;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-11 21:00:39;leech;v076;ausschließen;dışlamak, hariç tutmak;;takiliyor;;günler:2026-12-07,2026-12-10,2026-12-11
+2026-12-11 21:00:45;abr;v691:abr;herausfinden;bulup çıkarmak, öğrenmek;erkennen;falsch;herausfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.84 | S:0.5 | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 21:00:52;abr;v586:abr;verlangen;talep etmek;verlagen;fast;verlangen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.83 | S:1.1 | karışma: „verlagen“ başka kelime | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-11 21:01:08;gram;g:adjektiv:22;adjektiv/ohne;frisches / Gemüse / ist / gesund / und / lecker;frisches Gemüse ist lecker und gesund;richtig;Frisches Gemüse ist gesund und lecker.;tur:akis | tür:ordnen | z:2 | ghost:2 | sek:16
+2026-12-11 21:01:13;abr;v096:abr;sich befinden;(bir yerde) bulunmak;sich befinden;richtig;sich befinden;basamak:B2 | bicim:yaz | not:m4 | R:0.81 | S:1.1 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 21:01:19;abr;v146:abr;bieten;(birine bir şey) sunmak, teklif etmek;vorschlagen;falsch;bieten (Dat, Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.81 | S:0.4 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 21:01:24;stamm;v642:stamm;sich wenden an;Ich habe mich an die Beratung _____.;gewandt;richtig;gewandt;basamak:K | bicim:kokSatz | not:k3 | R:0.87 | S:3.3 | kök:wenden | sek:4
+2026-12-11 21:01:27;prod;w0154:prod;extrem;aşırı;extrem;richtig;extrem;basamak:B2 | bicim:yaz | not:m4 | R:0.80 | S:1.0 | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 21:01:31;wort;n0962:wort;die Reaktion;tepki | Auf weitere Anmeldungen folgte … _____.;die Reaktion;richtig;die Reaktion;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.80 | S:1.0 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-11 21:01:36;art;n0665:art;der Kranke;mit ___ Kranke [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.86 | S:16.2 | hâl:Dat | sek:5
+2026-12-11 21:01:36;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:97 | dk:1 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:4 | gram:1/1
+2026-12-11 21:01:38;art;n1389:art;der Wohnsitz;Wohnsitz;der;richtig;der Wohnsitz;basamak:A | bicim:artikel | not:a3 | R:0.85 | S:19.6 | sek:1
+2026-12-11 21:01:40;art;n0844:art;der Nebel;Wegen ___ dichten Nebels ist mein Flug nach Istanbul zwei Stunden später gestartet. [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.84 | S:8.2 | hâl:Gen | sek:2
+2026-12-11 21:01:48;stamm;v288:stamm;gelten;gelten — Perfekt;gültig;falsch;gegolten;basamak:K | bicim:kokSatz | not:k1 | R:0.00 | S:0.2 | kök:gelten | Partizip: gegolten | sek:4
+2026-12-11 21:01:48;tur;akis;Çalış;;;leer;;cevap:3 | doğru:2 | küçük:0 | yanlış:1 | puan:18 | dk:1 | yeni:0 | seviye+:0 | tekrar:3 | ipucusuz:0
+2026-12-11 21:02:01;art;n0208:art;der Bürger;Bürger;der;richtig;der Bürger;basamak:A | bicim:artikel | not:a3 | R:0.82 | S:6.9 | sek:1
+2026-12-11 21:02:03;art;x1483:art;der Dozent;Dozent;der;richtig;der Dozent;basamak:A | bicim:artikel | not:a3 | R:0.82 | S:28.6 | sek:1
+2026-12-11 21:02:07;stamm;v571:stamm;verbieten;Meine Eltern haben mir das _____.;verboten;richtig;verboten;basamak:K | bicim:kokSatz | not:k3 | R:0.00 | S:2.3 | kök:verbieten | sek:4
+2026-12-11 21:02:07;tur;akis;Çalış;;;leer;;cevap:3 | doğru:3 | küçük:0 | yanlış:0 | puan:25 | dk:1 | yeni:0 | seviye+:0 | tekrar:3 | ipucusuz:0
