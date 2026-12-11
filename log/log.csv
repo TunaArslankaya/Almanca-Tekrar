@@ -7443,3 +7443,17 @@
 2026-12-10 22:56:06;abr;v272:abr;frieren;"üşümek; donmak";frieren;richtig;frieren;basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:6.6 | sek:4 | ipucu:2 | ipucu-tür:tr
 2026-12-10 22:56:12;prod;w0154:prod;extrem;aşırı | Die Prüfung war _____ schwer.;sehr;falsch;extrem;basamak:B2 | bicim:yaz | not:m1 | R:0.83 | S:0.3 | düzeltti | farklı | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-10 22:56:20;art;n0341:art;der Fall;Für ___ Fall, dass es regnet, nehme ich einen Schirm mit. [Akk];der;fast;den;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:28.2 | hâl:Akk | hâl | sek:5
+2026-12-10 22:56:48;gram;g:adjektiv:19;adjektiv/ohne;Ich trinke Tee. Der Tee ist heiß. → Adjektiv;Ich trinke heißer Tee.;fast;Ich trinke heißen Tee.;tur:akis | tür:umform | z:3 | artikel/çekim | yazım | öneri:falsch | sek:25
+2026-12-10 22:56:51;prod;w0165:prod;feucht;nemli;feucht;richtig;feucht;basamak:B2 | bicim:yaz | not:m4 | R:0.86 | S:6.0 | kurtarma | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-10 22:57:01;abr;v605:abr;verschreiben;(birine ilaç) yazmak | Kann mir der Arzt etwas gegen den Husten _____?;unterschreiben;falsch;verschreiben (Dat, Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.87 | S:0.9 | düzeltti | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:57:06;nsatz;x1547:nsatz;die Toleranz;Wer in einer WG mit Menschen aus vielen Ländern wohnt, braucht viel _____.;Toleranz;richtig;Toleranz;basamak:B2 | bicim:bos | not:m4 | R:0.87 | S:7.3 | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-10 22:57:14;wort;n0448:wort;die Gemeinschaft;topluluk | In … _____ helfen sich alle gegenseitig.;die Gemeinschaft;richtig;die Gemeinschaft;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.84 | S:3.1 | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:57:18;prod;w0625:prod;ehrenamtlich;gönüllü (karşılıksız) | Mein Nachbar arbeitet _____ bei der Feuerwehr.;ehrenamtlich;richtig;ehrenamtlich;basamak:B2 | bicim:yaz | not:m4 | R:0.88 | S:4.9 | sek:3 | ipucu:2 | ipucu-tür:trcumle
+2026-12-10 22:57:21;wort;x1576:wort;der Bundestag;Federal Meclis | Mindestens 598 Mitglieder hat … _____, seit der Wahl im Februar 2025 sind es 630 Abgeordnete.;der Bundestag;richtig;der Bundestag;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.85 | S:4.0 | sek:3 | ipucu:2 | ipucu-tür:decumle
+2026-12-10 22:57:21;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:2 | yanlış:4 | puan:88 | dk:2 | yeni:0 | seviye+:3 | tekrar:11 | ipucusuz:6 | gram:0/1
+2026-12-10 22:57:25;art;x1579:art;der Bürgermeister;wegen ___ Bürgermeisters [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.87 | S:35.1 | hâl:Gen | sek:2
+2026-12-10 22:57:33;art;n0957:art;der Rat;Meine Lehrerin hat mir ___ Rat gegeben, früh mit der Wohnungssuche anzufangen. [Akk];den;richtig;den;basamak:A | bicim:artOb | not:a3 | R:0.85 | S:21.7 | hâl:Akk | sek:8
+2026-12-10 22:57:40;stamm;v205:stamm;entscheiden;Ich habe mich für den Deutschkurs _____.;entschieden;richtig;entschieden;basamak:K | bicim:kokSatz | not:k3 | R:0.00 | S:2.3 | kök:entscheiden | sek:6
+2026-12-10 22:57:40;tur;akis;Çalış;;;leer;;cevap:3 | doğru:3 | küçük:0 | yanlış:0 | puan:35 | dk:1 | yeni:0 | seviye+:0 | tekrar:3 | ipucusuz:0
+2026-12-10 22:57:44;gram;g:wortbildung;Wortbildung: -ung, -heit, -keit, -los, -bar, un-;tanıtım;;neu;;oto
+2026-12-11 11:21:34;satz;v509:satz;sich streiten mit;Sie _____ sich oft über Geld.;streiten;richtig;streiten;basamak:B3 | bicim:bos | not:m4 | R:0.99 | S:20.1 | ısınma | sek:4 | ipucu:1
