@@ -7528,3 +7528,28 @@
 2026-12-11 20:55:45;wort;n0325:wort;der Experte;uzman | … _____ erklärt uns, wie man Energie spart.;der Experte;richtig;der Experte;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:3.0 | sek:13 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-11 20:55:45;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:2 | yanlış:6 | puan:72 | dk:2 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:3 | gram:0/1
 2026-12-11 20:55:54;nsatz;w0259:nsatz;inzwischen;Ich habe meine Meinung _____ geändert.;inzwischen;richtig;inzwischen;basamak:B2 | bicim:bos | not:m3 | R:0.80 | S:1.2 | sek:8 | ipucu:1
+2026-12-11 20:56:30;nsatz;n0432:nsatz;das Gedicht;Kızım büyükannesi için bir şiir yazdı.;Meine Tochter hat für ihre Oma ein Gedicht geschrieben. ;richtig;Meine Tochter hat für ihre Oma ein Gedicht geschrieben.;basamak:B4 | bicim:cumle | not:m4 | R:0.90 | S:12.7 | zor | sek:34 | ipucu:2
+2026-12-11 20:56:35;satz;v690:satz;sich abmelden;Bevor ich zurück in die Türkei ziehe, muss ich mich beim Einwohnermeldeamt _____.;abmelden;richtig;abmelden;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:36.5 | sek:4 | ipucu:1
+2026-12-11 20:56:42;wort;n0440:wort;der Gegenstand;nesne, eşya;der Artikel;falsch;der Gegenstand;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:5 | ipucu:2
+2026-12-11 20:56:46;yeni;n0440;der Gegenstand;tanıtım;;neu;nesne, eşya;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 20:56:59;wort;n0519:wort;der Haushalt;"ev işleri; bütçe | Ich kümmere mich um … _____, d. h. ich putze, wasche, koche etc.";Hausarbeit;falsch;der Haushalt;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 20:57:04;yeni;n0519;der Haushalt;tanıtım;;neu;"ev işleri; bütçe";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 20:57:08;art;n1208:art;das Tempo;mit ___ Tempo [Dat];der;falsch;dem;basamak:A | bicim:artOb | not:a1 | R:0.74 | S:0.1 | hâl:Dat | artikel der → dem | sek:2
+2026-12-11 20:57:19;wort;n0818:wort;die Münze;madeni para | Für den Automaten brauche ich … _____.;die Rückgeld;falsch;die Münze;basamak:B2 | bicim:yaz | not:m1 | R:0.90 | S:0.4 | düzeltti | kelime yanlış | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-11 20:57:24;wort;x1557:wort;das Vorurteil;önyargı | Es ist nicht leicht, … _____ gegen sich selbst zu erkennen.;das Vorurteil;richtig;das Vorurteil;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.90 | S:5.4 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 20:57:30;gram;g:zweiteilig:62;zweiteilig/kontrast;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;hata yok;richtig;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;tur:akis | tür:fehler | z:1 | sek:6
+2026-12-11 20:57:31;art;n0813:art;die Mühe;Mühe;die;richtig;die Mühe;basamak:A | bicim:artikel | not:a3 | R:0.90 | S:96.2 | sek:1
+2026-12-11 20:57:37;nsatz;n0767:nsatz;das Material;Recycling bedeutet, dass Dinge nicht weggeworfen werden, sondern dass man das _____ wiederverwerten kann.;Material;richtig;Material;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:14.4 | zor | sek:5 | ipucu:1
+2026-12-11 20:57:41;prod;w0056:prod;bereit;hazır | Die Firma ist _____, mir einen Deutschkurs zu bezahlen.;bereit;richtig;bereit;basamak:B2 | bicim:yaz | not:m4 | R:0.89 | S:11.4 | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 20:57:41;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:0 | yanlış:4 | puan:108 | dk:2 | yeni:2 | seviye+:3 | tekrar:9 | ipucusuz:6 | gram:1/1
+2026-12-11 20:57:44;art;n1348:art;der Vorteil;mit ___ Vorteil [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.76 | S:0.7 | hâl:Dat | sek:2
+2026-12-11 20:57:48;erk;n0570:erk;die Intelligenz;zekâ;die Intelligenz;richtig;die Intelligenz;basamak:B1 | bicim:sec | not:m3 | R:0.88 | S:5.0 | şık:n0569/n0573/n0571 | çeldirici:biçim/biçim/biçim | sek:4
+2026-12-11 20:57:59;prod;w0368:prod;nun;şimdi, artık;inzwischen;fast;nun;basamak:B2 | bicim:yaz | not:m2 | R:0.88 | S:3.4 | eş anlamlı: „jetzt“ yazdın | sek:9 | ipucu:2 | ipucu-tür:tr
+2026-12-11 20:58:08;prod;w0584:prod;zusätzlich;ek, ilave | Sie müssen in Zukunft eine Stunde _____ arbeiten.;mehr;falsch;zusätzlich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 20:58:12;yeni;w0584;zusätzlich;tanıtım;;neu;ek, ilave;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 20:58:24;prod;w0500:prod;unterschiedlich;farklı, çeşitli | Die Wettervorhersagen für das Wochenende sind sehr _____.;Ander;falsch;unterschiedlich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 20:58:30;yeni;w0500;unterschiedlich;tanıtım;;neu;farklı, çeşitli;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:6
+2026-12-11 20:58:32;art;n0236:art;der Dialekt;Dialekt;der;richtig;der Dialekt;basamak:A | bicim:artikel | not:a3 | R:0.79 | S:7.5 | sek:1
+2026-12-11 20:58:44;abr;v122:abr;beschließen;(birlikte / resmî olarak) karar almak;sich eignen ;falsch;beschließen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:0.3 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 20:58:56;gram;g:wortbildung:97;wortbildung/bar;die / beiden / Angebote / sind / gut / vergleichbar;die Angebote sind beiden gut vergleichbar;falsch;Die beiden Angebote sind gut vergleichbar.;tur:akis | tür:ordnen | z:2 | fiil yeri | kelime sırası | sek:9
+2026-12-11 20:59:00;abr;v605:abr;verschreiben;(birine ilaç) yazmak;verschreiben;richtig;verschreiben (Dat, Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:1.5 | sek:3 | ipucu:2 | ipucu-tür:tr
