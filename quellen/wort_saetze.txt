@@ -3652,3 +3652,10 @@ w0330 | mittlerweile | Ich wohne mittlerweile seit drei Jahren in Bremen. | Art�
 w0039 | außen | Das Haus ist außen weiß. | Ev dışarıdan beyaz.
 w0384 | per | Ich schicke dir das Dokument per E-Mail. | Belgeyi sana e-postayla gönderiyorum.
 n0146 | der Bereich | Ich arbeite im Bereich Gesundheit. | Sağlık alanında çalışıyorum.
+w0252 | innerhalb | Innerhalb von drei Tagen muss ich die Miete bezahlen. | Üç gün içinde kirayı ödemem gerekiyor.
+w0252 | innerhalb | Das Büro liegt innerhalb der Stadt. | Ofis şehrin içinde.
+n0146 | der Bereich | Im Bereich Technik gibt es viele offene Stellen. | Teknik alanında çok açık pozisyon var.
+n0937 | das Projekt | Unser Projekt dauert noch drei Monate. | Projemiz hâlâ üç ay sürüyor.
+n0937 | das Projekt | Die Stadt unterstützt das Projekt mit viel Geld. | Şehir projeyi çok parayla destekliyor.
+w0330 | mittlerweile | Ich kann mittlerweile ziemlich gut Deutsch sprechen. | Artık oldukça iyi Almanca konuşabiliyorum.
+w0330 | mittlerweile | Mittlerweile ist es schon zehn Uhr. | Bu arada saat çoktan on oldu.

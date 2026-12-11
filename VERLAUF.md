@@ -632,3 +632,10 @@ Son incelenen log satırı: 2026-12-08 23:36:45
 - Leech: vertreten, sich streiten mit, der Handel, der Ausdruck, sich gewöhnen an → `daten/kancalar.js`. `dikkat` cok-yanlis 2 kez (10.12 16:18, 16:22): son 8'de 5 yanlış, yoklamalar ağırlıkta, suçlamasız not.
 - Yoklamada bilip sonra yanlış: yok. cumle satırı yok. DW sözlüğü dünle aynı: yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-10 16:34:56
+
+**2026-12-11 (gece işi, otomatik)**
+- Log 10.12 16:35 sonrası (10.12 akşam + 11.12 öğle / akşam) ~85 yanlış / fast satırı `daten/feedback.js`'e eklendi: yoklamada bilinmeyenler (Frucht, Gegenstand, Haushalt, Weltkrieg, zusätzlich, unterschiedlich, produzieren), kelime karışmaları (verlangen/verlagen, Zeichen/Zeichnen, ausschließen/außen, bieten/vorschlagen), edat / önek (verschreiben, beschließen, dienen), artikel (die Lehre, mit dem Tempo, für den Fall), gramer (weder … noch, temennide fiil başta, beiden yeri).
+- Sistem notları: w0262 „je umso“ da doğru çift (desto aranmıştı, fazla katı); v288 kök sorusuna sıfat yazılmış. İtiraz: g:adjektiv:19 haksız (heißen, -en eki). `dikkat` cok-yanlis 3 kez (son 8'de 5 yanlış), suçlamasız not.
+- Leech: Bereich, Projekt, mittlerweile, innerhalb, hinweisen auf, Lehre, ausschließen → kancalar.js (Gesetz, außen zaten vardı). Yeni: wort_saetze 7 + glossen 7. DW sözlüğünden yeni kelime seçilmedi (yanlış yapılanlara öncelik).
+- cumle / ceviri / lesen-wort satırı yok.
+Son incelenen log satırı: 2026-12-11 21:02:07

@@ -5393,3 +5393,10 @@ Ich arbeite im Bereich Gesundheit. | arbeiten = çalışmak; die Gesundheit = sa
 Der Politiker hat dem Experten nicht widersprochen. | der Politiker = politikacı; der Experte = uzman
 Nach der Prüfung gönne ich mir ein Eis. | die Prüfung = sınav; das Eis = dondurma
 Du hast viel gearbeitet, gönn dir eine Pause. | arbeiten = çalışmak; die Pause = mola
+Innerhalb von drei Tagen muss ich die Miete bezahlen. | die Miete = kira; bezahlen = ödemek
+Das Büro liegt innerhalb der Stadt. | das Büro = ofis; die Stadt = şehir
+Im Bereich Technik gibt es viele offene Stellen. | die Technik = teknik; die Stelle = iş, pozisyon
+Unser Projekt dauert noch drei Monate. | dauern = sürmek; der Monat = ay
+Die Stadt unterstützt das Projekt mit viel Geld. | unterstützen = desteklemek; das Geld = para
+Ich kann mittlerweile ziemlich gut Deutsch sprechen. | ziemlich = oldukça; sprechen = konuşmak
+Mittlerweile ist es schon zehn Uhr. | die Uhr = saat

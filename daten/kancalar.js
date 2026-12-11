@@ -143,4 +143,11 @@ window.KANCA = {
   n0083: "der Ausdruck = ifade: dışarı (aus) basmak (drücken) = düşünceyi dışarı çıkarmak; eril, mavi.",
   v294: "sich gewöhnen an + Akk = alışmak: 'an' = ona yaslanıp alışmak; um değil, an!",
   n1348: "der Vorteil = avantaj, Nachteil = dezavantaj: ikisi de der (mavi). Akk: den Vorteil, Nom: der Vorteil.",
+  n0146: "der Bereich = alan: im Bereich Medizin. Bericht (rapor) ile karışmasın: Bere-ich = alan, Beri-cht = rapor. Eril, mavi.",
+  n0937: "das Projekt = proje: 'projektör' sesi; nötr, yeşil: das Projekt. Akk'ta da das kalır.",
+  w0330: "mittlerweile = bu arada, artık: Mitte + Weile = ortada geçen vakit; eher / eben ile karışmasın.",
+  w0252: "innerhalb = içinde (süre / yer): inner = iç, halb = yarı; innerhalb von zwei Wochen.",
+  v319: "hinweisen auf = dikkat çekmek: hin = oraya, weisen = göstermek; parmakla oraya göstermek, auf + Akk.",
+  n0719: "die Lehre = çıraklık: -e ile biten, die kırmızı; der Lehrer (öğretmen) ile karışıp der deme.",
+  v076: "ausschließen = dışlamak: aus = dışarı + schließen = kapatmak; kapıyı dışarıdan kapatmak. außen (dışarıda) farklı kelime.",
 };
