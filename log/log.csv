@@ -7482,3 +7482,7 @@
 2026-12-11 11:24:13;yeni;x1584;der Weltkrieg;tanıtım;;neu;dünya savaşı;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2026-12-11 11:24:22;prod;w0330:prod;mittlerweile;bu arada, artık | Ich wohne _____ seit drei Jahren in Bremen.;jetzt;falsch;mittlerweile;basamak:B2 | bicim:yaz | not:m1 | R:0.71 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-11 11:24:22;leech;w0330;mittlerweile;bu arada, artık;;takiliyor;;günler:2026-12-09,2026-12-10,2026-12-11
+2026-12-11 11:24:36;wort;n0947:wort;die Qualität;kalite | Für mich ist nicht nur der Preis wichtig, sondern auch … _____.;die Qualiät;fast;die Qualität;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.96 | S:2.3 | kısmi | yazım | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-11 11:24:46;gram;g:wortbildung:91;wortbildung/bar;Die Milch kann man noch bis Freitag trinken. Sie ist bis Freitag ___.;haltbar;richtig;haltbar;tur:akis | tür:wahl | z:1 | sek:9
+2026-12-11 11:24:49;akt;hatirlat:w0626;bedürftig;hatırlatma kartı;;gosterildi;muhtaç, yoksul;kaynak:takilan | R:0.54 | sek:3
+2026-12-11 11:25:28;abr;v368:abr;sich(D) leisten;(bir şeye) parası yetmek, kendine … almak;sich reichen an;falsch;sich(D) leisten (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.3 | düzeltti | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
