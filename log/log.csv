@@ -7498,3 +7498,4 @@
 2026-12-11 11:27:39;wort;n1369:wort;das Werk;"eser; (büyük) fabrika, tesis | … _____ der Firma liegt außerhalb der Stadt.";Das Werk;richtig;das Werk;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:2.1 | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-11 11:27:43;gram;g:negation:43;negation/stellung;Ich verstehe nicht dieses Wort.;nicht;richtig;Ich verstehe dieses Wort nicht.;tur:akis | tür:fehler | z:2 | sek:3
 2026-12-11 11:27:53;nsatz;w0195:nsatz;genauso;Man meinte damit alle, die in der Universität waren, zusammen: die Lernenden, also die Studenten, _____ wie die Lehrenden.;wieso;falsch;genauso;basamak:B2 | bicim:bos | not:m1 | R:0.61 | S:0.3 | düzeltti | farklı | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-11 20:52:28;bed;v681:bed;empfinden;hissetmek, duymak;empfinden;richtig;empfinden;basamak:B1 | bicim:sec | not:m3 | R:0.75 | S:2.3 | şık:v216/v218/v096 | çeldirici:biçim/karışma/biçim | sek:6
