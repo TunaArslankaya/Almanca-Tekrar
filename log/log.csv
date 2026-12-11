@@ -7457,3 +7457,28 @@
 2026-12-10 22:57:40;tur;akis;Çalış;;;leer;;cevap:3 | doğru:3 | küçük:0 | yanlış:0 | puan:35 | dk:1 | yeni:0 | seviye+:0 | tekrar:3 | ipucusuz:0
 2026-12-10 22:57:44;gram;g:wortbildung;Wortbildung: -ung, -heit, -keit, -los, -bar, un-;tanıtım;;neu;;oto
 2026-12-11 11:21:34;satz;v509:satz;sich streiten mit;Sie _____ sich oft über Geld.;streiten;richtig;streiten;basamak:B3 | bicim:bos | not:m4 | R:0.99 | S:20.1 | ısınma | sek:4 | ipucu:1
+2026-12-11 11:22:03;wort;n1160:wort;die Studie;araştırma, çalışma;die Sa;falsch;die Studie;basamak:B2 | bicim:yaz | not:m1 | R:0.97 | S:0.6 | ısınma | düzeltti | kelime yanlış | sek:25 | ipucu:2 | ipucu-tür:tr
+2026-12-11 11:22:16;wort;n0719:wort;die Lehre;çıraklık eğitimi;der Lehre;fast;die Lehre;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.96 | S:2.3 | ısınma | artikel der → die | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 11:22:27;wort;n0848:wort;das Netzwerk;ağ (network);die Netwerk;fast;das Netzwerk;basamak:B2 | bicim:yoklama | not:m4,a1 | R:0.00 | S:8.3 | yoklama | artikel die → das | sek:4 | ipucu:2
+2026-12-11 11:22:27;yeni;n0848;das Netzwerk;yoklama;die Netwerk;bekannt;ağ (network);basamak:B2 | bicim:yoklama | not:m4,a1 | yoklama | artikel die → das
+2026-12-11 11:22:35;wort;n0405:wort;die Frucht;meyve;das Gemüse;falsch;die Frucht;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:5 | ipucu:2
+2026-12-11 11:22:39;yeni;n0405;die Frucht;tanıtım;;neu;meyve;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 11:22:50;abr;v416:abr;produzieren;üretmek | Wir _____ zu viel Müll.;teilen;falsch;produzieren (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 11:22:54;yeni;v416;produzieren;tanıtım;;neu;üretmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 11:23:01;abr;v550:abr;umgehen mit;(bir şeyle / biriyle) başa çıkmak, davranmak;umgehen mit;richtig;umgehen mit (mit + Dat);basamak:B2 | bicim:yaz | not:m3 | R:0.68 | S:1.3 | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 11:23:04;ayir;n0077~n0047;der Auftrag ~ der Antrag;sipariş, görev;der Auftrag;richtig;der Auftrag;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:3
+2026-12-11 11:23:13;gram;g:temporal:108;temporal/nachdem;nachdem / ich / den Brief / gelesen hatte / war / ich / sehr froh;nachdem ich den Brief gelesen hatte war ich sehr froh;richtig;Nachdem ich den Brief gelesen hatte, war ich sehr froh.;tur:akis | tür:ordnen | z:2 | ghost:0 | sek:8
+2026-12-11 11:23:16;akt;hatirlat:v117;berichten über;hatırlatma kartı;;gosterildi;(bir şey hakkında) haber vermek, anlatmak;kaynak:takilan | R:0.62 | kanca | sek:3
+2026-12-11 11:23:19;wort;n0255:wort;der Druck;"baskı; basınç";der Druck;richtig;der Druck;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.90 | S:24.9 | kurtarma | kapı:14g | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 11:23:23;wort;n1383:wort;die Wirtschaft;ekonomi;die Wirtschaft;richtig;die Wirtschaft;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:2.3 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-11 11:23:26;abr;v502:abr;sterben an;(bir şeyden) ölmek;sterben an;richtig;sterben an (an + Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:53.3 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-11 11:23:26;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:93 | dk:2 | yeni:2 | seviye+:4 | tekrar:8 | ipucusuz:5 | gram:1/1 | bildi:1
+2026-12-11 11:23:29;wort;n0825:wort;der Mut;cesaret | Ihre Bekanntheit nutzt sie, um anderen Menschen _____ zu machen.;der Mut;richtig;der Mut;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.71 | S:1.3 | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-11 11:23:34;wort;n0805:wort;die Mode;moda | Wie findest du … neu… _____?;die Mode;richtig;die Mode;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:2.3 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-11 11:23:42;nsatz;n1088:nsatz;die Situation;In einer Umfrage, die im Auftrag der Körber-Stiftung durchgeführt wurde, wurde die _____ von Kommunalpolitikerinnen und -politikern genauer unter die Lupe genommen.;die Situation;richtig;Situation;basamak:B3 | bicim:bos | not:m3 | R:0.92 | S:35.9 | sek:7 | ipucu:1
+2026-12-11 11:23:55;prod;w0502:prod;ursprünglich;aslında, başlangıçta | _____ wollte ich in einem Restaurant arbeiten. Aber dann bin ich Busfahrerin geworden.;Tatsächlich;falsch;ursprünglich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 11:23:59;yeni;w0502;ursprünglich;tanıtım;;neu;aslında, başlangıçta;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 11:24:09;wort;x1584:wort;der Weltkrieg;dünya savaşı | Der Lehrer spricht über den Zweiten _____.;der Krieg;falsch;der Weltkrieg;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-11 11:24:13;yeni;x1584;der Weltkrieg;tanıtım;;neu;dünya savaşı;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-11 11:24:22;prod;w0330:prod;mittlerweile;bu arada, artık | Ich wohne _____ seit drei Jahren in Bremen.;jetzt;falsch;mittlerweile;basamak:B2 | bicim:yaz | not:m1 | R:0.71 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-11 11:24:22;leech;w0330;mittlerweile;bu arada, artık;;takiliyor;;günler:2026-12-09,2026-12-10,2026-12-11
