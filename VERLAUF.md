@@ -639,3 +639,9 @@ Son incelenen log satırı: 2026-12-10 16:34:56
 - Leech: Bereich, Projekt, mittlerweile, innerhalb, hinweisen auf, Lehre, ausschließen → kancalar.js (Gesetz, außen zaten vardı). Yeni: wort_saetze 7 + glossen 7. DW sözlüğünden yeni kelime seçilmedi (yanlış yapılanlara öncelik).
 - cumle / ceviri / lesen-wort satırı yok.
 Son incelenen log satırı: 2026-12-11 21:02:07
+
+**2026-12-12 (gece işi, otomatik)**
+- Log 11.12 21:02 sonrası (12.12 19:07–19:10, 29 satır, 1 tur) 12 yanlış / fast satırı `daten/feedback.js`'e eklendi: yoklamada bilinmeyenler (pflegen, finanziell, der Abfall), yazma (Gegenstand, Haushalt, zusätzlich), irgendwann/irgendwo, ohne das Mittel (artOb), wortbildung -bar, berichtete (çekim), temporal sobald.
+- Sistem hatası: v205 „eignen“ eş anlamlı sayılmış; eignen başka fiil, düzeltmede belirtildi. İtiraz yok, leech yok, lesen-wort / cumle / ceviri satırı yok. Yoklamada bilip sonra yanlış: yok.
+- Yeni: wort_saetze 8 + saetze 2 + glossen 10 (yanlış yapılan kelimeler; DW sözlüğünden yeni kelime seçilmedi).
+Son incelenen log satırı: 2026-12-12 19:10:37

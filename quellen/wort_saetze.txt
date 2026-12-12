@@ -3659,3 +3659,11 @@ n0937 | das Projekt | Unser Projekt dauert noch drei Monate. | Projemiz hâlâ �
 n0937 | das Projekt | Die Stadt unterstützt das Projekt mit viel Geld. | Şehir projeyi çok parayla destekliyor.
 w0330 | mittlerweile | Ich kann mittlerweile ziemlich gut Deutsch sprechen. | Artık oldukça iyi Almanca konuşabiliyorum.
 w0330 | mittlerweile | Mittlerweile ist es schon zehn Uhr. | Bu arada saat çoktan on oldu.
+w0166 | finanziell | Finanziell können wir uns kein Auto leisten. | Maddi olarak bir arabaya gücümüz yetmez.
+w0166 | finanziell | Sie braucht finanzielle Hilfe vom Staat. | Devletten maddi yardıma ihtiyacı var.
+n0004 | der Abfall | Der Abfall kommt in die graue Tonne. | Çöp gri kutuya atılır.
+n0004 | der Abfall | Wir trennen den Abfall jeden Tag. | Çöpü her gün ayırıyoruz.
+n0519 | der Haushalt | Mein Bruder macht den Haushalt allein. | Kardeşim ev işlerini tek başına yapıyor.
+w0584 | zusätzlich | Zusätzlich brauche ich noch einen Stift. | Ayrıca bir kaleme daha ihtiyacım var.
+w0260 | irgendwann | Irgendwann möchte ich in Berlin wohnen. | Bir gün Berlin'de yaşamak istiyorum.
+n0440 | der Gegenstand | Welchen Gegenstand suchst du? | Hangi nesneyi arıyorsun?

@@ -5400,3 +5400,13 @@ Unser Projekt dauert noch drei Monate. | dauern = sürmek; der Monat = ay
 Die Stadt unterstützt das Projekt mit viel Geld. | unterstützen = desteklemek; das Geld = para
 Ich kann mittlerweile ziemlich gut Deutsch sprechen. | ziemlich = oldukça; sprechen = konuşmak
 Mittlerweile ist es schon zehn Uhr. | die Uhr = saat
+Finanziell können wir uns kein Auto leisten. | sich leisten = (maddi olarak) göze alabilmek; das Auto = araba
+Sie braucht finanzielle Hilfe vom Staat. | brauchen = ihtiyacı olmak; die Hilfe = yardım; der Staat = devlet
+Der Abfall kommt in die graue Tonne. | grau = gri; die Tonne = çöp kutusu
+Wir trennen den Abfall jeden Tag. | trennen = ayırmak
+Mein Bruder macht den Haushalt allein. | der Bruder = erkek kardeş; allein = tek başına
+Zusätzlich brauche ich noch einen Stift. | brauchen = ihtiyacı olmak; der Stift = kalem
+Irgendwann möchte ich in Berlin wohnen. | wohnen = oturmak
+Welchen Gegenstand suchst du? | suchen = aramak
+Die Tochter pflegt ihre kranke Mutter. | die Tochter = kız evlat; krank = hasta; die Mutter = anne
+Er hat seinen Vater drei Jahre lang gepflegt. | der Vater = baba; das Jahr = yıl
