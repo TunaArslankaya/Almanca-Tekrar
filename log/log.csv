@@ -7581,3 +7581,32 @@
 2026-12-11 21:02:03;art;x1483:art;der Dozent;Dozent;der;richtig;der Dozent;basamak:A | bicim:artikel | not:a3 | R:0.82 | S:28.6 | sek:1
 2026-12-11 21:02:07;stamm;v571:stamm;verbieten;Meine Eltern haben mir das _____.;verboten;richtig;verboten;basamak:K | bicim:kokSatz | not:k3 | R:0.00 | S:2.3 | kök:verbieten | sek:4
 2026-12-11 21:02:07;tur;akis;Çalış;;;leer;;cevap:3 | doğru:3 | küçük:0 | yanlış:0 | puan:25 | dk:1 | yeni:0 | seviye+:0 | tekrar:3 | ipucusuz:0
+2026-12-12 19:07:30;prod;w0011:prod;allerdings;ancak, gerçi | Ich komme gern mit, _____ erst nach der Arbeit.;allerdings;richtig;allerdings;basamak:B2 | bicim:yaz | not:m4 | R:0.98 | S:5.9 | ısınma | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-12 19:07:45;wort;n0440:wort;der Gegenstand;nesne, eşya;asda;falsch;der Gegenstand;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | kelime yanlış | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-12 19:07:49;wort;n0914:wort;die Politik;siyaset | Gesprochen wird so meist in den Nachrichten und oft zum Beispiel auch in … _____.;die Politik;richtig;die Politik;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.96 | S:3.9 | ısınma | sek:4 | ipucu:2 | ipucu-tür:decumle
+2026-12-12 19:07:56;abr;v413:abr;pflegen;(hastaya) bakmak | Meine Mutter ist sehr krank. Ich muss sie _____.;jümmern;falsch;pflegen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-12 19:08:00;yeni;v413;pflegen;tanıtım;;neu;(hastaya) bakmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-12 19:08:06;wort;x1573:wort;die Demokratie;demokrasi;die Demokratie;richtig;die Demokratie;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:5 | ipucu:2
+2026-12-12 19:08:06;yeni;x1573;die Demokratie;yoklama;die Demokratie;bekannt;demokrasi;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
+2026-12-12 19:08:18;prod;w0166:prod;finanziell;maddi, mali | _____ geht es meinem Neffen jetzt besser.;A;falsch;finanziell;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:9 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-12 19:08:22;yeni;w0166;finanziell;tanıtım;;neu;maddi, mali;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-12 19:08:33;wort;n0519:wort;der Haushalt;"ev işleri; bütçe";die Hausadsa;falsch;der Haushalt;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | kelime yanlış | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-12 19:08:35;ayir;w0037~w0640;ausreichend ~ ausgewogen;yeterli;ausreichend;richtig;ausreichend;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-12 19:08:44;prod;w0584:prod;zusätzlich;ek, ilave | Am Lenker befindet sich _____ eine Klingel, um bei Gefahr auf sich aufmerksam zu machen.;fas;falsch;zusätzlich;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-12 19:08:55;gram;g:wortbildung:92;wortbildung/bar;Deine Handschrift ist kaum ___. Schreib bitte deutlicher!;leselos;falsch;lesbar;tur:akis | tür:luecke | z:1 | sek:7
+2026-12-12 19:09:00;prod;w0500:prod;unterschiedlich;farklı, çeşitli | Mein Bruder und ich sind sehr _____. Er interessiert sich für Mathematik, ich mich für Sprachen.;unterschiedlich;richtig;unterschiedlich;basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:1g | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-12 19:09:13;satz;v117:satz;berichten über;Dafür haben die Mädchen eine Petition gestartet: Mehr als 27.000 Menschen haben bereits unterschrieben, die Zeitung „The Times“ _____.;berichten.;fast;berichtete;basamak:B2 | bicim:bos | not:m2 | R:0.61 | S:1.6 | çekim | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-12 19:09:13;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:67 | dk:2 | yeni:2 | seviye+:0 | tekrar:4 | ipucusuz:4 | gram:0/1 | bildi:1
+2026-12-12 19:09:19;art;n0800:art;das Mittel;ohne ___ Mittel [Akk];der;falsch;das;basamak:A | bicim:artOb | not:a1 | R:0.58 | S:0.0 | hâl:Akk | artikel der → das | sek:3
+2026-12-12 19:09:22;art;n0800;das Mittel;kural kartı;;neu;das Mittel;bicim:kuralKart | kanca | sek:3
+2026-12-12 19:09:26;akt;hatirlat:v167;dienen;hatırlatma kartı;;gosterildi;(birine / bir şeye) hizmet etmek, yaramak;kaynak:vadeli | R:0.76 | sek:4
+2026-12-12 19:09:31;erk;n0405:erk;die Frucht;meyve;die Frucht;richtig;die Frucht;basamak:B1 | bicim:sec | not:m3 | R:0.77 | S:0.6 | şık:n0967/n0449/n0371 | çeldirici:biçim/karışma/karışma | sek:5
+2026-12-12 19:09:43;nsatz;w0260:nsatz;irgendwann;Sind wir uns nicht schon mal _____ begegnet?;irgendwo;falsch;irgendwann;basamak:B2 | bicim:bos | not:m1 | R:0.97 | S:2.2 | düzeltti | farklı | sek:9 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-12 19:09:51;wort;n0004:wort;der Abfall;çöp, atık;d;falsch;der Abfall;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | bilmiyorum
+2026-12-12 19:09:55;yeni;n0004;der Abfall;tanıtım;;neu;çöp, atık;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-12 19:10:00;prod;w0289:prod;kritisch;eleştirel;kritisch;richtig;kritisch;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:5 | ipucu:2
+2026-12-12 19:10:00;yeni;w0289;kritisch;yoklama;kritisch;bekannt;eleştirel;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-12 19:10:16;abr;v205:abr;entscheiden;(bir şeye) karar vermek | Das kann ich nicht allein _____, da muss ich erst fragen.;eignen;fast;entscheiden (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.96 | S:35.2 | eş anlamlı: „entschließen“ yazdın | sek:13 | ipucu:2 | ipucu-tür:trcumle
+2026-12-12 19:10:21;art;n1208:art;das Tempo;In der Großstadt ist mir ___ Tempo manchmal einfach zu hoch. [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.69 | S:0.4 | hâl:Nom/Akk | sek:5
+2026-12-12 19:10:31;gram;g:temporal:172;temporal/sobald-solange;___ ich in Bremen ankomme, schreibe ich dir. (-ır -maz);Wenn;falsch;Sobald;tur:akis | tür:luecke | z:2 | ghost:1 | sek:6
+2026-12-12 19:10:37;nsatz;w0626:nsatz;bedürftig;Die Tafel verteilt Lebensmittel an _____ Menschen.;bedürftige;richtig;bedürftige;basamak:B2 | bicim:bos | not:m4 | R:0.53 | S:1.3 | sek:6 | ipucu:1 | ipucu-düğme:açmadı
