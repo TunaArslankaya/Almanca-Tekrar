@@ -7717,3 +7717,17 @@
 2026-12-13 12:52:49;nsatz;n1197:nsatz;die Technik;Im Bereich _____ gibt es viele offene Stellen.;Technik;richtig;Technik;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:14.4 | zor | sek:9 | ipucu:1
 2026-12-13 12:52:53;prod;w0134:prod;elektrisch;elektrikli;electrisch;richtig;elektrisch;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:3 | ipucu:2
 2026-12-13 12:52:53;yeni;w0134;elektrisch;yoklama;electrisch;bekannt;elektrikli;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-13 12:53:03;abr;v573:abr;verbrauchen;tüketmek;a;falsch;verbrauchen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:7 | ipucu:2 | bilmiyorum
+2026-12-13 12:53:08;yeni;v573;verbrauchen;tanıtım;;neu;tüketmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-13 12:53:15;abr;v129:abr;besorgen;temin etmek, alıp getirmek;absorgen;falsch;besorgen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:11dk | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:53:21;ayir;n1028~n1026;der Schatten ~ der Schaden;gölge;der Schaden;falsch;der Schatten;basamak:B1 | bicim:ayir | not:- | R:- | S:- | sek:2
+2026-12-13 12:53:24;abr;v474:abr;sichern;"güvenceye almak; (dosyayı) kaydetmek";sichern;richtig;sichern (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:10dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:53:41;gram;g:wortbildung:47;wortbildung/bar;Bu su içilebilir mi?;Ist das Wasser trinkbar?;richtig;Ist dieses Wasser trinkbar?;tur:akis | tür:ceviri | z:2 | ghost:2 | sek:17
+2026-12-13 12:53:55;abr;v624:abr;vorkommen;olmak, rastlanmak;werden;fast;vorkommen;basamak:B2 | bicim:yaz | not:m2 | R:0.00 | S:1.3 | ilk:11dk | eş anlamlı: „werden“ yazdın | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:53:59;nsatz;n0126:nsatz;der Bau;Dass sich durch die neue Technologie auch Städte und Landschaften verändern können, zeigt sich am _____ neuer Rechenzentren.;der Bau;richtig;Bau;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:14.4 | zor | sek:4 | ipucu:1
+2026-12-13 12:54:04;art;n0746:art;die Luft;Öffne bitte das Fenster, hier im Zimmer ist ___ Luft ganz schlecht. [Nom/Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.85 | S:8.6 | hâl:Nom/Akk | sek:5
+2026-12-13 12:54:04;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:101 | dk:2 | yeni:1 | seviye+:2 | tekrar:6 | ipucusuz:3 | gram:1/1 | bildi:1
+2026-12-13 12:54:34;art;n0570:art;die Intelligenz;Intelligenz;die;richtig;die Intelligenz;basamak:A | bicim:artikel | not:a3 | R:0.85 | S:11.8 | sek:2
+2026-12-13 12:54:42;abr;v691:abr;herausfinden;bulup çıkarmak, öğrenmek;verursachen;falsch;herausfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.80 | S:0.2 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:54:42;leech;v691;herausfinden;bulup çıkarmak, öğrenmek;;takiliyor;;günler:2026-12-08,2026-12-11,2026-12-13
+2026-12-13 12:54:56;nsatz;n0450:nsatz;die Generation;„GTA VI“ bricht alle Rekorde und wird von Menschen aller _____ gespielt.;Generation;fast;Generationen;basamak:B3 | bicim:bos | not:m2 | R:0.90 | S:14.4 | zor | çekim | sek:5 | ipucu:1
