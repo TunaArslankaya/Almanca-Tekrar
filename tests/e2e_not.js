@@ -292,8 +292,20 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   await p.click('[data-ayar="otogecis"] button[data-val="3500"]'); await p.waitForTimeout(100);
   ok((await p.evaluate(() => window.__tekrar.S.einst.otoGecis)) === 3500, 'ayar', '3,5 sn kaydedilmedi');
 
+  // 13.12 cinsiyetsiz "onun / ona / o" (Tuna: "o Almancada 3 farklı şey oluyor"): öbür cinsiyetli biçim de doğru, soruda not var
+  {
+    const r = await p.evaluate(() => {
+      const T = window.__tekrar, N = T._not, bul = tr => { for (const l of Object.values(window.NSAETZE)) for (const x of l) if (x.tr === tr) return x; return null; };
+      const art = bul('Onun tavırları hoşuma gitmiyor.'), kar = { de: 'Wenn ich mich nicht irre, ist er Lehrer.', tr: 'Yanılmıyorsam, o öğretmen.', alts: [] };   // quellen/kaliplar.txt (v331)
+      return { art: art && [N.cumleKabul(art, 'Ihre Art gefällt mir nicht.'), N.cumleKabul(art, 'Seine Art gefällt mir nicht.'), N.cumleKabul(art, 'Ihr Art gefällt mir nicht.'), /erkek de olur kadın da/.test(N.cinsNotHTML(art))],
+        kar: kar && [N.cumleKabul(kar, 'Wenn ich mich nicht irre, ist sie Lehrer.'), N.cinsNotHTML(kar)] };
+    });
+    ok(r.art && r.art.join(',') === 'richtig,richtig,fast,true', 'cins', 'onun → Ihre / Seine doğru, ek hatası (Ihr Art) küçük hata, soruda not: ' + JSON.stringify(r.art));
+    ok(r.kar && r.kar[0] !== 'richtig' && r.kar[1] === '', 'cins', 'yüklem kişi isminde (er ist Lehrer) "sie ist Lehrer" doğru sayılmamalı, not olmamalı: ' + JSON.stringify(r.kar));
+  }
+
   ok(!p.hatalar.length, 'sayfa', 'sayfa hatası: ' + p.hatalar.join(' | '));
   await b.close();
   if (fehler.length) { console.log('e2e_not: ' + fehler.length + ' hata\n' + fehler.join('\n')); process.exit(1); }
-  console.log('e2e_not: geçti (artOb, uPruef, isim, kök, fiil, boşluk, cümle itirazı, metin, kendiliğinden geçiş, ayar)');
+  console.log('e2e_not: geçti (artOb, uPruef, isim, kök, fiil, boşluk, cümle itirazı, metin, kendiliğinden geçiş, ayar, cinsiyetsiz onun)');
 })();

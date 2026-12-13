@@ -833,6 +833,29 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(Gr.girisBekleyen(saat).map(x => x.id).includes('konnektoren-b2'), true, 'B2: giriş bekleyen B2 konusu yine görünür');
 }
 
+// 13.12 cinsAlts (Tuna: "Onun iddiası doğru değil … o Almancada 3 farklı şey oluyor"): Türkçede cinsiyetsiz o / onun / ona / onu
+{
+  const gn = w => ({ Pass: 'der', Mann: 'der', Handtasche: 'die', Behauptung: 'die', Talent: 'das', Bruder: 'der', Respekt: 'der', Apfel: 'der', Buch: 'das', Studenten: 'pl', Jacken: 'pl', Lehrer: 'der', Experte: 'der' })[w] || null;
+  const CA = (de, tr) => G.cinsAlts(de, tr, { genus: gn }).join(' | ');
+  eq(CA('Seine Behauptung stimmt nicht.', 'Onun iddiası doğru değil.'), 'Ihre Behauptung stimmt nicht.', 'cins: onun → sein ↔ ihr');
+  eq(CA('Ich habe mich lange mit ihr unterhalten.', 'Onunla uzun süre sohbet ettim.'), 'Ich habe mich lange mit ihm unterhalten.', 'cins: ihr (-e hâli) → ihm');
+  eq(CA('Du solltest ihr mehr Respekt entgegenbringen.', 'Ona daha fazla saygı göstermelisin.'), 'Du solltest ihm mehr Respekt entgegenbringen.', 'cins: ihr + mehr (sıfat değil) → ihm');
+  eq(CA('Sie möchte ihr erstes Buch veröffentlichen.', 'O ilk kitabını yayımlamak istiyor.'), 'Er möchte sein erstes Buch veröffentlichen.', 'cins: Sie + 3. tekil fiil, ihr + sıfat + isim → sein');
+  eq(CA('Er will glücklich sein.', 'O mutlu olmak istiyor.'), 'Sie will glücklich sein.', 'cins: fiil "sein" değişmez');
+  eq(CA('Ich habe sie gestern gesehen.', 'Onu dün gördüm.'), 'Ich habe ihn gestern gesehen.', 'cins: Türkçe -i hâli (onu) → ihn');
+  eq(CA('Sie arbeitet, weil sie Geld braucht.', 'O çalışıyor çünkü paraya ihtiyacı var.'), 'Er arbeitet, weil er Geld braucht.', 'cins: yan cümle bağlacından sonra yalın');
+  eq(CA('Sie hätten ihn vorher um Erlaubnis bitten müssen.', 'Ondan önceden izin istemeniz gerekirdi.'), 'Sie hätten sie vorher um Erlaubnis bitten müssen.', 'cins: kibar Sie dokunulmaz');
+  eq(CA('Er hat sein Versprechen nicht erfüllt.', 'O (erkek) sözünü yerine getirmedi.'), '', 'cins: (erkek) yazıyorsa yok');
+  eq(CA('Mein Mann ist nicht da. Soll ich ihm etwas ausrichten?', 'Kocam burada değil. Ona bir şey iletmemi ister misiniz?'), '', 'cins: cinsiyetli akraba sözcüğü (kocam) varsa yok');
+  eq(CA('Wo ist mein Pass? Ich hatte ihn in die Handtasche gesteckt.', 'Pasaportum nerede? Onu el çantasına koymuştum.'), '', 'cins: önünde aynı cinsten isim (Pass … ihn) varsa yok');
+  eq(CA("Eva kann nichts dafür. Mach ihr keine Vorwürfe.", "Eva'nın bunda suçu yok. Onu suçlama."), '', 'cins: özel ad (Eva) varsa yok');
+  eq(CA('Ihr Handy ist kaputt? Wir schicken es zurück.', 'Telefonunuz mu bozuk? Onu geri gönderiyoruz.'), '', 'cins: cümle başı kibar Ihr (onun yok) dokunulmaz');
+  eq(CA('Im Hörsaal ist es so kalt, dass viele Studenten ihre Jacken anlassen.', 'Amfi o kadar soğuk ki birçok öğrenci ceketini çıkarmıyor.'), '', 'cins: "o kadar" zamir değil; çoğul öncül');
+  eq(CA('Wenn ich mich nicht irre, ist er Lehrer.', 'Yanılmıyorsam, o öğretmen.'), '', 'cins: yüklem kişi ismi (Lehrer → Lehrerin) varsa yok');
+  eq(CA('Sie ist eine Gegnerin von Tierversuchen.', 'O, hayvan deneylerinin karşıtı.'), '', 'cins: yüklem -in ismi (Gegnerin) varsa yok');
+  eq(CA('Ich habe sie gestern gesehen.', 'Onları dün gördüm.'), '', 'cins: onlar (çoğul) yok');
+}
+
 // FSRS
 let c = FSRS.review({}, 3, 0);
 eq(Math.round(c.S * 100) / 100, 2.31, 'S0 good');

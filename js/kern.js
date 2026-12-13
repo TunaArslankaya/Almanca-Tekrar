@@ -229,7 +229,11 @@
   // ILK.MS sonra (S.einst.ilkSoru === 'yarin' ise aynı gün hiç), yoksa ertesi gün; ipucusuz (yaz0 / bos0'da harf ipucu düğmede).
   // Tanıtımdan ILK.GUN günden fazla geçtiyse kelime yeniden tanıtılır (yeniSira: yarım). "Biliyorum" denen kelime (it.iddia) en erken
   // ertesi gün ön testle sorulur (kartı gördüğü gün sormak ölçmez); süresi dolmaz.
-  const ILK = { MS: 10 * 60e3, TUR: 4, GUN: 3, GOSTERIM_SAAT: 4 };
+  // 13.12 (Tuna: "gösterdiğin kelimeyi yalnız ertesi gün ya da akşam sormak ters tepmiş olabilir"): ILK.MS 10 → 3 dk. 6–12.12 log:
+  // Tuna'nın oturumları kısa (tur ~2 dk, oturum çoğu 2–5 tur), 10 dk kuralıyla tanıtılan 36 kelimenin 13'ü aynı gün hiç sorulmadı ve ertesi
+  // günkü ilk (ipucusuz) cevapları %15 doğru (+%23 küçük) çıktı; aynı gün bir kez hatırlananlar ertesi gün yazmada %67 doğru (+%25 küçük).
+  // Sonraki turda ≥ 3 dk kuralı kelimelerin ~%90'ına aynı gün hatırlama verir (≥ 10 dk: %58); yine aynı turda değil (arada ~15 cevap).
+  const ILK = { MS: 3 * 60e3, TUR: 4, GUN: 3, GOSTERIM_SAAT: 4 };
   const gosterimYakin = (it, t) => !!(it && it.tanit && gun4(it.tanit) === gun4(t) && t - it.tanit < ILK.GOSTERIM_SAAT * SAAT);
   // tanıtılmış, anlam hafızası henüz yok: ilk sorusunu bekliyor (yeni sıraya / yarıma girmez)
   const ilkAcik = (it, t) => !!(it && it.tanit && !(it.m && it.m.S) && !askidaMi(it) && !a1Mi(it)

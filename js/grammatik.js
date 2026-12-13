@@ -1563,8 +1563,101 @@
     return { urteil, tags: tl, enYakin: r.h, skor: r.skor, diff: r.it.map(x => ({ t: x.t, w: x.w, d: x.d })) };
   }
 
+  // ---------- 13.12: Türkçede cinsiyetsiz 3. tekil şahıs (o / onun / ona / onu …) → er ↔ sie, ihn ↔ sie, ihm ↔ ihr, sein- ↔ ihr- ----------
+  // Tuna: "Onun iddiası doğru değil … o Almancada 3 farklı şey oluyor". Türkçe cümle kişinin cinsiyetini söylemiyorsa asıl Almanca cümlenin
+  // öbür cinsiyetli biçimi de doğrudur. Üretilmez: Türkçede (erkek) / (kadın), cinsiyetli akrabalık / kişi sözcüğü (kocam, annesi, adam …),
+  // özel ad (büyük harfle başlayan, cümle başı olmayan sözcük), "onlar"; Almancada zamirin önünde aynı cinsten isim (olası öncül: "mein Pass …
+  // ihn", opts.genus) ya da durumu (yalın / -i hâli) kestirilemeyen "sie". Kibar "Sie" (cümle içinde büyük harf) dokunulmaz.
+  // cinsAlts(de, tr, { genus: kelime → 'der' | 'die' | 'das' | null }) → [başka cinsiyetli cümle, …] (0–2 öğe)
+  const TR_O = /(^|[^a-zçğıöşü])(o|onun|ona|onu|ondan|onda|onunla|onsuz|onunki)(?=[^a-zçğıöşü]|$)/i;
+  const TR_CINS = /\((erkek|kadın|kız)\)|\b(koca\w*|karı(sı|m|n)\w*|erkek\w*|kadın\w*|kız\w*|oğ(ul|lu|lum|lun)\w*|anne\w*|baba\w*|abla\w*|ağabey\w*|abi\w*|amca\w*|dayı\w*|teyze\w*|hala\w*|dede\w*|nine\w*|bay\b|bayan\w*|hanım\w*|bey\b|beyi\w*|adam\w*|gelin\w*|damat\w*|enişte\w*|yenge\w*)/i;
+  const POSS_M = { sein: 'ihr', seine: 'ihre', seinen: 'ihren', seinem: 'ihrem', seiner: 'ihrer', seines: 'ihres' };
+  const POSS_F = { ihr: 'sein', ihre: 'seine', ihren: 'seinen', ihrem: 'seinem', ihrer: 'seiner', ihres: 'seines' };
+  const DET_STOP = new Set(['ein', 'eine', 'einen', 'einem', 'einer', 'eines', 'der', 'die', 'das', 'den', 'dem', 'des', 'kein', 'keine', 'keinen', 'keinem', 'keiner',
+    'diese', 'diesen', 'diesem', 'dieser', 'dieses', 'jede', 'jeden', 'jedem', 'jeder', 'jedes', 'alle', 'allen', 'viele', 'vielen', 'wenige', 'andere', 'anderen',
+    'heute', 'gerne', 'lange', 'bitte', 'wieder', 'immer', 'aber', 'oder', 'später', 'früher', 'lieber', 'besser', 'weiter', 'sicher', 'morgen', 'oben', 'unten',
+    'eben', 'gegen', 'ohne', 'unter', 'hinter', 'über', 'oft', 'mehr', 'sehr', 'schon', 'noch', 'gestern', 'damals', 'selten', 'manchmal', 'eigentlich', 'wirklich']);
+  // yan cümle bağlacından sonraki "sie" yalın (özne: weil sie Geld braucht); und / aber / oder / denn / sondern'dan sonra fiile bakılır
+  const CINS_KONJ = new Set(['weil', 'dass', 'ob', 'wenn', 'als', 'nachdem', 'bevor', 'obwohl', 'während', 'damit', 'bis', 'seit', 'seitdem', 'sobald', 'falls', 'wie', 'wo', 'warum', 'wann']);
+  const AKK_PREP = new Set(['für', 'gegen', 'ohne', 'um', 'durch']);
+  const VERB3 = new Set(['ist', 'war', 'kann', 'muss', 'will', 'soll', 'darf', 'mag', 'weiß', 'wird']);
+  const verb3sg = w => !!w && (VERB3.has(w) || (/t$/.test(w) && !/^(nicht|seit|jetzt|oft|bereit|gut|weit|zuerst|erst|selbst|sonst|meist|fast|halt)$/.test(w)) || (/[^n]e$/.test(w) && /^(hatte|hätte|wollte|würde|könnte|müsste|sollte|möchte|durfte|konnte|musste|wäre|ging|kam)$/.test(w)));
+  function cinsAlts(de, tr, opts) {
+    opts = opts || {};
+    // "o kadar / o zaman / o yüzden …" zamir değil (işaret / bağlaç)
+    const t = String(tr || '').replace(/(^|[^a-zçğıöşü])o\s+(kadar|zaman|yüzden|halde|sırada|anda|an|gün|günden|akşam|sabah|gece|saatte|sırada)(?=[^a-zçğıöşü]|$)/gi, '$1');
+    if (!de || !TR_O.test(t) || /\bonlar/i.test(t) || TR_CINS.test(t)) return [];
+    // Türkçedeki büyük harfli sözcük (ekini atınca) Almancada da geçiyorsa kişi / yer adıdır (Eva'nın … ihr, Rico … er): öncül olabilir
+    if ((t.match(/[A-ZÇĞİÖŞÜ][A-Za-zçğıöşü]+(?=')/g) || []).length || (t.match(/[A-ZÇĞİÖŞÜ][a-zçğıöşü]+/g) || []).some(w => new RegExp('\\b' + w + '\\b').test(de))) return [];
+    // özel ad: cümle başı olmayan, büyük harfle başlayan Türkçe sözcük (Alexander, Anna'ya, Berlin'de: ad zamirin öncülü olabilir)
+    const trK = t.match(/[A-Za-zÇĞİÖŞÜçğıöşü']+|[^A-Za-zÇĞİÖŞÜçğıöşü']+/g) || [];
+    for (let i = 0, onceSon = true; i < trK.length; i++) {
+      const x = trK[i];
+      if (!/^[A-Za-zÇĞİÖŞÜçğıöşü]/.test(x)) { if (/[.!?:…]/.test(x)) onceSon = true; continue; }
+      if (!onceSon && /^[A-ZÇĞİÖŞÜ]/.test(x)) return [];
+      onceSon = false;
+    }
+    // Türkçenin hâli: yalnız "onu" (-i hâli) varsa belirsiz "sie" → ihn; yalnız yalın "o" varsa → er
+    const trAkk = /(^|[^a-zçğıöşü])onu(?=[^a-zçğıöşü]|$)/i.test(t), trNom = /(^|[^a-zçğıöşü])o(?=[^a-zçğıöşü]|$)/i.test(t), trGen = /(^|[^a-zçğıöşü])onun(?=[^a-zçğıöşü]|$)/i.test(t);
+    const parca = String(de).match(/[A-Za-zÄÖÜäöüß]+|[^A-Za-zÄÖÜäöüß]+/g) || [];
+    const kel = [];   // { i: parca sırası, w }
+    parca.forEach((p, i) => { if (/^[A-Za-zÄÖÜäöüß]/.test(p)) kel.push({ i, w: p }); });
+    const basMi = k => { if (k === 0) return true; const ara = parca.slice(kel[k - 1].i + 1, kel[k].i).join(''); return /[.!?:]/.test(ara); };
+    const virgulMu = k => k > 0 && /[,;–-]/.test(parca.slice(kel[k - 1].i + 1, kel[k].i).join(''));
+    const sifatMi = w => /^[a-zäöüß]{3,}(e|en|er|es|em)$/.test(w) && !DET_STOP.has(w);
+    const isimArdi = k => { const a = kel[k + 1], b = kel[k + 2]; if (!a || /[.,!?;:]/.test(parca.slice(kel[k].i + 1, a.i).join(''))) return false;
+      return /^[A-ZÄÖÜ]/.test(a.w) || (sifatMi(a.w) && !!b && /^[A-ZÄÖÜ]/.test(b.w)); };
+    const genus = w => { try { return opts.genus ? opts.genus(w) : null; } catch (e) { return null; } };
+    // öncül: zamirden önce aynı cinsten (ya da sie / ihr için çoğul) isim; çoğul niceleyici (viele Studenten … ihre Jacken)
+    const oncul = (k, cins) => kel.slice(0, k).some((x, j) => (/^[A-ZÄÖÜ]/.test(x.w) && !basMi(j) && (genus(x.w) === cins || (cins === 'die' && genus(x.w) === 'pl')))
+      || (cins === 'die' && /^(viele|alle|beide|mehrere|einige|manche)$/i.test(x.w)));
+    // yüklem kişi ismi (er ist Lehrer / Experte; sie ist eine Gegnerin): cinsiyete göre değişir, bu yön yok
+    const PERS_EK = /(er|e|ent|ant|ist|or|ling|eur|at|loge|graf|soph|ier)$/;
+    const yuklem = cins => kel.some((x, k) => {
+      if (!/^(ist|war|wird|wurde|bin|bist|sei|wäre|bleibt|blieb)$/.test(x.w)) return false;
+      for (let j = k + 1; j < Math.min(kel.length, k + 5); j++) { const w = kel[j].w; if (/^[A-ZÄÖÜ]/.test(w)) {
+        if (cins === 'der') return genus(w) === 'der' && (PERS_EK.test(w) || genus(w + 'in') === 'die' || genus(w.replace(/e$/, '') + 'in') === 'die');
+        return /in$/.test(w) && genus(w) !== 'der' && genus(w) !== 'das'; } }   // Lehrerin, Gegnerin, Verliererin (sözlükte olmasa da)
+      return false; });
+    const buyut = (yeni, eski) => /^[A-ZÄÖÜ]/.test(eski) ? yeni[0].toUpperCase() + yeni.slice(1) : yeni;
+    const uret = yon => {
+      if (yuklem(yon === 'm' ? 'der' : 'die')) return null;
+      const out = parca.slice(); let n = 0;
+      for (let k = 0; k < kel.length; k++) {
+        const w = kel[k].w, l = w.toLowerCase(), bas = basMi(k);
+        let y = null;
+        if (yon === 'm') {
+          if (l === 'er' && (bas || w === 'er')) y = 'sie';
+          else if (l === 'ihn' && w === 'ihn') y = 'sie';
+          else if (l === 'ihm' && w === 'ihm') y = 'ihr';
+          else if (POSS_M[l] && (l !== 'sein' || isimArdi(k)) && (bas || w === l)) y = POSS_M[l];
+          if (y && oncul(k, 'der')) return null;
+        } else {
+          if (l === 'sie') {
+            if (w === 'Sie' && !bas) return null;   // kibar Sie
+            const onceki = k > 0 ? kel[k - 1].w.toLowerCase() : '';
+            if (bas) { if (!verb3sg((kel[k + 1] || {}).w)) return null; y = 'er'; }
+            else if (CINS_KONJ.has(onceki)) y = 'er';
+            else if (virgulMu(k) || /^(und|aber|oder|denn|sondern)$/.test(onceki)) y = verb3sg((kel[k + 1] || {}).w) ? 'er' : null;
+            else if (AKK_PREP.has(onceki)) y = 'ihn';
+            else if (trAkk && !trNom) y = 'ihn';
+            else if (trNom && !trAkk && verb3sg((kel[k + 1] || {}).w)) y = 'er';
+            if (!y) return null;   // yalın mı -i hâli mi kestirilemedi: bu yön yok
+          } else if (POSS_F[l] && (bas || w === l)) {
+            if (w !== l && !trGen) return null;   // cümle başı Ihr / Ihre: kibar "sizin" olabilir (Telefonunuz … Ihr Handy); Türkçede "onun" yoksa yok
+            if (l === 'ihr') y = isimArdi(k) ? 'sein' : 'ihm'; else y = POSS_F[l];
+          }
+          if (y && oncul(k, 'die')) return null;
+        }
+        if (y) { out[kel[k].i] = buyut(y, w); n++; }
+      }
+      return n ? out.join('') : null;
+    };
+    return ['m', 'f'].map(uret).filter((x, i, a) => x && x !== de && a.indexOf(x) === i);
+  }
+
   const api = {
-    PERS, NAMEN, MODAL, IRR, praesens, praesensForms, praeteritumForms, regular, stemOf, cumleKontrol,
+    PERS, NAMEN, MODAL, IRR, praesens, praesensForms, praeteritumForms, regular, stemOf, cumleKontrol, cinsAlts,
     np, pluralForm, umlaut, withPrep, woWort, bauen, uebung, luecke, pruefen, lexSetzen, norm, diff, toks, yakin, bosPruef,
     kelimeSinifi, veriSetzen, kisiCekimi, EK_LEX, karisma, yazimUzak, aileAyni, artUyar, fiilBicimiMi,
     objMuster, KASUS_TR, POSS_TR, PREP_CASE, rahmenAufloesen, ndekAufgabe, reflAufgabe, imperativDu, NUR_3, REFL_AUS,

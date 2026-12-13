@@ -645,3 +645,11 @@ Son incelenen log satırı: 2026-12-11 21:02:07
 - Sistem hatası: v205 „eignen“ eş anlamlı sayılmış; eignen başka fiil, düzeltmede belirtildi. İtiraz yok, leech yok, lesen-wort / cumle / ceviri satırı yok. Yoklamada bilip sonra yanlış: yok.
 - Yeni: wort_saetze 8 + saetze 2 + glossen 10 (yanlış yapılan kelimeler; DW sözlüğünden yeni kelime seçilmedi).
 Son incelenen log satırı: 2026-12-12 19:10:37
+
+**2026-12-13 (Tuna: "gösterdiğin kelimeyi yalnız ertesi gün ya da akşam sormak ters tepmiş olabilir")**
+- 6–12.12 log (yeni akış, 40 tanıtım): ilk hatırlama karttan 10–14 dk sonra %50 doğru + %21 küçük, aynı akşam %50 doğru; aynı gün hiç sorulmayıp ertesi gün sorulan 13 kelimede %15 doğru + %23 küçük (çoğu "asda", "fas" gibi boş cevap). Aynı gün bir kez hatırlanan kelimeler ertesi gün yazmada %67 doğru + %25 küçük (eski akışın "4–8 soru sonra" sorusundan sonra %53). Sebep: tur ~2 dk, oturum çoğu 2–5 tur; 10 dk kuralı kelimelerin ancak %58'ine aynı gün yetişiyordu.
+- Değişiklik: ilk hatırlama "sonraki turda, karttan ≥ 3 dk sonra" (`Kern.ILK.MS` 10 → 3 dk; yine aynı turda değil, arada ~15 cevap; kelimelerin ~%90'ına aynı gün yetişir). O cevap yine geçici (kanıt sayılmaz), asıl not ertesi gün. Ayarlar: "Sonraki turda" / "Yarın".
+- Sim: ölçülen ertesi gün olasılıkları (ilkYarin 0,25, gosYarin 0,70) ve oturum yapısı (`OT=n`) eklendi.
+- Not: harf ipucu düğmesi 4.12'den beri 223 soruda hiç açılmadı; 3. soru (karttan ~3 gün sonra) hâlâ ~%35 doğru — sıradaki bakılacak yer.
+- "Onun iddiası doğru değil" (Tuna: "o Almancada 3 farklı şey oluyor"): Türkçe "o / onun / ona / onu" cinsiyetsiz; tam cümlede öbür cinsiyetli biçim de doğru sayılıyor (sein ↔ ihr, er ↔ sie, ihm ↔ ihr, ihn ↔ sie), soruda „onun“: erkek de olur kadın da notu. Türkçe ya da Almanca cümle cinsiyeti belli ediyorsa (kocam, (erkek), özel ad, öncül isim, Lehrer / Gegnerin) üretilmez. Kaynaklarda 59 cümle etkilendi.
+Son incelenen log satırı: 2026-12-12 19:10:37 (değişmedi; bu not uygulama değişikliği).

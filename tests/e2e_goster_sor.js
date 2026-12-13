@@ -1,6 +1,6 @@
 // "Göster → sor" kuralı (5.12, Tuna: "kelimeyi veriyor, hemen sonra soruyor; bunun ezberle ne alakası var"). Kullanım: node tests/e2e_goster_sor.js
 // Ekranda gösterilen şey (tanıtım kartı, hatırlatma kartı, sonuç panelindeki doğru cevap, artikel kural kartı) aynı turda sorulmaz.
-// 1) boş durum: tanıtılan kelime o turda ve 10 dk dolmadan başlayan turda sorulmaz; 11 dk sonra başka turda "ilk hatırlama" (log ilk:<N>dk,
+// 1) boş durum: tanıtılan kelime o turda ve 3 dk dolmadan başlayan turda sorulmaz (13.12; önce 10 dk); 4 dk sonra başka turda "ilk hatırlama" (log ilk:<N>dk,
 //    geçici hafıza: gos, pk 0, vade en geç yarın); yanlış cevap aynı turda yeniden sorulmaz; ertesi gün gerçek ilk cevap (gos kalkar)
 // 2) Ayarlar "Yeni kelimenin ilk sorusu: Yarın" (S.einst.ilkSoru = 'yarin'): aynı gün hiç sorulmaz, ertesi gün sorulur
 // 3) hatırlatma kartı (zayıf çekirdek): kart tek başına; öğe o gün sorulmaz, ertesi gün kartsız sorulur; log akt;hatirlat:<öğe>
@@ -44,20 +44,20 @@ const loglar = (p, f) => p.evaluate(f => window.__tekrar.S.log.filter(e => new R
     const m1 = await Promise.all(tanit1.map(id => oge(p, id)));
     ok(m1.every(x => x.tanit && !x.S), '[1] tanıtılan kelimede tur sonunda hafıza var (aynı turda cevap yazılmış): ' + JSON.stringify(m1));
     ok(!(await loglar(p, 'tekrar:1| ikinci( |$)')).length, '[1] log\'da eski tekrar:1 / ikinci etiketi var');
-    // hemen ikinci tur (10 dk dolmadı): ilk tur kelimeleri sorulmaz
+    // hemen ikinci tur (3 dk dolmadı): ilk tur kelimeleri sorulmaz
     await basla(p);
     const t2 = await tur(p, s => s.yoklama ? 0 : 1);
     const erken = t2.filter(o => o.tur !== 'tanit' && tanit1.includes(o.id));
-    ok(!erken.length, '[1] 10 dk dolmadan başlayan turda ilk hatırlama geldi: ' + JSON.stringify(erken));
+    ok(!erken.length, '[1] 3 dk dolmadan başlayan turda ilk hatırlama geldi: ' + JSON.stringify(erken));
     ok(!ihlaller(t2).length, '[1] ikinci turda tanıtılan kelime aynı turda soruldu: ' + ihlaller(t2).join(', '));
     const tanit2 = [...new Set(t2.filter(o => o.tur === 'tanit').map(o => o.id))];
-    // 11 dk sonra üçüncü tur: ilk hatırlamalar (neden 'ilk'); ilkini yanlış cevaplar → aynı turda yeniden sorulmaz
-    await p.evaluate(() => window.__tekrar.saat(11 * 60000));
+    // 4 dk sonra üçüncü tur: ilk hatırlamalar (neden 'ilk'); ilkini yanlış cevaplar → aynı turda yeniden sorulmaz
+    await p.evaluate(() => window.__tekrar.saat(4 * 60000));
     await basla(p);
     let yanlisId = null;
     const t3 = await tur(p, s => { if (s.yoklama) return 0; if (s.neden === 'ilk' && !yanlisId) { yanlisId = s.id; return 0; } return 1; });
     const ilk3 = t3.filter(o => o.neden === 'ilk');
-    ok(ilk3.length >= 1, '[1] 11 dk sonraki turda ilk hatırlama gelmedi: ' + JSON.stringify(t3.map(o => o.tur + (o.neden ? ':' + o.neden : ''))));
+    ok(ilk3.length >= 1, '[1] 4 dk sonraki turda ilk hatırlama gelmedi: ' + JSON.stringify(t3.map(o => o.tur + (o.neden ? ':' + o.neden : ''))));
     ok(ilk3.every(o => tanit1.concat(tanit2).includes(o.id)), '[1] ilk hatırlama önceki turlarda tanıtılmamış öğede: ' + JSON.stringify(ilk3));
     ok(!ihlaller(t3).length, '[1] üçüncü turda tanıtılan kelime aynı turda soruldu: ' + ihlaller(t3).join(', '));
     ok(new Set(ilk3.map(o => o.id)).size === ilk3.length, '[1] aynı kelimenin ilk hatırlaması turda iki kez: ' + JSON.stringify(ilk3.map(o => o.id)));
@@ -108,10 +108,18 @@ const loglar = (p, f) => p.evaluate(f => window.__tekrar.S.log.filter(e => new R
     Object.values(z.items || {}).forEach(it => { ileri(it.m); ileri(it.art); delete it.rtGun; delete it.rtT; });
     Object.values(z.kok || {}).forEach(ileri); Object.values(z.pakete || {}).forEach(pk => ileri(pk.m));
     const hedef = Object.keys(z.items).find(id => /^n/.test(id) && z.items[id].m && z.items[id].m.S && !z.items[id].askida && !z.items[id].m.emk);
+    // tek zayıf çekirdek: öbür öğeler takılan / çekirdek olmasın (13.12: gerçek kayıttaki takılan v654 turun tek kart hakkını önce alıyordu);
+    // bugün hiçbir şey cevaplanmamış / tanıtılmamış olsun (gerçek kayıtta bugünün cevabı hedefin karışan çiftini "bugün soruldu" yapıyordu)
+    Object.entries(z.items).forEach(([id, it]) => { if (id !== hedef && it.m && it.m.S) Object.assign(it.m, { lapses: Math.min(it.m.lapses || 0, 1), lz: [], D: Math.min(it.m.D || 5, 7), lastG: 3 });
+      if (it.m) it.m.gun = '2026-01-01'; if (it.art) it.art.gun = '2026-01-01'; if (id !== hedef) { if (it.m && it.m.last) it.m.last = simdi - 0.5 * D.DAY; if (it.art && it.art.last) it.art.last = simdi - 0.5 * D.DAY; } if (it.tanit && simdi - it.tanit < 2 * D.DAY) it.tanit = simdi - 5 * D.DAY; delete it.iddia; });
+    // 13.12: açılışta vade sınırı (bm aralığı: son cevap + 7 / 14 g) eski cevaplı öğeleri yine vadeli yapıyordu (gerçek kayıtta 42, R 0,5–0,75):
+    // öbür öğelerin son cevabı yarım gün önce (yukarıda), tek vadeli hedef
     Object.assign(z.items[hedef].m, { S: 3, D: 9.2, last: simdi - 10 * D.DAY, due: simdi - 3 * D.DAY, lapses: 1, lz: [], lastG: 3, bm: 1, pk: 0, gun: '2026-01-01' });
     delete z.items[hedef].m.emk; delete z.items[hedef].m.tkD;
     const p = await D.sayfa(b, { mobil: false, zustand: JSON.stringify(z) });
     await p.waitForTimeout(400);
+    // günün ilk 3 cevabı ısınma (R'si en yüksek, kart yok): bugün başka cihazda 5 cevap verilmiş say (13.12: gerçek kayıtta bugün 2 cevap vardı)
+    await p.evaluate(() => { const T = window.__tekrar, g = T.Kern.gun4(Date.now()); T.S.tageC = T.S.tageC || {}; T.S.tageC[g] = Object.assign({}, T.S.tageC[g], { e2e: { n: 5 } }); T.S.tage[g] = Object.assign({}, T.S.tage[g], { n: ((T.S.tage[g] || {}).n || 0) + 5 }); });
     await basla(p);
     const t1 = await tur(p);
     const k = t1.findIndex(o => o.hatirlat && o.id === hedef);
@@ -290,6 +298,6 @@ const loglar = (p, f) => p.evaluate(f => window.__tekrar.S.log.filter(e => new R
   }
 
   await b.close();
-  console.log(hata ? `e2e_goster_sor: ${hata} hata` : 'e2e_goster_sor: geçti (tanıtım → aynı turda soru yok, ilk hatırlama ≥ 10 dk / başka tur, yanlışta yeniden sorma yok, "Yarın" ayarı, hatırlatma kartı, kural kartı cevaptan sonra, Zayıflar, artikel mini seti, "Biliyorum" ön test sınırı, yeniden tanıtım = yarım)');
+  console.log(hata ? `e2e_goster_sor: ${hata} hata` : 'e2e_goster_sor: geçti (tanıtım → aynı turda soru yok, ilk hatırlama ≥ 3 dk / başka tur, yanlışta yeniden sorma yok, "Yarın" ayarı, hatırlatma kartı, kural kartı cevaptan sonra, Zayıflar, artikel mini seti, "Biliyorum" ön test sınırı, yeniden tanıtım = yarım)');
   process.exit(hata ? 1 : 0);
 })();

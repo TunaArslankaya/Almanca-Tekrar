@@ -146,6 +146,8 @@
   const yakin = (w, d) => { const a = fold(w), b = fold(d); return a === b || (b.length >= 4 && lev(a, b) === 1 && a.slice(-2) === b.slice(-2)); };
   // hedef biçimin her parçası cevapta var mı (büyük/küçük ve umlaut yazımı fark etmez)
   const hedefVar = (giris, hedef) => { if (!hedef) return true; const u = new Set(String(giris).split(/\s+/).map(x => fold(kelimeTemiz(x)))); return String(hedef).split(/\s+/).every(h => u.has(fold(kelimeTemiz(h)))); };
+  // kabul edilen cümleler: asıl + alternatifler + (13.12) Türkçede cinsiyetsiz o / onun / ona → öbür cinsiyetli biçim (app.js cinsEk)
+  const hedefleri = x => { const b = [x.de].concat(x.alts || []); let ek = []; try { ek = api.cinsEk ? api.cinsEk(b, x.tr) : []; } catch (e) { ek = []; } return b.concat(ek); };
   function kontrol(giris, hedefler, opts) {
     const G = api.G || root.G;
     if (G && typeof G.cumleKontrol === 'function') {
@@ -383,7 +385,7 @@
   const yazKutu = (rows, ph, deger) => `<div class="yaz-kutu ca-yaz"><textarea id="cevap" rows="${rows}" enterkeyhint="send" spellcheck="false" autocapitalize="sentences" autocomplete="off" lang="de" placeholder="${esc(ph)}" aria-label="Cevap">${esc(deger || '')}</textarea>${api.umlaut}</div>`;
   function renderCevir(g, ust) {
     const hedefHTML = `${api.deItemHTML(g.id)} <span class="soluk">= ${esc(kurz(api.trOf(g.id)))}</span>`;
-    let yardim = ''; try { yardim = api.hilfe(g.x.de, g.id) || ''; } catch (e) { yardim = ''; }
+    let yardim = ''; try { yardim = (api.cinsNot ? api.cinsNot(g.x) : '') + (api.hilfe(g.x.de, g.id) || ''); } catch (e) { yardim = ''; }
     const ilk = temizle(g.x.de).split(' ')[0];
     el().innerHTML = `<div class="q-ust">${ust}<div class="soluk ca-yonerge">Almancaya çevir: tam cümle</div><div class="soru ca-tr">${esc(g.x.tr)}</div>
       <div class="ca-hedef"><span class="soluk">kullan:</span> ${hedefHTML}</div>${yardim}
@@ -455,7 +457,7 @@
     const tags = (g.tags || []).filter(t => t !== 'bilmiyorum');
     const neden = [...new Set(tags.map(t => ETIKET_TR[t]).filter(Boolean))];
     const kural = g.kademe === 'diz' || tags.includes('fiil yeri') || tags.includes('kelime sırası') ? kuralNotu(r.enYakin || g.x.de) : [];
-    const hedefler = [g.x.de].concat(g.x.alts || []);
+    const hedefler = hedefleri(g.x);
     const enYakin = r.enYakin && hedefler.includes(r.enYakin) ? r.enYakin : g.x.de;
     const baska = hedefler.filter(h => h !== enYakin);
     const itiraz = !g.itiraz && u !== 'richtig' && !g.bilmiyorum
@@ -501,7 +503,7 @@
       render();   // kur notlanmaz: doğru / yanlış efekti ve kombo yok
       return;
     }
-    const hedefler = [g.x.de].concat(g.x.alts || []);
+    const hedefler = hedefleri(g.x);
     if (bilmiyorum) { g.urteil = 'falsch'; g.tags = ['bilmiyorum']; g.r = { enYakin: g.x.de, diff: [], tags: [] }; }
     else if (g.kademe === 'diz') {
       const dogru = hedefler.some(h => dizNorm(h) === dizNorm(giris));

@@ -1944,7 +1944,21 @@
   const hedefForm = (id, de) => { const l = wortLuecke(id, de); return l ? l.answer : ''; };
   // tam cümle kontrolü: G.cumleKontrol (asıl çeviri + kabul edilen alternatifler x.alts; kelime kelime fark, Türkçe etiketler);
   // yoksa eski G.pruefen yolu (geçiş). Not: richtig → dogru, fast → cumleFast (m3), falsch → cumleYanlis (m1)
-  const hedefListe = x => [x.de].concat((x.alts || []).filter(a => a && a !== x.de));
+  // 13.12 (Tuna: "Onun iddiası doğru değil … o Almancada 3 farklı şey oluyor"): Türkçede cinsiyetsiz o / onun / ona / onu → öbür cinsiyetli
+  // Almanca biçim de doğru (G.cinsAlts: er ↔ sie, ihn ↔ sie, ihm ↔ ihr, sein- ↔ ihr-; öncül denetimi için isim cinsiyeti genusOf)
+  let _genusIdx = null;
+  const genusOf = w => {
+    if (!_genusIdx) { _genusIdx = new Map(); NL.forEach(n => { if (n.plf && n.plf !== n.lemma && !_genusIdx.has(n.plf)) _genusIdx.set(n.plf, 'pl'); }); NL.forEach(n => _genusIdx.set(n.lemma, n.plOnly ? 'pl' : n.art)); }
+    return _genusIdx.get(w) || null;
+  };
+  const cinsEk = (hs, tr) => { if (typeof G.cinsAlts !== 'function' || !tr) return []; const ek = []; hs.forEach(h => G.cinsAlts(h, tr, { genus: genusOf }).forEach(v => { if (!hs.includes(v) && !ek.includes(v)) ek.push(v); })); return ek; };
+  const hedefListe = x => { const b = [x.de].concat((x.alts || []).filter(a => a && a !== x.de)); return b.concat(cinsEk(b, x.tr)); };
+  // soruda not: Türkçedeki zamir erkek de olabilir kadın da (cevapta hangisi yazılırsa doğru)
+  function cinsNotHTML(x) {
+    if (!x || !cinsEk([x.de].concat(x.alts || []), x.tr).length) return '';
+    const m = /(^|[^a-zçğıöşü])(onunla|onun|ona|onu|ondan|onda|onsuz|o)(?=[^a-zçğıöşü]|$)/i.exec(x.tr);
+    return `<div class="chips"><span class="chip">„${esc(m ? m[2].toLowerCase() : 'o')}“: erkek de olur kadın da, ikisi de doğru</span></div>`;
+  }
   function cumlePruef(inp, hedefler, hf, fiil, hfListe) {
     if (typeof G.cumleKontrol !== 'function') return G.pruefen(inp, hedefler[0], hedefler.slice(1));
     // hedef kelimenin biçimi alternatifte farklı olabilir (geregnet / regnete): her hedef kendi biçimiyle denenir, en iyisi alınır
@@ -1975,7 +1989,7 @@
     // tam cümle: soruda ipucu yok (merdivenin en üst basamağı); isteğe bağlı kademeli yardım (ilk kelime → kelime bankası) seviye atlatmaz
     return Object.assign(tamCumle(v.id, x, 'satz'), {
       html: `<div class="tur"><span>${STUFE_TR[2]} · Almancaya çevir</span></div>
-        <div class="soru">${esc(x.tr)}</div>${hilfeHTML(x.de, v.id, x.capraz)}`,
+        <div class="soru">${esc(x.tr)}</div>${cinsNotHTML(x)}${hilfeHTML(x.de, v.id, x.capraz)}`,
       erkl: () => [`<b>${esc(v.anz)}</b>${v.obj.length ? ' · ' + esc(objGoster(v)) : ''}: ${esc(v.tr)}`, kalipZeile(v.id), 'Farklı ama doğru bir çeviri yazdıysan "aslında doğru" de (Claude log\'dan kontrol eder).'],
     });
   }
@@ -1998,7 +2012,7 @@
     }
     return Object.assign(tamCumle(id, x, 'nsatz'), {
       html: `<div class="tur"><span>${esc(STUFE_TR[2])} · Almancaya çevir</span></div>
-        <div class="soru">${esc(x.tr)}</div>${hilfeHTML(x.de, id, x.capraz)}`,
+        <div class="soru">${esc(x.tr)}</div>${cinsNotHTML(x)}${hilfeHTML(x.de, id, x.capraz)}`,
       erkl: () => [`${deItemHTML(id)}: ${esc(trOf(id))}`, 'Farklı ama doğru bir çeviri yazdıysan "aslında doğru" de (Claude log\'dan kontrol eder).'],
     });
   }
@@ -3644,7 +3658,7 @@
     }
     leerGoster({ tur: 'bitti' });
   }
-  // 5.12: bugün tanıtılıp ilk sorusu sonraya bırakılan kelimeler (az önce görüleni sormak ezber değil: başka turda ve ≥ 10 dk sonra, yoksa yarın)
+  // 5.12: bugün tanıtılıp ilk sorusu sonraya bırakılan kelimeler (az önce görüleni sormak ezber değil: sonraki turda ve ≥ 3 dk sonra (13.12; önce 10), yoksa yarın)
   function ilkBilgi() {
     const d = Kern.ilkDurum(S, now()); if (!d.bugun) return '';
     const sa = t => { const x = new Date(t); return String(x.getHours()).padStart(2, '0') + ':' + String(x.getMinutes()).padStart(2, '0'); };
@@ -3860,7 +3874,7 @@
     const s = q.sel || {};
     if (session.notCip) { info.push(`<span class="chip vurgu">${esc(session.notCip)}</span>`); session.notCip = null; }
     if (s.neden === 'ilk') {
-      // ilk hatırlama: tanıtım kartından sonraki ilk soru (başka turda ve ≥ 10 dk sonra, yoksa ertesi gün)
+      // ilk hatırlama: tanıtım kartından sonraki ilk soru (sonraki turda ve ≥ 3 dk sonra, yoksa ertesi gün)
       const tn = S.items[q.id] && S.items[q.id].tanit, dk = tn ? Math.round((now() - tn) / 60000) : 0, gf = tn ? Math.round((Date.parse(tag() + 'T12:00:00') - Date.parse(tag(tn) + 'T12:00:00')) / DAY) : 0;
       info.push(`<span class="chip vurgu">ilk hatırlama · ${gf >= 2 ? gf + ' gün önce' : gf === 1 ? 'dün' : dk >= 90 ? Math.round(dk / 60) + ' saat önce' : dk + ' dk önce'} tanıştın</span>`);
     }
@@ -5441,8 +5455,8 @@
       // 15.11 (D12): değer Tuna'nın seçimi, değiştirilmez; yalnız yükü söyleyen not
       satir('Tempo', 'hedef hatırlama: Rahat %80 · Dengeli %85 · Sıkı %90<br><span class="ret-not">0,90 aralıkları kısaltır; 0,85 tekrar yükünü ~%15 azaltır</span>', seg('ret', [[0.8, 'Rahat'], [0.85, 'Dengeli'], [0.9, 'Sıkı']], ret)),
       satir('Yeni kelime / gün', (() => { const kt = kota(); return `bugün ${kt.yapilan}${kt.sebep !== 'normal' && kt.q < yg ? ` · şu an günde ${kt.q} (${kt.sebep === 'göç' ? 'yeni düzenin ilk günleri' : kt.sebep === 'dönüş' ? 'aradan dönüş turu' : 'birikme / genç kelime çok'}); seçimin birikme eriyince geçerli` : ' · birikme varken kendiliğinden azalır'}`; })(), seg('yeni', [[4, '4'], [6, '6'], [8, '8'], [10, '10']], yg)),
-      // 5.12 (Tuna: "kelimeyi veriyor, hemen sonra soruyor"): tanıtılan kelime o turda sorulmaz; ilk sorusu aynı gün (başka turda, ≥ 10 dk sonra) ya da hep ertesi gün
-      satir('Yeni kelimenin ilk sorusu', 'tanıştığın turda sorulmaz · Aynı gün: başka turda ve en az 10 dk sonra (olmazsa yarın)', seg('ilksoru', [[1, 'Aynı gün'], [2, 'Yarın']], S.einst.ilkSoru === 'yarin' ? 2 : 1)),
+      // 5.12 (Tuna: "kelimeyi veriyor, hemen sonra soruyor"): tanıtılan kelime o turda sorulmaz; ilk sorusu sonraki turda (≥ 3 dk sonra; 13.12) ya da hep ertesi gün
+      satir('Yeni kelimenin ilk sorusu', 'tanıştığın turda sorulmaz · Sonraki turda: en az 3 dk sonra, aynı gün bir kez hatırlarsın (olmazsa yarın)', seg('ilksoru', [[1, 'Sonraki turda'], [2, 'Yarın']], S.einst.ilkSoru === 'yarin' ? 2 : 1)),
       satir('Günlük hedef', `1 tur = ${turBoyu()} cevap · pazartesi 1 tur`, seg('hedef', [[2, '2 tur'], [3, '3 tur'], [4, '4 tur'], [5, '5 tur']], th)),
       satir('Tur uzunluğu', '', `<select id="a-tur" aria-label="Tur uzunluğu">${TUR_SECENEK.map(n => `<option value="${n}"${n === turBoyu() ? ' selected' : ''}>${n} cevap${n === 12 ? ' (önerilen)' : ''}</option>`).join('')}</select>`),
       // 8.11: doğru cevaptan sonra kendiliğinden geçiş süresi (S.einst.otoGecis; 0 = elle, Enter / Devam); panelde fare / dokunuş / Boşluk durdurur
@@ -5688,7 +5702,7 @@
       ${sebep === 'leer' && !tu.n ? '' : ilerlemeIstat(ipucsuz.length)}
       ${gr && gr.n ? `<div class="ts-grup"><div class="ts-et">gramer · ${gr.n} soru</div><div class="soluk">${gr.richtig} doğru${gr.fast ? ` · ${gr.fast} küçük hata` : ''}${gr.falsch ? ` · ${gr.falsch} yanlış (yakında tekrar)` : ''}</div></div>` : ''}
       ${grup(`seviye atlayanlar · ${seviye.length}`, seviye, 'altin')}
-      ${grup(`tanıştıkların · ilk sorusu ${S.einst.ilkSoru === 'yarin' ? 'yarın' : 'en erken 10 dk sonra, başka turda (yoksa yarın)'}`, yeniIds, 'yeni')}
+      ${grup(`tanıştıkların · ilk sorusu ${S.einst.ilkSoru === 'yarin' ? 'yarın' : 'sonraki turda (en az 3 dk sonra; yoksa yarın)'}`, yeniIds, 'yeni')}
       ${grup(`zaten biliyordun · ${bildiIds.length} (hakkından düşmedi)`, bildiIds, 'iyi')}
       ${grup('yarın tekrar', zor, 'kehribar')}
       ${grup('takılanlar 🪝 (Claude kanca yazacak)', takilan, 'kehribar')}
@@ -6794,7 +6808,7 @@
     Cumle.init({
       S: () => S, save, logEintrag, bilmedik: bilmedikIsle, xpEkle, heuteM, toast, sprich, esc, deHTML, deItemHTML, harfFark, now, tag, G, later, konfeti, tastatur, devamBtn, otoMs,
       kart: () => kart, durum: t => { const d = $('#durum-satiri'); if (d) d.innerHTML = t; }, fx: u => fxCevap(u), umlaut: UMLAUT_IC,
-      kind, label, trOf, wortLuecke, hilfe: (de, id) => hilfeHTML(de, id), karismaTablosu,
+      kind, label, trOf, wortLuecke, hilfe: (de, id) => hilfeHTML(de, id), karismaTablosu, cinsEk, cinsNot: cinsNotHTML,
       sayac: urteil => { const d = heute(); d.n++; if (urteil) d[urteil] = (d[urteil] || 0) + 1; session.q++; gunSayac(tageTuret(tag())); },
     });
   })();
@@ -6950,7 +6964,7 @@
     // test (tests/e2e_not.js): cevap kontrolü ve kendiliğinden geçiş
     // test: turdaki gramer sorusunu doğrudan aç (önce bir tur başlatılmış olmalı)
     gramAc: () => { const ot = session.ot; if (!ot || !gramApi()) return false; let soru = null; try { soru = Gramer.turSorusu(now(), []); } catch (e) { soru = null; } if (!soru) return false; ot.gramSoru = soru; const q = gramTurFrage({ tur: 'gram', kaynak: 'test' }); if (!q) return false; aktuell = q; gramTurRender(q); return true; },
-    _not: { artObPruef: (id, inp, ziel, kasus) => artObPruef(byId[id], inp, ziel, kasus), uPruef, bosA, notVerF, otoMs, yenidenNot, saatEk,
+    _not: { artObPruef: (id, inp, ziel, kasus) => artObPruef(byId[id], inp, ziel, kasus), uPruef, bosA, notVerF, otoMs, yenidenNot, saatEk, hedefListe, cinsNotHTML, cumleKabul: (x, inp) => cumlePruef(inp, hedefListe(x), '', null).urteil,
       pruefWort: (id, inp) => pruefWort(byId[id], inp), pruefAbr: (id, inp, kalip) => pruefAbr(vById[id], inp, kalip),
       stammTekPruef: (id, hedef, inp, tur, et, auxK) => stammTekPruef(vById[id], hedef, inp, tur, et, null, auxK), vById: id => vById[id] },
     _testOrdner: h => { ordner = h; return dateiSchreiben(true); } };
