@@ -7610,3 +7610,26 @@
 2026-12-12 19:10:21;art;n1208:art;das Tempo;In der Großstadt ist mir ___ Tempo manchmal einfach zu hoch. [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.69 | S:0.4 | hâl:Nom/Akk | sek:5
 2026-12-12 19:10:31;gram;g:temporal:172;temporal/sobald-solange;___ ich in Bremen ankomme, schreibe ich dir. (-ır -maz);Wenn;falsch;Sobald;tur:akis | tür:luecke | z:2 | ghost:1 | sek:6
 2026-12-12 19:10:37;nsatz;w0626:nsatz;bedürftig;Die Tafel verteilt Lebensmittel an _____ Menschen.;bedürftige;richtig;bedürftige;basamak:B2 | bicim:bos | not:m4 | R:0.53 | S:1.3 | sek:6 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-12 19:11:11;abr;v577:abr;vereinbaren;kararlaştırmak;sich eignen ;falsch;vereinbaren (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.82 | S:0.4 | kurtarma | düzeltti | sek:30 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-12 19:11:13;erk;w0502:erk;ursprünglich;Ursprünglich wurde er für die Jagd gezüchtet.;aslında, başlangıçta;richtig;aslında, başlangıçta;basamak:B1 | bicim:metinde | not:m3 | R:0.77 | S:1.2 | şık:w0469/w0343/w0328 | çeldirici:karışma/bilinen/bilinen | sek:2
+2026-12-12 19:11:17;wort;x1584:wort;der Weltkrieg;dünya savaşı;der Weltkrieg;richtig;der Weltkrieg;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.95 | S:5.8 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-12 19:11:17;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:1 | yanlış:5 | puan:73 | dk:2 | yeni:1 | seviye+:0 | tekrar:9 | ipucusuz:3 | gram:0/1 | bildi:1
+2026-12-12 19:11:22;art;n0719:art;die Lehre;Lehre;der;falsch;die Lehre;basamak:A | bicim:artikel | not:a1 | R:0.74 | S:0.1 | artikel der → die | sek:1
+2026-12-12 19:11:23;art;x1555:art;die Würde;Würde;die;richtig;die Würde;basamak:A | bicim:artikel | not:- | R:1.00 | S:148.6 | artset:-e | hafıza:yazılmadı | sek:1
+2026-12-12 19:11:25;art;n0780:art;die Menge;Menge;die;richtig;die Menge;basamak:A | bicim:artikel | not:- | R:0.99 | S:71.7 | artset:-e | hafıza:yazılmadı | sek:1
+2026-12-12 19:11:33;abr;v023:abr;angeben;belirtmek, bildirmek;melden;falsch;angeben (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:6 | ipucu:2
+2026-12-12 19:11:38;yeni;v023;angeben;tanıtım;;neu;belirtmek, bildirmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-12 19:11:41;akt;hatirlat:v076;ausschließen;hatırlatma kartı;;gosterildi;dışlamak, hariç tutmak;kaynak:vadeli | R:0.78 | sek:3
+2026-12-12 19:11:47;abr;v368:abr;sich(D) leisten;(bir şeye) parası yetmek, kendine … almak | Kannst du dir die Wohnung _____?;reichen;falsch;sich(D) leisten (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.79 | S:0.1 | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-12 19:11:47;leech;v368;sich(D) leisten;(bir şeye) parası yetmek, kendine … almak;;takiliyor;;günler:2026-12-10,2026-12-11,2026-12-12
+2026-12-12 19:11:52;abr;v416:abr;produzieren;üretmek | Wir _____ zu viel Müll.;produzieren;richtig;produzieren (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:5.8 | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-12 19:11:57;gram;g:wortbildung:23;wortbildung/bar;Diese Pilze kann man essen. Sie sind ___.;essbar;richtig;essbar;tur:akis | tür:wahl | z:1 | sek:4
+2026-12-12 19:12:04;nsatz;n0521:nsatz;die Haut;Haben Sie eine Creme für trockene _____?;Hald;falsch;Haut;basamak:B2 | bicim:bos | not:m1 | R:0.49 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-12 19:12:10;nsatz;n1064:nsatz;der Schutz;Bei den Griechen und Römern ging es darum, die Götter zu ehren, die zum _____ des Herrschers da waren.;der Shutz;fast;Schutz;basamak:B2 | bicim:bos | not:m3 | R:0.93 | S:27.9 | kısmi | kapı:14g | yazım | sek:3 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-12 19:12:20;luecke;v276:satz;führen;Das kann zu einem Mehraufwand _____, weil Mitarbeiter und Mitarbeiterinnen die Ergebnisse mühevoll prüfen und korrigieren müssen.;koordinieren;falsch;führen;basamak:B3 | bicim:metin | not:m1 | R:0.93 | S:9.2 | kaynak:dw79865235
+2026-12-12 19:12:20;luecke;n1315:nsatz;der Verlust;Gleichzeitig kann der Einsatz zu einem _____ von Fachwissen führen, warnen Fachleute.;Verlust;richtig;Verlust;basamak:B3 | bicim:metin | not:m3 | R:0.91 | S:6.2 | kaynak:dw79865235
+2026-12-12 19:12:23;akt;luecke:dw79865235;metinde boşluk;Das kann zu einem Mehraufwand führen, weil Mitarbeiter und Mitarbeiterinnen die Ergebnisse mühevoll prüfen und korrigieren müssen. Gleichzeitig kann der Einsatz zu einem Verlust von Fachwissen führen, warnen Fachleute.;koordinieren / Verlust;falsch;führen / Verlust;puan:1/2 | boşluk:2 | düzeltti
+2026-12-12 19:12:53;wort;n0385:wort;die Forschung;araştırma | … _____ an der Universität Bremen ist sehr bekannt.;die as;falsch;die Forschung;basamak:B2 | bicim:yaz | not:m1 | R:0.80 | S:0.2 | düzeltti | kelime yanlış | sek:28 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-12 19:12:53;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:66 | dk:2 | yeni:1 | seviye+:0 | tekrar:10 | ipucusuz:2 | gram:1/1
+2026-12-13 12:41:51;gram;g:passiv;Passiv: Präsens, Präteritum, Perfekt, mit Modalverb;oto;;acildi;;b1:7
+2026-12-13 12:42:16;satz;v276:satz;führen;Sie _____ ein kleines Geschäft.;führen;fast;führt;basamak:B3 | bicim:bos | not:m2 | R:0.99 | S:9.7 | ısınma | çekim | sek:9 | ipucu:1
