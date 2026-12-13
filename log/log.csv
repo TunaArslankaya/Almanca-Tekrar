@@ -7731,3 +7731,12 @@
 2026-12-13 12:54:42;abr;v691:abr;herausfinden;bulup çıkarmak, öğrenmek;verursachen;falsch;herausfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.80 | S:0.2 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-13 12:54:42;leech;v691;herausfinden;bulup çıkarmak, öğrenmek;;takiliyor;;günler:2026-12-08,2026-12-11,2026-12-13
 2026-12-13 12:54:56;nsatz;n0450:nsatz;die Generation;„GTA VI“ bricht alle Rekorde und wird von Menschen aller _____ gespielt.;Generation;fast;Generationen;basamak:B3 | bicim:bos | not:m2 | R:0.90 | S:14.4 | zor | çekim | sek:5 | ipucu:1
+2026-12-13 12:55:27;prod;w0009:prod;aktuell;güncel;a;falsch;aktuell;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:28 | ipucu:2 | bilmiyorum
+2026-12-13 12:55:31;yeni;w0009;aktuell;tanıtım;;neu;güncel;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-13 12:55:36;nsatz;n1208:nsatz;das Tempo;In der Stadt darfst du nur _____ 30 fahren.;Tempo;richtig;Tempo;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:14.4 | zor | sek:5 | ipucu:1
+2026-12-13 12:55:39;art;n0469:art;die Gewalt;mit ___ Gewalt [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.84 | S:2.4 | hâl:Dat | sek:2
+2026-12-13 12:55:49;gram;g:adjektiv:113;adjektiv/kontrast;Bu benim yeni arabam.;Das ist mein neues Auto;richtig;Das ist mein neues Auto.;tur:akis | tür:ceviri | z:2 | sek:10
+2026-12-13 12:56:00;stamm;v288:stamm;gelten;gelten — Perfekt;giltet;falsch;gegolten;basamak:K | bicim:kokSatz | not:k1 | R:0.72 | S:0.1 | kök:gelten | Partizip: gegolten | sek:7
+2026-12-13 12:56:11;satz;v695:satz;unterzeichnen;Bevor du etwas _____, solltest du alles genau lesen.;unterzeichnen;fast;unterzeichnest;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:19.7 | çekim | sek:9 | ipucu:1
+2026-12-13 12:56:21;wort;x1568:wort;das Vorhaben;plan, niyet | Von … _____ habe ich erst gestern erfahren.;das Vorhaben;richtig;das Vorhaben;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:8.3 | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-13 12:56:25;wort;x1571:wort;die Anfrage;(resmî) bilgi talebi, soru;die Anfrage;richtig;die Anfrage;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:15.5 | sek:4 | ipucu:2 | ipucu-tür:tr
