@@ -5410,3 +5410,12 @@ Irgendwann möchte ich in Berlin wohnen. | wohnen = oturmak
 Welchen Gegenstand suchst du? | suchen = aramak
 Die Tochter pflegt ihre kranke Mutter. | die Tochter = kız evlat; krank = hasta; die Mutter = anne
 Er hat seinen Vater drei Jahre lang gepflegt. | der Vater = baba; das Jahr = yıl
+Ich muss noch Milch und Eier besorgen. | die Milch = süt; das Ei = yumurta; noch = daha
+Vergiss nicht, deine Datei zu sichern. | vergessen = unutmak; die Datei = dosya
+So etwas kann in jeder Familie vorkommen. | so etwas = böyle bir şey; die Familie = aile
+Meine Heizung verbraucht im Winter viel Energie. | die Heizung = kalorifer; der Winter = kış; die Energie = enerji
+Im Allgemeinen ist das Wetter hier im Sommer warm. | das Wetter = hava; der Sommer = yaz; warm = sıcak
+Die aktuellen Nachrichten findest du auf der Webseite. | die Nachrichten = haberler; finden = bulmak; die Webseite = web sitesi
+Meine Eltern helfen mir finanziell beim Studium. | die Eltern = ebeveynler; helfen = yardım etmek; das Studium = üniversite eğitimi
+Die Industrie braucht viele neue Arbeitskräfte. | brauchen = ihtiyaç duymak; neu = yeni; die Arbeitskraft = işgücü
+Mein Onkel arbeitet im Werk von Volkswagen. | der Onkel = amca; arbeiten = çalışmak

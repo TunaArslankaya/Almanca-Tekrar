@@ -1432,3 +1432,7 @@ v203 | Diese Suppe enthält kein Fleisch. | Bu çorba et içermiyor.
 v646 | Der Politiker hat dem Experten nicht widersprochen. | Politikacı uzmana itiraz etmedi.
 v413 | Die Tochter pflegt ihre kranke Mutter. | Kız çocuğu hasta annesine bakıyor.
 v413 | Er hat seinen Vater drei Jahre lang gepflegt. | Babasına üç yıl boyunca baktı.
+v129 | Ich muss noch Milch und Eier besorgen. | Daha süt ve yumurta almam gerekiyor.
+v474 | Vergiss nicht, deine Datei zu sichern. | Dosyanı kaydetmeyi unutma.
+v624 | So etwas kann in jeder Familie vorkommen. | Böyle bir şey her ailede olabilir.
+v573 | Meine Heizung verbraucht im Winter viel Energie. | Kaloriferim kışın çok enerji tüketiyor.

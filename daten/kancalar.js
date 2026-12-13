@@ -150,4 +150,8 @@ window.KANCA = {
   v319: "hinweisen auf = dikkat çekmek: hin = oraya, weisen = göstermek; parmakla oraya göstermek, auf + Akk.",
   n0719: "die Lehre = çıraklık: -e ile biten, die kırmızı; der Lehrer (öğretmen) ile karışıp der deme.",
   v076: "ausschließen = dışlamak: aus = dışarı + schließen = kapatmak; kapıyı dışarıdan kapatmak. außen (dışarıda) farklı kelime.",
+  n1180: "die Tafel = tahta / pano / tablet çikolata: „tafel“ gibi, tahtaya yazılan şey; die kırmızı, kuralı yok, ezberle.",
+  v167: "dienen = hizmet etmek, yaramak: „diner“ gibi, kapıcı hizmet eder; hep Dat: Das dient dem Kind.",
+  n0818: "die Münze = madeni para: „Münzevi“ gibi, cebimde yalnız bozuk para var; die kırmızı.",
+  v691: "herausfinden = bulup çıkarmak: heraus = dışarı + finden = bulmak; gizliyi dışarı çıkarıp bulmak.",
 };

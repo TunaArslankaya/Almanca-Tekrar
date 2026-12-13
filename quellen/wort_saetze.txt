@@ -3667,3 +3667,8 @@ n0519 | der Haushalt | Mein Bruder macht den Haushalt allein. | Kardeşim ev iş
 w0584 | zusätzlich | Zusätzlich brauche ich noch einen Stift. | Ayrıca bir kaleme daha ihtiyacım var.
 w0260 | irgendwann | Irgendwann möchte ich in Berlin wohnen. | Bir gün Berlin'de yaşamak istiyorum.
 n0440 | der Gegenstand | Welchen Gegenstand suchst du? | Hangi nesneyi arıyorsun?
+w0012 | allgemein | Im Allgemeinen ist das Wetter hier im Sommer warm. | Genel olarak buradaki hava yazın sıcaktır.
+w0009 | aktuell | Die aktuellen Nachrichten findest du auf der Webseite. | Güncel haberleri web sitesinde bulursun.
+w0166 | finanziell | Meine Eltern helfen mir finanziell beim Studium. | Ailem üniversitede bana maddi olarak yardım ediyor.
+n0560 | die Industrie | Die Industrie braucht viele neue Arbeitskräfte. | Sanayi birçok yeni işgücüne ihtiyaç duyuyor.
+n1369 | das Werk | Mein Onkel arbeitet im Werk von Volkswagen. | Amcam Volkswagen'in fabrikasında çalışıyor.

@@ -653,3 +653,10 @@ Son incelenen log satırı: 2026-12-12 19:10:37
 - Not: harf ipucu düğmesi 4.12'den beri 223 soruda hiç açılmadı; 3. soru (karttan ~3 gün sonra) hâlâ ~%35 doğru — sıradaki bakılacak yer.
 - "Onun iddiası doğru değil" (Tuna: "o Almancada 3 farklı şey oluyor"): Türkçe "o / onun / ona / onu" cinsiyetsiz; tam cümlede öbür cinsiyetli biçim de doğru sayılıyor (sein ↔ ihr, er ↔ sie, ihm ↔ ihr, ihn ↔ sie), soruda „onun“: erkek de olur kadın da notu. Türkçe ya da Almanca cümle cinsiyeti belli ediyorsa (kocam, (erkek), özel ad, öncül isim, Lehrer / Gegnerin) üretilmez. Kaynaklarda 59 cümle etkilendi.
 Son incelenen log satırı: 2026-12-12 19:10:37 (değişmedi; bu not uygulama değişikliği).
+
+**2026-12-13 (gece işi, otomatik)**
+- Log 12.12 19:10 sonrası (13.12 12:42–12:56, ~65 satır, 1 tur) 42 yanlış / fast satırı `daten/feedback.js`'e eklendi. Ön testte bilinmeyip tanıtılanlar: besorgen, sichern, vorkommen, verbrauchen, allgemein, aktuell, die Industrie. Karışmalar: besorgen ↔ mitbringen, angeben ↔ melden, dienen ↔ begleiten, herausfinden ↔ erkennen / verursachen, Schatten ↔ Schaden. Gramerde passiv (werden / werde karışıyor, 2 kez) ve passiv/modal. Çekim hataları: unterzeichnest, folgte, beschwert, Sorgen, Generationen, Opfern, Waren.
+- Leech: die Tafel, dienen, die Münze, herausfinden → `daten/kancalar.js`.
+- Sistem hatası yok; itiraz / lesen-wort / cumle / ceviri satırı yok. Yoklamada bilip sonra yanlış: yok.
+- Yeni: saetze 4 + wort_saetze 5 + glossen 9 (ön testte bilinmeyen kelimeler; DW sözlüğünden kelime seçilmedi).
+Son incelenen log satırı: 2026-12-13 12:56:21
