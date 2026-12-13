@@ -7633,3 +7633,14 @@
 2026-12-12 19:12:53;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:66 | dk:2 | yeni:1 | seviye+:0 | tekrar:10 | ipucusuz:2 | gram:1/1
 2026-12-13 12:41:51;gram;g:passiv;Passiv: Präsens, Präteritum, Perfekt, mit Modalverb;oto;;acildi;;b1:7
 2026-12-13 12:42:16;satz;v276:satz;führen;Sie _____ ein kleines Geschäft.;führen;fast;führt;basamak:B3 | bicim:bos | not:m2 | R:0.99 | S:9.7 | ısınma | çekim | sek:9 | ipucu:1
+2026-12-13 12:42:23;abr;v413:abr;pflegen;(hastaya) bakmak;pflegen;richtig;pflegen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:1g | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:42:29;prod;w0260:prod;irgendwann;bir gün, bir ara;irgendwann;richtig;irgendwann;basamak:B2 | bicim:yaz | not:m4 | R:0.96 | S:3.8 | ısınma | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:42:39;abr;v129:abr;besorgen;temin etmek, alıp getirmek | Kannst du mir Brot _____?;mitbringen;falsch;besorgen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-13 12:42:43;yeni;v129;besorgen;tanıtım;;neu;temin etmek, alıp getirmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-13 12:42:54;abr;v474:abr;sichern;"güvenceye almak; (dosyayı) kaydetmek | Du musst immer alle Daten im Computer _____.";saveirene;falsch;sichern (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-13 12:42:58;yeni;v474;sichern;tanıtım;;neu;"güvenceye almak; (dosyayı) kaydetmek";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-13 12:43:12;abr;v624:abr;vorkommen;olmak, rastlanmak | Kein Problem. Das kann _____.;a;falsch;vorkommen;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:11 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-13 12:43:18;yeni;v624;vorkommen;tanıtım;;neu;olmak, rastlanmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:6
+2026-12-13 12:44:24;prod;w0166:prod;finanziell;maddi, mali;die Würde;falsch;finanziell;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:63 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-13 12:44:28;art;n1180:art;die Tafel;Tafel;der;falsch;die Tafel;basamak:A | bicim:artikel | not:a1 | R:0.69 | S:0.3 | artikel der → die | sek:2
+2026-12-13 12:44:28;leech;n1180;die Tafel;"tahta (okul); tablet (çikolata)";;takiliyor;;günler:2026-11-28,2026-12-06,2026-12-13
