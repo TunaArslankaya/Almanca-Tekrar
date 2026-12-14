@@ -7740,3 +7740,20 @@
 2026-12-13 12:56:11;satz;v695:satz;unterzeichnen;Bevor du etwas _____, solltest du alles genau lesen.;unterzeichnen;fast;unterzeichnest;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:19.7 | çekim | sek:9 | ipucu:1
 2026-12-13 12:56:21;wort;x1568:wort;das Vorhaben;plan, niyet | Von … _____ habe ich erst gestern erfahren.;das Vorhaben;richtig;das Vorhaben;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.90 | S:8.3 | sek:9 | ipucu:2 | ipucu-tür:trcumle
 2026-12-13 12:56:25;wort;x1571:wort;die Anfrage;(resmî) bilgi talebi, soru;die Anfrage;richtig;die Anfrage;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.91 | S:15.5 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-14 20:24:45;prod;w0597:prod;selbe;aynı (im selben Haus);selbe;richtig;selbe;basamak:B2 | bicim:yaz | not:m4 | R:0.96 | S:5.3 | ısınma | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-14 20:24:53;prod;w0012:prod;allgemein;genel;generall;falsch;allgemein;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:25:07;wort;n0758:wort;die Mannschaft;takım;die Mannschaft;richtig;die Mannschaft;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.94 | S:23.6 | ısınma | sek:14 | ipucu:2 | ipucu-tür:tr
+2026-12-14 20:25:14;abr;v427:abr;reduzieren;azaltmak, indirmek | Ich will meinen Zuckerkonsum _____.;reduzieren;richtig;reduzieren (Akk);basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-14 20:25:14;yeni;v427;reduzieren;yoklama;reduzieren;bekannt;azaltmak, indirmek;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-14 20:25:25;abr;v684:abr;kommen auf;(bir çözümü / fikri) bulmak, aklına gelmek;denken;falsch;kommen auf (auf + Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:8 | ipucu:2
+2026-12-14 20:25:30;yeni;v684;kommen auf;tanıtım;;neu;(bir çözümü / fikri) bulmak, aklına gelmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-14 20:25:38;abr;v286:abr;gehören zu;(bir şeye) dahil olmak;einschließen;falsch;gehören zu (zu + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:6 | ipucu:2
+2026-12-14 20:25:42;yeni;v286;gehören zu;tanıtım;;neu;(bir şeye) dahil olmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-14 20:25:57;wort;n0560:wort;die Industrie;sanayi | Dazu kommt, dass weiterhin viel Abwasser aus _____ und Privathaushalten in den Flüssen landet.;der Werksand;falsch;die Industrie;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | kelime yanlış | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-14 20:26:01;art;n0800:art;das Mittel;mit ___ Mittel [Dat];der;falsch;dem;basamak:A | bicim:artOb | not:a1 | R:0.55 | S:0.0 | hâl:Dat | artikel der → dem | sek:2
+2026-12-14 20:26:05;art;n0800;das Mittel;kural kartı;;neu;das Mittel;bicim:kuralKart | kanca | sek:4
+2026-12-14 20:26:15;abr;v573:abr;verbrauchen;tüketmek;enthalten;falsch;verbrauchen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:26:19;akt;hatirlat:w0082;daher;hatırlatma kartı;;gosterildi;"bu yüzden; oradan";kaynak:takilan | R:0.47 | kanca | sek:3
+2026-12-14 20:26:22;abr;v565:abr;verursachen;(bir şeye) sebep olmak;verursachen;richtig;verursachen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.76 | S:2.1 | kurtarma | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:26:39;prod;w0009:prod;aktuell;güncel;al;falsch;aktuell;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:14 | ipucu:0 | ipucu-düğme:açtı | ipucu-tür:tr
+2026-12-14 20:26:39;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
