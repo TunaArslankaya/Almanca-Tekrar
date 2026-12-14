@@ -7766,3 +7766,10 @@
 2026-12-14 20:27:45;yeni;n0484;der Gott;yoklama;der Got;bekannt;tanrı;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
 2026-12-14 20:43:50;abr;v297:abr;glauben an;(bir şeye / birine) inanmak (varlığına, başarısına);bleiben;falsch;glauben an (an + Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:15 | ipucu:2
 2026-12-14 20:43:54;yeni;v297;glauben an;tanıtım;;neu;(bir şeye / birine) inanmak (varlığına, başarısına);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-14 20:44:02;wort;n0968:wort;die Rede;konuşma, söylev | Der Präsident hat … _____ gehalten.;a;falsch;die Rede;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:5 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-14 20:44:09;yeni;n0968;die Rede;tanıtım;;neu;konuşma, söylev;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:6
+2026-12-14 20:44:15;abr;v684:abr;kommen auf;(bir çözümü / fikri) bulmak, aklına gelmek;glauben an;falsch;kommen auf (auf + Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:19dk | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:44:19;abr;v474:abr;sichern;"güvenceye almak; (dosyayı) kaydetmek";sichern;richtig;sichern (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:2.3 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:44:25;abr;v286:abr;gehören zu;(bir şeye) dahil olmak;gehören zu;richtig;gehören zu (zu + Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:19dk | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:44:31;gram;g:passiv:21;passiv/modal;das Formular / muss / ausgefüllt / werden;das Formular muss ausgefüllt werden;richtig;Das Formular muss ausgefüllt werden.;tur:akis | tür:ordnen | z:1 | sek:6
+2026-12-14 20:45:57;akt;hatirlat:v531;treten;hatırlatma kartı;;gosterildi;basmak, adım atmak;kaynak:takilan | R:0.47 | kanca | sek:86
