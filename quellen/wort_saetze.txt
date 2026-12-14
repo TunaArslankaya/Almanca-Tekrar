@@ -3672,3 +3672,6 @@ w0009 | aktuell | Die aktuellen Nachrichten findest du auf der Webseite. | Günc
 w0166 | finanziell | Meine Eltern helfen mir finanziell beim Studium. | Ailem üniversitede bana maddi olarak yardım ediyor.
 n0560 | die Industrie | Die Industrie braucht viele neue Arbeitskräfte. | Sanayi birçok yeni işgücüne ihtiyaç duyuyor.
 n1369 | das Werk | Mein Onkel arbeitet im Werk von Volkswagen. | Amcam Volkswagen'in fabrikasında çalışıyor.
+w0012 | allgemein | Allgemein gesagt ist das Leben hier ruhig. | Genel olarak söylersek buradaki hayat sakin.
+w0009 | aktuell | Was ist das aktuelle Thema in deinem Kurs? | Kursunda güncel konu nedir?
+n0560 | die Industrie | Viel Abwasser kommt aus der Industrie. | Çok atık su sanayiden geliyor.

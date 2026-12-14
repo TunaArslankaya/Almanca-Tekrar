@@ -660,3 +660,9 @@ Son incelenen log satırı: 2026-12-12 19:10:37 (değişmedi; bu not uygulama de
 - Sistem hatası yok; itiraz / lesen-wort / cumle / ceviri satırı yok. Yoklamada bilip sonra yanlış: yok.
 - Yeni: saetze 4 + wort_saetze 5 + glossen 9 (ön testte bilinmeyen kelimeler; DW sözlüğünden kelime seçilmedi).
 Son incelenen log satırı: 2026-12-13 12:56:21
+
+**2026-12-14 (gece işi, otomatik)**
+- Log 13.12 12:56 sonrası (14.12 20:24–20:26, ~17 satır, 1 tur) 7 yanlış satırı `daten/feedback.js`'e eklendi: generall ← allgemein, denken ← kommen auf, einschließen ← gehören zu (ikisi yoklamada bilinmedi, tanıtıldı), Werksand ← die Industrie, mit dem Mittel (artOb), enthalten ← verbrauchen, aktuell. `dikkat` cok-yanlis (son 8'de 5 yanlış): suçlamasız not.
+- Sistem hatası, itiraz, cumle / ceviri / lesen-wort satırı yok. Yoklamada bilip sonra yanlış: yok.
+- Yeni: wort_saetze 3 + saetze 2 + glossen 5 (yanlış yapılan kelimeler; DW sözlüğünden kelime seçilmedi).
+Son incelenen log satırı: 2026-12-14 20:26:39

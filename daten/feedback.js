@@ -1357,4 +1357,11 @@ window.FEEDBACK = [
   { zeit: "2026-12-13 12:55:27", id: "w0009:prod", antwort: "a", richtig: "aktuell", urteil: "falsch", text: "(Bilmiyorum) → aktuell = güncel. Tanıtıldı." },
   { zeit: "2026-12-13 12:56:00", id: "v288:stamm", antwort: "giltet", richtig: "gegolten", urteil: "falsch", text: "gelten Perfekt: hat gegolten. giltet diye biçim yok (gilt, galt, gegolten)." },
   { zeit: "2026-12-13 12:56:11", id: "v695:satz", antwort: "unterzeichnen", richtig: "unterzeichnest", urteil: "fast", text: "Fiil doğru, biçim yanlış (çekim): du → unterzeichnest." },
+  { zeit: "2026-12-14 20:24:53", id: "w0012:prod", antwort: "generall", richtig: "allgemein", urteil: "falsch", text: "generall diye kelime yok; allgemein = genel (im Allgemeinen = genel olarak)." },
+  { zeit: "2026-12-14 20:25:25", id: "v684:abr", antwort: "denken", richtig: "kommen auf (auf + Akk)", urteil: "falsch", text: "(Yoklama) denken değil: auf eine Idee kommen = bir fikre gelmek. Tanıtıldı." },
+  { zeit: "2026-12-14 20:25:38", id: "v286:abr", antwort: "einschließen", richtig: "gehören zu (zu + Dat)", urteil: "falsch", text: "einschließen = içine almak / kilitlemek. gehören zu = ait olmak, dahil olmak (zu + Dativ). Tanıtıldı." },
+  { zeit: "2026-12-14 20:25:57", id: "n0560:wort", antwort: "der Werksand", richtig: "die Industrie", urteil: "falsch", text: "Werksand diye kelime yok. aus Industrie und Privathaushalten: die Industrie = sanayi." },
+  { zeit: "2026-12-14 20:26:01", id: "n0800:art", antwort: "der", richtig: "dem", urteil: "falsch", text: "mit + Dativ: das Mittel → mit dem Mittel." },
+  { zeit: "2026-12-14 20:26:15", id: "v573:abr", antwort: "enthalten", richtig: "verbrauchen (Akk)", urteil: "falsch", text: "enthalten = içermek. verbrauchen = tüketmek (Energie verbrauchen)." },
+  { zeit: "2026-12-14 20:26:39", id: "w0009:prod", antwort: "al", richtig: "aktuell", urteil: "falsch", text: "aktuell = güncel (aktuelle Nachrichten). Harf ipucundan sonra bile tamamlanamadı; cümleyle tekrar." },
 ];

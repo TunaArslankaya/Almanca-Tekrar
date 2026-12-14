@@ -1436,3 +1436,5 @@ v129 | Ich muss noch Milch und Eier besorgen. | Daha süt ve yumurta almam gerek
 v474 | Vergiss nicht, deine Datei zu sichern. | Dosyanı kaydetmeyi unutma.
 v624 | So etwas kann in jeder Familie vorkommen. | Böyle bir şey her ailede olabilir.
 v573 | Meine Heizung verbraucht im Winter viel Energie. | Kaloriferim kışın çok enerji tüketiyor.
+v286 | Dieses Buch gehört zu meiner Sammlung. | Bu kitap koleksiyonuma ait.
+v684 | Auf diese Idee bin ich nie gekommen. | Bu fikre hiç gelmemiştim.

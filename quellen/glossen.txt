@@ -5419,3 +5419,8 @@ Die aktuellen Nachrichten findest du auf der Webseite. | die Nachrichten = haber
 Meine Eltern helfen mir finanziell beim Studium. | die Eltern = ebeveynler; helfen = yardım etmek; das Studium = üniversite eğitimi
 Die Industrie braucht viele neue Arbeitskräfte. | brauchen = ihtiyaç duymak; neu = yeni; die Arbeitskraft = işgücü
 Mein Onkel arbeitet im Werk von Volkswagen. | der Onkel = amca; arbeiten = çalışmak
+Allgemein gesagt ist das Leben hier ruhig. | sagen = söylemek; das Leben = hayat; ruhig = sakin
+Was ist das aktuelle Thema in deinem Kurs? | das Thema = konu; der Kurs = kurs
+Viel Abwasser kommt aus der Industrie. | das Abwasser = atık su; kommen = gelmek
+Dieses Buch gehört zu meiner Sammlung. | das Buch = kitap; die Sammlung = koleksiyon
+Auf diese Idee bin ich nie gekommen. | die Idee = fikir; nie = hiç
