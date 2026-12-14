@@ -7757,3 +7757,10 @@
 2026-12-14 20:26:22;abr;v565:abr;verursachen;(bir şeye) sebep olmak;verursachen;richtig;verursachen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.76 | S:2.1 | kurtarma | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-14 20:26:39;prod;w0009:prod;aktuell;güncel;al;falsch;aktuell;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:14 | ipucu:0 | ipucu-düğme:açtı | ipucu-tür:tr
 2026-12-14 20:26:39;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2026-12-14 20:26:51;gram;g:temporal:70;temporal/sobald-solange;Kurs biter bitmez işe gidiyorum.;;falsch;Sobald der Kurs zu Ende ist, gehe ich zur Arbeit.;tur:akis | tür:ceviri | z:2 | bilmiyorum | ghost:1 | sek:7
+2026-12-14 20:26:51;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:0 | yanlış:8 | puan:57 | dk:2 | yeni:2 | seviye+:2 | tekrar:4 | ipucusuz:4 | gram:0/1 | bildi:1
+2026-12-14 20:26:56;art;n0719:art;die Lehre;ohne ___ Lehre [Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.63 | S:0.9 | hâl:Akk | sek:4
+2026-12-14 20:27:30;abr;v122:abr;beschließen;(birlikte / resmî olarak) karar almak;vereibaren;fast;beschließen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.69 | S:1.0 | eş anlamlı: „entschließen“ yazdın | sek:31 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-14 20:27:36;nsatz;w0323:nsatz;menschlich;Das Fahrrad ist ein Fahrzeug, das nur durch _____ Muskelkraft angetrieben wird.;menschlich;fast;menschliche;basamak:B2 | bicim:bos | not:m2 | R:0.94 | S:26.2 | kapı:7g | çekim | sek:4 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-14 20:27:45;wort;n0484:wort;der Gott;tanrı | Glaubst du an _____?;der Got;richtig;der Gott;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-14 20:27:45;yeni;n0484;der Gott;yoklama;der Got;bekannt;tanrı;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
