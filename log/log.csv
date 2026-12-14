@@ -7764,3 +7764,5 @@
 2026-12-14 20:27:36;nsatz;w0323:nsatz;menschlich;Das Fahrrad ist ein Fahrzeug, das nur durch _____ Muskelkraft angetrieben wird.;menschlich;fast;menschliche;basamak:B2 | bicim:bos | not:m2 | R:0.94 | S:26.2 | kapı:7g | çekim | sek:4 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-14 20:27:45;wort;n0484:wort;der Gott;tanrı | Glaubst du an _____?;der Got;richtig;der Gott;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle
 2026-12-14 20:27:45;yeni;n0484;der Gott;yoklama;der Got;bekannt;tanrı;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
+2026-12-14 20:43:50;abr;v297:abr;glauben an;(bir şeye / birine) inanmak (varlığına, başarısına);bleiben;falsch;glauben an (an + Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:15 | ipucu:2
+2026-12-14 20:43:54;yeni;v297;glauben an;tanıtım;;neu;(bir şeye / birine) inanmak (varlığına, başarısına);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
