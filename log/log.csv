@@ -7856,3 +7856,17 @@
 2026-12-15 14:56:09;nsatz;w0279:nsatz;knapp;Unser Geld wird _____. Wir müssen sparen.;steigen;falsch;knapp;basamak:B3 | bicim:bos | not:m1 | R:0.90 | S:2.8 | zor | düzeltti | farklı | sek:12 | ipucu:1
 2026-12-15 14:56:09;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:3 | yanlış:4 | puan:90 | dk:2 | yeni:2 | seviye+:2 | tekrar:9 | ipucusuz:2 | gram:1/1
 2026-12-15 22:31:34;art;n1142:art;die Stimme;Stimme;die;richtig;die Stimme;basamak:A | bicim:artikel | not:a3 | R:0.90 | S:51.2 | sek:1
+2026-12-15 22:31:50;wort;n0874:wort;die Ordnung;düzen | Mit dem Motor ist etwas nicht in _____.;ordentllich;falsch;die Ordnung;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:457dk | düzeltti | kelime yanlış | sek:12 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-15 22:31:54;erk;w0012:erk;allgemein;Außerdem ist jemand nur gesund, wenn es ihm allgemein gut geht, sowohl was den Körper als auch was den Geist und die Seele angeht.;genel;richtig;genel;basamak:B1 | bicim:metinde | not:m3 | R:0.76 | S:1.2 | şık:w0289/w0171/w0484 | çeldirici:bilinen/bilinen/karışma | sek:4
+2026-12-15 22:32:43;wort;n1200:wort;das Teil;parça (yedek parça) | … _____ müssen wir erst bestellen.;Am Erste;falsch;das Teil;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 22:32:47;yeni;n1200;das Teil;tanıtım;;neu;parça (yedek parça);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-15 22:32:55;wort;n0506:wort;der Halt;"durak; tutunma | Nächster _____ ist am Südbahnhof.";die Stelle;falsch;der Halt;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 22:32:59;yeni;n0506;der Halt;tanıtım;;neu;"durak; tutunma";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-15 22:33:01;prod;w0475:prod;tot;ölü;tot;richtig;tot;basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:458dk | sek:2 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-15 22:33:05;nsatz;n0647:nsatz;der König;Der spanische _____ ist in Deutschland zu Besuch.;König;richtig;König;basamak:B3 | bicim:bos | not:m4 | R:0.94 | S:65.3 | sek:3 | ipucu:1
+2026-12-15 22:33:25;gram;g:konjunktiv2-verg:85;konjunktiv2-verg/reue;___ ich doch nur meinen Ausweis ___! (mitnehmen);"Hätte ; mitgenommen";richtig;"Hätte ; mitgenommen";tur:akis | tür:luecke | z:2 | ghost:0 | sek:20
+2026-12-15 22:33:29;prod;w0154:prod;extrem;aşırı;extrem;richtig;extrem;basamak:B2 | bicim:yaz | not:m4 | R:0.78 | S:2.5 | kurtarma | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-15 22:33:38;satz;v702:satz;stärken;_____ gehört zu den Kohlenhydraten wie Zucker oder viele Teile des Getreides.;Entwickelng;falsch;Stärke;basamak:B3 | bicim:bos | not:m1 | R:0.93 | S:8.9 | düzeltti | farklı | sek:6 | ipucu:1
+2026-12-15 22:33:40;art;x1553:art;die Zivilcourage;mit ___ Zivilcourage [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:159.2 | hâl:Dat | sek:2
+2026-12-15 22:33:42;erk;n0560:erk;die Industrie;sanayi;die Industrie;richtig;die Industrie;basamak:B1 | bicim:sec | not:m3 | R:0.76 | S:0.7 | şık:n0055/n1358/n0772 | çeldirici:konu/karışma/konu | sek:2
+2026-12-15 22:33:42;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:0 | yanlış:4 | puan:84 | dk:2 | yeni:2 | seviye+:2 | tekrar:7 | ipucusuz:3 | gram:1/1
