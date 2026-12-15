@@ -154,4 +154,9 @@ window.KANCA = {
   v167: "dienen = hizmet etmek, yaramak: „diner“ gibi, kapıcı hizmet eder; hep Dat: Das dient dem Kind.",
   n0818: "die Münze = madeni para: „Münzevi“ gibi, cebimde yalnız bozuk para var; die kırmızı.",
   v691: "herausfinden = bulup çıkarmak: heraus = dışarı + finden = bulmak; gizliyi dışarı çıkarıp bulmak.",
+  n1208: "das Tempo = hız: müzikteki „tempo“ ile aynı kelime; mit dem Tempo; das yeşil.",
+  v146: "bieten = sunmak, teklif etmek: „bi de şunu sunayım“ diyen satıcı; anbieten ile karıştırma, bieten daha kısa.",
+  v550: "umgehen mit = başa çıkmak: um + gehen = bir şeyin etrafında dolanmak; mit + Dativ.",
+  v428: "regeln = düzenlemek, halletmek: „reglaj“ gibi; bir işi ayarlayıp hallediyorsun.",
+  n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

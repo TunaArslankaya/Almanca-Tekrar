@@ -5424,3 +5424,13 @@ Was ist das aktuelle Thema in deinem Kurs? | das Thema = konu; der Kurs = kurs
 Viel Abwasser kommt aus der Industrie. | das Abwasser = atık su; kommen = gelmek
 Dieses Buch gehört zu meiner Sammlung. | das Buch = kitap; die Sammlung = koleksiyon
 Auf diese Idee bin ich nie gekommen. | die Idee = fikir; nie = hiç
+Der Bürgermeister hält morgen eine Rede. | der Bürgermeister = belediye başkanı
+In meinem Zimmer herrscht immer Ordnung. | das Zimmer = oda; herrschen = hüküm sürmek
+Ein Teil des Autos ist kaputt. | das Auto = araba; kaputt = bozuk
+Der nächste Halt ist der Hauptbahnhof. | nächste = sonraki; der Hauptbahnhof = ana istasyon
+Das Werk beschäftigt tausend Menschen. | beschäftigen = çalıştırmak; tausend = bin; der Mensch = insan
+Fahr bitte mit weniger Tempo! | weniger = daha az
+Er hat ihr den Wunsch erfüllt. | der Wunsch = dilek
+Das Hotel bietet seinen Gästen ein gutes Frühstück. | das Hotel = otel; der Gast = misafir; das Frühstück = kahvaltı
+Er kann gut mit Kindern umgehen. | das Kind = çocuk
+Wir müssen die Sache bald regeln. | die Sache = iş, konu; bald = yakında

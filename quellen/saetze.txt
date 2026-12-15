@@ -1438,3 +1438,7 @@ v624 | So etwas kann in jeder Familie vorkommen. | Böyle bir şey her ailede ol
 v573 | Meine Heizung verbraucht im Winter viel Energie. | Kaloriferim kışın çok enerji tüketiyor.
 v286 | Dieses Buch gehört zu meiner Sammlung. | Bu kitap koleksiyonuma ait.
 v684 | Auf diese Idee bin ich nie gekommen. | Bu fikre hiç gelmemiştim.
+v218 | Er hat ihr den Wunsch erfüllt. | Onun dileğini yerine getirdi.
+v146 | Das Hotel bietet seinen Gästen ein gutes Frühstück. | Otel misafirlerine iyi bir kahvaltı sunuyor.
+v550 | Er kann gut mit Kindern umgehen. | Çocuklarla iyi başa çıkabiliyor.
+v428 | Wir müssen die Sache bald regeln. | Bu işi yakında halletmeliyiz.

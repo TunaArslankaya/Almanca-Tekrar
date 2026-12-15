@@ -666,3 +666,11 @@ Son incelenen log satırı: 2026-12-13 12:56:21
 - Sistem hatası, itiraz, cumle / ceviri / lesen-wort satırı yok. Yoklamada bilip sonra yanlış: yok.
 - Yeni: wort_saetze 3 + saetze 2 + glossen 5 (yanlış yapılan kelimeler; DW sözlüğünden kelime seçilmedi).
 Son incelenen log satırı: 2026-12-14 20:26:39
+
+**2026-12-15 (gece işi, otomatik)**
+- Log 14.12 20:26 sonrası (14.12 20:26–20:46 ve 15.12 14:43–14:56, 22:31–22:36; ~130 satır, 8 tur) 43 yanlış / fast satırı `daten/feedback.js`'e eklendi. Yoklamada bilinmeyip tanıtılanlar: glauben an, die Rede, arbeiten an, wahr, die Ordnung, das Teil, der Halt. Karışmalar: bieten ↔ anbieten, umgehen mit ↔ reichen mit, Gesellschaft ↔ Gemeinschaft, Zeichen ↔ Zeichnen, Werk ↔ Wert, weil ↔ daher. Tam cümle: hergestellt (wurde + Partizip II), sich verlassen auf, interessieren / verstehen von. Çekim: menschliche, getreten, gestartet, Vorurteile. Gramerde temporal/sobald (bilmiyorum) ve zweiteilig (nicht nur … sondern).
+- Sistem hatası: w0475 tot ← verstorben (verstorben de doğru, düzeltmede belirtildi; anlamdaş listesine eklenmedi, `daten/anlamdas.js` gece işi kapsamı dışı); v702 stärken öğesinde boşluk isim Stärke (isim ↔ fiil). İtiraz (`öneri:`) ve ceviri / lesen-wort / cumle(kur) satırı yok. Yoklamada bilip sonra yanlış: yok.
+- `dikkat` cok-yanlis (14.12 ve 15.12 14:50, son 8'de 5 yanlış): suçlamasız not, yeni kelimeler yoğun.
+- Leech: das Tempo, bieten, umgehen mit, regeln, das Werk → `daten/kancalar.js`.
+- Yeni: wort_saetze 6 + saetze 4 + glossen 10 (yanlış / bilmiyorum kelimeleri); gramer temporal/sobald-solange'ye 3 ceviri alıştırması. DW sözlüğünden kelime seçilmedi.
+Son incelenen log satırı: 2026-12-15 22:36:14

@@ -3675,3 +3675,9 @@ n1369 | das Werk | Mein Onkel arbeitet im Werk von Volkswagen. | Amcam Volkswage
 w0012 | allgemein | Allgemein gesagt ist das Leben hier ruhig. | Genel olarak söylersek buradaki hayat sakin.
 w0009 | aktuell | Was ist das aktuelle Thema in deinem Kurs? | Kursunda güncel konu nedir?
 n0560 | die Industrie | Viel Abwasser kommt aus der Industrie. | Çok atık su sanayiden geliyor.
+n0968 | die Rede | Der Bürgermeister hält morgen eine Rede. | Belediye başkanı yarın bir konuşma yapıyor.
+n0874 | die Ordnung | In meinem Zimmer herrscht immer Ordnung. | Odamda her zaman düzen vardır.
+n1200 | das Teil | Ein Teil des Autos ist kaputt. | Arabanın bir parçası bozuk.
+n0506 | der Halt | Der nächste Halt ist der Hauptbahnhof. | Sonraki durak ana istasyon.
+n1369 | das Werk | Das Werk beschäftigt tausend Menschen. | Fabrika bin kişi çalıştırıyor.
+n1208 | das Tempo | Fahr bitte mit weniger Tempo! | Lütfen daha yavaş sür!
