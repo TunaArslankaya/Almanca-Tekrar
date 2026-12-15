@@ -7846,3 +7846,12 @@
 2026-12-15 14:54:50;wort;n0874:wort;die Ordnung;düzen | Mach mal etwas _____ in deinem Zimmer!;a;falsch;die Ordnung;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
 2026-12-15 14:54:54;yeni;n0874;die Ordnung;tanıtım;;neu;düzen;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2026-12-15 14:55:03;prod;w0475:prod;tot;ölü | Meine Großeltern sind schon lange _____.;verstorben;falsch;tot;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 14:55:11;yeni;w0475;tot;tanıtım;;neu;ölü;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:8
+2026-12-15 14:55:29;nsatz;w0565:nsatz;wohl;Das wird _____ etwas länger dauern als geplant.;wahrscheinlich;fast;wohl;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:24.0 | eş anlamlı: „wahrscheinlich“ yazdın | sek:16 | ipucu:1
+2026-12-15 14:55:33;art;n0433:art;die Geduld;mit ___ Geduld [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:8.7 | hâl:Dat | sek:4
+2026-12-15 14:55:40;gram;g:verbstellung:36;verbstellung/frage;Hafta sonu ne yapıyorsun?;Was machst du am Wochenende?;richtig;Was machst du am Wochenende?;tur:akis | tür:ceviri | z:2 | sek:6
+2026-12-15 14:55:42;wort;n0825:wort;der Mut;cesaret;der Mut;richtig;der Mut;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.81 | S:3.3 | kurtarma | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-15 14:55:52;wort;n0405:wort;die Frucht;meyve;die Freucht;fast;die Frucht;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.77 | S:1.6 | kısmi | yazım | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-15 14:55:54;nsatz;w0493:nsatz;unbedingt;Ein Brief muss nicht _____ kurz sein, auch wenn er davon den Namen hat: Das lateinische Wort „brevis“ heißt „kurz“.;unbedingt;richtig;unbedingt;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:18.8 | sek:2 | ipucu:1
+2026-12-15 14:56:09;nsatz;w0279:nsatz;knapp;Unser Geld wird _____. Wir müssen sparen.;steigen;falsch;knapp;basamak:B3 | bicim:bos | not:m1 | R:0.90 | S:2.8 | zor | düzeltti | farklı | sek:12 | ipucu:1
+2026-12-15 14:56:09;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:3 | yanlış:4 | puan:90 | dk:2 | yeni:2 | seviye+:2 | tekrar:9 | ipucusuz:2 | gram:1/1
