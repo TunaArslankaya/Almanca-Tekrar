@@ -7780,3 +7780,8 @@
 2026-12-15 14:43:46;abr;v286:abr;gehören zu;(bir şeye) dahil olmak;gehören zu;richtig;gehören zu (zu + Dat);basamak:B2 | bicim:yaz | not:m3 | R:0.96 | S:2.3 | ısınma | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-15 14:43:50;abr;v297:abr;glauben an;(bir şeye / birine) inanmak (varlığına, başarısına);glauben an;richtig;glauben an (an + Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:1g | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-15 14:43:56;nsatz;n1372:nsatz;der Wert;Auf Ihr Urteil lege ich großen _____.;Wert;richtig;Wert;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:61.9 | ısınma | sek:5 | ipucu:1
+2026-12-15 14:44:03;prod;w0557:prod;wieso;neden, nasıl olur da;wie so;richtig;wieso;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:6 | ipucu:2
+2026-12-15 14:44:03;yeni;w0557;wieso;yoklama;wie so;bekannt;neden, nasıl olur da;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-15 14:44:12;abr;v047:abr;arbeiten an;(bir şey) üzerinde çalışmak | Wir müssen noch … der Präsentation _____.;arbeiten;falsch;arbeiten an (an + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | edat: an + Dat | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 14:45:08;yeni;v047;arbeiten an;tanıtım;;neu;(bir şey) üzerinde çalışmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:56
+2026-12-15 14:45:12;yeni;w0015;als ob;tanıtım;;neu;sanki;basamak:B0 | bicim:tanit | not:- | parti | sek:4
