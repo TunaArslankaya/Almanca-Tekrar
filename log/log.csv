@@ -7785,3 +7785,21 @@
 2026-12-15 14:44:12;abr;v047:abr;arbeiten an;(bir şey) üzerinde çalışmak | Wir müssen noch … der Präsentation _____.;arbeiten;falsch;arbeiten an (an + Dat);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | edat: an + Dat | sek:5 | ipucu:2 | ipucu-tür:trcumle
 2026-12-15 14:45:08;yeni;v047;arbeiten an;tanıtım;;neu;(bir şey) üzerinde çalışmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:56
 2026-12-15 14:45:12;yeni;w0015;als ob;tanıtım;;neu;sanki;basamak:B0 | bicim:tanit | not:- | parti | sek:4
+2026-12-15 14:46:44;wort;n0968:wort;die Rede;konuşma, söylev;;falsch;die Rede;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:87 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2026-12-15 14:46:47;art;n0848:art;das Netzwerk;mit ___ Netzwerk [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.91 | S:7.1 | hâl:Dat | sek:3
+2026-12-15 14:46:51;gram;g:wortbildung:6;wortbildung/ung;Das Wohnung ist hell und ruhig.;Das;richtig;Die Wohnung ist hell und ruhig.;tur:akis | tür:fehler | z:1 | sek:3
+2026-12-15 14:47:08;prod;w0082:prod;daher;"bu yüzden; oradan";weil;fast;daher;basamak:B2 | bicim:yaz | not:m2 | R:0.47 | S:0.6 | eş anlamlı: „deswegen“ yazdın | sek:8 | ipucu:2 | ipucu-tür:tr
+2026-12-15 14:47:15;abr;v146:abr;bieten;(birine bir şey) sunmak, teklif etmek;anbieten;falsch;bieten (Dat, Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.70 | S:0.2 | kurtarma | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-15 14:47:15;leech;v146;bieten;(birine bir şey) sunmak, teklif etmek;;takiliyor;;günler:2026-12-08,2026-12-11,2026-12-15
+2026-12-15 14:47:18;art;n0469:art;die Gewalt;wegen ___ Gewalt [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.91 | S:3.5 | hâl:Gen | sek:3
+2026-12-15 14:47:21;akt;hatirlat:n0385;die Forschung;hatırlatma kartı;;gosterildi;araştırma;kaynak:vadeli | R:0.68 | sek:3
+2026-12-15 14:47:24;erk;w0166:erk;finanziell;maddi, mali;finanziell;richtig;finanziell;basamak:B1 | bicim:sec | not:m3 | R:0.69 | S:0.8 | şık:w0547/w0388/w0258 | çeldirici:konu/konu/konu | sek:3
+2026-12-15 14:47:24;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:97 | dk:4 | yeni:2 | seviye+:2 | tekrar:7 | ipucusuz:4 | gram:1/1 | bildi:1
+2026-12-15 14:47:28;art;n0067:art;die Art;Art;die;richtig;die Art;basamak:A | bicim:artikel | not:a3 | R:0.90 | S:14.7 | sek:3
+2026-12-15 14:47:36;bed;v023:bed;angeben;belirtmek, bildirmek;sich melden bei;falsch;angeben;basamak:B1 | bicim:sec | not:m1 | R:0.69 | S:0.1 | şık:v056/v385/v030 | çeldirici:biçim/karışma/biçim | sek:4
+2026-12-15 14:48:00;satz;v317:satz;herstellen;Bu telefon nerede üretildi?;wo ist das Handy hergestellt?;falsch;Wo wurde dieses Handy hergestellt?;basamak:B4 | bicim:cumle | not:m1 | R:0.91 | S:63.5 | düzeltti | artikel/çekim, yanlış kelime | sek:10 | ipucu:2
+2026-12-15 14:48:08;prod;w0532:prod;wahr;gerçek, doğru | Was ich sage, ist _____.;richtig;falsch;wahr;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 14:48:12;yeni;w0532;wahr;tanıtım;;neu;gerçek, doğru;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-15 14:48:19;abr;v047:abr;arbeiten an;(bir şey) üzerinde çalışmak;arbeiten an;richtig;arbeiten an (an + Dat);basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:3dk | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-15 14:49:14;satz;v589:satz;sich verlassen auf;Sabahları otobüse güvenilmez, bu yüzden bisikletle gidiyorum.;Morgens ist das Bus nicht zuverläsig, deshalb gehe ich mit dem Rad.;falsch;Auf den Bus kann man sich morgens nicht verlassen, deshalb fahre ich mit dem Rad.;basamak:B4 | bicim:cumle | not:m1 | R:0.91 | S:4.1 | zor | düzeltti | artikel/çekim, dönüşlü zamir, fiil yeri, kelime sırası, eksik kelime, yanlış kelime, hedef kelime | sek:26 | ipucu:2
+2026-12-15 14:49:26;nsatz;w0015:nsatz;als ob;Er tut so, _____ wir nie darüber gesprochen hätten.;wie so;falsch;als ob;basamak:B2 | bicim:bos | not:m1 | R:0.00 | S:0.2 | ilk:4dk | düzeltti | farklı | sek:9 | ipucu:1 | ipucu-düğme:açmadı
