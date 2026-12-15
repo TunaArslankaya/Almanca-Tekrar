@@ -7829,3 +7829,20 @@
 2026-12-15 14:52:27;abr;v004:abr;abhängen von;(bir şeye) bağlı olmak;abhängen von;richtig;abhängen von (von + Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.71 | S:1.2 | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-15 14:52:33;nsatz;w0407:nsatz;rund;Wir haben für unser Wohnzimmer einen _____ Tisch gekauft.;runden;richtig;runden;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:30.7 | sek:6 | ipucu:1
 2026-12-15 14:53:01;nsatz;n1002:nsatz;die Rolle;Oyuncu rolünü çok iyi oynadı.;Die Schauspilerin hat ihre Role sehr gut gespielt;fast;Die Schauspielerin hat ihre Rolle sehr gut gespielt.;basamak:B4 | bicim:cumle | not:m3 | R:0.91 | S:51.8 | zor | yazım | sek:20 | ipucu:2
+2026-12-15 14:53:03;art;n0767:art;das Material;Material;das;richtig;das Material;basamak:A | bicim:artikel | not:a3 | R:0.89 | S:6.9 | sek:2
+2026-12-15 14:53:08;gram;g:vergleich:13;vergleich/nicht-so;Der neue Film ist nicht so ___ wie der erste. (gut);gut;richtig;gut;tur:akis | tür:luecke | z:2 | sek:4
+2026-12-15 14:53:15;abr;v550:abr;umgehen mit;parayı idare edebilmek | (bir şeyle / biriyle) başa çıkmak, davranmak;reichen mit;falsch;umgehen mit (mit + Dat);basamak:B2 | bicim:kalip | not:m1 | R:0.80 | S:0.4 | kurtarma | düzeltti | sek:4 | ipucu:2
+2026-12-15 14:53:15;leech;v550;umgehen mit;(bir şeyle / biriyle) başa çıkmak, davranmak;;takiliyor;;günler:2026-12-06,2026-12-07,2026-12-15
+2026-12-15 14:53:20;nsatz;n1390:nsatz;die Wohnung;Das sind vor allem Lebensmittel, aber auch Dinge, um sich zu waschen oder die _____ sauber zu halten.;Wohnung;richtig;Wohnung;basamak:B3 | bicim:bos | not:m4 | R:0.72 | S:20.7 | sek:5 | ipucu:1
+2026-12-15 14:53:32;satz;v428:satz;regeln;_____ sind die verschiedenen Schulstufen und ihre Namen.;Sortieren;falsch;Geregelt;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:2.1 | düzeltti | farklı | sek:9 | ipucu:1
+2026-12-15 14:53:32;leech;v428;regeln;düzenlemek, halletmek;;takiliyor;;günler:2026-11-19,2026-11-20,2026-12-15
+2026-12-15 14:53:41;abr;v413:abr;pflegen;(hastaya) bakmak | Meine Mutter ist sehr krank. Ich muss sie _____.;pflegen;richtig;pflegen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.91 | S:5.8 | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-15 14:53:44;nsatz;n0973:nsatz;der Regen;Für die verschiedenen Arten von _____ gibt es auch verschiedene Wörter.;Regen;richtig;Regen;basamak:B3 | bicim:bos | not:m4 | R:0.72 | S:20.7 | sek:3 | ipucu:1
+2026-12-15 14:53:48;nsatz;w0114:nsatz;durcheinander;Die Papiere auf dem Schreibtisch liegen alle _____.;durcheinander;richtig;durcheinander;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:44.2 | sek:4 | ipucu:1
+2026-12-15 14:53:48;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:1 | yanlış:2 | puan:124 | dk:1 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:6 | gram:1/1
+2026-12-15 14:53:51;art;n0766:art;die Maschine;wegen ___ Maschine [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:24.6 | hâl:Gen | sek:2
+2026-12-15 14:54:39;wort;n0532:wort;die Herkunft;köken;der Heia;falsch;die Herkunft;basamak:B2 | bicim:yaz0 | not:m1 | R:0.74 | S:0.3 | düzeltti | kelime yanlış | sek:45 | ipucu:0 | ipucu-düğme:açtı | ipucu-tür:tr
+2026-12-15 14:54:45;wort;n1407:wort;das Zeichen;işaret | „Baum“ oder „tree“ ist also … _____ oder das Symbol für die Sache selbst.;das Zeichnen;fast;das Zeichen;basamak:B2 | bicim:yaz | not:m2,a3 | R:0.91 | S:6.8 | karışma: „Zeichnen“ başka kelime | sek:3 | ipucu:2 | ipucu-tür:decumle
+2026-12-15 14:54:50;wort;n0874:wort;die Ordnung;düzen | Mach mal etwas _____ in deinem Zimmer!;a;falsch;die Ordnung;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-15 14:54:54;yeni;n0874;die Ordnung;tanıtım;;neu;düzen;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-15 14:55:03;prod;w0475:prod;tot;ölü | Meine Großeltern sind schon lange _____.;verstorben;falsch;tot;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
