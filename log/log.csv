@@ -7898,3 +7898,5 @@
 2026-12-15 22:36:06;wort;n0506:wort;der Halt;"durak; tutunma";der Halt;richtig;der Halt;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ilk:3dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-15 22:36:14;satz;v218:satz;erfüllen;Sie machen es einfacher, sexuelle Bedürfnisse zu _____.;a;falsch;erfüllen;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:3.1 | düzeltti | sek:5 | ipucu:1 | bilmiyorum
 2026-12-15 22:36:14;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:0 | yanlış:5 | puan:86 | dk:1 | yeni:0 | seviye+:2 | tekrar:9 | ipucusuz:3 | gram:1/1
+2026-12-16 22:55:04;gram;g:relativ;Relativsätze;oto;;acildi;;b1:8
+2026-12-16 22:55:26;satz;v702:satz;stärken;Ein gutes Frühstück _____ dich für den ganzen Tag.;stärken;fast;stärkt;basamak:B3 | bicim:bos | not:m2 | R:0.98 | S:10.0 | ısınma | çekim | sek:5 | ipucu:1
