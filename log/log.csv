@@ -7960,3 +7960,33 @@
 2026-12-16 23:01:20;gram;g:passiv:119;passiv/modal;Man kann das Ticket online kaufen. → Passiv;Das tickten wird online gekauft;falsch;Das Ticket kann online gekauft werden.;tur:akis | tür:umform | z:2 | artikel/çekim | kelime sırası | eksik kelime | ghost:1 | sek:14
 2026-12-16 23:01:25;bed;v559:bed;unterrichten;Michela Bonafoni, die in Florenz Mode unterrichtet, erklärt dazu: „Mode ist eine Sprache“, die uns ohne Worte zeigt, was eine Person ausdrücken möchte.;ders vermek;richtig;ders vermek;basamak:B1 | bicim:metinde | not:m3 | R:0.79 | S:5.8 | kurtarma | şık:v564/v695/v560 | çeldirici:biçim/biçim/biçim | sek:4
 2026-12-16 23:01:29;nsatz;w0515:nsatz;verwandt;In vielen Ländern ist es verboten, dass Eltern eng miteinander _____ sind.;verwandt;richtig;verwandt;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:23.8 | sek:3 | ipucu:1
+2026-12-16 23:01:30;art;n0552:art;der Humor;wegen ___ Humors [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.58 | S:1.0 | hâl:Gen | sek:1
+2026-12-16 23:01:38;abr;v181:abr;beeinflussen;etkilemek;a;falsch;beeinflussen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.76 | S:0.2 | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2026-12-16 23:01:38;leech;v181;beeinflussen;etkilemek;;takiliyor;;günler:2026-12-08,2026-12-14,2026-12-16
+2026-12-16 23:01:47;nsatz;n1145:nsatz;der Stoff;In manchen Farben sind giftige _____.;Material;falsch;Stoffe;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:0.8 | zor | düzeltti | farklı | sek:6 | ipucu:1
+2026-12-16 23:01:47;leech;n1145;der Stoff;"kumaş; madde; konu";;takiliyor;;günler:2026-12-03,2026-12-06,2026-12-16
+2026-12-16 23:01:53;prod;w0586:prod;zuverlässig;güvenilir;zuverlässig;richtig;zuverlässig;basamak:B2 | bicim:yaz | not:m3 | R:0.94 | S:23.7 | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-16 23:01:53;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:2 | yanlış:5 | puan:79 | dk:2 | yeni:0 | seviye+:3 | tekrar:10 | ipucusuz:3 | gram:0/1
+2026-12-16 23:02:00;art;n1082:art;der Service;für ___ Service [Akk];der;fast;den;basamak:A | bicim:artOb | not:a3 | R:0.63 | S:1.5 | hâl:Akk | hâl | sek:3
+2026-12-16 23:02:02;erk;n0874:erk;die Ordnung;düzen;die Ordnung;richtig;die Ordnung;basamak:B1 | bicim:sec | not:m3 | R:0.76 | S:0.6 | şık:n1245/n0381/n0873 | çeldirici:biçim/biçim/biçim | sek:3
+2026-12-16 23:02:09;wort;n0405:wort;die Frucht;meyve;der Frucht;fast;die Frucht;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.91 | S:4.1 | zor | artikel der → die | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-16 23:02:15;prod;w0145:prod;ernst;ciddi;a;falsch;ernst;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2 | bilmiyorum
+2026-12-16 23:02:19;yeni;w0145;ernst;tanıtım;;neu;ciddi;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-16 23:02:25;prod;w0614:prod;brauchen … zu;"(sadece) … yapman yeter; … yapmana gerek yok";nur;falsch;brauchen … zu;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | edat | sek:3 | ipucu:2
+2026-12-16 23:02:29;yeni;w0614;brauchen … zu;tanıtım;;neu;"(sadece) … yapman yeter; … yapmana gerek yok";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-16 23:02:47;satz;v630:satz;wachsen;Kaffeepflanzen _____ ursprünglich nur im tropischen Teil Afrikas und auf der Insel Madagaskar.;wachsen;fast;wuchsen;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:18.3 | kapı:14g | çekim | sek:4 | ipucu:1
+2026-12-16 23:02:51;erk;n1200:erk;das Teil;parça (yedek parça);das Teil;richtig;das Teil;basamak:B1 | bicim:sec | not:m3 | R:0.76 | S:2.3 | şık:n1292/n1410/n1203 | çeldirici:biçim/biçim/biçim | sek:4
+2026-12-16 23:02:58;gram;g:zweiteilig:62;zweiteilig/kontrast;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;hata yok;richtig;Das Wetter war zwar kalt, aber wir hatten viel Spaß.;tur:akis | tür:fehler | z:1 | sek:6
+2026-12-16 23:03:20;prod;w0118:prod;ebenfalls;aynı şekilde, keza | Mein Zug hatte Verspätung, und der Anschlusszug hatte _____ Verspätung.;auch;falsch;ebenfalls;basamak:B2 | bicim:yaz | not:m1 | R:0.79 | S:0.7 | kurtarma | düzeltti | farklı | sek:18 | ipucu:2 | ipucu-tür:trcumle
+2026-12-16 23:03:22;nsatz;w0464:nsatz;stolz;Ich bin _____ auf dich. Das hast du sehr gut gemacht.;stolz;richtig;stolz;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:51.8 | sek:2 | ipucu:1
+2026-12-16 23:03:29;abr;v572:abr;verbinden;"bağlamak; (yarayı) sarmak | Wir müssen die Wunde sofort _____.";verbunden;fast;verbinden (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.91 | S:9.6 | kısmi | mastar eki, mastar: verbinden | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-16 23:03:35;wort;n0440:wort;der Gegenstand;nesne, eşya | Dabei wird nur das Material wiederverwertet, nicht … _____, so wie er ist.;der Gegenstand;richtig;der Gegenstand;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.78 | S:1.1 | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-16 23:03:35;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:4 | yanlış:3 | puan:83 | dk:2 | yeni:2 | seviye+:0 | tekrar:9 | ipucusuz:2 | gram:1/1
+2026-12-16 23:03:45;prod;w0580:prod;zunächst;ilk önce | _____ einmal muss der Werbende bekannt machen, dass es die Ware oder Dienstleistung überhaupt gibt.;Zunächst;richtig;zunächst;basamak:B2 | bicim:yaz | not:m3 | R:0.78 | S:1.2 | sek:9 | ipucu:2 | ipucu-tür:decumle
+2026-12-16 23:03:55;abr;v573:abr;verbrauchen;tüketmek;ver;falsch;verbrauchen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.4 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-16 23:04:01;prod;w0012:prod;allgemein;genel | _____ gesagt ist das Leben hier ruhig.;Allgemein;richtig;allgemein;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:3.0 | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-16 23:04:15;wort;n0216:wort;die Chance;şans, fırsat | Du solltest … _____ nutzen und im Sommer ein Praktikum machen.;die a;falsch;die Chance;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:12 | ipucu:2 | ipucu-tür:trcumle
+2026-12-16 23:04:19;yeni;n0216;die Chance;tanıtım;;neu;şans, fırsat;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-16 23:04:26;prod;w0617:prod;durch den Kopf gehen;aklından geçmek;denken an;falsch;durch den Kopf gehen;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | edat, farklı kelime | sek:4 | ipucu:2
+2026-12-16 23:04:31;yeni;w0617;durch den Kopf gehen;tanıtım;;neu;aklından geçmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-16 23:04:38;nsatz;w0485:nsatz;überhaupt;Du hast dich _____ nicht verändert.;überhaupt;richtig;überhaupt;basamak:B2 | bicim:bos | not:m3 | R:0.80 | S:2.6 | sek:7 | ipucu:1
