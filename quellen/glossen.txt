@@ -5434,3 +5434,8 @@ Er hat ihr den Wunsch erfüllt. | der Wunsch = dilek
 Das Hotel bietet seinen Gästen ein gutes Frühstück. | das Hotel = otel; der Gast = misafir; das Frühstück = kahvaltı
 Er kann gut mit Kindern umgehen. | das Kind = çocuk
 Wir müssen die Sache bald regeln. | die Sache = iş, konu; bald = yakında
+Die Musik weckt bei vielen Menschen alte Erinnerungen. | die Musik = müzik; wecken = uyandırmak; alt = eski
+Die Forschung zeigt, dass Musik dem Gehirn guttun kann. | die Musik = müzik; das Gehirn = beyin; zeigen = göstermek
+In einer neuen Studie hören die Teilnehmer ein Konzert. | neu = yeni; der Teilnehmer = katılımcı; das Konzert = konser
+Gute Schuhe schützen die Füße vor Kälte. | der Schuh = ayakkabı; der Fuß = ayak; die Kälte = soğuk
+Ich habe das Foto auf meinem Handy gespeichert. | das Foto = fotoğraf; das Handy = cep telefonu

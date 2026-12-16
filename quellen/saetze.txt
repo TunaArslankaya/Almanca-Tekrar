@@ -1442,3 +1442,5 @@ v218 | Er hat ihr den Wunsch erfüllt. | Onun dileğini yerine getirdi.
 v146 | Das Hotel bietet seinen Gästen ein gutes Frühstück. | Otel misafirlerine iyi bir kahvaltı sunuyor.
 v550 | Er kann gut mit Kindern umgehen. | Çocuklarla iyi başa çıkabiliyor.
 v428 | Wir müssen die Sache bald regeln. | Bu işi yakında halletmeliyiz.
+v465 | Gute Schuhe schützen die Füße vor Kälte. | İyi ayakkabılar ayakları soğuktan korur.
+v485 | Ich habe das Foto auf meinem Handy gespeichert. | Fotoğrafı telefonuma kaydettim.

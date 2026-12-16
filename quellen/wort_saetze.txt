@@ -3681,3 +3681,6 @@ n1200 | das Teil | Ein Teil des Autos ist kaputt. | Arabanın bir parçası bozu
 n0506 | der Halt | Der nächste Halt ist der Hauptbahnhof. | Sonraki durak ana istasyon.
 n1369 | das Werk | Das Werk beschäftigt tausend Menschen. | Fabrika bin kişi çalıştırıyor.
 n1208 | das Tempo | Fahr bitte mit weniger Tempo! | Lütfen daha yavaş sür!
+n0310 | die Erinnerung | Die Musik weckt bei vielen Menschen alte Erinnerungen. | Müzik birçok insanda eski anıları uyandırır.
+n0385 | die Forschung | Die Forschung zeigt, dass Musik dem Gehirn guttun kann. | Araştırma, müziğin beyne iyi gelebileceğini gösteriyor.
+n1160 | die Studie | In einer neuen Studie hören die Teilnehmer ein Konzert. | Yeni bir araştırmada katılımcılar bir konser dinliyor.

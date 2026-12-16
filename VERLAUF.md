@@ -674,3 +674,8 @@ Son incelenen log satırı: 2026-12-14 20:26:39
 - Leech: das Tempo, bieten, umgehen mit, regeln, das Werk → `daten/kancalar.js`.
 - Yeni: wort_saetze 6 + saetze 4 + glossen 10 (yanlış / bilmiyorum kelimeleri); gramer temporal/sobald-solange'ye 3 ceviri alıştırması. DW sözlüğünden kelime seçilmedi.
 Son incelenen log satırı: 2026-12-15 22:36:14
+
+**2026-12-16 (gece işi, otomatik)**
+- Log 15.12 22:36 sonrası yeni satır yok; inceleme / feedback yok.
+- Günün içeriği (DW "Kann Musik unser Gehirn schützen?"): Goethe listesindeki kelimelerden wort_saetze 3 (die Erinnerung, die Forschung, die Studie) + saetze 2 (schützen, speichern) + glossen 5. Gehirn / Experiment'in zaten cümlesi var.
+Son incelenen log satırı: 2026-12-15 22:36:14
