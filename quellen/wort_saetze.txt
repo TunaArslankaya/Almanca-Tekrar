@@ -3684,3 +3684,10 @@ n1208 | das Tempo | Fahr bitte mit weniger Tempo! | Lütfen daha yavaş sür!
 n0310 | die Erinnerung | Die Musik weckt bei vielen Menschen alte Erinnerungen. | Müzik birçok insanda eski anıları uyandırır.
 n0385 | die Forschung | Die Forschung zeigt, dass Musik dem Gehirn guttun kann. | Araştırma, müziğin beyne iyi gelebileceğini gösteriyor.
 n1160 | die Studie | In einer neuen Studie hören die Teilnehmer ein Konzert. | Yeni bir araştırmada katılımcılar bir konser dinliyor.
+n1058 | die Schuld | Das ist nicht deine Schuld. | Bu senin suçun değil.
+n1058 | die Schuld | Er gibt mir die Schuld an dem Unfall. | Kazada suçu bana yüklüyor.
+n0216 | die Chance | Ich habe die Chance, im Ausland zu studieren. | Yurt dışında okuma fırsatım var.
+w0145 | ernst | Das Problem ist ernst, wir müssen sofort handeln. | Sorun ciddi, hemen harekete geçmeliyiz.
+w0145 | ernst | Meinst du das ernst? | Bunu ciddi mi söylüyorsun?
+w0617 | durch den Kopf gehen | Der Plan geht mir seit Tagen durch den Kopf. | Plan günlerdir aklımdan geçiyor.
+n0300 | die Entwicklung | Die Entwicklung der Stadt gefällt mir. | Şehrin gelişimi hoşuma gidiyor.

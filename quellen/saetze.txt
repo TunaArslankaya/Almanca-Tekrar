@@ -1444,3 +1444,8 @@ v550 | Er kann gut mit Kindern umgehen. | Çocuklarla iyi başa çıkabiliyor.
 v428 | Wir müssen die Sache bald regeln. | Bu işi yakında halletmeliyiz.
 v465 | Gute Schuhe schützen die Füße vor Kälte. | İyi ayakkabılar ayakları soğuktan korur.
 v485 | Ich habe das Foto auf meinem Handy gespeichert. | Fotoğrafı telefonuma kaydettim.
+v223 | Bitte erinnere mich an den Termin. | Lütfen bana randevuyu hatırlat.
+v223 | Sie erinnert ihn jeden Morgen an die Medikamente. | Her sabah ona ilaçlarını hatırlatıyor.
+v307 | Was hältst du von dem neuen Plan? | Yeni plan hakkında ne düşünüyorsun?
+v181 | Das Wetter beeinflusst meine Laune. | Hava ruh halimi etkiliyor.
+v047 | Wir arbeiten seit Monaten an diesem Projekt. | Aylardır bu proje üzerinde çalışıyoruz.

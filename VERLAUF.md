@@ -679,3 +679,10 @@ Son incelenen log satırı: 2026-12-15 22:36:14
 - Log 15.12 22:36 sonrası yeni satır yok; inceleme / feedback yok.
 - Günün içeriği (DW "Kann Musik unser Gehirn schützen?"): Goethe listesindeki kelimelerden wort_saetze 3 (die Erinnerung, die Forschung, die Studie) + saetze 2 (schützen, speichern) + glossen 5. Gehirn / Experiment'in zaten cümlesi var.
 Son incelenen log satırı: 2026-12-15 22:36:14
+
+**2026-12-17 (gece işi, otomatik)**
+- Log 15.12 22:36 sonrası (16.12 22:55–23:07, ~115 satır, 8 tur) 45 yanlış / fast satırı `daten/feedback.js`'e eklendi. Yoklamada bilinmeyip tanıtılanlar: halten von, die Schuld, erinnern an, ernst, brauchen … zu, die Chance, durch den Kopf gehen. Karışmalar: angeben ↔ melden, Schuld ↔ Schutz, Herkunft ↔ Material, Stoff ↔ Material, ebenfalls ↔ auch, ursprünglich ↔ vor allem. Çekim: stärkt, wuchsen, eingesetzt, geliefert, zählt, einzigen. Gramerde passiv/modal (1).
+- Sistem hatası, itiraz, cumle / ceviri / lesen-wort satırı yok. Yoklamada bilip sonra yanlış: das Wort (artikel die → das).
+- Leech: angeben, die Herkunft, beeinflussen, der Stoff, bewältigen, inzwischen → `daten/kancalar.js`.
+- Yeni: wort_saetze 7 + saetze 5 + glossen 12 (yanlış / bilmiyorum kelimeleri). DW sözlüğünden (Mikroorganismus, Hygiene vb. Goethe dışı) kelime seçilmedi.
+Son incelenen log satırı: 2026-12-16 23:07:21

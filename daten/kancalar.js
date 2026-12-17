@@ -158,5 +158,11 @@ window.KANCA = {
   v146: "bieten = sunmak, teklif etmek: „bi de şunu sunayım“ diyen satıcı; anbieten ile karıştırma, bieten daha kısa.",
   v550: "umgehen mit = başa çıkmak: um + gehen = bir şeyin etrafında dolanmak; mit + Dativ.",
   v428: "regeln = düzenlemek, halletmek: „reglaj“ gibi; bir işi ayarlayıp hallediyorsun.",
+  v023: "angeben = belirtmek: „an“ + geben = bilgiyi vermek; kâğıda bilgi verirsin. melden değil.",
+  n0532: "die Herkunft = köken: „her“ + Kunft = nereden geldi; die kırmızı.",
+  v181: "beeinflussen = etkilemek: be + Einfluss (etki); Akk.",
+  n1145: "der Stoff = kumaş, madde: „stof“ gibi; der mavi.",
+  v688: "bewältigen = üstesinden gelmek: Gewalt = güç; gücünle halledersin.",
+  w0259: "inzwischen = bu arada: in + zwischen = arasında; iki iş arasında.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

@@ -5439,3 +5439,15 @@ Die Forschung zeigt, dass Musik dem Gehirn guttun kann. | die Musik = müzik; da
 In einer neuen Studie hören die Teilnehmer ein Konzert. | neu = yeni; der Teilnehmer = katılımcı; das Konzert = konser
 Gute Schuhe schützen die Füße vor Kälte. | der Schuh = ayakkabı; der Fuß = ayak; die Kälte = soğuk
 Ich habe das Foto auf meinem Handy gespeichert. | das Foto = fotoğraf; das Handy = cep telefonu
+Das ist nicht deine Schuld. | nicht = değil; dein = senin
+Er gibt mir die Schuld an dem Unfall. | der Unfall = kaza
+Ich habe die Chance, im Ausland zu studieren. | das Ausland = yurt dışı; studieren = okumak
+Das Problem ist ernst, wir müssen sofort handeln. | das Problem = sorun; sofort = hemen; handeln = harekete geçmek
+Meinst du das ernst? | meinen = kastetmek, demek
+Der Plan geht mir seit Tagen durch den Kopf. | der Plan = plan; der Tag = gün
+Die Entwicklung der Stadt gefällt mir. | die Stadt = şehir; gefallen = hoşuna gitmek
+Bitte erinnere mich an den Termin. | bitte = lütfen; der Termin = randevu
+Sie erinnert ihn jeden Morgen an die Medikamente. | der Morgen = sabah; das Medikament = ilaç
+Was hältst du von dem neuen Plan? | neu = yeni; der Plan = plan
+Das Wetter beeinflusst meine Laune. | das Wetter = hava; die Laune = ruh hali
+Wir arbeiten seit Monaten an diesem Projekt. | der Monat = ay; das Projekt = proje
