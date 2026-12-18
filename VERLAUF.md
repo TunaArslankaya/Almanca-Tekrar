@@ -686,3 +686,8 @@ Son incelenen log satırı: 2026-12-15 22:36:14
 - Leech: angeben, die Herkunft, beeinflussen, der Stoff, bewältigen, inzwischen → `daten/kancalar.js`.
 - Yeni: wort_saetze 7 + saetze 5 + glossen 12 (yanlış / bilmiyorum kelimeleri). DW sözlüğünden (Mikroorganismus, Hygiene vb. Goethe dışı) kelime seçilmedi.
 Son incelenen log satırı: 2026-12-16 23:07:21
+
+**2026-12-18 (gece işi, otomatik)**
+- Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
+- Günün içeriği: en yeni DW metni (Kann Musik unser Gehirn schützen?) 16.12'de zaten işlendi, yeni DW metni yok; yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-16 23:07:21
