@@ -64,7 +64,22 @@ const satir = (zeit, modus, ergebnis, notiz) => ({ zeit, modus, id: 'x', item: '
   const h2 = await metin(p, '.halka-ic');
   ok(!/\/1tur/.test((h2 || '').replace(/\s/g, '')) || gh === 1, `cumartesi hedef: ${h2}`);
   await p.ctx.close();
+  // 18.12 izinli günler (daten/seri_izin.js: 17–19.12 Almanya yolculuğu): 8–16.12 çalışıldı, 17–19.12 boş, 2 dondurucu → 20.12'de seri 9,
+  // dondurucu harcanmaz; izin olmasaydı 3 boş gün > 2 dondurucu: seri sıfır
+  {
+    const z = JSON.parse(zs); z.tage = {}; z.tageC = {};
+    for (let d = 8; d <= 16; d++) { const k = '2026-12-' + String(d).padStart(2, '0'); z.tage[k] = { n: 30 }; z.tageC[k] = { e2e: { n: 30 } }; }
+    z.seri = { frz: 2, donmus: {}, rekor: 9, rekorGoc: true };
+    const p2 = await D.sayfa(b, { mobil: true, zustand: JSON.stringify(z), saatOfs: new Date('2026-12-20T10:00:00').getTime() - Date.now() });
+    await p2.waitForTimeout(400);
+    const r = await p2.evaluate(() => { const T = window.__tekrar, izin = Object.keys(window.SERI_IZIN || {}); T.seri.bakim(); const ile = { n: T.seri.say(), frz: T.seri.durum().frz };
+      const yedek = window.SERI_IZIN; window.SERI_IZIN = {}; const sizin = T.seri.say(); window.SERI_IZIN = yedek; return { izin, ile, sizin }; });
+    ok(['2026-12-17', '2026-12-18', '2026-12-19'].every(k => r.izin.includes(k)), 'izinli günler dosyası yüklenmedi: ' + JSON.stringify(r.izin));
+    ok(r.ile.n === 9 && r.ile.frz === 2, 'izinli günlerle seri 9, dondurucu 2 olmalı: ' + JSON.stringify(r.ile));
+    ok(r.sizin === 0, 'izin olmasaydı seri sıfır olmalıydı (kontrol): ' + r.sizin);
+    await p2.ctx.close();
+  }
   await b.close();
-  console.log(hata ? `e2e_ek: ${hata} hata` : 'e2e_ek: geçti (aktif süre, pazartesi, üretim doğruluğu)');
+  console.log(hata ? `e2e_ek: ${hata} hata` : 'e2e_ek: geçti (aktif süre, pazartesi, üretim doğruluğu, izinli günler)');
   process.exit(hata ? 1 : 0);
 })();

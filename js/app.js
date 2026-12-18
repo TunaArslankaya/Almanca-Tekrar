@@ -5388,8 +5388,8 @@
     let hucre = '';
     for (let i = 0; i < 35; i++) {
       const d = new Date(pzt); d.setDate(pzt.getDate() + i); const k = tag(d.getTime()), x = S.tage[k], n = x ? x.n : 0, z = gunHedef(d.getTime());
-      const sev = d > bugun ? 'gelecek' : n >= z ? 's4' : n >= z / 2 ? 's3' : gunAktif(k) ? 's2' : n > 0 || gunEs(x) > 0 ? 's1' : sr.donmus[k] ? 'donmus' : 's0';
-      hucre += `<i class="${sev}${k === tag() ? ' bugun' : ''}" title="${k}: ${n} cevap${sr.donmus[k] ? ' (dondurucu)' : ''}"></i>`;
+      const sev = d > bugun ? 'gelecek' : n >= z ? 's4' : n >= z / 2 ? 's3' : gunAktif(k) ? 's2' : n > 0 || gunEs(x) > 0 ? 's1' : sr.donmus[k] || izinli(k) ? 'donmus' : 's0';
+      hucre += `<i class="${sev}${k === tag() ? ' bugun' : ''}" title="${k}: ${n} cevap${sr.donmus[k] ? ' (dondurucu)' : izinli(k) ? ' (izinli: ' + esc(window.SERI_IZIN[k]) + ')' : ''}"></i>`;
     }
     // haftalık seviye atlama (son 4 hafta, tur satırlarından)
     const hafta = [3, 2, 1, 0].map(w => { const a = zeitStr(t - (w + 1) * 7 * DAY), b = zeitStr(t - w * 7 * DAY); return S.log.filter(e => e.modus === 'tur' && e.zeit >= a && e.zeit < b).reduce((s, e) => s + (+(/seviye\+:(\d+)/.exec(e.notiz || '') || [])[1] || 0), 0); });
@@ -5557,13 +5557,16 @@
     if (!S.seri.rekorGoc) { S.seri.rekor = Math.max(S.seri.rekor || 0, enUzunSeri()); S.seri.rekorGoc = true; }
     return S.seri;
   };
+  // 18.12 (Tuna: "Almanya'ya gideceğim … serim bitsin istemiyorum"): izinli günler (daten/seri_izin.js, Claude elle yazar) dondurulmuş
+  // gün gibidir: seriye sayılmaz, seriyi bozmaz, dondurucu harcamaz
+  const izinli = d => !!(window.SERI_IZIN && window.SERI_IZIN[d]);
   function seriSay() {
     const sr = seriDurum(), t = now();
     let n = 0;
     for (let i = 0; i < 3650; i++) {
       const d = tag(t - i * DAY);
       if (gunAktif(d)) n++;
-      else if (sr.donmus[d]) continue;
+      else if (sr.donmus[d] || izinli(d)) continue;
       else if (i === 0) continue;   // bugün henüz çalışılmadı: seri dünden sayılır
       else break;
     }
@@ -5574,11 +5577,11 @@
     const sr = seriDurum(), t = now();
     if (!Object.keys(S.tage).some(gunAktif)) return;
     const bos = [];
-    for (let i = 1; i < 400; i++) { const d = tag(t - i * DAY); if (gunAktif(d) || sr.donmus[d]) break; bos.push(d); }
+    for (let i = 1; i < 400; i++) { const d = tag(t - i * DAY); if (gunAktif(d) || sr.donmus[d] || izinli(d)) break; bos.push(d); }
     if (!bos.length) return;
     if (bos.length > (sr.frz || 0)) {
       const once = tag(t - (bos.length + 1) * DAY);
-      if (bos.length === 1 && (gunAktif(once) || sr.donmus[once])) sr.onarim = { gun: bos[0], bis: tag() };
+      if (bos.length === 1 && (gunAktif(once) || sr.donmus[once] || izinli(once))) sr.onarim = { gun: bos[0], bis: tag() };
       return;
     }
     bos.forEach(d => { sr.donmus[d] = true; });
@@ -6942,7 +6945,7 @@
   })();
   if (!$('#v-calis').hidden) zeige();
   ordnerLaden();
-  window.__tekrar = { Kern: window.Kern, CODE_SURUM, get S() { return S; }, get aktuell() { return aktuell; }, starte: (m, boyu) => calisBasla(m, boyu), get tur() { return session.tur; }, get ot() { return session.ot; },
+  window.__tekrar = { Kern: window.Kern, CODE_SURUM, seri: { say: () => seriSay(), bakim: () => seriBakim(), durum: () => seriDurum() }, get S() { return S; }, get aktuell() { return aktuell; }, starte: (m, boyu) => calisBasla(m, boyu), get tur() { return session.tur; }, get ot() { return session.ot; },
     saat: ms => { saatOfs += +ms || 0; return now(); }, kota, aksamDurum, UNITE_IT: uById, satzPool, kontextSaetze, formIdx, aktSaetze, wortSuchen, kind, deHTML, gunOzeti, hafizaYaz, fvImSatz, ikinciIs, ifadeBosPruef, bosAlts, secTest: () => sec(), tag, zeitStr, logGun, faellig, gueltig, wortLuecke, uMainId, uKand, UNITEN, VERBEN, byId, wById, pById, G,
     toast, konfeti, mesajEkle, karismaTablosu, optionen, optionenDE, duzen1411, onarimSinif, ilerleme: () => Kern.ilerleme(S, now()),
     // test (cümle çeşitliliği): cümle seçimi, geçmiş, yazma ipucu türü, kök cümlesi

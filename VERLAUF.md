@@ -691,3 +691,7 @@ Son incelenen log satırı: 2026-12-16 23:07:21
 - Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
 - Günün içeriği: en yeni DW metni (Kann Musik unser Gehirn schützen?) 16.12'de zaten işlendi, yeni DW metni yok; yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-16 23:07:21
+
+**2026-12-18 (Tuna: "Almanya'ya gideceğim … serim bitsin istemiyorum; dün, bugün ve yarın giremeyeceğim")**
+- Seri 61 gün, son çalışılan gün 16.12, 2 dondurucu: 17–19.12 üç boş gün olacağından dönüşte seri sıfırlanacaktı. `daten/seri_izin.js` (elle) eklendi: 17, 18, 19.12 izinli ("Almanya yolculuğu"); izinli gün seriye sayılmaz ama seriyi bozmaz ve dondurucu harcamaz. Gerçek kayıtla 20.12'de seri 61, dondurucu 2 (izinsiz 0). Takvimde izinli gün dondurulmuş gibi görünür (açıklamasıyla).
+Son incelenen log satırı: 2026-12-16 23:07:21 (değişmedi; bu not uygulama değişikliği).
