@@ -695,3 +695,8 @@ Son incelenen log satırı: 2026-12-16 23:07:21
 **2026-12-18 (Tuna: "Almanya'ya gideceğim … serim bitsin istemiyorum; dün, bugün ve yarın giremeyeceğim")**
 - Seri 61 gün, son çalışılan gün 16.12, 2 dondurucu: 17–19.12 üç boş gün olacağından dönüşte seri sıfırlanacaktı. `daten/seri_izin.js` (elle) eklendi: 17, 18, 19.12 izinli ("Almanya yolculuğu"); izinli gün seriye sayılmaz ama seriyi bozmaz ve dondurucu harcamaz. Gerçek kayıtla 20.12'de seri 61, dondurucu 2 (izinsiz 0). Takvimde izinli gün dondurulmuş gibi görünür (açıklamasıyla).
 Son incelenen log satırı: 2026-12-16 23:07:21 (değişmedi; bu not uygulama değişikliği).
+
+**2026-12-19 (gece işi, otomatik)**
+- Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
+- Günün içeriği: yeni DW metni "Das Pfandsystem kann mehr"; sözlüğünde Goethe B1 listesinde yalnız der Markt var ve zaten 2 cümlesi var (Pfand, Rohstoff, Verpackung, Behälter, Branche vb. Goethe dışı); yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-16 23:07:21
