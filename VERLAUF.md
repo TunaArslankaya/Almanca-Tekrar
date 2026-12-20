@@ -700,3 +700,8 @@ Son incelenen log satırı: 2026-12-16 23:07:21 (değişmedi; bu not uygulama de
 - Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
 - Günün içeriği: yeni DW metni "Das Pfandsystem kann mehr"; sözlüğünde Goethe B1 listesinde yalnız der Markt var ve zaten 2 cümlesi var (Pfand, Rohstoff, Verpackung, Behälter, Branche vb. Goethe dışı); yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-16 23:07:21
+
+**2026-12-20 (gece işi, otomatik)**
+- Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
+- Günün içeriği: en yeni DW metni (Das Pfandsystem kann mehr) 19.12 işinde zaten işlendi, yeni DW metni yok; yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-16 23:07:21
