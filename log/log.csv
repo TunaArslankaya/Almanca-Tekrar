@@ -8020,3 +8020,12 @@
 2026-12-16 23:07:12;gram;g:relativ:2;relativ/nom;Ich habe eine Freundin, ___ in Berlin studiert.;die;richtig;die;tur:akis | tür:luecke | z:1 | sek:4
 2026-12-16 23:07:21;prod;w0487:prod;üblich;olağan;üblich;richtig;üblich;basamak:B2 | bicim:yaz | not:m3 | R:0.80 | S:4.0 | kurtarma | sek:8 | ipucu:2 | ipucu-tür:tr
 2026-12-16 23:07:25;wort;n0216:wort;die Chance;şans, fırsat;die Chance;richtig;die Chance;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ilk:3dk | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-16 23:07:29;abr;v565:abr;verursachen;(bir şeye) sebep olmak;verursachen;richtig;verursachen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.90 | S:5.3 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-16 23:07:49;satz;v646:satz;widersprechen;Ich wollte meinem Dozenten nicht _____, obwohl ich eine andere Meinung hatte.;a;falsch;widersprechen;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:19.1 | düzeltti | sek:15 | ipucu:1 | bilmiyorum
+2026-12-16 23:07:49;leech;v646;widersprechen;(birine) itiraz etmek, karşı çıkmak;;takiliyor;;günler:2026-10-06,2026-10-10,2026-12-16
+2026-12-16 23:07:57;prod;w0617:prod;durch den Kopf gehen;aklından geçmek;durch den Kopf gehen;richtig;durch den Kopf gehen;basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:3dk | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-16 23:09:10;satz;v700:satz;sich(D) vornehmen;Bu sefer pes etmemeye kesin karar veriyorum.;Ich habe mir unbedingt vorgenommen, dass ich diesmal nicht aufgebe.;falsch;Ich nehme mir fest vor, diesmal nicht aufzugeben.;basamak:B4 | bicim:cumle | not:m1 | R:0.91 | S:1.9 | zor | düzeltme:geç | fazla kelime, yanlış kelime, hedef kelime | sek:48 | ipucu:2
+2026-12-16 23:09:10;leech;v700;sich(D) vornehmen;(bir şeyi yapmayı) kafasına koymak, niyet etmek;;takiliyor;;günler:2026-11-29,2026-12-03,2026-12-16
+2026-12-16 23:09:10;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:1 | yanlış:3 | puan:112 | dk:2 | yeni:0 | seviye+:2 | tekrar:9 | ipucusuz:4 | gram:1/1
+2026-12-16 23:09:19;nsatz;n0155:nsatz;die Bestätigung;Ich warte noch auf die _____ von der Universität.;Bestätigung;richtig;Bestätigung;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:140.8 | sek:6 | ipucu:1
+2026-12-21 06:55:48;gram;g:je-desto;Je … desto / umso;oto;;acildi;;b1:9
