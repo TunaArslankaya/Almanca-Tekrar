@@ -8081,3 +8081,26 @@
 2026-12-21 07:06:00;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:3 | yanlış:4 | puan:90 | dk:2 | yeni:1 | seviye+:1 | tekrar:8 | ipucusuz:3 | gram:0/1
 2026-12-21 07:06:02;art;n0937:art;das Projekt;wegen ___ Projekts [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.75 | S:4.6 | hâl:Gen | sek:1
 2026-12-21 07:06:15;abr;v076:abr;ausschließen;dışlamak, hariç tutmak;ausscließen;fast;ausschließen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.72 | S:2.7 | kısmi | yazım | sek:10 | ipucu:2 | ipucu-tür:tr
+2026-12-21 07:06:18;nsatz;n1000:nsatz;das Risiko;Er geht kein _____ ein.;Risiko;richtig;Risiko;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:51.8 | sek:3 | ipucu:1
+2026-12-21 07:06:25;nsatz;n0617:nsatz;die Kindheit;Dieses Lied erinnert mich an meine _____ in Izmir.;Kindheit;richtig;Kindheit;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:28.3 | sek:7 | ipucu:1
+2026-12-21 07:06:26;art;n1392:art;die Wolke;Wolke;die;richtig;die Wolke;basamak:A | bicim:artikel | not:a3 | R:0.89 | S:68.1 | sek:1
+2026-12-21 07:06:35;gram;g:relativ:80;relativ/wer-was;Das, was du gekocht hast, schmeckt super.;hata yok;richtig;Das, was du gekocht hast, schmeckt super.;tur:akis | tür:fehler | z:1 | sek:8
+2026-12-21 07:06:52;abr;v688:abr;bewältigen;üstesinden gelmek | Allein kann man so ein Problem kaum _____.;übernehmen;falsch;bewältigen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.72 | S:0.3 | kurtarma | düzeltti | sek:11 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-21 07:06:58;prod;w0166:prod;finanziell;maddi, mali | _____ können wir uns kein Auto leisten.;Finanziell;richtig;finanziell;basamak:B2 | bicim:yaz | not:m4 | R:0.73 | S:2.0 | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-21 07:07:10;nsatz;n0957:nsatz;der Rat;Auf _____ meines Arztes mache ich jetzt jeden Tag einen Spaziergang.;Rate;fast;Rat;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:149.1 | çekim | sek:10 | ipucu:1
+2026-12-21 07:07:16;abr;v589:abr;sich verlassen auf;(birine / bir şeye) güvenmek;sich verlassen auf;richtig;sich verlassen auf (auf + Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:7.8 | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-21 07:07:20;wort;n0874:wort;die Ordnung;düzen;die Ordnung;richtig;die Ordnung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.73 | S:1.6 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-21 07:07:23;satz;v140:satz;bewegen;Ich kann meinen Finger nicht mehr _____.;bewegen;richtig;bewegen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:125.0 | sek:3 | ipucu:1
+2026-12-21 07:07:23;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:9 | küçük:2 | yanlış:1 | puan:122 | dk:1 | yeni:0 | seviye+:4 | tekrar:11 | ipucusuz:6 | gram:1/1
+2026-12-21 07:07:28;art;n0870:art;das Opfer;mit ___ Opfer [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:26.6 | hâl:Dat | sek:3
+2026-12-21 07:07:37;prod;w0584:prod;zusätzlich;ek, ilave;a;falsch;zusätzlich;basamak:B2 | bicim:yaz | not:m1 | R:0.73 | S:0.5 | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2026-12-21 07:07:48;wort;n0160:wort;der Betrieb;işletme;;falsch;der Betrieb;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:3dk | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2026-12-21 07:07:56;nsatz;n1180:nsatz;die Tafel;Von meinem Platz in der letzten Reihe kann ich die _____ kaum lesen.;Tafel;richtig;Tafel;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:116.3 | sek:8 | ipucu:1
+2026-12-21 07:08:02;nsatz;w0163:nsatz;fest;Von einem Arbeitsplatz oder einer Arbeitsstelle spricht man, wenn jemand eine _____ Arbeit in einem Unternehmen hat.;tief;falsch;feste;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:3.0 | düzeltti | farklı | sek:3 | ipucu:1
+2026-12-21 07:08:43;gram;g:passiv:30;passiv/praesens;Hafta sonları burada çok futbol oynanıyor. (Passiv);Am Wochenende werden hier vielen Fußball gespielt;falsch;Am Wochenende wird hier viel Fußball gespielt.;tur:akis | tür:ceviri | z:2 | artikel/çekim | yanlış kelime | ghost:1 | sek:34
+2026-12-21 07:08:47;prod;w0118:prod;ebenfalls;aynı şekilde, keza | Erwachsene, die mehr als fünf Stunden pro Woche Sport machen, brauchen _____ mehr Eiweiß.;ebenfalls;richtig;ebenfalls;basamak:B2 | bicim:yaz | not:m4 | R:0.73 | S:1.7 | kurtarma | sek:4 | ipucu:2 | ipucu-tür:decumle
+2026-12-21 07:08:53;nsatz;n0596:nsatz;die Karriere;Zu Beginn ihrer politischen _____ trug sie oft dunkle Anzüge und wirkte darin ernst und kämpferisch.;Karriere;richtig;Karriere;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:98.9 | sek:5 | ipucu:1
+2026-12-21 07:08:55;art;x1460:art;das Missverständnis;Wir haben ___ Missverständnis schnell geklärt. [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:17.1 | hâl:Nom/Akk | sek:3
+2026-12-21 07:09:07;wort;n0350:wort;das Feld;"tarla; alan | Ich weiß nicht, wie ich … _____ ausfüllen soll.";die Gebiet;falsch;das Feld;basamak:B2 | bicim:yaz | not:m1 | R:0.74 | S:0.5 | düzeltti | kelime yanlış | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-21 07:09:07;leech;n0350;das Feld;"tarla; alan";;takiliyor;;günler:2026-12-10,2026-12-11,2026-12-21
+2026-12-21 07:09:16;nsatz;n0798:nsatz;das Mitglied;Neue _____ zahlen im ersten Monat nichts.;Mitglied;fast;Mitglieder;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:33.9 | çekim | sek:5 | ipucu:1
