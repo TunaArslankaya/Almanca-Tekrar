@@ -5451,3 +5451,15 @@ Sie erinnert ihn jeden Morgen an die Medikamente. | der Morgen = sabah; das Medi
 Was hältst du von dem neuen Plan? | neu = yeni; der Plan = plan
 Das Wetter beeinflusst meine Laune. | das Wetter = hava; die Laune = ruh hali
 Wir arbeiten seit Monaten an diesem Projekt. | der Monat = ay; das Projekt = proje
+Mein Vater arbeitet in einem großen Betrieb in Bremen. | der Vater = baba; groß = büyük
+Der Betrieb sucht neue Mitarbeiter für den Sommer. | der Mitarbeiter = çalışan; der Sommer = yaz
+Die Rede des Direktors dauerte nur zehn Minuten. | der Direktor = müdür; die Minute = dakika
+Nach der Rede gab es viel Applaus. | der Applaus = alkış
+Für die Fahrt müssen Sie zusätzlich zehn Euro bezahlen. | die Fahrt = yolculuk; bezahlen = ödemek
+Ich habe zusätzlich noch einen Nebenjob. | der Nebenjob = yan iş
+Ich habe schöne Erinnerungen an meine Schulzeit. | schön = güzel; die Schulzeit = okul dönemi
+Die Erinnerung an den Urlaub macht mich glücklich. | der Urlaub = tatil; glücklich = mutlu
+Wir verbrauchen im Monat viel Wasser. | der Monat = ay; das Wasser = su
+Das Auto verbraucht fünf Liter auf hundert Kilometer. | das Auto = araba; der Liter = litre; der Kilometer = kilometre
+Ich möchte einen Termin beim Zahnarzt vereinbaren. | der Termin = randevu; der Zahnarzt = diş hekimi
+Wir haben einen Treffpunkt vereinbart. | der Treffpunkt = buluşma yeri

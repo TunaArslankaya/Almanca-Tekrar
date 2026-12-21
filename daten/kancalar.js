@@ -164,5 +164,10 @@ window.KANCA = {
   n1145: "der Stoff = kumaş, madde: „stof“ gibi; der mavi.",
   v688: "bewältigen = üstesinden gelmek: Gewalt = güç; gücünle halledersin.",
   w0259: "inzwischen = bu arada: in + zwischen = arasında; iki iş arasında.",
+  v646: "widersprechen = itiraz etmek: wider = karşı, sprechen = konuşmak; karşı konuşursun (Dativ).",
+  v700: "sich vornehmen = kafasına koymak: vor-nehmen, önüne koyup alır; 'nehme mir fest vor'.",
+  v577: "vereinbaren = kararlaştırmak: 'ver-ein-baren' birlikte bir bar; randevuyu bir anlaşma.",
+  v573: "verbrauchen = tüketmek: ver + brauchen; ihtiyaç duyduğunu bitirirsin, Brauch = kullanım.",
+  n0350: "das Feld = tarla, alan: 'felt' keçe tarlası; Formda kutu = Feld, das yeşil.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

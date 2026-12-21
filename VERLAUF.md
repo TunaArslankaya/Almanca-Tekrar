@@ -705,3 +705,9 @@ Son incelenen log satırı: 2026-12-16 23:07:21
 - Log 16.12 23:07 sonrası yeni satır yok; inceleme / feedback yok.
 - Günün içeriği: en yeni DW metni (Das Pfandsystem kann mehr) 19.12 işinde zaten işlendi, yeni DW metni yok; yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-16 23:07:21
+
+**2026-12-21 (gece işi, otomatik)**
+- Log 16.12 23:07 sonrası 92 yeni satır (21.12 sabah 6 tur). 32 yanlış / fast düzeltme `daten/feedback.js`: karışmalar nehmen ↔ vereinbaren, verlassen ↔ verbrauchen, übernehmen ↔ bewältigen, wahr ↔ Wahrheit; çekim Gedanken, Systeme, Mitglieder, wundere; yazım Form, Studie, Jugend, ausschließen, verändern. Gramer: worauf (relativ wer/was), passiv wird + viel, weder … noch. Sistem hatası: "Dİe" (Türkçe büyük İ), artikel doğruydu.
+- Leech kancaları: widersprechen, sich vornehmen, vereinbaren, verbrauchen, das Feld. Bilmiyorum: zusätzlich, die Rede, der Betrieb, die Erinnerung → 8 wort_saetze + 4 saetze + 12 glossen.
+- Yeni DW metni yok (en yeni Pfandsystem, 19.12 işlendi). Seçmeli yanlışlar: halten von / arbeiten an hâlâ karışıyor.
+Son incelenen log satırı: 2026-12-21 07:10:28

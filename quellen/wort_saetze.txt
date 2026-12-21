@@ -3691,3 +3691,11 @@ w0145 | ernst | Das Problem ist ernst, wir müssen sofort handeln. | Sorun ciddi
 w0145 | ernst | Meinst du das ernst? | Bunu ciddi mi söylüyorsun?
 w0617 | durch den Kopf gehen | Der Plan geht mir seit Tagen durch den Kopf. | Plan günlerdir aklımdan geçiyor.
 n0300 | die Entwicklung | Die Entwicklung der Stadt gefällt mir. | Şehrin gelişimi hoşuma gidiyor.
+n0160 | der Betrieb | Mein Vater arbeitet in einem großen Betrieb in Bremen. | Babam Bremen'de büyük bir işletmede çalışıyor.
+n0160 | der Betrieb | Der Betrieb sucht neue Mitarbeiter für den Sommer. | İşletme yaz için yeni çalışanlar arıyor.
+n0968 | die Rede | Die Rede des Direktors dauerte nur zehn Minuten. | Müdürün konuşması yalnızca on dakika sürdü.
+n0968 | die Rede | Nach der Rede gab es viel Applaus. | Konuşmadan sonra çok alkış oldu.
+w0584 | zusätzlich | Für die Fahrt müssen Sie zusätzlich zehn Euro bezahlen. | Yolculuk için ayrıca on avro ödemeniz gerekiyor.
+w0584 | zusätzlich | Ich habe zusätzlich noch einen Nebenjob. | Ayrıca bir de yan işim var.
+n0310 | die Erinnerung | Ich habe schöne Erinnerungen an meine Schulzeit. | Okul zamanıma dair güzel anılarım var.
+n0310 | die Erinnerung | Die Erinnerung an den Urlaub macht mich glücklich. | Tatil anısı beni mutlu ediyor.

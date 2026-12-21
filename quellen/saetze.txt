@@ -1449,3 +1449,7 @@ v223 | Sie erinnert ihn jeden Morgen an die Medikamente. | Her sabah ona ilaçla
 v307 | Was hältst du von dem neuen Plan? | Yeni plan hakkında ne düşünüyorsun?
 v181 | Das Wetter beeinflusst meine Laune. | Hava ruh halimi etkiliyor.
 v047 | Wir arbeiten seit Monaten an diesem Projekt. | Aylardır bu proje üzerinde çalışıyoruz.
+v573 | Wir verbrauchen im Monat viel Wasser. | Ayda çok su tüketiyoruz.
+v573 | Das Auto verbraucht fünf Liter auf hundert Kilometer. | Araba yüz kilometrede beş litre yakıyor.
+v577 | Ich möchte einen Termin beim Zahnarzt vereinbaren. | Diş hekiminden bir randevu ayarlamak istiyorum.
+v577 | Wir haben einen Treffpunkt vereinbart. | Bir buluşma yeri üzerinde anlaştık.
