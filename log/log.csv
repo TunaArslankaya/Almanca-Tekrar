@@ -8051,3 +8051,33 @@
 2026-12-21 07:02:45;wort;n0577:wort;die Jugend;gençlik | In … _____ habe ich mich sehr für Musik interessiert.;die Jugendheit;falsch;die Jugend;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:10 | ipucu:2 | ipucu-tür:trcumle
 2026-12-21 07:02:49;yeni;n0577;die Jugend;tanıtım;;neu;gençlik;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2026-12-21 07:02:52;yeni;w0624;nicht nur … sondern auch;tanıtım;;iddia;sadece … değil, … de;basamak:B0 | bicim:tanit | not:- | biliyorum | sek:3
+2026-12-21 07:03:03;abr;v577:abr;vereinbaren;kararlaştırmak | Ich möchte einen Termin beim Arzt _____.;nehmen;falsch;vereinbaren (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.63 | S:0.2 | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-21 07:03:03;leech;v577;vereinbaren;kararlaştırmak;;takiliyor;;günler:2026-12-08,2026-12-12,2026-12-21
+2026-12-21 07:03:08;nsatz;n0678:nsatz;der Krieg;Viele Menschen sind auf der Flucht vor einem _____.;Krieg;richtig;Krieg;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:54.9 | sek:5 | ipucu:1
+2026-12-21 07:03:11;gram;g:je-desto:8;je-desto/desto;Je näher die Prüfung kommt, ___ nervöser werde ich.;desto;richtig;desto;tur:akis | tür:luecke | z:1 | sek:3
+2026-12-21 07:03:14;akt;hatirlat:v620;verzichten auf;hatırlatma kartı;;gosterildi;(bir şeyden) vazgeçmek;kaynak:takilan | R:0.47 | kanca | sek:3
+2026-12-21 07:03:23;abr;v573:abr;verbrauchen;tüketmek;verlassen;falsch;verbrauchen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.67 | S:0.2 | kurtarma | düzeltti | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-21 07:03:23;leech;v573;verbrauchen;tüketmek;;takiliyor;;günler:2026-12-14,2026-12-16,2026-12-21
+2026-12-21 07:03:29;satz;v565:satz;verursachen;Rauchen _____ viele Krankheiten.;verursacht;richtig;verursacht;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:13.3 | zor | sek:5 | ipucu:1
+2026-12-21 07:03:37;art;n0207:art;die Burg;___ Burg wurde im Mittelalter gebaut und ist heute ein Museum. [Nom/Akk];Dİe;falsch;Die;basamak:A | bicim:artOb | not:a1 | R:0.64 | S:0.2 | hâl:Nom/Akk | artikel di̇e → die | sek:4
+2026-12-21 07:03:41;art;n0207;die Burg;kural kartı;;neu;die Burg;bicim:kuralKart | kanca | sek:3
+2026-12-21 07:03:50;wort;n0560:wort;die Industrie;sanayi;Die Industrie;richtig;die Industrie;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.71 | S:1.7 | sek:9 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-21 07:03:50;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:4 | küçük:3 | yanlış:5 | puan:86 | dk:2 | yeni:2 | seviye+:2 | tekrar:9 | ipucusuz:3 | gram:1/1
+2026-12-21 07:03:56;art;n1240:art;das Training;Der Trainer hat ___ Training wegen des Regens abgesagt. [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.67 | S:2.0 | hâl:Nom/Akk | sek:5
+2026-12-21 07:04:00;prod;w0009:prod;aktuell;güncel | _____ bereitet die deutsche Bundesregierung eine „Gemeinsame Erklärung“ mit Namibia vor.;Aktuell;richtig;aktuell;basamak:B2 | bicim:yaz | not:m4 | R:0.71 | S:1.7 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-21 07:04:05;nsatz;w0109:nsatz;drüben;Die Bushaltestelle ist da _____, direkt gegenüber vom Supermarkt.;drüben;richtig;drüben;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:21.1 | zor | sek:5 | ipucu:1
+2026-12-21 07:04:24;wort;n0160:wort;der Betrieb;işletme | In … _____ arbeiten zehn Leute.;a;falsch;der Betrieb;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:16 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-21 07:04:28;yeni;n0160;der Betrieb;tanıtım;;neu;işletme;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-21 07:04:39;nsatz;n1176:nsatz;das System;Wie schlimm die Folgen eines digitalen Angriffs auf vernetzte _____ sein können, zeigt ein Vorfall in Frankreich.;System;fast;Systeme;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:51.8 | çekim | sek:8 | ipucu:1
+2026-12-21 07:04:47;art;n1208:art;das Tempo;In der Großstadt ist mir ___ Tempo manchmal einfach zu hoch. [Nom/Akk];die;falsch;das;basamak:A | bicim:artOb | not:a1 | R:0.73 | S:0.3 | hâl:Nom/Akk | artikel die → das | sek:6
+2026-12-21 07:04:50;art;n1208;das Tempo;kural kartı;;neu;das Tempo;bicim:kuralKart | kanca | sek:3
+2026-12-21 07:05:06;gram;g:relativ:77;relativ/wer-was;Das ist etwas, ___ ich mich schon lange freue. (auf);darauf;falsch;worauf;tur:akis | tür:luecke | z:2 | sek:12
+2026-12-21 07:05:09;akt;hatirlat:n1326;das Vertrauen;hatırlatma kartı;;gosterildi;güven;kaynak:takilan | R:0.38 | kanca | sek:3
+2026-12-21 07:05:21;abr;v063:abr;sich aufregen über;gürültüye sinirlenmek | (bir şeye) sinirlenmek, heyecanlanmak;sich reagieren auf;falsch;sich aufregen über (über + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.71 | S:0.3 | kurtarma | düzeltti | sek:7 | ipucu:2
+2026-12-21 07:05:36;nsatz;n1375:nsatz;der Wetterbericht;Laut _____ soll es morgen in ganz Norddeutschland schneien.;der Wetterbericht;richtig;Wetterbericht;basamak:B3 | bicim:bos | not:m3 | R:0.92 | S:30.6 | sek:14 | ipucu:1
+2026-12-21 07:05:41;wort;n0310:wort;die Erinnerung;"anı; hatırlatma";die Erinnerung;richtig;die Erinnerung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.00 | S:2.3 | ilk:3dk | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-21 07:05:51;wort;n1160:wort;die Studie;araştırma, çalışma;die Stuide;fast;die Studie;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.72 | S:1.9 | kısmi | yazım | sek:8 | ipucu:2 | ipucu-tür:tr
+2026-12-21 07:06:00;wort;n0577:wort;die Jugend;gençlik | Jetzt macht … _____ ihre Forderungen deutlich.;die Jungend;fast;die Jugend;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.00 | S:2.3 | ilk:3dk | kısmi | yazım | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-21 07:06:00;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:3 | yanlış:4 | puan:90 | dk:2 | yeni:1 | seviye+:1 | tekrar:8 | ipucusuz:3 | gram:0/1
+2026-12-21 07:06:02;art;n0937:art;das Projekt;wegen ___ Projekts [Gen];des;richtig;des;basamak:A | bicim:artOb | not:a3 | R:0.75 | S:4.6 | hâl:Gen | sek:1
+2026-12-21 07:06:15;abr;v076:abr;ausschließen;dışlamak, hariç tutmak;ausscließen;fast;ausschließen (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.72 | S:2.7 | kısmi | yazım | sek:10 | ipucu:2 | ipucu-tür:tr
