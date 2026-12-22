@@ -8111,3 +8111,6 @@
 2026-12-21 07:10:18;nsatz;n0914:nsatz;die Politik;Ich interessiere mich nicht für _____.;Politik;richtig;Politik;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:11.1 | zor | sek:4 | ipucu:1
 2026-12-21 07:10:24;satz;v413:satz;pflegen;Wo die Grenze zwischen Kleinfamilie und Großfamilie liegt, kommt sehr darauf an, welche Beziehungen die Verwandten _____.;pflegen;richtig;pflegen;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:14.4 | zor | sek:6 | ipucu:1
 2026-12-21 07:10:28;art;n0926:art;die Praxis;wegen ___ Praxis [Gen];des;falsch;der;basamak:A | bicim:artOb | not:a1 | R:0.87 | S:1.3 | hâl:Gen | artikel des → der | sek:1
+2026-12-22 20:50:41;nsatz;n1354:nsatz;die Wahrheit;Die _____ ist, dass ich keine Lust auf die Party habe.;Wahrheit;richtig;Wahrheit;basamak:B3 | bicim:bos | not:m4 | R:0.98 | S:12.4 | ısınma | sek:5 | ipucu:1
+2026-12-22 20:50:54;prod;w0624:prod;nicht nur … sondern auch;sadece … değil, … de;nicht nur sondern auch;richtig;nicht nur … sondern auch;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:13 | ipucu:2
+2026-12-22 20:50:54;yeni;w0624;nicht nur … sondern auch;yoklama;nicht nur sondern auch;bekannt;sadece … değil, … de;basamak:B2 | bicim:yoklama | not:m4 | yoklama
