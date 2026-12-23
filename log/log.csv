@@ -8114,3 +8114,21 @@
 2026-12-22 20:50:41;nsatz;n1354:nsatz;die Wahrheit;Die _____ ist, dass ich keine Lust auf die Party habe.;Wahrheit;richtig;Wahrheit;basamak:B3 | bicim:bos | not:m4 | R:0.98 | S:12.4 | ısınma | sek:5 | ipucu:1
 2026-12-22 20:50:54;prod;w0624:prod;nicht nur … sondern auch;sadece … değil, … de;nicht nur sondern auch;richtig;nicht nur … sondern auch;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:13 | ipucu:2
 2026-12-22 20:50:54;yeni;w0624;nicht nur … sondern auch;yoklama;nicht nur sondern auch;bekannt;sadece … değil, … de;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-22 20:51:00;prod;w0323:prod;menschlich;insani | Fehler zu machen ist _____.;menschlich;richtig;menschlich;basamak:B2 | bicim:yaz | not:m4 | R:0.96 | S:40.6 | ısınma | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-22 20:51:10;wort;n0821:wort;der Musiker;müzisyen (erkek) | Mein Bruder möchte _____ werden.;der Muzisit;falsch;der Musiker;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-22 20:51:14;yeni;n0821;der Musiker;tanıtım;;neu;müzisyen (erkek);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-22 20:51:20;abr;v275:abr;fühlen;hissetmek;erfühlen;falsch;fühlen (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:3 | ipucu:2
+2026-12-22 20:51:24;yeni;v275;fühlen;tanıtım;;neu;hissetmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-22 20:51:34;prod;w0120:prod;ehrlich;dürüst | Bitte sei in dieser Sache _____.;a;falsch;ehrlich;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:7 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-22 20:51:38;yeni;w0120;ehrlich;tanıtım;;neu;dürüst;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-22 20:51:43;erk;n1058:erk;die Schuld;„Wir sollten nicht den Opfern die Schuld geben“, lautet die Antwort von Aylin.;koruma;falsch;suç, kabahat;basamak:B1 | bicim:metinde | not:m1 | R:0.60 | S:0.2 | şık:n1064/n1038/n1048 | çeldirici:karışma/biçim/biçim | sek:2
+2026-12-22 20:51:45;prod;w0163:prod;fest;sağlam, sabit;fest;richtig;fest;basamak:B2 | bicim:yaz | not:m4 | R:0.94 | S:4.5 | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-22 20:51:49;gram;g:relativ:7;relativ/akk;Die Jacke, ___ ich gestern gekauft habe, ist zu klein.;die;richtig;die;tur:akis | tür:luecke | z:1 | sek:3
+2026-12-22 20:51:57;satz;v620:satz;verzichten auf;Wir haben auf den Urlaub _____.;verzichten;fast;verzichtet;basamak:B2 | bicim:bos | not:m2 | R:0.47 | S:0.6 | çekim | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-22 20:52:00;akt;hatirlat:v122;beschließen;hatırlatma kartı;;gosterildi;(birlikte / resmî olarak) karar almak;kaynak:kurtarma | R:0.71 | sek:3
+2026-12-22 20:52:07;abr;v125:abr;sich beschweren bei;Ev sahibine şikâyette bulunabilirsiniz. | (birine) şikâyette bulunmak;sich beschweren bei;richtig;sich beschweren bei (bei + Dat);basamak:B2 | bicim:kalip | not:m3 | R:0.72 | S:3.0 | kurtarma | sek:6 | ipucu:2
+2026-12-22 20:52:14;luecke;n0937:nsatz;das Projekt;Beide _____ konnten trotz des Widerstands nicht gestoppt werden.;Projekt;fast;Projekte;basamak:B3 | bicim:metin | not:m2 | R:0.91 | S:54.1 | kaynak:dw79596248 | çekim: Projekte
+2026-12-22 20:52:14;luecke;w0480:nsatz;trotz;Beide Projekte konnten _____ des Widerstands nicht gestoppt werden.;trotz;richtig;trotz;basamak:B3 | bicim:metin | not:m3 | R:0.91 | S:47.3 | kaynak:dw79596248
+2026-12-22 20:52:14;akt;luecke:dw79596248;metinde boşluk;Dagegen gibt es regelmäßig Proteste. Im kleinen österreichischen Ort Kronstorf demonstrierten zuletzt mehrere Hundert Menschen gegen ein geplantes Google-Projekt. Und im französischen Dorf Étrechet traten sogar mehrere Kommunalpolitikerinnen zurück. Beide Projekte konnten trotz des Widerstands nicht;Projekt / trotz;fast;Projekte / trotz;puan:2/2 | boşluk:2
+2026-12-22 20:52:17;tur;akis;Çalış;;;bitti;;cevap:13 | doğru:7 | küçük:2 | yanlış:4 | puan:102 | dk:2 | yeni:3 | seviye+:4 | tekrar:8 | ipucusuz:6 | gram:1/1 | bildi:1
+2026-12-23 21:36:26;wort;n0028:wort;die Änderung;değişiklik;die Anderung;fast;die Änderung;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.96 | S:29.4 | ısınma | umlaut | sek:4 | ipucu:2 | ipucu-tür:tr
