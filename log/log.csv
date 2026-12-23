@@ -8162,3 +8162,31 @@
 2026-12-23 21:39:48;stamm;v288:stamm;gelten;gelten — Perfekt;golten;fast;gegolten;basamak:K | bicim:kokSatz | not:k2 | R:0.70 | S:3.0 | kök:gelten | Partizip: gegolten | sek:5
 2026-12-23 21:39:55;luecke;w0149:nsatz;etwa;Sie liegt am Fluss Weser in der Nähe der Nordsee und besteht als Handelsstadt seit _____ 1200 Jahren.;etwa;richtig;etwa;basamak:B3 | bicim:metin | not:m3 | R:0.91 | S:50.2 | kaynak:k44
 2026-12-23 21:39:55;luecke;n0499:nsatz;der Hafen;Dank des _____ haben hier wie in Hamburg viele Kaufleute schon im Mittelalter ihren Handel getrieben.;Hafen;fast;Hafens;basamak:B3 | bicim:metin | not:m2 | R:0.91 | S:35.8 | kaynak:k44 | çekim: Hafens
+2026-12-23 21:39:55;akt;luecke:k44;metinde boşluk;Sie liegt am Fluss Weser in der Nähe der Nordsee und besteht als Handelsstadt seit etwa 1200 Jahren. Dank des Hafens haben hier wie in Hamburg viele Kaufleute schon im Mittelalter ihren Handel getrieben.;etwa / Hafen;fast;etwa / Hafens;puan:2/2 | boşluk:2
+2026-12-23 21:40:28;wort;n0968:wort;die Rede;konuşma, söylev;a;falsch;die Rede;basamak:B2 | bicim:yaz | not:m1 | R:0.71 | S:0.2 | düzeltti | sek:28 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2026-12-23 21:40:28;leech;n0968;die Rede;konuşma, söylev;;takiliyor;;günler:2026-12-15,2026-12-21,2026-12-23
+2026-12-23 21:40:28;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:3 | yanlış:4 | puan:78 | dk:2 | yeni:1 | seviye+:2 | tekrar:10 | ipucusuz:3 | gram:0/1
+2026-12-23 21:40:33;art;n0994:art;das Rezept;___ Rezept für den Kuchen habe ich von meiner Oma. [Nom/Akk];Das;richtig;Das;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:17.7 | hâl:Nom/Akk | sek:4
+2026-12-23 21:40:37;abr;v343:abr;klingen;kulağa … gelmek;klingen;richtig;klingen;basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:3dk | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-23 21:40:43;akt;hatirlat:v063;sich aufregen über;hatırlatma kartı;;gosterildi;(bir şeye) sinirlenmek, heyecanlanmak;kaynak:vadeli | R:0.71 | sek:7
+2026-12-23 21:40:58;wort;n0570:wort;die Intelligenz;zekâ | Viele Bücher werden heute mit Hilfe von Künstlicher _____ geschrieben.;die Inteligent;falsch;die Intelligenz;basamak:B2 | bicim:yaz | not:m1 | R:0.71 | S:0.4 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:decumle
+2026-12-23 21:41:03;prod;w0512:prod;verrückt;deli;verrückt;richtig;verrückt;basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:4dk | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-23 21:41:10;nsatz;n0767:nsatz;das Material;Und es muss auch auf Wechselwirkungen zwischen Geologie, Technik und Zerfall des radioaktiven _____ Rücksicht genommen werden.;Material;fast;Materials;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:36.0 | zor | çekim | sek:4 | ipucu:1
+2026-12-23 21:41:17;gram;g:zweiteilig:8;zweiteilig/entweder;wir gehen heute Abend / entweder / ins Kino / oder / ins Theater;wir gehen heute Abend entweder ins Kino oder ins Theater;richtig;Wir gehen heute Abend entweder ins Kino oder ins Theater.;tur:akis | tür:ordnen | z:1 | sek:6
+2026-12-23 21:41:31;nsatz;n1026:nsatz;der Schaden;Am Ende des Jahres müssen sie genügend Geld eingenommen haben, damit sie alle _____ bezahlen können.;Schatzen;falsch;Schäden;basamak:B2 | bicim:bos | not:m1 | R:0.43 | S:0.1 | düzeltti | farklı | sek:6 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-23 21:41:34;erk;n0004:erk;der Abfall;çöp, atık;der Abfall;richtig;der Abfall;basamak:B1 | bicim:sec | not:m3 | R:0.71 | S:3.2 | kurtarma | şık:n0005/n0341/n0003 | çeldirici:biçim/biçim/biçim | sek:3
+2026-12-23 21:41:39;nsatz;n0552:nsatz;der Humor;Mit _____ ist der Alltag viel leichter.;Humor;richtig;Humor;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:121.5 | sek:4 | ipucu:1
+2026-12-23 21:41:44;abr;v697:abr;führen zu;-e yol açmak;führen zu;richtig;führen zu (zu + Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.00 | S:2.3 | ilk:3dk | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-23 21:41:46;art;n0682:art;die Kritik;wegen ___ Kritik [Gen];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:15.7 | hâl:Gen | sek:2
+2026-12-23 21:41:59;abr;v112:abr;benötigen;(bir şeye) ihtiyaç duymak;brauchen;fast;benötigen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.72 | S:3.6 | eş anlamlı: „brauchen“ yazdın | sek:10 | ipucu:2 | ipucu-tür:tr
+2026-12-23 21:41:59;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:2 | yanlış:2 | puan:105 | dk:2 | yeni:0 | seviye+:1 | tekrar:8 | ipucusuz:1 | gram:1/1
+2026-12-23 21:42:03;art;n1374:art;das Wetter;mit ___ Wetter [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:19.7 | hâl:Dat | sek:3
+2026-12-23 21:42:08;abr;v117:abr;berichten über;Haberler bugün Güney Almanya'daki selden bahsediyor. | (bir şey hakkında) haber vermek, anlatmak;berichten über;richtig;berichten über (über + Akk);basamak:B2 | bicim:kalip | not:m4 | R:0.73 | S:4.0 | sek:4 | ipucu:2
+2026-12-23 21:42:12;nsatz;n0813:nsatz;die Mühe;Mit ein bisschen mehr _____ können wir das schaffen.;Mühe;richtig;Mühe;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:46.1 | sek:3 | ipucu:1
+2026-12-23 21:42:18;nsatz;n1305:nsatz;der Vergleich;Im _____ zu München ist Bremen klein.;Vergleich;richtig;Vergleich;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:35.7 | sek:6 | ipucu:1
+2026-12-23 21:42:23;art;n1197:art;die Technik;ohne ___ Technik [Akk];der;fast;die;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:61.0 | hâl:Akk | hâl | sek:2
+2026-12-23 21:42:45;gram;g:temporal:179;temporal/sobald-solange;Yağmur yağdığı sürece evde kalıyorum.;Während es regnet, bleibe ich zu Hause.;richtig;Solange es regnet, bleibe ich zu Hause.;tur:akis | tür:ceviri | z:2 | ghost:0 | öneri:falsch | sek:12
+2026-12-23 21:42:49;bed;v624:bed;vorkommen;olmak, rastlanmak;vorkommen;richtig;vorkommen;basamak:B1 | bicim:sec | not:m3 | R:0.71 | S:2.3 | kurtarma | şık:v026/v346/v700 | çeldirici:biçim/biçim/biçim | sek:4
+2026-12-23 21:42:56;abr;v004:abr;abhängen von;(bir şeye) bağlı olmak;abhängen von;richtig;abhängen von (von + Dat);basamak:B2 | bicim:yaz | not:m4 | R:0.73 | S:3.1 | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-23 21:43:04;nsatz;w0627:nsatz;übrig;Mir blieb nichts anderes _____, als den Kurs zu wiederholen.;a;falsch;übrig;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:4.3 | düzeltti | sek:4 | ipucu:1 | bilmiyorum
+2026-12-23 21:43:04;leech;w0627;übrig;artan, kalan;;takiliyor;;günler:2026-10-27,2026-11-05,2026-12-23
