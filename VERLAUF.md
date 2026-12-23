@@ -716,3 +716,8 @@ Son incelenen log satırı: 2026-12-21 07:10:28
 - Log 21.12 07:10:28 sonrası yeni satır yok; inceleme / feedback yok.
 - Günün içeriği: en yeni DW metni (Das Pfandsystem kann mehr) 19.12'de işlendi, yeni DW metni yok; yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-21 07:10:28
+
+**2026-12-23 (gece işi, otomatik)**
+- Log 21.12 07:10:28 sonrası 3 yeni satır (22.12 20:50: Wahrheit bos ✓, nicht nur … sondern auch yoklamada bildi ✓ + `yeni;bekannt`); hepsi richtig, düzeltme / feedback yok. Yoklamada bilinen kelime sonra yazmada yanlış yapılmadı (henüz yazma yok).
+- Yeni DW metni: „So gefährlich ist das Internet für Kinder“ (80269275). Sözlüğündeki kelimelerden (Erkenntnis, Zwang, Falle, Privatsphäre, Profil, Strafverfolgung, Debatte, betroffen, jemanden belästigen, sich anvertrauen …) Goethe B1 listesinde (verben / nomen / nomen_extra / woerter) bulunan yok; emin olmadığım kimlik eklemediğim için yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-22 20:50:54
