@@ -8203,3 +8203,33 @@
 2026-12-24 22:00:00;prod;w0627:prod;übrig;artan, kalan;übrig;richtig;übrig;basamak:B2 | bicim:yaz | not:m4 | R:0.97 | S:5.0 | ısınma | sek:3 | ipucu:2 | ipucu-tür:tr
 2026-12-24 22:00:06;abr;v697:abr;führen zu;-e yol açmak;führen zu;richtig;führen zu (zu + Dat);basamak:B2 | bicim:yaz | not:m3 | R:0.95 | S:2.3 | ısınma | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-24 22:00:11;prod;w0512:prod;verrückt;deli | Warum fährst du so schnell? Bist du _____ geworden?!;verrückt;richtig;verrückt;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:2.3 | ısınma | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2026-12-24 22:00:20;wort;n1288:wort;die Untersuchung;"muayene; inceleme | Ich habe morgen … _____ im Krankenhaus.";der Termin;falsch;die Untersuchung;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-24 22:00:24;yeni;n1288;die Untersuchung;tanıtım;;neu;"muayene; inceleme";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-24 22:00:31;wort;n1194:wort;der Täter;fail | Die Polizei hat … _____ endlich gefasst.;a;falsch;der Täter;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2 | ipucu-tür:trcumle | bilmiyorum
+2026-12-24 22:00:35;yeni;n1194;der Täter;tanıtım;;neu;fail;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-24 22:00:38;wort;n0102:wort;der Autor;yazar;der Autor;richtig;der Autor;basamak:B2 | bicim:yoklama | not:m4,a4 | R:0.00 | S:8.3 | yoklama | sek:3 | ipucu:2
+2026-12-24 22:00:38;yeni;n0102;der Autor;yoklama;der Autor;bekannt;yazar;basamak:B2 | bicim:yoklama | not:m4,a4 | yoklama
+2026-12-24 22:00:40;art;n0587:art;die Kälte;Kälte;die;richtig;die Kälte;basamak:A | bicim:artikel | not:a3 | R:0.90 | S:39.6 | sek:1
+2026-12-24 22:00:43;akt;hatirlat:n1326;das Vertrauen;hatırlatma kartı;;gosterildi;güven;kaynak:vadeli | R:0.59 | kanca | sek:3
+2026-12-24 22:00:52;abr;v063:abr;sich aufregen über;(bir şeye) sinirlenmek, heyecanlanmak;sich reagieren über;falsch;sich aufregen über (über + Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.68 | S:0.2 | düzeltti | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-24 22:01:01;gram;g:partizip-adj:48;partizip-adj/kontrast;Die singenden Kinder haben viel Applaus bekommen.;hata yok;richtig;Die singenden Kinder haben viel Applaus bekommen.;tur:akis | tür:fehler | z:1 | sek:9
+2026-12-24 22:01:11;nsatz;w0003:nsatz;abhängig;Ich möchte nicht mehr finanziell von meinen Eltern _____ sein.;abhangig;fast;abhängig;basamak:B2 | bicim:bos | not:m3 | R:0.49 | S:1.1 | umlaut | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-24 22:01:32;abr;v122:abr;beschließen;(birlikte / resmî olarak) karar almak;enthalten;fast;beschließen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.69 | S:2.5 | kurtarma | eş anlamlı: „entschließen“ yazdın | sek:16 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-24 22:01:37;abr;v343:abr;klingen;kulağa … gelmek;klingen;richtig;klingen;basamak:B2 | bicim:yaz | not:m4 | R:0.95 | S:2.3 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-24 22:01:37;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:91 | dk:2 | yeni:2 | seviye+:3 | tekrar:8 | ipucusuz:5 | gram:1/1 | bildi:1
+2026-12-24 22:01:39;art;n0400:art;die Freundschaft;mit ___ Freundschaft [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.90 | S:122.6 | hâl:Dat | sek:2
+2026-12-24 22:01:44;erk;n1058:erk;die Schuld;„Wir sollten nicht den Opfern die Schuld geben“, lautet die Antwort von Aylin.;suç, kabahat;richtig;suç, kabahat;basamak:B1 | bicim:metinde | not:m3 | R:0.70 | S:1.2 | şık:n1028/n1064/n1026 | çeldirici:biçim/karışma/biçim | sek:4
+2026-12-24 22:01:53;prod;w0281:prod;komplett;eksiksiz | Ich habe den Termin _____ vergessen.;überhaupt;falsch;komplett;basamak:B2 | bicim:yaz | not:m1 | R:0.94 | S:10.3 | düzeltti | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-24 22:02:08;wort;n0564:wort;der Inhalt;içerik | Geben Sie … _____ der Packung in einen Liter kochendes Wasser.;die İnnerhalb;falsch;der Inhalt;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:12 | ipucu:2 | ipucu-tür:trcumle
+2026-12-24 22:02:12;yeni;n0564;der Inhalt;tanıtım;;neu;içerik;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-24 22:02:20;prod;w0600:prod;vor Gericht gehen;mahkemeye gitmek;vor gericht gehen;fast;vor Gericht gehen;basamak:B2 | bicim:yaz | not:m3 | R:0.93 | S:28.1 | kısmi | yazım, groß/klein | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-24 22:02:25;art;n0313:art;die Erlaubnis;wegen ___ Erlaubnis [Gen];des;falsch;der;basamak:A | bicim:artOb | not:a1 | R:0.90 | S:1.2 | hâl:Gen | artikel des → der | sek:2
+2026-12-24 22:02:28;art;n0313;die Erlaubnis;kural kartı;;neu;die Erlaubnis;bicim:kuralKart | kanca | sek:3
+2026-12-24 22:02:37;gram;g:je-desto:30;je-desto/je-satz;Je mehr ich über das Thema ___, desto interessanter finde ich es. (wissen);weiß;richtig;weiß;tur:akis | tür:luecke | z:2 | sek:9
+2026-12-24 22:02:40;akt;hatirlat:n0903;die Pflicht;hatırlatma kartı;;gosterildi;görev, yükümlülük;kaynak:takilan | R:0.45 | kanca | sek:3
+2026-12-24 22:02:43;bed;v187:bed;einnehmen;(ilaç) almak;einnehmen;richtig;einnehmen;basamak:B1 | bicim:sec | not:m3 | R:0.73 | S:5.8 | kurtarma | şık:v184/v197/v113 | çeldirici:biçim/biçim/karışma | sek:3
+2026-12-24 22:02:51;abr;v688:abr;bewältigen;üstesinden gelmek;übernehmen;falsch;bewältigen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.66 | S:0.1 | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-24 22:02:57;nsatz;n0436:nsatz;das Gefühl;Ein _____ ist ein Zustand des Menschen.;Gefühk;fast;Gefühl;basamak:B3 | bicim:bos | not:m3 | R:0.92 | S:25.3 | kısmi | yazım | sek:3 | ipucu:1
+2026-12-24 22:03:04;abr;v702:abr;stärken;güçlendirmek | Die Regierung will die Rechte der Arbeitnehmer _____.;stärken;richtig;stärken (Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.91 | S:18.6 | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-24 22:03:27;akt;ceviri:w0584;zusätzlich;ek, ilave | Ich habe _____ noch einen Nebenjob.;Ich habe zusätzlich noch einen Nebenjob.;kotu;;bicim:yaz | ipucu-tür:trcumle
+2026-12-24 22:03:28;prod;w0584:prod;zusätzlich;ek, ilave | Ich habe _____ noch einen Nebenjob.;a;falsch;zusätzlich;basamak:B2 | bicim:yaz | not:m1 | R:0.72 | S:0.2 | düzeltti | sek:14 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle | bilmiyorum
