@@ -3699,3 +3699,6 @@ w0584 | zusätzlich | Für die Fahrt müssen Sie zusätzlich zehn Euro bezahlen.
 w0584 | zusätzlich | Ich habe zusätzlich noch einen Nebenjob. | Ayrıca bir de yan işim var.
 n0310 | die Erinnerung | Ich habe schöne Erinnerungen an meine Schulzeit. | Okul zamanıma dair güzel anılarım var.
 n0310 | die Erinnerung | Die Erinnerung an den Urlaub macht mich glücklich. | Tatil anısı beni mutlu ediyor.
+n0570 | die Intelligenz | Künstliche Intelligenz hilft uns heute bei vielen Aufgaben. | Yapay zekâ bugün birçok işte bize yardım ediyor.
+n0570 | die Intelligenz | Seine Intelligenz hat mich schon in der Schule beeindruckt. | Zekâsı beni okulda bile etkilemişti.
+w0627 | übrig | Wenn ich die Miete bezahlt habe, bleibt nur wenig Geld übrig. | Kirayı ödedikten sonra çok az para kalıyor.

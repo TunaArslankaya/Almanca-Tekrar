@@ -169,5 +169,7 @@ window.KANCA = {
   v577: "vereinbaren = kararlaştırmak: 'ver-ein-baren' birlikte bir bar; randevuyu bir anlaşma.",
   v573: "verbrauchen = tüketmek: ver + brauchen; ihtiyaç duyduğunu bitirirsin, Brauch = kullanım.",
   n0350: "das Feld = tarla, alan: 'felt' keçe tarlası; Formda kutu = Feld, das yeşil.",
+  n0968: "die Rede = konuşma, söylev: 'rede' kürsüde reddetmeden konuşursun; die kırmızı perde, Rede perdenin önünde.",
+  w0627: "übrig = artan, kalan: 'üb-rig' ~ 'üp-rüğ'; masada üpürülecek kadar artan yemek.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

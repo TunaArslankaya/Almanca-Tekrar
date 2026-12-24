@@ -721,3 +721,9 @@ Son incelenen log satırı: 2026-12-21 07:10:28
 - Log 21.12 07:10:28 sonrası 3 yeni satır (22.12 20:50: Wahrheit bos ✓, nicht nur … sondern auch yoklamada bildi ✓ + `yeni;bekannt`); hepsi richtig, düzeltme / feedback yok. Yoklamada bilinen kelime sonra yazmada yanlış yapılmadı (henüz yazma yok).
 - Yeni DW metni: „So gefährlich ist das Internet für Kinder“ (80269275). Sözlüğündeki kelimelerden (Erkenntnis, Zwang, Falle, Privatsphäre, Profil, Strafverfolgung, Debatte, betroffen, jemanden belästigen, sich anvertrauen …) Goethe B1 listesinde (verben / nomen / nomen_extra / woerter) bulunan yok; emin olmadığım kimlik eklemediğim için yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-22 20:50:54
+
+**2026-12-24 (gece işi, otomatik)**
+- Log 22.12 20:50:54 sonrası ~85 yeni satır (23.12 akşam 6 tur). 21 düzeltme `daten/feedback.js`: yazım Änderung, ehrlich; Genitiv-s / çekim (Hafens, Materials, einzigen), Partizip gegolten; karışma Vertrauen ↔ verlass-, Schäden ↔ Schatz, Folgen ↔ Ergebnis, benötigen ↔ brauchen; ön testte bilinmeyen: klingen, verrückt, führen zu. Gramer: passiv ilaç cümlesi, temporal itirazı haklı (während de olur). Artikel (artOb) yanlışları toplu: das Klima → mit dem (der yazdı), die Technik → ohne die (der yazdı, Akk). Yoklamada bilinen die Ahnung henüz yazmada sınanmadı.
+- Leech kancaları: die Rede, übrig. Bilmiyorum: die Intelligenz, übrig → 3 wort_saetze + 3 glossen.
+- Yeni DW metni yok (en yenisi „So gefährlich ist das Internet für Kinder“ 23.12'de işlendi).
+Son incelenen log satırı: 2026-12-23 21:43:04

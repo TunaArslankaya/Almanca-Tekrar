@@ -5458,7 +5458,10 @@ Nach der Rede gab es viel Applaus. | der Applaus = alkış
 Für die Fahrt müssen Sie zusätzlich zehn Euro bezahlen. | die Fahrt = yolculuk; bezahlen = ödemek
 Ich habe zusätzlich noch einen Nebenjob. | der Nebenjob = yan iş
 Ich habe schöne Erinnerungen an meine Schulzeit. | schön = güzel; die Schulzeit = okul dönemi
-Die Erinnerung an den Urlaub macht mich glücklich. | der Urlaub = tatil; glücklich = mutlu
+Künstliche Intelligenz hilft uns heute bei vielen Aufgaben. | künstlich = yapay; die Aufgabe, -n = görev, iş
+Seine Intelligenz hat mich schon in der Schule beeindruckt. | beeindrucken = etkilemek; die Schule = okul
+Wenn ich die Miete bezahlt habe, bleibt nur wenig Geld übrig. | die Miete = kira; bezahlen = ödemek; wenig = az; übrig bleiben = artmak, kalmak
+Die Erinnerung an den Urlaub macht mich glücklich. |der Urlaub = tatil; glücklich = mutlu
 Wir verbrauchen im Monat viel Wasser. | der Monat = ay; das Wasser = su
 Das Auto verbraucht fünf Liter auf hundert Kilometer. | das Auto = araba; der Liter = litre; der Kilometer = kilometre
 Ich möchte einen Termin beim Zahnarzt vereinbaren. | der Termin = randevu; der Zahnarzt = diş hekimi
