@@ -5466,3 +5466,9 @@ Wir verbrauchen im Monat viel Wasser. | der Monat = ay; das Wasser = su
 Das Auto verbraucht fünf Liter auf hundert Kilometer. | das Auto = araba; der Liter = litre; der Kilometer = kilometre
 Ich möchte einen Termin beim Zahnarzt vereinbaren. | der Termin = randevu; der Zahnarzt = diş hekimi
 Wir haben einen Treffpunkt vereinbart. | der Treffpunkt = buluşma yeri
+Der Täter ist nach dem Überfall sofort geflohen. | der Überfall = soygun, saldırı; fliehen = kaçmak
+Die Polizei kennt den Täter noch nicht. | die Polizei = polis; noch nicht = henüz değil
+Dieser Weg ist für Anfänger gut geeignet. | der Anfänger = yeni başlayan; der Weg = yol
+Ich bin für diese Arbeit nicht geeignet. | die Arbeit = iş
+Zunächst muss ich meine Hausaufgaben machen. | die Hausaufgabe = ödev
+Zunächst war ich skeptisch, aber dann hat mir der Kurs gefallen. | skeptisch = kuşkulu; gefallen = hoşa gitmek

@@ -727,3 +727,12 @@ Son incelenen log satırı: 2026-12-22 20:50:54
 - Leech kancaları: die Rede, übrig. Bilmiyorum: die Intelligenz, übrig → 3 wort_saetze + 3 glossen.
 - Yeni DW metni yok (en yenisi „So gefährlich ist das Internet für Kinder“ 23.12'de işlendi).
 Son incelenen log satırı: 2026-12-23 21:43:04
+
+**2026-12-25 (gece işi, otomatik)**
+- Log 23.12 21:43:04 sonrası ~96 satır (24.12 akşam 6 tur). 38 düzeltme `daten/feedback.js`: yazım (Kampf, Gefühl, tatsächlich, beschweren), umlaut abhängig, çekim (ausgeschlossen, durchgeführt, eingesetzt, glatten, Dialekte, Experten); karışma (übrig/zunächst/zumindest, empfinden/erfinden, Gesellschaft/Gemeinschaft). Artikel (artOb) yanlışları toplu: die Erlaubnis → wegen der (des yazdı), die Geduld → für die (das yazdı). Seçmeli yanlış: empfinden.
+- Sistem hatası / itiraz: v069 ausfüllen (Kannst du … ausfüllen? doğru, ` || ` alternatif eklendi), w0557 wieso (Warum de doğru, alternatif eklendi), n0432 Gedicht itirazı haklı (yalnız yazım).
+- Çeviri kötü: w0584 zusätzlich: „Ayrıca bir de yan işim var.“ → „Ek olarak bir de yan işim var.“; v069 ve w0557 için alternatif.
+- Bilmiyorum / leech: zusätzlich, zunächst (kanca), der Täter, geeignet, das Recht → 6 yeni cümle (Täter 2, geeignet 2, zunächst 2) + glossen. Ön testte bilinmeyen: die Untersuchung, der Inhalt, der Täter. Yoklamada bilinen der Autor henüz yazmada sınanmadı.
+- Gramer: relativ/wer-was hata bul yanlışı; `bilmiyorum` gram satırı yok, yeni alıştırma eklenmedi.
+- Yeni DW metni yok (en yenisi 80269275, işlendi).
+Son incelenen log satırı: 2026-12-24 22:09:54

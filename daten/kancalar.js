@@ -171,5 +171,7 @@ window.KANCA = {
   n0350: "das Feld = tarla, alan: 'felt' keçe tarlası; Formda kutu = Feld, das yeşil.",
   n0968: "die Rede = konuşma, söylev: 'rede' kürsüde reddetmeden konuşursun; die kırmızı perde, Rede perdenin önünde.",
   w0627: "übrig = artan, kalan: 'üb-rig' ~ 'üp-rüğ'; masada üpürülecek kadar artan yemek.",
+  w0584: "zusätzlich = ek, ilave: 'zu-zets-lih' ~ 'zuzet'; maaşa zam, işe ek: yan işe zusätzlich dersin.",
+  w0580: "zunächst = önce, ilk olarak: 'zu-nekst' gibi (next); önce ilk adımı at, sonra sıradaki gelir.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

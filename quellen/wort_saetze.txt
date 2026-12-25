@@ -2448,7 +2448,7 @@ w0554 | wie | Wie heißt du? | Adın ne?
 w0554 | wie | Wie lange bist du schon hier? | Ne zamandır buradasın?
 w0556 | wild | Das ist ein wilder Fluss. | Bu, vahşi bir nehir.
 w0556 | wild | Spielt nicht so wild! | Bu kadar sert oynamayın!
-w0557 | wieso | Wie lange sind Sie hier? – Wieso fragen Sie? | Ne zamandır buradasınız? – Neden soruyorsunuz?
+w0557 | wieso | Wie lange sind Sie hier? – Wieso fragen Sie? || Wie lange sind Sie hier? – Warum fragen Sie? | Ne zamandır buradasınız? – Neden soruyorsunuz?
 w0559 | willkommen | Herzlich willkommen in Köln. | Köln'e hoş geldiniz.
 w0560 | windig | Es ist heute sehr windig. || Heute ist es sehr windig. | Bugün hava çok rüzgârlı.
 w0561 | wirklich | Du glaubst mir nicht? Es ist aber wirklich so. | Bana inanmıyor musun? Ama gerçekten öyle.
@@ -3696,9 +3696,15 @@ n0160 | der Betrieb | Der Betrieb sucht neue Mitarbeiter für den Sommer. | İş
 n0968 | die Rede | Die Rede des Direktors dauerte nur zehn Minuten. | Müdürün konuşması yalnızca on dakika sürdü.
 n0968 | die Rede | Nach der Rede gab es viel Applaus. | Konuşmadan sonra çok alkış oldu.
 w0584 | zusätzlich | Für die Fahrt müssen Sie zusätzlich zehn Euro bezahlen. | Yolculuk için ayrıca on avro ödemeniz gerekiyor.
-w0584 | zusätzlich | Ich habe zusätzlich noch einen Nebenjob. | Ayrıca bir de yan işim var.
+w0584 | zusätzlich | Ich habe zusätzlich noch einen Nebenjob. | Ek olarak bir de yan işim var.
 n0310 | die Erinnerung | Ich habe schöne Erinnerungen an meine Schulzeit. | Okul zamanıma dair güzel anılarım var.
 n0310 | die Erinnerung | Die Erinnerung an den Urlaub macht mich glücklich. | Tatil anısı beni mutlu ediyor.
 n0570 | die Intelligenz | Künstliche Intelligenz hilft uns heute bei vielen Aufgaben. | Yapay zekâ bugün birçok işte bize yardım ediyor.
 n0570 | die Intelligenz | Seine Intelligenz hat mich schon in der Schule beeindruckt. | Zekâsı beni okulda bile etkilemişti.
 w0627 | übrig | Wenn ich die Miete bezahlt habe, bleibt nur wenig Geld übrig. | Kirayı ödedikten sonra çok az para kalıyor.
+n1194 | der Täter | Der Täter ist nach dem Überfall sofort geflohen. | Fail soygundan hemen sonra kaçtı.
+n1194 | der Täter | Die Polizei kennt den Täter noch nicht. | Polis faili henüz tanımıyor.
+w0187 | geeignet | Dieser Weg ist für Anfänger gut geeignet. | Bu yol yeni başlayanlar için uygundur.
+w0187 | geeignet | Ich bin für diese Arbeit nicht geeignet. | Bu iş için uygun değilim.
+w0580 | zunächst | Zunächst muss ich meine Hausaufgaben machen. | Önce ödevlerimi yapmam gerekiyor.
+w0580 | zunächst | Zunächst war ich skeptisch, aber dann hat mir der Kurs gefallen. | Önce kuşkuluydum, ama sonra kurs hoşuma gitti.

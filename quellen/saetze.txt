@@ -1077,7 +1077,7 @@ v561 | Bitte unterschreiben Sie das Formular. || Unterschreiben Sie bitte das Fo
 v197 | Wir ziehen am ersten Mai in die neue Wohnung ein. || Am ersten Mai ziehen wir in die neue Wohnung ein. | Bir mayısta yeni daireye taşınıyoruz.
 v197 | Wann bist du in die WG eingezogen? | WG'ye ne zaman taşındın?
 v069 | Ich habe den Fragebogen schon ausgefüllt. | Anketi zaten doldurdum.
-v069 | Füllst du das Formular für mich aus? | Formu benim için doldurur musun?
+v069 | Füllst du das Formular für mich aus? || Kannst du das Formular für mich ausfüllen? | Formu benim için doldurur musun?
 v089 | Ich möchte eine Aufenthaltserlaubnis beantragen. | Oturma izni için başvurmak istiyorum.
 v089 | Wo kann man ein Visum beantragen? | Vize için nereye başvurulur?
 v030 | Hast du dich schon für den Sprachkurs angemeldet? | Dil kursuna kaydoldun mu?
