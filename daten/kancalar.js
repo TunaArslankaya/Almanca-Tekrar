@@ -173,5 +173,6 @@ window.KANCA = {
   w0627: "übrig = artan, kalan: 'üb-rig' ~ 'üp-rüğ'; masada üpürülecek kadar artan yemek.",
   w0584: "zusätzlich = ek, ilave: 'zu-zets-lih' ~ 'zuzet'; maaşa zam, işe ek: yan işe zusätzlich dersin.",
   w0580: "zunächst = önce, ilk olarak: 'zu-nekst' gibi (next); önce ilk adımı at, sonra sıradaki gelir.",
+  n0361: "das Fieber = ateş: 'fiber' gibi termometre gece boyunca yükselir; das = yeşil, yeşil yüzlü hasta.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
 };

@@ -5472,3 +5472,5 @@ Dieser Weg ist für Anfänger gut geeignet. | der Anfänger = yeni başlayan; de
 Ich bin für diese Arbeit nicht geeignet. | die Arbeit = iş
 Zunächst muss ich meine Hausaufgaben machen. | die Hausaufgabe = ödev
 Zunächst war ich skeptisch, aber dann hat mir der Kurs gefallen. | skeptisch = kuşkulu; gefallen = hoşa gitmek
+Gestern Abend hatte ich Fieber, heute geht es mir besser. | gestern = dün; besser = daha iyi
+Der Arzt hat mir Tabletten gegen das Fieber gegeben. | der Arzt = doktor; die Tablette = hap

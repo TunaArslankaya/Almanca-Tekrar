@@ -736,3 +736,7 @@ Son incelenen log satırı: 2026-12-23 21:43:04
 - Gramer: relativ/wer-was hata bul yanlışı; `bilmiyorum` gram satırı yok, yeni alıştırma eklenmedi.
 - Yeni DW metni yok (en yenisi 80269275, işlendi).
 Son incelenen log satırı: 2026-12-24 22:09:54
+
+**2026-12-26 (gece işi, otomatik)**
+- Log 24.12 22:09:54 sonrası 4 satır (25.12 20:39: v069 ✓, Pass ✓, das Fieber „Bilmiyorum“ → falsch + leech). 1 düzeltme `daten/feedback.js`, kanca n0361, 2 yeni cümle + 2 glossen. Yeni DW metni yok.
+Son incelenen log satırı: 2026-12-25 20:39:36

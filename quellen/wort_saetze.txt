@@ -3708,3 +3708,5 @@ w0187 | geeignet | Dieser Weg ist für Anfänger gut geeignet. | Bu yol yeni ba�
 w0187 | geeignet | Ich bin für diese Arbeit nicht geeignet. | Bu iş için uygun değilim.
 w0580 | zunächst | Zunächst muss ich meine Hausaufgaben machen. | Önce ödevlerimi yapmam gerekiyor.
 w0580 | zunächst | Zunächst war ich skeptisch, aber dann hat mir der Kurs gefallen. | Önce kuşkuluydum, ama sonra kurs hoşuma gitti.
+n0361 | das Fieber | Gestern Abend hatte ich Fieber, heute geht es mir besser. | Dün akşam ateşim vardı, bugün daha iyiyim.
+n0361 | das Fieber | Der Arzt hat mir Tabletten gegen das Fieber gegeben. | Doktor bana ateşe karşı hap verdi.

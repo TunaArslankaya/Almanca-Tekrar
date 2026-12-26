@@ -1537,5 +1537,6 @@ window.FEEDBACK = [
   { zeit: "2026-12-24 22:08:54", id: "w0469:nsatz", antwort: "tatsäclich", richtig: "tatsächlich", urteil: "fast", text: "Yazım: tatsächlich = gerçekten (ch eksik)." },
   { zeit: "2026-12-24 22:09:12", id: "n0519:nsatz", antwort: "Hause", richtig: "Haushalt", urteil: "falsch", text: "der Haushalt = ev idaresi, ev ekonomisi: 'im Haushalt Strom sparen' = evde elektrik tasarrufu. das Haus başka kelime (zu Hause sabit kalıp)." },
   { zeit: "2026-12-24 22:09:35", id: "n0463:wort", antwort: "die Gemeinscaft", richtig: "die Gesellschaft", urteil: "falsch", text: "die Gesellschaft = toplum, şirket. die Gemeinschaft = topluluk: başka kelime (ve yazımı da eksik)." },
+  { zeit: "2026-12-25 20:39:36", id: "n0361:nsatz", antwort: "(Bilmiyorum)", richtig: "Das Fieber ist über Nacht gestiegen, jetzt habe ich fast 40 Grad.", urteil: "falsch", text: "Bilmiyorum dedin. Doğrusu: Das Fieber ist über Nacht gestiegen … — steigen Perfekt'te sein alır (ist gestiegen); das Fieber = ateş. Takılan kelime, kanca ekledim." },
   { zeit: "2026-12-24 22:09:47", id: "n0325:nsatz", antwort: "Experte", richtig: "Experten", urteil: "fast", text: "Çoğul: der Experte n-Deklination, çoğul die Experten ('Experten weisen auf ... hin')." },
 ];
