@@ -5,4 +5,12 @@ window.SERI_IZIN = {
   '2026-12-17': 'Almanya yolculuğu',
   '2026-12-18': 'Almanya yolculuğu',
   '2026-12-19': 'Almanya yolculuğu',
+  '2026-12-27': 'mola (Tuna istedi)',
+  '2026-12-28': 'mola (Tuna istedi)',
+  '2026-12-29': 'mola (Tuna istedi)',
+  '2026-12-30': 'mola (Tuna istedi)',
+  '2026-12-31': 'mola (Tuna istedi)',
+  '2027-01-01': 'mola (Tuna istedi)',
+  '2027-01-02': 'mola (Tuna istedi)',
+  '2027-01-03': 'mola (Tuna istedi)',
 };
