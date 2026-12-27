@@ -1539,4 +1539,11 @@ window.FEEDBACK = [
   { zeit: "2026-12-24 22:09:35", id: "n0463:wort", antwort: "die Gemeinscaft", richtig: "die Gesellschaft", urteil: "falsch", text: "die Gesellschaft = toplum, şirket. die Gemeinschaft = topluluk: başka kelime (ve yazımı da eksik)." },
   { zeit: "2026-12-25 20:39:36", id: "n0361:nsatz", antwort: "(Bilmiyorum)", richtig: "Das Fieber ist über Nacht gestiegen, jetzt habe ich fast 40 Grad.", urteil: "falsch", text: "Bilmiyorum dedin. Doğrusu: Das Fieber ist über Nacht gestiegen … — steigen Perfekt'te sein alır (ist gestiegen); das Fieber = ateş. Takılan kelime, kanca ekledim." },
   { zeit: "2026-12-24 22:09:47", id: "n0325:nsatz", antwort: "Experte", richtig: "Experten", urteil: "fast", text: "Çoğul: der Experte n-Deklination, çoğul die Experten ('Experten weisen auf ... hin')." },
+  { zeit: "2026-12-26 22:48:46", id: "v482:abr", antwort: "sich sorgen für", richtig: "sich sorgen um (um + Akk)", urteil: "falsch", text: "Edat yanlış: 'endişelenmek' = sich sorgen um + Akk (für değil). Örnek: Ich sorge mich um dich." },
+  { zeit: "2026-12-26 22:48:56", id: "v626:abr", antwort: "vorschalgen", richtig: "vorschlagen", urteil: "fast", text: "Yazım: harfler yer değiştirmiş (-schlagen, schalgen değil). vorschlagen = önermek (Dat, Akk)." },
+  { zeit: "2026-12-26 22:49:02", id: "v606:abr", antwort: "a", richtig: "verschwinden", urteil: "falsch", text: "Ön testte bilinmedi: verschwinden = kaybolmak (Perfekt: ist verschwunden, sein alır). Tanıtım kartı gösterildi." },
+  { zeit: "2026-12-26 22:49:18", id: "w0257:prod", antwort: "interresieren", richtig: "interessiert", urteil: "falsch", text: "Cümle 'an der Wohnung _____' sıfat istiyor: interessiert = ilgili (interessiert sein an + Dat). interessieren fiil; yazımı da interessieren (ss)." },
+  { zeit: "2026-12-26 22:49:41", id: "w0519:prod", antwort: "komplett", richtig: "völlig", urteil: "fast", text: "komplett eş anlamlı, geçerli bir alternatif; ama aranan kelime völlig = tamamen ('noch völlig offen')." },
+  { zeit: "2026-12-26 22:49:59", id: "v663:abr", antwort: "zeihen", richtig: "ziehen", urteil: "fast", text: "Yazım: ziehen = çekmek (ie; ei değil)." },
+  { zeit: "2026-12-26 22:50:11", id: "v430:satz", antwort: "reichen", richtig: "reicht", urteil: "fast", text: "Fiil doğru, çekim yanlış: 'Es reicht nicht' = yetmez (es → 3. tekil -t)." },
 ];

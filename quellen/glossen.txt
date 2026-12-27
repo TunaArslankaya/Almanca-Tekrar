@@ -5474,3 +5474,8 @@ Zunächst muss ich meine Hausaufgaben machen. | die Hausaufgabe = ödev
 Zunächst war ich skeptisch, aber dann hat mir der Kurs gefallen. | skeptisch = kuşkulu; gefallen = hoşa gitmek
 Gestern Abend hatte ich Fieber, heute geht es mir besser. | gestern = dün; besser = daha iyi
 Der Arzt hat mir Tabletten gegen das Fieber gegeben. | der Arzt = doktor; die Tablette = hap
+Plötzlich ist mein Schlüssel verschwunden. | plötzlich = birden; der Schlüssel = anahtar
+Das Geld ist spurlos verschwunden. | das Geld = para; spurlos = izsiz
+Er hat die Tür zu fest gezogen. | die Tür = kapı; fest = sert, sıkı
+Sie ist sehr an Geschichte interessiert. | die Geschichte = tarih
+Ich bin nicht an einem Kurs interessiert, der so teuer ist. | der Kurs = kurs; teuer = pahalı

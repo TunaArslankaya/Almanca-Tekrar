@@ -1453,3 +1453,6 @@ v573 | Wir verbrauchen im Monat viel Wasser. | Ayda çok su tüketiyoruz.
 v573 | Das Auto verbraucht fünf Liter auf hundert Kilometer. | Araba yüz kilometrede beş litre yakıyor.
 v577 | Ich möchte einen Termin beim Zahnarzt vereinbaren. | Diş hekiminden bir randevu ayarlamak istiyorum.
 v577 | Wir haben einen Treffpunkt vereinbart. | Bir buluşma yeri üzerinde anlaştık.
+v606 | Plötzlich ist mein Schlüssel verschwunden. | Birden anahtarım kayboldu.
+v606 | Das Geld ist spurlos verschwunden. | Para iz bırakmadan ortadan kayboldu.
+v663 | Er hat die Tür zu fest gezogen. | Kapıyı fazla sert çekti.

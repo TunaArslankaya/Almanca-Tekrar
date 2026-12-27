@@ -740,3 +740,8 @@ Son incelenen log satırı: 2026-12-24 22:09:54
 **2026-12-26 (gece işi, otomatik)**
 - Log 24.12 22:09:54 sonrası 4 satır (25.12 20:39: v069 ✓, Pass ✓, das Fieber „Bilmiyorum“ → falsch + leech). 1 düzeltme `daten/feedback.js`, kanca n0361, 2 yeni cümle + 2 glossen. Yeni DW metni yok.
 Son incelenen log satırı: 2026-12-25 20:39:36
+
+**2026-12-27 (gece işi, otomatik)**
+- Log 25.12 20:39:36 sonrası 15 satır (26.12 22:48–22:50, tek tur: 5 doğru, 4 küçük, 3 yanlış). 7 düzeltme `daten/feedback.js`: sich sorgen um (für yazdı → edat), vorschlagen / ziehen yazım (harf yer değişimi), reichen → reicht (çekim), interessiert (interresieren yazdı, sıfat gerekiyordu), völlig (komplett eş anlamlı), verschwinden (ön testte bilinmedi, tanıtıldı). Ön testte bilinmeyen: verschwinden, interessiert.
+- Yeni cümle: verschwinden 2, ziehen 1, interessiert 2 + glossen. Bilmiyorum / leech / ceviri satırı yok; gramerde `bilmiyorum` yok. Yeni DW metni yok.
+Son incelenen log satırı: 2026-12-26 22:50:20
