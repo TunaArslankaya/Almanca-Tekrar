@@ -8336,3 +8336,4 @@
 2026-12-26 22:50:20;abr;v076:abr;ausschließen;dışlamak, hariç tutmak | Das kann man nicht ganz _____.;ausschließen;richtig;ausschließen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.92 | S:6.3 | sek:6 | ipucu:2 | ipucu-tür:trcumle
 2026-12-26 22:50:20;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:4 | yanlış:3 | puan:88 | dk:2 | yeni:2 | seviye+:0 | tekrar:6 | ipucusuz:3 | gram:1/1
 2026-12-28 21:34:11;gram;g:genitiv;Genitiv: Nomen, Namen und Präpositionen;oto;;acildi;;b1:12
+2026-12-28 22:00:10;wort;n1358:wort;die Ware;mal, ürün | Wir liefern Ihnen … _____ direkt ins Haus.;die Ware;richtig;die Ware;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.93 | S:42.5 | ısınma | sek:9 | ipucu:2 | ipucu-tür:trcumle
