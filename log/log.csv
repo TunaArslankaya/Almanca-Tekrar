@@ -8343,3 +8343,23 @@
 2026-12-28 22:00:49;yeni;n0261;die Ehe;tanıtım;;neu;evlilik;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2026-12-28 22:04:18;prod;w0426:prod;schuld;suçlu (schuld sein) | Ich hatte einen Unfall. Aber ich war nicht _____.;Der Vater;falsch;schuld;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:11 | ipucu:2 | ipucu-tür:trcumle
 2026-12-28 22:04:23;yeni;w0426;schuld;tanıtım;;neu;suçlu (schuld sein);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
+2026-12-28 22:04:37;wort;n1087:wort;der Sinn;"anlam; duyu | Es hat … _____, noch ein Spiel zu beginnen. Es ist schon spät.";die Sinne;fast;der Sinn;basamak:B2 | bicim:yoklama | not:m3,a1 | R:0.00 | S:2.3 | yoklama | çekim, artikel die → der | sek:10 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:04:37;yeni;n1087;der Sinn;yoklama;die Sinne;bekannt;"anlam; duyu";basamak:B2 | bicim:yoklama | not:m3,a1 | yoklama | artikel die → der
+2026-12-28 22:04:52;prod;w0257:prod;interessiert;ilgili, meraklı;neugerig;falsch;interessiert;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:2g | düzeltti | farklı | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-28 22:05:05;art;n0207:art;die Burg;Von ___ Burg hat man eine schöne Aussicht. [Dat];dem;falsch;der;basamak:A | bicim:artOb | not:a1 | R:0.59 | S:0.1 | hâl:Dat | artikel dem → der | sek:6
+2026-12-28 22:05:08;art;n0207;die Burg;kural kartı;;neu;die Burg;bicim:kuralKart | kanca | sek:3
+2026-12-28 22:05:14;prod;w0339:prod;nachdem;-dıktan sonra | _____ wir gegessen hatten, sind wir spazieren gegangen.;Nachdem;richtig;nachdem;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:05:14;yeni;w0339;nachdem;yoklama;Nachdem;bekannt;-dıktan sonra;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-28 22:05:26;gram;g:zweiteilig:102;zweiteilig/nichtnur;er / hat / nicht nur / die Küche / sondern auch / das Bad / geputzt;er hat nicht nur die Küche sondern auch das Bad geputzt;richtig;Er hat nicht nur die Küche, sondern auch das Bad geputzt.;tur:akis | tür:ordnen | z:2 | ghost:0 | sek:11
+2026-12-28 22:05:29;akt;hatirlat:w0026;anwesend;hatırlatma kartı;;gosterildi;orada bulunan, hazır;kaynak:takilan | R:0.53 | kanca | sek:3
+2026-12-28 22:05:36;abr;v063:abr;sich aufregen über;(bir şeye) sinirlenmek, heyecanlanmak;sich aufregen über;richtig;sich aufregen über (über + Akk);basamak:B2 | bicim:yaz | not:m3 | R:0.61 | S:0.7 | kurtarma | sek:7 | ipucu:2 | ipucu-tür:tr
+2026-12-28 22:05:45;wort;n1326:wort;das Vertrauen;güven | Ich habe _____ zu Ihnen.;verlasse;falsch;das Vertrauen;basamak:B2 | bicim:yaz | not:m1 | R:0.66 | S:0.1 | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:05:45;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:1 | yanlış:6 | puan:156 | dk:6 | yeni:2 | seviye+:2 | tekrar:5 | ipucusuz:4 | gram:1/1 | bildi:2
+2026-12-28 22:05:56;akt;hatirlat:n0967;das Recht;hatırlatma kartı;;gosterildi;"hak; hukuk";kaynak:vadeli | R:0.67 | kanca | sek:10
+2026-12-28 22:06:05;wort;n0570:wort;die Intelligenz;zekâ;die Intelligent;fast;die Intelligenz;basamak:B2 | bicim:yaz | not:m2,a3 | R:0.67 | S:1.4 | çekim | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-28 22:06:11;wort;n0261:wort;die Ehe;evlilik | … _____ kann man vor dem Staat schließen.;der Hut;falsch;die Ehe;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:5dk | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2026-12-28 22:06:17;nsatz;n0758:nsatz;die Mannschaft;Unsere _____ hat 0:1 verloren.;Mannschaft;richtig;Mannschaft;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:50.0 | sek:6 | ipucu:1
+2026-12-28 22:06:25;wort;n1255:wort;der Typ;"tip; adam (günlük dil)";typ;fast;der Typ;basamak:B2 | bicim:yoklama | not:m4,a1 | R:0.00 | S:8.3 | yoklama | büyük harf, artikel eksik | sek:4 | ipucu:2
+2026-12-28 22:06:25;yeni;n1255;der Typ;yoklama;typ;bekannt;"tip; adam (günlük dil)";basamak:B2 | bicim:yoklama | not:m4,a1 | yoklama | artikel eksik
+2026-12-28 22:06:41;satz;v121:satz;sich beschäftigen mit;Womit haben Sie sich bei Ihrer Arbeit _____?;beschäftigen;fast;beschäftigt;basamak:B3 | bicim:bos | not:m2 | R:0.92 | S:7.0 | zor | çekim | sek:13 | ipucu:1
+2026-12-28 22:06:44;bed;v482:bed;sich sorgen um;(biri için) endişelenmek;sich sorgen um;richtig;sich sorgen um;basamak:B1 | bicim:sec | not:m3 | R:0.70 | S:0.8 | şık:v489/v129/v262 | çeldirici:biçim/biçim/biçim | sek:2
