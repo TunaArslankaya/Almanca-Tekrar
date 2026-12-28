@@ -8337,3 +8337,7 @@
 2026-12-26 22:50:20;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:4 | yanlış:3 | puan:88 | dk:2 | yeni:2 | seviye+:0 | tekrar:6 | ipucusuz:3 | gram:1/1
 2026-12-28 21:34:11;gram;g:genitiv;Genitiv: Nomen, Namen und Präpositionen;oto;;acildi;;b1:12
 2026-12-28 22:00:10;wort;n1358:wort;die Ware;mal, ürün | Wir liefern Ihnen … _____ direkt ins Haus.;die Ware;richtig;die Ware;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.93 | S:42.5 | ısınma | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:00:21;abr;v606:abr;verschwinden;kaybolmak, ortadan kaybolmak;versehen;falsch;verschwinden;basamak:B2 | bicim:yaz0 | not:m1 | R:0.00 | S:0.2 | ilk:2g | düzeltti | sek:7 | ipucu:0 | ipucu-düğme:açtı | ipucu-tür:tr
+2026-12-28 22:00:27;satz;v230:satz;erleben;Sie werden gefilmt oder _____ das sogenannte „Upskirting“, bei dem unter den Rock fotografiert wird.;erleben;richtig;erleben;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:66.4 | ısınma | zor | sek:5 | ipucu:1
+2026-12-28 22:00:45;wort;n0261:wort;die Ehe;evlilik | Sie hat zwei Kinder aus erster _____.;die Hochzeit;falsch;die Ehe;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:14 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:00:49;yeni;n0261;die Ehe;tanıtım;;neu;evlilik;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
