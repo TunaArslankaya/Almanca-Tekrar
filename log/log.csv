@@ -8341,3 +8341,5 @@
 2026-12-28 22:00:27;satz;v230:satz;erleben;Sie werden gefilmt oder _____ das sogenannte „Upskirting“, bei dem unter den Rock fotografiert wird.;erleben;richtig;erleben;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:66.4 | ısınma | zor | sek:5 | ipucu:1
 2026-12-28 22:00:45;wort;n0261:wort;die Ehe;evlilik | Sie hat zwei Kinder aus erster _____.;die Hochzeit;falsch;die Ehe;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:14 | ipucu:2 | ipucu-tür:trcumle
 2026-12-28 22:00:49;yeni;n0261;die Ehe;tanıtım;;neu;evlilik;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-28 22:04:18;prod;w0426:prod;schuld;suçlu (schuld sein) | Ich hatte einen Unfall. Aber ich war nicht _____.;Der Vater;falsch;schuld;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:11 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:04:23;yeni;w0426;schuld;tanıtım;;neu;suçlu (schuld sein);basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:5
