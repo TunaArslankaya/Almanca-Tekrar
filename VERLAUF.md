@@ -749,3 +749,7 @@ Son incelenen log satırı: 2026-12-26 22:50:20
 **2026-12-27 (Tuna: ara istedi, gelecek hafta dönecek)**
 - `daten/seri_izin.js`: 27.12.2026–03.01.2027 izinli ("mola"); seri (26.12'ye kadar çalışıldı) ve 2 dondurucu korunur.
 Son incelenen log satırı: 2026-12-26 22:50:20 (değişmedi; bu not uygulama değişikliği).
+
+**2026-12-28 (gece işi, otomatik)**
+- Log 26.12 22:50:20 sonrası yeni satır yok (27.12–03.01 izinli mola). İncelenecek cevap, düzeltme, kanca yok. Yeni DW metni yok (en yenisi 80269275, işlendi); yeni cümle eklenmedi.
+Son incelenen log satırı: 2026-12-26 22:50:20
