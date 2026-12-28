@@ -8377,3 +8377,5 @@
 2026-12-28 22:07:45;leech;n0519;der Haushalt;"ev işleri; bütçe";;takiliyor;;günler:2026-12-12,2026-12-24,2026-12-28
 2026-12-28 22:07:54;yeni;w0157;falls;tanıtım;;neu;eğer, … olursa;basamak:B0 | bicim:tanit | not:- | parti | sek:9
 2026-12-28 22:08:06;prod;w0627:prod;übrig;artan, kalan | Wenn ich die Miete bezahlt habe, bleibt nur wenig Geld _____.;habe;falsch;übrig;basamak:B2 | bicim:yaz | not:m1 | R:0.91 | S:0.9 | düzeltti | farklı | sek:9 | ipucu:2 | ipucu-tür:trcumle
+2026-12-28 22:10:28;satz;v695:satz;unterzeichnen;Das Formular ist erst gültig, wenn es _____ ist.;ausgefüllt;falsch;unterzeichnet;basamak:B3 | bicim:bos | not:m1 | R:0.92 | S:4.9 | düzeltti | farklı | sek:137 | ipucu:1
+2026-12-28 22:10:35;wort;n0795:wort;die Minderheit;azınlık;die Mindheit;fast;die Minderheit;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.92 | S:6.3 | kısmi | yazım | sek:3 | ipucu:2 | ipucu-tür:tr
