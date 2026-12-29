@@ -8399,3 +8399,8 @@
 2026-12-28 22:16:10;art;n1240:art;das Training;mit ___ Training [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.79 | S:3.3 | hâl:Dat | kısmi | sek:29 | yavaş
 2026-12-28 22:16:16;abr;v129:abr;besorgen;temin etmek, alıp getirmek;liefern;falsch;besorgen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.8 | düzeltti | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-28 22:16:26;satz;v509:satz;sich streiten mit;Ich habe mich mit meinem Bruder _____.;gestrittet;fast;gestritten;basamak:B3 | bicim:bos | not:m2 | R:0.91 | S:36.2 | çekim | sek:5 | ipucu:1
+2026-12-28 22:17:56;nsatz;w0636:nsatz;sich Mühe geben;Hatasız Almanca konuşmak için çok çaba gösteriyor.;Er gibt viele Mühe, um Deutsch ohne Fehler zu sprechen.;falsch;Er gibt sich große Mühe, Deutsch ohne Fehler zu sprechen.;basamak:B4 | bicim:cumle | not:m1 | R:0.91 | S:13.3 | zor | düzeltme:geç | edat, eksik kelime, yanlış kelime | sek:29 | ipucu:2
+2026-12-28 22:17:56;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:1 | yanlış:4 | puan:99 | dk:5 | yeni:0 | seviye+:1 | tekrar:10 | ipucusuz:2 | gram:1/1
+2026-12-29 22:09:04;nsatz;w0636:nsatz;sich Mühe geben;Bei der Präsentation gaben sich die Studenten große _____.;gesorgt;falsch;Mühe;basamak:B3 | bicim:bos | not:m1 | R:0.99 | S:3.3 | ısınma | düzeltti | farklı | sek:8 | ipucu:1
+2026-12-29 22:09:04;leech;w0636;sich Mühe geben;özen göstermek, emek vermek;;takiliyor;;günler:2026-10-31,2026-12-28,2026-12-29
+2026-12-29 22:09:09;abr;v695:abr;unterzeichnen;(resmî belge) imzalamak | Bitte _____ Sie den Vertrag auf der letzten Seite.;unterzeichnen;richtig;unterzeichnen (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.97 | S:5.8 | ısınma | sek:5 | ipucu:2 | ipucu-tür:trcumle
