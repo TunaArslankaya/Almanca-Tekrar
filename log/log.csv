@@ -8450,3 +8450,27 @@
 2026-12-29 22:39:18;leech;n0587;die Kälte;soğuk;;takiliyor;;günler:2026-10-06,2026-10-09,2026-12-29
 2026-12-29 22:39:30;wort;n0506:wort;der Halt;"durak; tutunma";der Haltestelle;falsch;der Halt;basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.8 | düzeltti | kelime yanlış | sek:9 | ipucu:2 | ipucu-tür:tr
 2026-12-29 22:39:34;abr;v232:abr;erleichtern;kolaylaştırmak;erleichtern;richtig;erleichtern (Akk);basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:132.1 | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-29 22:39:34;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:90 | dk:2 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:3 | gram:1/1
+2026-12-29 22:39:36;art;n1084:art;die Sicherheit;Sicherheit;die;richtig;die Sicherheit;basamak:A | bicim:artikel | not:a3 | R:0.90 | S:91.3 | sek:1
+2026-12-29 22:39:45;abr;v684:abr;kommen auf;Bu fikre hiç gelmemiştim. | (bir çözümü / fikri) bulmak, aklına gelmek;denken an;falsch;kommen auf (auf + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.75 | S:0.8 | düzeltti | sek:7 | ipucu:2
+2026-12-29 22:39:50;satz;v658:satz;zählen;Großeltern kann man also zur näheren Familie _____ oder nicht.;zählen;richtig;zählen;basamak:B3 | bicim:bos | not:m4 | R:0.89 | S:29.9 | sek:5 | ipucu:1
+2026-12-29 22:39:54;nsatz;w0169:nsatz;flexibel;Bist du beim Termin _____? Am Montag habe ich nämlich keine Zeit.;flexibel;richtig;flexibel;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:113.8 | sek:3 | ipucu:1
+2026-12-29 22:39:58;art;n1002:art;die Rolle;In dem Stück spiele ich ___ Rolle eines Detektivs. [Nom/Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:126.0 | hâl:Nom/Akk | sek:4
+2026-12-29 22:40:13;gram;g:partizip-adj:46;partizip-adj/kontrast;Das ___ Baby hat bestimmt Hunger. (schreien);schreire;falsch;schreiende;tur:akis | tür:luecke | z:2 | ghost:1 | sek:10
+2026-12-29 22:40:19;wort;x1551:wort;die Gleichberechtigung;hak eşitliği (kadın–erkek eşitliği);die Gleichberechtigung;richtig;die Gleichberechtigung;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.74 | S:2.1 | kurtarma | sek:6 | ipucu:2 | ipucu-tür:tr
+2026-12-29 22:40:23;prod;w0532:prod;wahr;gerçek, doğru | Was ich sage, ist _____.;Wahr;richtig;wahr;basamak:B2 | bicim:yaz | not:m4 | R:0.75 | S:5.8 | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-29 22:40:29;nsatz;n0870:nsatz;das Opfer;Man sollte dem _____ nicht die Schuld geben.;opfer;fast;Opfer;basamak:B3 | bicim:bos | not:m3 | R:0.89 | S:20.1 | kısmi | yazım, büyük harf | sek:3 | ipucu:1
+2026-12-29 22:40:44;nsatz;x1504:nsatz;die Behauptung;İddianı anlamıyorum.;Ich verstehe nicht deine Behauptung.;fast;Ich verstehe deine Behauptung nicht.;basamak:B4 | bicim:cumle | not:m2 | R:0.90 | S:22.8 | zor | kelime sırası | sek:11 | ipucu:2
+2026-12-29 22:40:53;nsatz;w0015:nsatz;als ob;Er tut so, _____ wir nie darüber gesprochen hätten.;wie;falsch;als ob;basamak:B2 | bicim:bos | not:m1 | R:0.75 | S:0.8 | düzeltti | farklı | sek:6 | ipucu:1
+2026-12-29 22:41:19;satz;v589:satz;sich verlassen auf;Otobüse güvenilmez.;Mann kann auf das Bus verlassen.;falsch;Auf den Bus kann man sich nicht verlassen.;basamak:B4 | bicim:cumle | not:m1 | R:0.89 | S:2.0 | zor | düzeltme:geç | artikel/çekim, dönüşlü zamir, eksik kelime | sek:19 | ipucu:2
+2026-12-29 22:41:20;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:2 | yanlış:4 | puan:94 | dk:2 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:4 | gram:0/1
+2026-12-29 22:41:23;art;n0360:art;die Feuerwehr;___ Feuerwehr hat die Katze vom Baum geholt. [Nom/Akk];Die;richtig;Die;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:18.6 | hâl:Nom/Akk | sek:2
+2026-12-29 22:41:25;bed;v223:bed;erinnern an;(birine bir şeyi) hatırlatmak;erinnern an;richtig;erinnern an;basamak:B1 | bicim:sec | not:m3 | R:0.75 | S:2.3 | şık:v169/v226/v157 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-29 22:41:39;nsatz;n1208:nsatz;das Tempo;Lütfen daha yavaş sür!;Bitte fahr langsamer.;richtig;Fahr bitte mit weniger Tempo!;basamak:B4 | bicim:cumle | not:m3 | R:0.89 | S:36.0 | sek:10 | ipucu:2 | öneri:falsch
+2026-12-29 22:41:44;nsatz;n0450:nsatz;die Generation;Die junge _____ nutzt das Internet jeden Tag.;Generation;richtig;Generation;basamak:B3 | bicim:bos | not:m4 | R:0.89 | S:36.0 | sek:4 | ipucu:1
+2026-12-29 22:41:47;art;n0937:art;das Projekt;Die Stadt unterstützt ___ Projekt mit viel Geld. [Nom/Akk];das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.85 | S:8.0 | hâl:Nom/Akk | sek:3
+2026-12-29 22:42:04;gram;g:konjunktiv2-verg:67;konjunktiv2-verg/formen;Im Kino ___ ich fast ___. (einschlafen · hätte / wäre);"wäre ; eingeschalfen";fast;"wäre ; eingeschlafen";tur:akis | tür:luecke | z:2 | yazım | sek:12
+2026-12-29 22:42:15;prod;w0037:prod;ausreichend;yeterli | Seine Deutschkenntnisse sind für das Studium noch nicht _____.;genug;fast;ausreichend;basamak:B2 | bicim:yaz | not:m2 | R:0.75 | S:7.8 | kurtarma | eş anlamlı: „genug“ yazdın | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-29 22:42:21;wort;n1200:wort;das Teil;parça (yedek parça);die Ware;falsch;das Teil;basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.8 | düzeltti | kelime yanlış | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-29 22:42:26;nsatz;n0126:nsatz;der Bau;Der _____ der neuen Brücke dauert zwei Jahre.;Bau;richtig;Bau;basamak:B3 | bicim:bos | not:m4 | R:0.89 | S:36.0 | sek:5 | ipucu:1
+2026-12-29 22:42:36;nsatz;n1197:nsatz;die Technik;Die Entwicklung der _____ geht sehr schnell.;Technik;richtig;Technik;basamak:B3 | bicim:bos | not:m3 | R:0.89 | S:36.0 | sek:10 | ipucu:1
