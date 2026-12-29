@@ -753,3 +753,9 @@ Son incelenen log satırı: 2026-12-26 22:50:20 (değişmedi; bu not uygulama de
 **2026-12-28 (gece işi, otomatik)**
 - Log 26.12 22:50:20 sonrası yeni satır yok (27.12–03.01 izinli mola). İncelenecek cevap, düzeltme, kanca yok. Yeni DW metni yok (en yenisi 80269275, işlendi); yeni cümle eklenmedi.
 Son incelenen log satırı: 2026-12-26 22:50:20
+
+**2026-12-29 (gece işi, otomatik)**
+- Log 26.12 22:50:20 sonrası 63 satır (28.12 21:34–22:16, mola izni olmasına rağmen 4 tur: 5/1/6, 6/4/2, 5/2/5 doğru/küçük/yanlış + 1 kısa). 23 düzeltme `daten/feedback.js` (verschwinden, Ehe ×2, schuld, Sinn çoğul, interessiert, Burg artikel, Vertrauen, Intelligenz, Typ, beschäftigt, verzichten auf, Haushalt, übrig, unterzeichnen, Minderheit yazım, gebackenen (Partizip II), Umgang, geraten, Musiker, Roman tam cümle, besorgen, gestritten). Seçmeli: yanlış yok. Kanca: n0519 (der Haushalt, leech).
+- `akt;ceviri:x1559` (der Umgang): „Çocukların cep telefonunu doğru kullanmayı önce öğrenmesi gerekir.“ → „Çocukların cep telefonuyla nasıl doğru başa çıkılacağını önce öğrenmesi gerekir.“ (benutzen'e götürüyordu).
+- Yeni cümle (6) + glossen: Haushalt 2, Ehe 2, Musiker 1, Vertrauen 1. Yoklamada bilinen (bekannt): Sinn, nachdem, Typ — yazmada hatalı: Sinn (çoğul yazdı), Typ (artikel/büyük harf yok). Yeni DW metni yok. Bilmiyorum etiketli satır yok.
+Son incelenen log satırı: 2026-12-28 22:16:26

@@ -175,4 +175,5 @@ window.KANCA = {
   w0580: "zunächst = önce, ilk olarak: 'zu-nekst' gibi (next); önce ilk adımı at, sonra sıradaki gelir.",
   n0361: "das Fieber = ateş: 'fiber' gibi termometre gece boyunca yükselir; das = yeşil, yeşil yüzlü hasta.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
+  n0519: "der Haushalt = ev işleri, bütçe: 'haus + halt' = evi ayakta tutan şey; hane bütçesi; der mavi, evin erkeği kasasını tutar.",
 };

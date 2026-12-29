@@ -5479,3 +5479,9 @@ Das Geld ist spurlos verschwunden. | das Geld = para; spurlos = izsiz
 Er hat die Tür zu fest gezogen. | die Tür = kapı; fest = sert, sıkı
 Sie ist sehr an Geschichte interessiert. | die Geschichte = tarih
 Ich bin nicht an einem Kurs interessiert, der so teuer ist. | der Kurs = kurs; teuer = pahalı
+Im Haushalt muss jeder mithelfen. | mithelfen = yardım etmek; jeder = herkes
+Der Haushalt der Stadt ist für dieses Jahr beschlossen. | die Stadt = şehir; beschließen = karara bağlamak, onaylamak; das Jahr = yıl
+Ihre Ehe dauert schon zwanzig Jahre. | dauern = sürmek; das Jahr = yıl
+In der Ehe ist Vertrauen sehr wichtig. | wichtig = önemli
+Die Musiker proben jeden Dienstag im Keller. | proben = prova yapmak; der Dienstag = salı; der Keller = bodrum
+Ohne Vertrauen kann man nicht zusammenarbeiten. | zusammenarbeiten = birlikte çalışmak

@@ -3442,7 +3442,7 @@ x1547 | die Toleranz | Die Schule organisiert eine Projektwoche zum Thema Tolera
 x1547 | die Toleranz | Für Gewalt gibt es bei uns keine Toleranz. || Bei uns gibt es keine Toleranz für Gewalt. | Bizde şiddete hiç hoşgörü yok.
 x1559 | der Umgang | Im Praktikum habe ich viel über den Umgang mit Kunden gelernt. || Ich habe im Praktikum viel über den Umgang mit Kunden gelernt. | Stajda müşterilerle ilişki konusunda çok şey öğrendim.
 x1559 | der Umgang | Vor Prüfungen fällt mir der Umgang mit Stress besonders schwer. || Der Umgang mit Stress fällt mir vor Prüfungen besonders schwer. | Sınavlardan önce stresle başa çıkmak bana özellikle zor geliyor.
-x1559 | der Umgang | Kinder müssen den richtigen Umgang mit dem Handy erst lernen. || Den richtigen Umgang mit dem Handy müssen Kinder erst lernen. | Çocukların cep telefonunu doğru kullanmayı önce öğrenmesi gerekir.
+x1559 | der Umgang | Kinder müssen den richtigen Umgang mit dem Handy erst lernen. || Den richtigen Umgang mit dem Handy müssen Kinder erst lernen. | Çocukların cep telefonuyla nasıl doğru başa çıkılacağını önce öğrenmesi gerekir.
 n1211 | der Termin | Ich muss meinen Termin beim Zahnarzt leider absagen. || Ich muss leider meinen Termin beim Zahnarzt absagen. || Leider muss ich meinen Termin beim Zahnarzt absagen. | Maalesef diş hekimindeki randevumu iptal etmem gerekiyor.
 n1211 | der Termin | Diese Woche habe ich so viele Termine, dass ich keine Zeit für Sport habe. || Ich habe diese Woche so viele Termine, dass ich keine Zeit für Sport habe. | Bu hafta o kadar çok randevum var ki spora vaktim yok.
 n1211 | der Termin | Zum Termin beim Jobcenter müssen Sie Ihren Pass mitbringen. || Sie müssen Ihren Pass zum Termin beim Jobcenter mitbringen. | Jobcenter'daki randevuya pasaportunuzu getirmeniz gerekiyor.
@@ -3712,3 +3712,9 @@ n0361 | das Fieber | Gestern Abend hatte ich Fieber, heute geht es mir besser. |
 n0361 | das Fieber | Der Arzt hat mir Tabletten gegen das Fieber gegeben. | Doktor bana ateşe karşı hap verdi.
 w0257 | interessiert | Sie ist sehr an Geschichte interessiert. | Tarihle çok ilgileniyor.
 w0257 | interessiert | Ich bin nicht an einem Kurs interessiert, der so teuer ist. | Bu kadar pahalı bir kursla ilgilenmiyorum.
+n0519 | der Haushalt | Im Haushalt muss jeder mithelfen. | Ev işlerinde herkes yardım etmeli.
+n0519 | der Haushalt | Der Haushalt der Stadt ist für dieses Jahr beschlossen. | Şehrin bu yılki bütçesi onaylandı.
+n0261 | die Ehe | Ihre Ehe dauert schon zwanzig Jahre. | Evlilikleri yirmi yıldır sürüyor.
+n0261 | die Ehe | In der Ehe ist Vertrauen sehr wichtig. | Evlilikte güven çok önemlidir.
+n0821 | der Musiker | Die Musiker proben jeden Dienstag im Keller. | Müzisyenler her salı bodrumda prova yapıyor.
+n1326 | das Vertrauen | Ohne Vertrauen kann man nicht zusammenarbeiten. | Güven olmadan birlikte çalışılamaz.
