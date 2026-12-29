@@ -8419,3 +8419,4 @@
 2026-12-29 22:10:58;gram;g:passiv:52;passiv/modal;Burada park edilemez. (Passiv);Hier darf nicht geparkt werden.;richtig;Hier darf nicht geparkt werden.;tur:akis | tür:ceviri | z:2 | ghost:2 | sek:24
 2026-12-29 22:11:10;nsatz;w0057:nsatz;bereits;Der Nationale Bildungsbericht 2026 zeigt, dass diese Ungleichheit _____ in den ersten Lebensjahren entsteht und dann den weiteren Bildungsweg von Kindern beeinflusst.;zunäcsht;fast;bereits;basamak:B2 | bicim:bos | not:m2 | R:0.93 | S:2.0 | eş anlamlı: „schon“ yazdın | sek:10 | ipucu:1
 2026-12-29 22:11:10;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:3 | küçük:1 | yanlış:8 | puan:64 | dk:2 | yeni:3 | seviye+:0 | tekrar:9 | ipucusuz:2 | gram:1/1
+2026-12-29 22:36:39;art;n0155:art;die Bestätigung;Bestätigung;die;richtig;die Bestätigung;basamak:A | bicim:artikel | not:a3 | R:0.92 | S:184.3 | sek:1
