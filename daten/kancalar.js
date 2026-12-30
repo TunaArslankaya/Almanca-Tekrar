@@ -175,5 +175,9 @@ window.KANCA = {
   w0580: "zunächst = önce, ilk olarak: 'zu-nekst' gibi (next); önce ilk adımı at, sonra sıradaki gelir.",
   n0361: "das Fieber = ateş: 'fiber' gibi termometre gece boyunca yükselir; das = yeşil, yeşil yüzlü hasta.",
   n1369: "das Werk = eser, fabrika: Werk sonunda k, Wert (değer) sonunda t; fabrikada iş yapılır, das yeşil.",
+  w0636: "sich Mühe geben = çaba göstermek: 'Mühe' = 'müye' gibi okunur, emeğe müye (yük) vermek; Mühe geben = emek vermek, die kırmızı Mühe.",
+  w0502: "ursprünglich = aslında, başlangıçta: 'Ur-' = en eski (Urgroßvater, Urwald); ursprünglich = en baştaki hâli.",
+  n0587: "die Kälte = soğuk: 'kalt' (soğuk) + -e; -e ile biten soyut isim çoğunlukla die; die kırmızı, soğuktan kızaran burun.",
+  v681: "empfinden = hissetmek, duymak: 'empfinden' = 'em-pfin-den': içine ('in') çektiğin his; Empfindung = his, duygu.",
   n0519: "der Haushalt = ev işleri, bütçe: 'haus + halt' = evi ayakta tutan şey; hane bütçesi; der mavi, evin erkeği kasasını tutar.",
 };

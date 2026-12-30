@@ -5485,3 +5485,10 @@ Ihre Ehe dauert schon zwanzig Jahre. | dauern = sürmek; das Jahr = yıl
 In der Ehe ist Vertrauen sehr wichtig. | wichtig = önemli
 Die Musiker proben jeden Dienstag im Keller. | proben = prova yapmak; der Dienstag = salı; der Keller = bodrum
 Ohne Vertrauen kann man nicht zusammenarbeiten. | zusammenarbeiten = birlikte çalışmak
+Das Haus war ursprünglich ein Bahnhof. | der Bahnhof = tren istasyonu
+Ursprünglich komme ich aus Izmir, aber jetzt wohne ich in Bremen. | wohnen = yaşamak
+Die Kälte im Winter macht mir nichts aus. | der Winter = kış; ausmachen = rahatsız etmek
+Bei dieser Kälte bleibe ich lieber zu Hause. | lieber = tercihen
+Wer ist schuld an dem Problem? | das Problem = sorun
+Ich empfinde die Musik als sehr entspannend. | die Musik = müzik; entspannend = rahatlatıcı
+Viele Menschen empfinden Stress im Alltag. | der Stress = stres; der Alltag = günlük hayat

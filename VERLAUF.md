@@ -759,3 +759,9 @@ Son incelenen log satırı: 2026-12-26 22:50:20
 - `akt;ceviri:x1559` (der Umgang): „Çocukların cep telefonunu doğru kullanmayı önce öğrenmesi gerekir.“ → „Çocukların cep telefonuyla nasıl doğru başa çıkılacağını önce öğrenmesi gerekir.“ (benutzen'e götürüyordu).
 - Yeni cümle (6) + glossen: Haushalt 2, Ehe 2, Musiker 1, Vertrauen 1. Yoklamada bilinen (bekannt): Sinn, nachdem, Typ — yazmada hatalı: Sinn (çoğul yazdı), Typ (artikel/büyük harf yok). Yeni DW metni yok. Bilmiyorum etiketli satır yok.
 Son incelenen log satırı: 2026-12-28 22:16:26
+
+**2026-12-30 (gece işi, otomatik)**
+- Log 28.12 22:16:26 sonrası ~85 satır (29.12 22:09–22:46, 5 tur; mola izni olmasına rağmen çalıştı). ~38 düzeltme `daten/feedback.js` (yazma / boşluk / gramer / tam cümle). Kanca: w0636, w0502, n0587, v681 (leech). Seçmeli yanlış yok; artikel kartı: der Roman (das → den), der Humor (Der → Den).
+- İtiraz: n1208 (das Tempo) „Bitte fahr langsamer.“ haklı → `wort_saetze.txt`'e ` || ` alternatif.
+- Yeni cümle: ursprünglich 2, Kälte 2, schuld 1, empfinden 2 (+ glossen). Bilmiyorum: schuld, Aussage. Yoklamada bekannt olup sonra yanlış: yok. Yeni DW metni (80315317, Katzen) işlendi; Goethe B1'de uygun kelime bulunamadı, kelime eklenmedi.
+Son incelenen log satırı: 2026-12-29 22:46:13

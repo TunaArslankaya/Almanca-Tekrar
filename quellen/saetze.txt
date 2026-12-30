@@ -1456,3 +1456,5 @@ v577 | Wir haben einen Treffpunkt vereinbart. | Bir buluşma yeri üzerinde anla
 v606 | Plötzlich ist mein Schlüssel verschwunden. | Birden anahtarım kayboldu.
 v606 | Das Geld ist spurlos verschwunden. | Para iz bırakmadan ortadan kayboldu.
 v663 | Er hat die Tür zu fest gezogen. | Kapıyı fazla sert çekti.
+v681 | Ich empfinde die Musik als sehr entspannend. | Müziği çok rahatlatıcı buluyorum.
+v681 | Viele Menschen empfinden Stress im Alltag. | Birçok insan günlük hayatta stres hissediyor.

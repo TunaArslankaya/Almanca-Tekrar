@@ -3680,7 +3680,7 @@ n0874 | die Ordnung | In meinem Zimmer herrscht immer Ordnung. | Odamda her zama
 n1200 | das Teil | Ein Teil des Autos ist kaputt. | Arabanın bir parçası bozuk.
 n0506 | der Halt | Der nächste Halt ist der Hauptbahnhof. | Sonraki durak ana istasyon.
 n1369 | das Werk | Das Werk beschäftigt tausend Menschen. | Fabrika bin kişi çalıştırıyor.
-n1208 | das Tempo | Fahr bitte mit weniger Tempo! | Lütfen daha yavaş sür!
+n1208 | das Tempo | Fahr bitte mit weniger Tempo! || Bitte fahr langsamer. || Fahr bitte langsamer! |Lütfen daha yavaş sür!
 n0310 | die Erinnerung | Die Musik weckt bei vielen Menschen alte Erinnerungen. | Müzik birçok insanda eski anıları uyandırır.
 n0385 | die Forschung | Die Forschung zeigt, dass Musik dem Gehirn guttun kann. | Araştırma, müziğin beyne iyi gelebileceğini gösteriyor.
 n1160 | die Studie | In einer neuen Studie hören die Teilnehmer ein Konzert. | Yeni bir araştırmada katılımcılar bir konser dinliyor.
@@ -3718,3 +3718,8 @@ n0261 | die Ehe | Ihre Ehe dauert schon zwanzig Jahre. | Evlilikleri yirmi yıld
 n0261 | die Ehe | In der Ehe ist Vertrauen sehr wichtig. | Evlilikte güven çok önemlidir.
 n0821 | der Musiker | Die Musiker proben jeden Dienstag im Keller. | Müzisyenler her salı bodrumda prova yapıyor.
 n1326 | das Vertrauen | Ohne Vertrauen kann man nicht zusammenarbeiten. | Güven olmadan birlikte çalışılamaz.
+w0502 | ursprünglich | Das Haus war ursprünglich ein Bahnhof. | Ev aslında bir tren istasyonuydu.
+w0502 | ursprünglich | Ursprünglich komme ich aus Izmir, aber jetzt wohne ich in Bremen. | Aslen İzmirliyim ama şimdi Bremen'de yaşıyorum.
+n0587 | die Kälte | Die Kälte im Winter macht mir nichts aus. | Kışın soğuk beni rahatsız etmez.
+n0587 | die Kälte | Bei dieser Kälte bleibe ich lieber zu Hause. | Bu soğukta evde kalmayı tercih ederim.
+w0426 | schuld | Wer ist schuld an dem Problem? | Sorunun suçlusu kim?
