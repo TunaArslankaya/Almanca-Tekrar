@@ -8492,3 +8492,33 @@
 2026-12-29 22:46:22;abr;v482:abr;sich sorgen um;Sağlığı için endişeleniyor. | (biri için) endişelenmek;sich sorgen für;falsch;sich sorgen um (um + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.88 | S:0.3 | düzeltti | edat, edat: um + Akk | sek:5 | ipucu:2
 2026-12-29 22:46:22;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:2 | küçük:3 | yanlış:7 | puan:62 | dk:4 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:1 | gram:0/1
 2026-12-30 11:44:02;wort;n0587:wort;die Kälte;soğuk;die Kalt;falsch;die Kälte;basamak:B2 | bicim:yaz | not:m1 | R:1.00 | S:10.0 | ısınma | düzeltti | kelime yanlış | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:44:07;satz;v493:satz;starten;Das Flugzeug ist pünktlich _____.;gestartet;richtig;gestartet;basamak:B3 | bicim:bos | not:m4 | R:0.99 | S:10.5 | ısınma | sek:5 | ipucu:1
+2026-12-30 11:44:13;wort;n1320:wort;die Versichertenkarte;sigorta kartı;die Versichertenkarte;richtig;die Versichertenkarte;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.98 | S:5.5 | ısınma | sek:5 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:44:21;prod;w0501:prod;unterwegs;yolda | Der Poststempel trägt das Datum von letzter Woche. Das Paket war lange _____.;weg;falsch;unterwegs;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:5 | ipucu:2 | ipucu-tür:trcumle
+2026-12-30 11:44:25;yeni;w0501;unterwegs;tanıtım;;neu;yolda;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-30 11:44:33;abr;v141:abr;sich bewegen;hareket etmek | Nach dem Unfall konnte er sich kaum _____.;bewegen;richtig;sich bewegen;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2026-12-30 11:44:33;yeni;v141;sich bewegen;yoklama;bewegen;bekannt;hareket etmek;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2026-12-30 11:44:45;prod;w0234:prod;hierher;buraya | Ich komme oft _____. In diesem Café gibt es guten Kuchen.;hier;falsch;hierher;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2026-12-30 11:44:49;yeni;w0234;hierher;tanıtım;;neu;buraya;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-30 11:44:52;art;n1395:art;das Wort;mit ___ Wort [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.53 | S:4.0 | hâl:Dat | sek:3
+2026-12-30 11:44:54;bed;v606:bed;verschwinden;kaybolmak, ortadan kaybolmak;verschwinden;richtig;verschwinden;basamak:B1 | bicim:sec | not:m3 | R:0.72 | S:0.7 | şık:v605/v607/v610 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-30 11:45:04;gram;g:adjektiv:16;adjektiv/ohne;Ich trinke morgens gern ___ Kaffee. (schwarz);schwaren;fast;schwarzen;tur:akis | tür:luecke | z:2 | yazım | sek:6
+2026-12-30 11:45:11;nsatz;n0398:nsatz;die Freude;Schnee bedeutet für viele Menschen die _____, mit dem Schlitten zu fahren oder einen Schneemann zu bauen.;Feucht;falsch;Freude;basamak:B2 | bicim:bos | not:m1 | R:0.46 | S:0.1 | düzeltti | farklı | sek:5 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-30 11:45:14;akt;hatirlat:w0626;bedürftig;hatırlatma kartı;;gosterildi;muhtaç, yoksul;kaynak:kurtarma | R:0.74 | sek:3
+2026-12-30 11:45:21;prod;w0154:prod;extrem;aşırı;zu;falsch;extrem;basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.8 | kurtarma | düzeltti | farklı | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:45:21;leech;w0154;extrem;aşırı;;takiliyor;;günler:2026-12-08,2026-12-10,2026-12-30
+2026-12-30 11:45:24;wort;x1479:wort;die Aussage;ifade, beyan;die Aussage;richtig;die Aussage;basamak:B2 | bicim:yaz | not:m4,a3 | R:1.00 | S:34.7 | sek:3 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:45:24;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:1 | yanlış:5 | puan:80 | dk:2 | yeni:2 | seviye+:1 | tekrar:8 | ipucusuz:4 | gram:0/1 | bildi:1
+2026-12-30 11:45:27;erk;w0257:erk;interessiert;ilgili, meraklı;interessiert;richtig;interessiert;basamak:B1 | bicim:sec | not:m3 | R:0.72 | S:0.7 | şık:w0613/w0254/w0258 | çeldirici:biçim/biçim/biçim | sek:2
+2026-12-30 11:45:31;wort;n0780:wort;die Menge;"miktar; kalabalık | Ich kenne schon … _____ Leute in der Stadt.";die Menge;richtig;die Menge;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.98 | S:4.2 | sek:4 | ipucu:2 | ipucu-tür:decumle
+2026-12-30 11:45:40;prod;w0636:prod;sich Mühe geben;özen göstermek, emek vermek;mühe geben;falsch;sich Mühe geben;basamak:B2 | bicim:yaz | not:m1 | R:0.98 | S:0.6 | düzeltti | dönüşlü zamir | sek:4 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:45:47;prod;w0459:prod;ständig;sürekli | Ich habe schon ein paar Mal bei meiner Freundin angerufen. Es ist _____ besetzt.;immer;falsch;ständig;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-30 11:45:52;yeni;w0459;ständig;tanıtım;;neu;sürekli;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2026-12-30 11:45:54;erk;n0261:erk;die Ehe;evlilik;die Ehe;richtig;die Ehe;basamak:B1 | bicim:sec | not:m3 | R:0.72 | S:2.3 | şık:n0541/n0555/n0719 | çeldirici:karışma/karışma/biçim | sek:2
+2026-12-30 11:45:57;prod;w0041:prod;außer;hariç, -den başka (+ D);außer;richtig;außer;basamak:B2 | bicim:yaz | not:m4 | R:0.97 | S:2.3 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-30 11:46:13;gram;g:wortbildung:4;wortbildung/ung;Der Zug hat heute zwanzig Minuten ___. (sich verspäten);verspätet;falsch;Verspätung;tur:akis | tür:luecke | z:2 | sek:11
+2026-12-30 11:46:24;satz;v445:satz;schätzen;Wir _____ unseren Lehrer sehr.;gratulieren;falsch;schätzen;basamak:B2 | bicim:bos | not:m1 | R:0.38 | S:0.1 | düzeltti | farklı | sek:8 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-30 11:46:27;akt;hatirlat:n0962;die Reaktion;hatırlatma kartı;;gosterildi;tepki;kaynak:kurtarma | R:0.75 | sek:3
+2026-12-30 11:46:29;prod;w0541:prod;wegen;yüzünden (+ Gen);wegen;richtig;wegen;basamak:B2 | bicim:yaz | not:m4 | R:0.75 | S:6.6 | kurtarma | sek:2 | ipucu:2 | ipucu-tür:tr
+2026-12-30 11:46:36;luecke;n0381:nsatz;die Forderung;Jetzt macht die Jugend ihre _____ deutlich.;Forderung;fast;Forderungen;basamak:B3 | bicim:metin | not:m2 | R:0.87 | S:30.7 | kaynak:dw80029159 | çekim: Forderungen
+2026-12-30 11:46:36;luecke;n0914:nsatz;die Politik;Aber die Proteste werden von _____ und Medien oft pauschal kriminalisiert – obwohl sich die meisten Demonstrierenden friedlich verhalten.;Politik;richtig;Politik;basamak:B3 | bicim:metin | not:m3 | R:0.91 | S:16.0 | kaynak:dw80029159
