@@ -8489,3 +8489,6 @@
 2026-12-29 22:45:50;art;n1003;der Roman;kural kartı;;neu;der Roman;bicim:kuralKart | sek:3
 2026-12-29 22:46:07;nsatz;n0931:nsatz;das Produkt;Dieses _____ ist sehr beliebt.;Gegenteil;fast;Produkt;basamak:B2 | bicim:bos | not:m2 | R:0.75 | S:8.1 | kapı:7g | eş anlamlı: „Ware“ yazdın | sek:14 | ipucu:1 | ipucu-düğme:açmadı
 2026-12-29 22:46:13;nsatz;w0108:nsatz;drinnen;_____ ist es warm, draußen ist es kalt.;Drüben;falsch;Drinnen;basamak:B3 | bicim:bos | not:m1 | R:0.89 | S:0.9 | zor | düzeltti | farklı | sek:3 | ipucu:1
+2026-12-29 22:46:22;abr;v482:abr;sich sorgen um;Sağlığı için endişeleniyor. | (biri için) endişelenmek;sich sorgen für;falsch;sich sorgen um (um + Akk);basamak:B2 | bicim:kalip | not:m1 | R:0.88 | S:0.3 | düzeltti | edat, edat: um + Akk | sek:5 | ipucu:2
+2026-12-29 22:46:22;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:2 | küçük:3 | yanlış:7 | puan:62 | dk:4 | yeni:0 | seviye+:0 | tekrar:11 | ipucusuz:1 | gram:0/1
+2026-12-30 11:44:02;wort;n0587:wort;die Kälte;soğuk;die Kalt;falsch;die Kälte;basamak:B2 | bicim:yaz | not:m1 | R:1.00 | S:10.0 | ısınma | düzeltti | kelime yanlış | sek:3 | ipucu:2 | ipucu-tür:tr
