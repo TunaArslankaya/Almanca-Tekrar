@@ -5492,3 +5492,13 @@ Bei dieser Kälte bleibe ich lieber zu Hause. | lieber = tercihen
 Wer ist schuld an dem Problem? | das Problem = sorun
 Ich empfinde die Musik als sehr entspannend. | die Musik = müzik; entspannend = rahatlatıcı
 Viele Menschen empfinden Stress im Alltag. | der Stress = stres; der Alltag = günlük hayat
+Nun ist es zu spät, wir müssen morgen wieder kommen. | spät = geç; morgen = yarın; wieder = tekrar
+Ich habe alles versucht, nun bin ich müde. | alles = her şey; versuchen = denemek; müde = yorgun
+Im Sommer wird es hier extrem heiß. | der Sommer = yaz; hier = burada; heiß = sıcak
+Er fährt extrem schnell Auto. | fahren = sürmek; schnell = hızlı; das Auto = araba
+Mein Bruder kommt ständig zu spät. | der Bruder = erkek kardeş; kommen = gelmek; spät = geç
+Das Telefon klingelt ständig. | das Telefon = telefon; klingeln = çalmak (zil)
+Ich habe noch viele Dinge zu erledigen. | viele = çok; das Ding = şey; haben = sahip olmak
+Hast du schon alle Einkäufe erledigt? | schon = çoktan; alle = bütün; der Einkauf = alışveriş
+Wie kommst du auf diese Idee? | wie = nasıl; die Idee = fikir; kommen = gelmek
+Ich komme nicht auf den Namen des Films. | der Name = ad; der Film = film; nicht = değil

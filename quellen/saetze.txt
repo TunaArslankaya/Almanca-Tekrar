@@ -1458,3 +1458,7 @@ v606 | Das Geld ist spurlos verschwunden. | Para iz bırakmadan ortadan kayboldu
 v663 | Er hat die Tür zu fest gezogen. | Kapıyı fazla sert çekti.
 v681 | Ich empfinde die Musik als sehr entspannend. | Müziği çok rahatlatıcı buluyorum.
 v681 | Viele Menschen empfinden Stress im Alltag. | Birçok insan günlük hayatta stres hissediyor.
+v231 | Ich habe noch viele Dinge zu erledigen. | Halletmem gereken daha çok şey var.
+v231 | Hast du schon alle Einkäufe erledigt? | Bütün alışverişleri çoktan hallettin mi?
+v684 | Wie kommst du auf diese Idee? | Bu fikre nasıl geldin?
+v684 | Ich komme nicht auf den Namen des Films. | Filmin adı aklıma gelmiyor.

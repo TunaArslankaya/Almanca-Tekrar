@@ -180,4 +180,8 @@ window.KANCA = {
   n0587: "die Kälte = soğuk: 'kalt' (soğuk) + -e; -e ile biten soyut isim çoğunlukla die; die kırmızı, soğuktan kızaran burun.",
   v681: "empfinden = hissetmek, duymak: 'empfinden' = 'em-pfin-den': içine ('in') çektiğin his; Empfindung = his, duygu.",
   n0519: "der Haushalt = ev işleri, bütçe: 'haus + halt' = evi ayakta tutan şey; hane bütçesi; der mavi, evin erkeği kasasını tutar.",
+  w0154: "extrem = aşırı: 'ekstrem' Türkçede de var; sınırın en ucu, aşırı.",
+  v231: "erledigen = halletmek: 'er-le-di-gen' → işi hallet, bitir; bitince rahatlarsın.",
+  v684: "kommen auf = (fikir) aklına gelmek: fikir 'auf' (üstüne) gelir: auf eine Idee kommen; 'auf Kopf' yok.",
+  w0368: "nun = şimdi, artık: 'nun' → 'nu' gibi duyulur, 'şimdi, hadi artık' de.",
 };

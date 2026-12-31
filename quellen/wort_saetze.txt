@@ -3723,3 +3723,9 @@ w0502 | ursprünglich | Ursprünglich komme ich aus Izmir, aber jetzt wohne ich 
 n0587 | die Kälte | Die Kälte im Winter macht mir nichts aus. | Kışın soğuk beni rahatsız etmez.
 n0587 | die Kälte | Bei dieser Kälte bleibe ich lieber zu Hause. | Bu soğukta evde kalmayı tercih ederim.
 w0426 | schuld | Wer ist schuld an dem Problem? | Sorunun suçlusu kim?
+w0368 | nun | Nun ist es zu spät, wir müssen morgen wieder kommen. | Artık çok geç oldu, yarın tekrar gelmemiz gerek.
+w0368 | nun | Ich habe alles versucht, nun bin ich müde. | Her şeyi denedim, şimdi yorgunum.
+w0154 | extrem | Im Sommer wird es hier extrem heiß. | Yazın burası aşırı sıcak oluyor.
+w0154 | extrem | Er fährt extrem schnell Auto. | Aşırı hızlı araba kullanıyor.
+w0459 | ständig | Mein Bruder kommt ständig zu spät. | Kardeşim sürekli geç kalıyor.
+w0459 | ständig | Das Telefon klingelt ständig. | Telefon sürekli çalıyor.

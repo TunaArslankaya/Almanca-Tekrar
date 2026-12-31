@@ -765,3 +765,8 @@ Son incelenen log satırı: 2026-12-28 22:16:26
 - İtiraz: n1208 (das Tempo) „Bitte fahr langsamer.“ haklı → `wort_saetze.txt`'e ` || ` alternatif.
 - Yeni cümle: ursprünglich 2, Kälte 2, schuld 1, empfinden 2 (+ glossen). Bilmiyorum: schuld, Aussage. Yoklamada bekannt olup sonra yanlış: yok. Yeni DW metni (80315317, Katzen) işlendi; Goethe B1'de uygun kelime bulunamadı, kelime eklenmedi.
 Son incelenen log satırı: 2026-12-29 22:46:13
+
+**2026-12-31 (gece işi, otomatik)**
+- Log 29.12 22:46:13 sonrası ~70 satır (30.12 11:44–11:50, 5 tur). 19 düzeltme `daten/feedback.js` (sich sorgen um, Kälte, unterwegs, hierher, schwarzen, Freude, extrem, sich Mühe geben, ständig ×2, Verspätung, schätzen, Forderungen, sich verlassen auf, passiv von, erledigt, kommen auf, nun, vorschlagen). Seçmeli yanlış yok. Kanca: w0154, v231, v684, w0368 (leech). Yoklamada bekannt (sich bewegen) sonra yanlış yok. İtiraz yok.
+- Yeni cümle (10) + glossen: nun 2 (Bilmiyorum), extrem 2, ständig 2, erledigen 2, kommen auf 2. Yeni DW metni yok (en yenisi 80315317).
+Son incelenen log satırı: 2026-12-30 11:50:09
