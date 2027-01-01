@@ -8572,3 +8572,18 @@
 2026-12-31 22:46:04;prod;w0626:prod;bedürftig;muhtaç, yoksul | Wer _____ ist, bekommt vom Staat Unterstützung.;bedürftig;richtig;bedürftig;basamak:B2 | bicim:yaz | not:m4 | R:0.73 | S:5.8 | kurtarma | sek:4 | ipucu:2 | ipucu-tür:trcumle
 2026-12-31 22:46:07;prod;w0501:prod;unterwegs;yolda;unterwegs;richtig;unterwegs;basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:2.3 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2026-12-31 22:46:07;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:101 | dk:3 | yeni:2 | seviye+:5 | tekrar:8 | ipucusuz:6 | gram:1/1 | bildi:1
+2027-01-01 14:12:38;nsatz;w0586:nsatz;zuverlässig;Ist diese Information aus dem Internet wirklich _____?;zuverlässig;richtig;zuverlässig;basamak:B3 | bicim:bos | not:m4 | R:0.93 | S:52.4 | ısınma | zor | sek:9 | ipucu:1
+2027-01-01 14:12:51;abr;v128:abr;besitzen;sahip olmak;g;falsch;besitzen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | sek:9 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr | bilmiyorum
+2027-01-01 14:12:54;luecke;v373:satz;liefern;Wir _____ Ihnen das Regal direkt ins Haus.;liefern;richtig;liefern;basamak:B3 | bicim:bos | not:m4 | R:0.92 | S:53.1 | ısınma | sek:3 | ipucu:1
+2027-01-01 14:13:08;prod;w0621:prod;zur Seite gehen;kenara çekilmek;zurückhalten;falsch;zur Seite gehen;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı kelime | sek:11 | ipucu:2
+2027-01-01 14:13:15;yeni;w0621;zur Seite gehen;tanıtım;;neu;kenara çekilmek;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:7
+2027-01-01 14:13:20;wort;n1193:wort;die Tat;eylem, suç;die A;falsch;die Tat;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:3 | ipucu:2
+2027-01-01 14:13:29;yeni;n1193;die Tat;tanıtım;;neu;eylem, suç;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:8
+2027-01-01 14:13:32;prod;w0531:prod;wach;uyanık | Bist du schon lange _____?;Wach;richtig;wach;basamak:B2 | bicim:yoklama | not:m4 | R:0.00 | S:8.3 | yoklama | sek:3 | ipucu:2 | ipucu-tür:trcumle
+2027-01-01 14:13:33;yeni;w0531;wach;yoklama;Wach;bekannt;uyanık;basamak:B2 | bicim:yoklama | not:m4 | yoklama
+2027-01-01 14:13:39;prod;w0004:prod;absolut;kesinlikle, mutlak | Lucas meint, dass dieser Prozess sehr belastend und für das Training _____ nicht ideal ist.;unbedingt;falsch;absolut;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:1g | düzeltti | farklı | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:decumle
+2027-01-01 14:13:52;abr;v231:abr;erledigen;halletmek;erhalten;falsch;erledigen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.63 | S:0.1 | düzeltti | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-01 14:13:58;nsatz;n0433:nsatz;die Geduld;Wer in Berlin eine Mietwohnung sucht, braucht viel _____: Es gibt kaum Angebote, und die wenigen Wohnungen werden oft sehr teuer vermietet.;Geduld;richtig;Geduld;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:175.5 | sek:6 | ipucu:1
+2027-01-01 14:14:10;gram;g:genitiv:39;genitiv/artikel;Das Büro der Chefin ist im zweiten Stock.;hata yok;richtig;Das Büro der Chefin ist im zweiten Stock.;tur:akis | tür:fehler | z:2 | sek:11
+2027-01-01 14:14:13;akt;hatirlat:w0079;dabei;hatırlatma kartı;;gosterildi;"bu sırada; yanında";kaynak:takilan | R:0.53 | sek:3
+2027-01-01 14:14:20;wort;x1559:wort;der Umgang;"(biriyle) ilişki; (bir şeyle) başa çıkma | … _____ mit meinen Nachbarn ist freundlich.";Die umgang;fast;der Umgang;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.65 | S:0.6 | kurtarma | kısmi | yazım, büyük harf, artikel die → der | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
