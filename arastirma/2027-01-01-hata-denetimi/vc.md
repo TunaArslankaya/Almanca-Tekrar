@@ -1,0 +1,11 @@
+# V-C özeti: er / sie alternatifleri
+- Denetlenen: 405 cümle, 419 alternatifin hepsi. Kusurlu: 18 satır (13 kesin yanlış, 5 "sınırda"; sınırdakilerin `neden`i "sınırda:" ile başlar).
+- Kalıp 1, zamir bir isme gönderme yapıyor, yan cümle sonra geliyor (6 alternatif): Wohnung, Arbeitsvertrag, Sportkurs, Mitbewohner. Ana cümledeki isim öncül sayılmamış; öne alınmış yan cümlede ("Weil er nur zwei Zimmer hat, … diese Wohnung") isim zamirden SONRA.
+- Kalıp 2, çoğul "sie / ihre" (4): Spieler … verlieren, Fliesen … nass sind, Eltern … ihre Kinder, "Evlilikleri". Yan cümlenin fiili çoğulsa (-en / sind) ve Türkçede -leri varsa üretme.
+- Kalıp 3, cinsiyetli yüklem / rol (3): Dame, Ärztin (zu werden), "Kadın … kocası".
+- Sınırda: "karısı" + ihre Frau (3); er + "seine Freundin" = sevgilisi (1); "jemandem ihre Freundin vorstellen" (1).
+- jsonl'e yazılmadı, karar senin: öznesiz mastar kalıplarında "ihre" (kaliplar 97, 423, 742, 1097, 1310, 1334, 1436, 1535, 1617, 1927). Dilbilgisi doğru, ama sözlük biçimi "seine"; soruda öğretilen biçim "seine" kalsın.
+- jsonl'e yazılmadı: er + "ein (rotes / schönes) Kleid" (kaliplar 688, 812): dilbilgisi ve çeviri doğru, yalnız alışılmadık.
+- saetze.txt ilk 400 satır: kaçırılan cümle YOK. Listede olmayan er / sie'ler kibar Sie, çoğul, özel ad (Carola, Roberto, Antonio) ya da isim öncüllü (Mein Mann, Der Lehrer, Der Gastgeber); 319. satırda iki biçim zaten kaynakta.
+- Bu yüzden eksikler kalan dosyalardan: 10 örnek (`eksik` satırları). Başlıca neden: önceki ilgisiz eril / dişil isim öncül sanılıyor (Monat, Bäcker, Verlust, Schule, Zweifel) ve iki "sie"li cümlede yalnız özne değişiyor (saetze 434).
+- Yan bulgu, Türkçesi belirsiz: wort_saetze 2654 "Patron geç geldiği için ona sitem etti" (geç gelen patron sanılıyor; "Geç geldiği için patronu ona sitem etti"); kaliplar 1209 "Sağlığını sordu" (Almancası "deiner": "Senin sağlığını sordu").

@@ -233,7 +233,20 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   K('Ich freue mich schon für meinen nächsten Urlaub.', [H1], 'falsch', ['edat']);
   K('Ich habe die Betten noch gemacht.', ['Ich habe die Betten noch nicht gemacht.'], 'falsch', ['eksik kelime'], [], null, 'nicht eksik: anlam değişir');
   K('Ich brauche keinen neuen Drucker für meinen Computer.', ['Ich brauche einen neuen Drucker für meinen Computer.'], 'falsch', ['yanlış kelime'], ['artikel/çekim'], null, 'kein ↔ ein');
-  K('Kannst du kurz meine Handtasche halten?', ['Kannst du mal kurz meine Handtasche halten?'], 'fast', ['eksik kelime'], [], null, 'uzun cümlede tek küçük kelime eksik');
+  // 1.1.2027: kipsel parçacık (mal / denn / doch / ja / halt) eksikse hata değil; başka küçük kelime eksikse küçük hata
+  K('Kannst du kurz meine Handtasche halten?', ['Kannst du mal kurz meine Handtasche halten?'], 'richtig', [], [], null, 'kipsel parçacık (mal) eksik');
+  K('Kannst du mal meine Handtasche halten?', ['Kannst du mal kurz meine Handtasche halten?'], 'fast', ['eksik kelime'], [], null, 'uzun cümlede tek küçük kelime eksik');
+  K('Stress verursacht häufig Kopfschmerzen.', ['Stress verursacht oft Kopfschmerzen.'], 'richtig', [], [], null, 'hedef dışı tam eş anlamlı (häufig = oft)');
+  K('Stress verursacht oft Kopfschmerzen.', ['Stress verursacht häufig Kopfschmerzen.'], 'falsch', ['hedef kelime'], [], { hedefKelime: 'häufig' }, 'hedef kelime eş anlamlıyla yazıldı: hedef yok');
+  K('Bitte hör mir zu!', ['Hör mir bitte zu!'], 'richtig', [], [], null, 'bitte\'nin yeri serbest');
+  K('Hör mir zu!', ['Hör mir bitte zu!'], 'fast', ['eksik kelime'], [], null, 'bitte eksik: küçük hata');
+  K('Hast du gegessen?', ['Hast du schon gegessen?'], 'fast', ['eksik kelime'], [], null, 'schon eksik: küçük hata (kısa cümlede de)');
+  K('Der Zug fährt um 8 ab.', ['Der Zug fährt um 8 Uhr ab.'], 'richtig', [], [], null, 'sayıdan sonra Uhr isteğe bağlı');
+  K('Konzentrier dich!', ['Konzentriere dich!'], 'richtig', [], [], null, 'emirde isteğe bağlı -e');
+  K('Wenn es regnet, dann bleibe ich zuhause.', ['Wenn es regnet, bleibe ich zu Hause.'], 'richtig', [], [], null, 'wenn …, dann … ve zuhause');
+  K('Je mehr ich lerne, umso besser verstehe ich.', ['Je mehr ich lerne, desto besser verstehe ich.'], 'richtig', [], [], null, 'umso = desto');
+  K('Ich habe kein Geld.', ['Ich habe kein Geld mehr.'], 'falsch', ['eksik kelime'], [], null, 'anlam taşıyan kelime (mehr) eksik: yanlış kalır');
+  K('Was machst du?', ['Was machst du denn?'], 'falsch', ['hedef kelime'], [], { hedefKelime: 'denn' }, 'parçacık hedef kelimeyse eksikliği hata');
   r = K('Ich brauche einen sehr neuen Drucker für meinen Computer.', ['Ich brauche einen neuen Drucker für meinen Computer.'], 'fast', ['fazla kelime']);
   eq(fark(r), 'fazla:sehr>', 'cümle: fazla diff');
   K('Ich brauche einen neuen Drucker.', ['Ich brauche einen neuen Drucker für meinen Computer.'], 'falsch', ['eksik kelime']);
@@ -854,6 +867,39 @@ eq(G.imperativDu(IV('lesen', 'liest')), 'lies', 'lies');
   eq(CA('Wenn ich mich nicht irre, ist er Lehrer.', 'Yanılmıyorsam, o öğretmen.'), '', 'cins: yüklem kişi ismi (Lehrer → Lehrerin) varsa yok');
   eq(CA('Sie ist eine Gegnerin von Tierversuchen.', 'O, hayvan deneylerinin karşıtı.'), '', 'cins: yüklem -in ismi (Gegnerin) varsa yok');
   eq(CA('Ich habe sie gestern gesehen.', 'Onları dün gördüm.'), '', 'cins: onlar (çoğul) yok');
+}
+// 1.1.2027 cinsAlts: Türkçede zamir hiç yokken de (gizli özne, iyelik eki) — Tuna: "Sivil cesaretle mağdura yardım etti." → hat er / hat sie
+{
+  const gn = w => ({ Opfer: 'das', Zivilcourage: 'die', Schwester: 'die', Chef: 'der', Mitarbeiter: 'pl', Mutter: 'die', Kind: 'das', Wohnung: 'die', Zimmer: 'das', Vertrag: 'der', Kurs: 'der',
+    Mitbewohner: 'der', Küche: 'die', Fliesen: 'pl', Bad: 'das', Eltern: 'pl', Kinder: 'pl', Dame: 'die', Person: 'die', Monat: 'der', Gehalt: 'das', Frau: 'die', Mann: 'der', Ehe: 'die', Spieler: 'der', Trainer: 'der', Meinung: 'die', Film: 'der' })[w] || null;
+  const CA = (de, tr) => G.cinsAlts(de, tr, { genus: gn }).join(' | ');
+  eq(CA('Mit Zivilcourage hat sie dem Opfer geholfen.', 'Medeni cesaret gösterip mağdura yardım etti.'), 'Mit Zivilcourage hat er dem Opfer geholfen.', 'cins gizli: devrik cümlede fiilden sonraki sie (aynı cümlecikteki isim öncül değil)');
+  eq(CA('Er kommt immer zu spät.', 'Hep geç kalıyor.'), 'Sie kommt immer zu spät.', 'cins gizli: er → sie');
+  eq(CA('Er hat ihr geholfen.', 'Ona yardım etti.'), 'Sie hat ihr geholfen. | Er hat ihm geholfen. | Sie hat ihm geholfen.', 'cins: iki kişi → üç biçim');
+  eq(CA('Gestern hat er seine Schwester besucht.', 'Dün kız kardeşini ziyaret etti.'), 'Gestern hat sie ihre Schwester besucht.', 'cins gizli: "kız kardeş" öznenin cinsiyeti değil');
+  eq(CA('Hat sie schon angerufen?', 'Aradı mı?'), 'Hat er schon angerufen?', 'cins gizli: soru');
+  eq(CA('Er bekommt jeden Monat sein Gehalt.', 'Her ay maaşını alıyor.'), 'Sie bekommt jeden Monat ihr Gehalt.', 'cins gizli: özne zamiri dönüşünce iyelik ona bağlı (Monat öncül değil)');
+  eq(CA('Seine Mutter ist krank.', 'Annesi hasta.'), 'Ihre Mutter ist krank.', 'cins gizli: iyelik eki (annesi)');
+  eq(CA('Ihre Mutter ist krank.', 'Anneniz hasta.'), '', 'cins: -niz (siz) → Ihre kibar, dokunulmaz');
+  eq(CA('Ich habe ihr noch nicht geantwortet.', 'Ona henüz cevap vermedim.'), 'Ich habe ihm noch nicht geantwortet.', 'cins: "henüz" siz eki değil');
+  eq(CA('Sie ist eine nette Person.', 'O iyi bir insan.'), 'Er ist eine nette Person.', 'cins: Person herkes için');
+  eq(CA('Sie ist eine nette alte Dame.', 'O sevimli yaşlı bir hanımefendi.'), '', 'cins: yüklem dişil kişi ismi (Dame)');
+  eq(CA('Sie träumt davon, Ärztin zu werden.', 'Doktor olmayı hayal ediyor.'), '', 'cins: "Ärztin zu werden" cinsiyeti söylüyor');
+  eq(CA('Sie arbeitet als Friseurin in einem Salon.', 'Bir salonda kuaför olarak çalışıyor.'), '', 'cins: als + -in');
+  eq(CA('Der Chef lobt seine Mitarbeiter.', 'Patron çalışanlarını övüyor.'), '', 'cins: iyelik cümledeki isme bağlı');
+  eq(CA('Das Kind sucht seine Mutter.', 'Çocuk annesini arıyor.'), '', 'cins: das Kind … seine');
+  eq(CA('Eltern schützen ihre Kinder vor Gefahren.', 'Ebeveynler çocuklarını tehlikelerden korur.'), '', 'cins: cümle başı çoğul isim (Eltern … ihre)');
+  eq(CA('Weil sie nur zwei Zimmer hat, eignet sich diese Wohnung nicht für eine WG.', 'Bu daire sadece iki odası olduğu için WG için uygun değil.'), '', 'cins: yan cümle önde, öncül sonra geliyor (sie = die Wohnung)');
+  eq(CA('Ich habe den Arbeitsvertrag erst unterschrieben, nachdem ich ihn genau gelesen hatte.', 'İş sözleşmesini ancak dikkatlice okuduktan sonra imzaladım.'), '', 'cins: bileşik ismin cinsiyeti son parçadan (Arbeitsvertrag … ihn)');
+  eq(CA('Das Verhalten meines Mitbewohners stört mich, weil er nie die Küche putzt.', 'Ev arkadaşımın davranışı beni rahatsız ediyor, çünkü mutfağı hiç temizlemiyor.'), '', 'cins: hâl ekli isim (Mitbewohners … er)');
+  eq(CA('Die Fliesen im Bad sind sehr glatt, wenn sie nass sind.', 'Banyodaki fayanslar ıslakken çok kaygan oluyor.'), '', 'cins: çoğul sie (fiil sonda: sind)');
+  eq(CA('Dann könnt ihr Schokolade essen.', 'Sonra çikolata yiyebilirsiniz.'), '', 'cins: ihr = siz');
+  eq(CA('Er hat seine Frau betrogen.', 'Karısını aldattı.'), '', 'cins: "karısı" özneyi erkek yapar');
+  eq(CA('Sie sprach viel, aber ihr Mann schwieg den ganzen Abend lang.', 'Kadın çok konuştu ama kocası bütün akşam sustu.'), '', 'cins: Türkçe "kadın" diyor');
+  eq(CA('Ihre Ehe dauert schon zwanzig Jahre.', 'Evlilikleri yirmi yıldır sürüyor.'), '', 'cins: -leri (onların) → Ihre dokunulmaz');
+  eq(CA('seine Meinung ändern', 'fikrini değiştirmek'), '', 'cins: sözlük kalıbı (cümle değil)');
+  eq(CA('Der Film war gut. Er hat mir gefallen.', 'Film iyiydi. Hoşuma gitti.'), '', 'cins: önceki cümledeki isim öncül');
+  eq(CA('Dann haben sie gegessen.', 'Sonra yediler.'), '', 'cins: çoğul sie (haben)');
 }
 
 // FSRS

@@ -16,7 +16,7 @@
   const de = s => api.deHTML(s == null ? '' : String(s));
   const el = () => api.kart();
   const now = () => api.now();
-  const kurz = t => String(t || '').split(';')[0].trim();
+  const kurz = t => String(t || '').replace(/\([^)]*\)/g, m => m.replace(/;/g, '\u0001')).split(';')[0].replace(/\u0001/g, ';').trim();   // parantez içindeki ';' ayırmaz
   const karistir = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   const KADEME_AD = { diz: 'Diz', cevir: 'Çevir', kur: 'Kur' };
 
@@ -493,7 +493,7 @@
   }
   function cevapla(g, giris, bilmiyorum) {
     if (g.done) return;
-    g.done = true; g.sek = Math.round((now() - (g.start || now())) / 1000); g.antwort = bilmiyorum ? '' : String(giris || '').trim().replace(/\s+/g, ' ');
+    g.done = true; g.sek = Math.round((now() - (g.start || now())) / 1000); g.antwort = bilmiyorum ? '' : String(giris || '').replace(/İ/g, 'I').replace(/ı/g, 'i').replace(/\u0307/g, '').trim().replace(/\s+/g, ' ');   // Türkçe klavye İ / ı
     g.bilmiyorum = !!bilmiyorum;
     if (g.kademe === 'kur') {
       g.kontrol = kurKontrol(g.antwort, g);

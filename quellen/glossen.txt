@@ -187,7 +187,7 @@ Denk bitte daran, die Heizung auszumachen. | die Heizung = kalorifer; ausmachen 
 Solche Kontakte dienen der Verbesserung der internationalen Beziehungen. | solch = böyle; der Kontakt = temas, bağlantı; die Verbesserung = iyileştirme; international = uluslararası; die Beziehung = ilişki
 Hörst du es donnern? Das Gewitter kommt näher. | das Gewitter = fırtına (gök gürültülü); näher = daha yakına
 Drehen Sie zum Einschalten den Schalter nach rechts. | das Einschalten = açma; der Schalter = düğme, şalter
-Warum hast du den Brief noch nicht ausgedruckt? | der Brief = mektup; ausdrucken = çıktısını almak
+Warum hast du den Brief noch nicht gedruckt? | der Brief = mektup
 Bei welcher Firma haben Sie diese Prospekte drucken lassen? | die Firma = şirket; der Prospekt = broşür
 Du gehst einfach auf „Datei drucken“! | die Datei = dosya; einfach = sadece
 Sie brauchen nur auf den Knopf zu drücken. | der Knopf = düğme
@@ -485,7 +485,7 @@ Das Bild hat mein Vater gemalt. | das Bild = resim
 Hier ist unser Hotel. Ich markiere Ihnen auf dem Plan den Weg zum Bahnhof. | der Plan = şehir haritası; der Weg = yol; der Bahnhof = tren istasyonu
 Dieser Film ist gut. Was meinst du? | -
 Ich meine, du solltest weniger rauchen. | weniger = daha az; rauchen = sigara içmek
-Ich habe nicht gemerkt, dass es schon so spät ist. Ich muss gehen. | spät = geç
+Ich kann mir Gesichter gut merken, aber keine Namen. | das Gesicht = yüz; der Name = isim
 Haben Sie schon Fieber gemessen? | das Fieber = ateş
 Wir haben die Wohnung für drei Jahre gemietet. | die Wohnung = daire
 Im Urlaub haben wir ein Auto gemietet. | der Urlaub = tatil
@@ -511,7 +511,7 @@ Ich habe jeden Tag eine Tablette genommen. Aber es hat nichts genützt. | die Ta
 Das Buch wurde gestern veröffentlicht. | -
 Wann öffnen die Geschäfte? | das Geschäft = dükkan, mağaza
 Kannst du bitte das Fenster öffnen? | das Fenster = pencere
-Kannst Du mir helfen? Ich kann die Dose nicht öffnen. | helfen = yardım etmek; die Dose = kutu, konserve kutusu
+Kannst du mir helfen? Ich kann die Dose nicht öffnen. | helfen = yardım etmek; die Dose = kutu, konserve kutusu
 Du öffnest die Datei mit einem Doppelklick. | die Datei = dosya; der Doppelklick = çift tıklama
 Wir müssen das Knie sofort operieren. | das Knie = diz; sofort = hemen
 Letztes Wochenende habe ich meine Papiere geordnet. | letzt- = geçen; das Papier = evrak
@@ -567,7 +567,7 @@ Mein Bruder sammelt Briefmarken. | die Briefmarke = pul
 Im Herbst sammeln wir im Wald Pilze. | der Herbst = sonbahar; der Wald = orman; der Pilz = mantar
 Ein kleines Glas Wein kann nicht schaden. | das Glas = bardak; der Wein = şarap
 Kannst du mir helfen, die Party vorzubereiten? Ich schaffe das nicht allein. | vorbereiten = hazırlamak; die Party = parti; allein = tek başına
-Schalten Sie bitte das Licht aus, wenn Sie gehen. | das Licht = ışık
+Du musst früher in den nächsten Gang schalten. | der Gang = vites; früher = daha erken
 Wie alt ist der Chef? – Ich weiß nicht, ich schätze, um die Fünfzig. | der Chef = patron; um die Fünfzig = elli civarı
 Schau mal! Da vorne ist noch ein Platz frei. | vorne = önde; der Platz = yer; frei = boş
 Gestern hat es geregnet. Heute scheint wieder die Sonne. | regnen = yağmur yağmak; die Sonne = güneş
@@ -582,7 +582,7 @@ Alle schimpfen über das Wetter. | das Wetter = hava
 Haben Sie gut geschlafen? | -
 Wenn Sie mal nach München kommen, können Sie bei uns schlafen. | bei uns = bizde
 Wer hat den Weltmeister geschlagen? | der Weltmeister = dünya şampiyonu
-Bitte, schließen Sie die Tür. | die Tür = kapı
+Bitte schließen Sie die Tür. | die Tür = kapı
 Die Tür schließt automatisch. | die Tür = kapı; automatisch = otomatik olarak
 Die Banken sind am Samstag geschlossen. | die Bank = banka
 Wir schließen um 20.00 Uhr. | -
@@ -757,7 +757,7 @@ Der Arzt sagt, ich soll Stress vermeiden. | -
 Bei uns im Haus ist ein Zimmer zu vermieten. | -
 Ich vermisse meine Familie. | -
 Ich vermute, sie wird heute nicht kommen. | -
-Hast Du die Pakete gut verpackt? | -
+Hast du die Pakete gut verpackt? | -
 Ich habe den Zug verpasst. | der Zug = tren
 Ich habe die 12-Uhr-Nachrichten verpasst. | die Nachrichten = haberler
 Wer hat dir das Geheimnis verraten? | das Geheimnis = sır
@@ -817,7 +817,7 @@ Können Sie mich morgen früh um sechs wecken? | morgen früh = yarın sabah
 Wo tut es weh? | -
 Mir tut der Rücken weh. | der Rücken = sırt
 Hast du dir wehgetan? | -
-Ich weigere mich diese Arbeit zu tun. | -
+Ich weigere mich, diese Arbeit zu tun. | -
 Bitte nicht weinen. Du bekommst eine neue Puppe. | die Puppe = oyuncak bebek
 Es wird kalt. | -
 Ich habe morgen Geburtstag. − Wie alt wirst du denn? | der Geburtstag = doğum günü
@@ -866,7 +866,7 @@ Ich zweifle nicht daran, dass Sie recht haben. | recht haben = haklı olmak
 Ich zweifle nicht an deiner Geduld. | die Geduld = sabır
 Viele Leute zweifeln an der Wettervorhersage für das Wochenende. | die Wettervorhersage = hava tahmini
 Niemand zweifelt an ihrem Talent für die Kunst. | niemand = hiç kimse; das Talent = yetenek; die Kunst = sanat
-Bitte zwing mich nicht etwas zu essen. Ich bin wirklich nicht hungrig. | hungrig = aç
+Bitte zwing mich nicht, etwas zu essen. Ich bin wirklich nicht hungrig. | hungrig = aç
 Wir haben uns auf der Party gut amüsiert. | -
 Amüsierst du dich auf dem Fest? | das Fest = şenlik, kutlama
 Die Kinder amüsieren sich im Park. | -
@@ -1140,7 +1140,7 @@ Er hat sich in seine Kollegin verliebt. | die Kollegin = iş arkadaşı (kadın)
 Ich habe mich sofort in die Stadt verliebt. | sofort = hemen
 Verliebst du dich schnell? | schnell = çabuk
 Sie verliebt sich in einen Studenten aus Spanien. | der Student = öğrenci
-Ich verstehe mich gut mit meiner Mitbewohnerin. | die Mitbewohnerin = ev arkadaşı (kadın)
+Ich verstehe diese Frage nicht. | die Mitbewohnerin = ev arkadaşı (kadın)
 Verstehst du dich mit deinen Kollegen? | der Kollege = iş arkadaşı
 Wir haben uns von Anfang an gut verstanden. | von Anfang an = başından beri
 Er versteht sich nicht mit seinem Vater. | -
@@ -1256,7 +1256,7 @@ Seine Art gefällt mir nicht. | gefallen = hoşuna gitmek
 Ich habe einen interessanten Artikel gelesen. | interessant = ilginç
 Im Deutschen gibt es drei Artikel: der, die, das. | -
 Ich muss heute zum Arzt. | -
-Wann warst du beim Zahnarzt? | der Zahnarzt = diş hekimi
+Wann warst du bei der Zahnärztin? | der Zahnarzt = diş hekimi
 Die Menschen sind auf der Flucht und bitten um Asyl. | die Flucht = kaçış; bitten um = rica etmek, istemek
 Bitte den Atem anhalten. | anhalten = tutmak, durdurmak
 Der Zug hat in München nur 20 Minuten Aufenthalt. | der Zug = tren; nur = sadece; die Minute = dakika
@@ -1778,7 +1778,7 @@ Meine Freundin hat langes schwarzes Haar. | -
 Die Haare unseres Hundes liegen überall in der Wohnung. | überall = her yerde
 Geben Sie mir bitte 500g Hackfleisch. | -
 Wenn du in Hamburg bist, musst du dir unbedingt den Hafen ansehen. | unbedingt = mutlaka; sich ansehen = gezip görmek
-Zum Mittagessen gibt es Hühnchen mit Reis. | das Mittagessen = öğle yemeği; der Reis = pirinç, pilav
+Zum Mittagessen gibt es Hähnchen mit Reis. | das Mittagessen = öğle yemeği; der Reis = pirinç, pilav
 Wir möchten ein Hotel mit Halbpension. | -
 Bitte teilt euch die Schokolade. Jeder bekommt die Hälfte. | sich teilen = paylaşmak
 Die Hälfte vom Urlaub ist schon vorbei. | der Urlaub = tatil; vorbei = bitmiş, geçmiş
@@ -1998,7 +1998,7 @@ Gib der Mama einen Kuss! | -
 Unser Dorf liegt direkt an der Küste. | das Dorf = köy; liegen = bulunmak
 Dieses Kleid habe ich in einem Laden im Zentrum gekauft. | das Kleid = elbise; das Zentrum = merkez
 Ich kaufe meine Zeitung immer beim Zeitungsladen am Eck. | die Zeitung = gazete; die Ecke = köşe
-Wir suchen eine Wohnung an/in zentraler Lage. | zentral = merkezi
+Wir suchen eine Wohnung in zentraler Lage. | zentral = merkezi
 Ich weiß nicht, ob wir diesen Schuh in Ihrer Größe haben. Ich sehe mal im Lager nach. | die Größe = beden; nachsehen = bakmak
 Unsere Kinder fahren im Sommer ins Zeltlager. | das Zelt = çadır
 Ich habe mir eine neue Lampe gekauft. | -
@@ -2008,7 +2008,7 @@ Möchten Sie lieber auf dem Land oder in der Stadt wohnen? | lieber = tercihen
 Auf dem Land arbeiten die meisten Leute in der Landwirtschaft. | das Land = kırsal
 Die Landschaft ist sehr hügelig. | hügelig = tepelik
 Bei der Landung müssen Sie sich anschnallen. | sich anschnallen = kemer takmak
-Mein Schreibtisch hat folgende Maße: Länge 1.20 m, Breite: 0,85 m, Höhe: 0,75 m. | der Schreibtisch = çalışma masası; folgend = şu, aşağıdaki; das Maß = ölçü; die Breite = genişlik; die Höhe = yükseklik
+Mein Schreibtisch hat folgende Maße: Länge: 1,20 m, Breite: 0,85 m, Höhe: 0,75 m. | der Schreibtisch = çalışma masası; folgend = şu, aşağıdaki; das Maß = ölçü; die Breite = genişlik; die Höhe = yükseklik
 Es ist aus Langeweile eingeschlafen. | einschlafen = uykuya dalmak
 Die Flugzeuge machen einen schrecklichen Lärm. | das Flugzeug = uçak; schrecklich = korkunç
 Auf der Autobahn waren so viele Laster. Deshalb hat es so lange gedauert. | die Autobahn = otoyol; deshalb = bu yüzden; dauern = sürmek
@@ -2457,7 +2457,7 @@ Alle reden heute über den Schutz der Umwelt. | die Umwelt = çevre
 Sie dürfen während der Schwangerschaft nicht rauchen. | während = sırasında; rauchen = sigara içmek
 Ich habe eine ältere Schwester und einen jüngeren Bruder. | -
 Schwester Anna hat mir eine Schmerztablette gegeben. | die Schmerztablette = ağrı kesici hap
-Ich hatte große Schwierigkeiten einen Parkplatz zu bekommen. | der Parkplatz = park yeri
+Ich hatte große Schwierigkeiten, einen Parkplatz zu bekommen. | der Parkplatz = park yeri
 Kommst du mit ins Schwimmbad? | mitkommen = birlikte gelmek
 Unser Hotel war direkt am See. | direkt = hemen, doğrudan
 Welche Sehenswürdigkeiten gibt es hier? | -
@@ -2521,7 +2521,7 @@ Diese Sängerin ist ein großer Star in Deutschland. | die Sängerin = şarkıc�
 Bleiben Sie bitte während des Starts sitzen. | während = sırasında; sitzen bleiben = oturmaya devam etmek
 Sie müssen an der nächsten Station aussteigen. | aussteigen = inmek
 Meine Nachbarin liegt auf Station III. | die Nachbarin = komşu (kadın); liegen = yatmak
-Die Statistik zeigt, dass jeder zweite ein Fahrrad besitzt. | zeigen = göstermek; besitzen = sahip olmak
+Die Statistik zeigt, dass jeder Zweite ein Fahrrad besitzt. | zeigen = göstermek; besitzen = sahip olmak
 Auf der A3 gibt es wegen eines Unfalls 5 km Stau. | wegen = yüzünden; der Unfall = kaza
 Wir standen eine Stunde im Stau. | -
 Ich habe überall Staub gewischt. | überall = her yerde; Staub wischen = toz almak
@@ -2682,7 +2682,7 @@ Sie können bar oder per Überweisung bezahlen. | bar = nakit
 Der Hausarzt hat mir eine Überweisung fürs Krankenhaus gegeben. | der Hausarzt = aile hekimi; das Krankenhaus = hastane
 Wie bist du zu dieser Überzeugung gekommen? | -
 Er schwimmt ans Ufer zurück. | zurückschwimmen = geri yüzmek
-Am Seeufer ist es schön spazieren zu gehen. | spazieren gehen = yürüyüşe çıkmak
+Am Seeufer ist es schön, spazieren zu gehen. | spazieren gehen = yürüyüşe çıkmak
 Wie viel Uhr ist es? | -
 Es ist vier Uhr. | -
 Wir machen eine Umfrage zum Thema Umweltschutz. | das Thema = konu; der Umweltschutz = çevre koruma
@@ -3144,7 +3144,7 @@ Du darfst nicht bei Rot über die Straße gehen. Das ist gefährlich. | -
 Ich bin gegen einen Baum gefahren. | der Baum = ağaç
 Das ist gegen die Vorschrift. | die Vorschrift = kural, yönetmelik
 Das Geschäft liegt direkt gegenüber der Post. | das Geschäft = dükkan; die Post = postane
-Dem Gast gegenüber ist das Rauchen nicht höflich. | der Gast = misafir; rauchen = sigara içmek; höflich = kibar
+Rauchen ist den Gästen gegenüber unhöflich. | der Gast = misafir; rauchen = sigara içmek; höflich = kibar
 Das ist geheim. Du darfst es niemandem sagen. | niemand = hiç kimse
 Du musst die Wohnung renovieren? Ich helfe dir. Wir können das gemeinsam machen. | renovieren = tadilat yapmak
 Wir benutzen die Garage gemeinsam mit dem Nachbarn. | benutzen = kullanmak; die Garage = garaj; der Nachbar = komşu
@@ -3652,7 +3652,7 @@ Diese Schokolade schmeckt wunderbar. | die Schokolade = çikolata; schmecken = t
 Wir haben einen Ausflug gemacht. Es war wunderschön. | der Ausflug = gezi
 Ich habe mir ein wunderschönes Kleid gekauft. | das Kleid = elbise
 Warum bist du so wütend? | -
-Die Gäste sind zahlreich gekommen. Es gibt zahlreiche Beispiele für gute Zusammenarbeit. | der Gast = misafir; das Beispiel = örnek; die Zusammenarbeit = iş birliği
+Es gibt zahlreiche Beispiele für gute Zusammenarbeit. | der Gast = misafir; das Beispiel = örnek; die Zusammenarbeit = iş birliği
 Wir suchen eine Zweizimmerwohnung in zentraler Lage. | die Zweizimmerwohnung = iki odalı daire; die Lage = konum
 Ich bin schon ziemlich müde. Ich gehe ins Bett. | müde = yorgun; das Bett = yatak
 Ich musste beim Arzt ziemlich lange warten. | -
@@ -3810,7 +3810,7 @@ Pass auf, dass du dich nicht verletzt! | aufpassen = dikkat etmek
 Er hat sich in eine Kollegin verliebt. | die Kollegin = (kadın) iş arkadaşı
 Ich habe mich sofort in die Stadt verliebt. | die Stadt = şehir; sofort = hemen
 Sie haben sich im Urlaub verliebt. | der Urlaub = tatil
-Ich verstehe mich gut mit meiner Mitbewohnerin. | die Mitbewohnerin = (kadın) ev arkadaşı
+Ich verstehe diese Frage nicht. | die Mitbewohnerin = (kadın) ev arkadaşı
 Er versteht sich nicht mit seinem Chef. | der Chef = patron
 Verstehst du dich gut mit deinen Eltern? | die Eltern = anne baba
 Bitte stellen Sie sich kurz vor. | kurz = kısaca
@@ -4119,7 +4119,7 @@ Eine Minderheit der Schüler fährt mit dem Fahrrad. | der Schüler = öğrenci;
 Die Gemeinschaft im Dorf ist sehr stark. | das Dorf = köy; stark = güçlü
 Wir leben in einer Gemeinschaft mit vielen Kulturen. | leben = yaşamak; die Kultur = kültür
 Meine Schwester interessiert sich sehr für moderne Kunst. | die Schwester = kız kardeş; sich interessieren für = ilgilenmek; modern = modern
-Das Gerät ist nach zwei Monaten kaputt gegangen. | kaputt gehen = bozulmak; der Monat = ay
+Das Gerät ist nach zwei Monaten kaputtgegangen. | kaputt gehen = bozulmak; der Monat = ay
 Ich habe das alte Gerät zur Sammelstelle gebracht. | die Sammelstelle = toplama noktası; alt = eski
 Der Schaden für die Umwelt ist groß. | groß = büyük
 Eine Reparatur lohnt sich bei diesem Handy nicht mehr. | sich lohnen = değmek; das Handy = cep telefonu
@@ -4384,7 +4384,7 @@ An der Uni gibt man die meisten Hausarbeiten nur noch digital ab. | abgeben = te
 An der Küste ist es oft so windig, dass man kaum Fahrrad fahren kann. | die Küste = kıyı; kaum = neredeyse hiç
 Morgen ist es den ganzen Tag bewölkt, aber es soll nicht regnen. | ganz = bütün
 Viele Vorurteile verschwinden, wenn man andere Menschen persönlich kennenlernt. | verschwinden = ortadan kalkmak; kennenlernen = tanımak; persönlich = şahsen
-Es ist nicht leicht, ein Vorurteil gegen sich selbst zu erkennen. | erkennen = fark etmek; leicht = kolay
+Es ist nicht leicht, Vorurteile bei sich selbst zu erkennen. | erkennen = fark etmek; leicht = kolay
 Wegen des dichten Nebels fahren die Züge heute langsamer. | dicht = yoğun; langsam = yavaş
 Im Herbst liegt morgens oft Nebel über der Weser. | der Herbst = sonbahar
 Mein Bruder interessiert sich sehr für Politik und liest jeden Tag die Zeitung. | sich interessieren für = ilgilenmek; die Zeitung = gazete
@@ -4397,7 +4397,7 @@ Die Feuerwehr hat das Feuer in einer Stunde gelöscht. | die Feuerwehr = itfaiye
 Das Feuer wurde schnell gelöscht. | der Brand = yangın; schnell = çabuk
 Die viele Arbeit können wir nur gemeinsam bewältigen. | gemeinsam = birlikte; nur = ancak
 Sie hat die schwierige Zeit nach dem Umzug gut bewältigt. | schwierig = zor; der Umzug = taşınma
-Ich bin seit einem Jahr Vereinsmitglied im Sportverein. | der Sportverein = spor kulübü; seit = -den beri
+Ich bin seit einem Jahr Vereinsmitglied und trainiere zweimal pro Woche. | der Sportverein = spor kulübü; seit = -den beri
 Jedes Vereinsmitglied zahlt einen kleinen Beitrag. | der Beitrag = aidat, katkı; zahlen = ödemek
 Sie hat die Patenschaft für ein Kind in Afrika übernommen. | übernehmen = üstlenmek; das Kind = çocuk
 Eine Patenschaft kostet im Monat zwanzig Euro. | kosten = tutmak (fiyat); der Monat = ay
@@ -5169,7 +5169,7 @@ Wer führt hier das Geschäft? | das Geschäft = dükkân, işyeri
 Ein freundlicher Mitarbeiter hat uns durch die Fabrik geführt. | freundlich = güler yüzlü; der Mitarbeiter = çalışan; die Fabrik = fabrika
 Mein Cousin und ich sind eng verwandt. | der Cousin = kuzen; eng = yakın
 Ich bin mit dem neuen Nachbarn nicht verwandt. | der Nachbar = komşu; neu = yeni
-Am Flughafen muss man beim Zoll eine Kiste anmelden. | der Flughafen = havalimanı; die Kiste = koli, kasa; anmelden = bildirmek
+Am Flughafen muss man teure Waren beim Zoll anmelden. | der Flughafen = havalimanı; die Kiste = koli, kasa; anmelden = bildirmek
 Vor der Prüfung stehe ich immer unter Druck. | die Prüfung = sınav
 Die Nachrichten berichten heute über die Flut in Süddeutschland. | die Nachrichten = haberler; die Flut = sel, taşkın; Süddeutschland = Güney Almanya
 Unsere Lehrerin berichtet im Unterricht oft über ihre Reisen. | die Lehrerin = öğretmen (kadın); der Unterricht = ders; die Reise = yolculuk
@@ -5286,7 +5286,7 @@ Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | das Wetter =
 Gewöhnst du dich langsam an die deutsche Sprache? | langsam = yavaş yavaş; die Sprache = dil
 Jeder Mensch hat das Recht auf Bildung. | die Bildung = eğitim
 Du hast das Recht, die Aussage zu verweigern. | die Aussage = ifade; verweigern = reddetmek
-Meine Schwester studiert Recht in Bremen. | studieren = üniversitede okumak
+Nach deutschem Recht ist das verboten. | studieren = üniversitede okumak
 Als Mieter hat man Rechte und Pflichten. | der Mieter = kiracı; das Recht = hak
 Die Teilnahme am Deutschkurs ist Pflicht. | die Teilnahme = katılım
 Vertrauen ist die Basis jeder Freundschaft. | die Basis = temel; die Freundschaft = arkadaşlık
@@ -5492,7 +5492,7 @@ Bei dieser Kälte bleibe ich lieber zu Hause. | lieber = tercihen
 Wer ist schuld an dem Problem? | das Problem = sorun
 Ich empfinde die Musik als sehr entspannend. | die Musik = müzik; entspannend = rahatlatıcı
 Viele Menschen empfinden Stress im Alltag. | der Stress = stres; der Alltag = günlük hayat
-Nun ist es zu spät, wir müssen morgen wieder kommen. | spät = geç; morgen = yarın; wieder = tekrar
+Nun ist es zu spät, wir müssen morgen wiederkommen. | spät = geç; morgen = yarın; wieder = tekrar
 Ich habe alles versucht, nun bin ich müde. | alles = her şey; versuchen = denemek; müde = yorgun
 Im Sommer wird es hier extrem heiß. | der Sommer = yaz; hier = burada; heiß = sıcak
 Er fährt extrem schnell Auto. | fahren = sürmek; schnell = hızlı; das Auto = araba

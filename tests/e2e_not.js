@@ -295,8 +295,8 @@ const ok = (kosul, ad, m) => { if (!kosul) fehler.push(`[${ad}] ${m}`); };
   // 13.12 cinsiyetsiz "onun / ona / o" (Tuna: "o Almancada 3 farklı şey oluyor"): öbür cinsiyetli biçim de doğru, soruda not var
   {
     const r = await p.evaluate(() => {
-      const T = window.__tekrar, N = T._not, bul = tr => { for (const l of Object.values(window.NSAETZE)) for (const x of l) if (x.tr === tr) return x; return null; };
-      const art = bul('Onun tavırları hoşuma gitmiyor.'), kar = { de: 'Wenn ich mich nicht irre, ist er Lehrer.', tr: 'Yanılmıyorsam, o öğretmen.', alts: [] };   // quellen/kaliplar.txt (v331)
+      const T = window.__tekrar, N = T._not, bul = de => { for (const l of Object.values(window.NSAETZE)) for (const x of l) if (x.de === de) return x; return null; };   // 1.1.2027: Türkçesi değişebilir, Almancasıyla bul
+      const art = bul('Seine Art gefällt mir nicht.'), kar = { de: 'Wenn ich mich nicht irre, ist er Lehrer.', tr: 'Yanılmıyorsam, o öğretmen.', alts: [] };   // quellen/kaliplar.txt (v331)
       return { art: art && [N.cumleKabul(art, 'Ihre Art gefällt mir nicht.'), N.cumleKabul(art, 'Seine Art gefällt mir nicht.'), N.cumleKabul(art, 'Ihr Art gefällt mir nicht.'), /erkek de olur kadın da/.test(N.cinsNotHTML(art))],
         kar: kar && [N.cumleKabul(kar, 'Wenn ich mich nicht irre, ist sie Lehrer.'), N.cinsNotHTML(kar)] };
     });

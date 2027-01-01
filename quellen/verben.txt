@@ -12,7 +12,7 @@ abholen | A | 1 | (birini / bir şeyi) gidip almak
 abschreiben | A | 3 | kopya çekmek; (bir metni) aynen yazmak
 ablehnen | A | 3 | reddetmek
 abmachen | A | 3 | kararlaştırmak; (bir şeyi) çıkarmak, sökmek
-abnehmen | - | 2 | kilo vermek
+abnehmen | - | 2 | kilo vermek; (sargı vb.) çıkarmak
 abonnieren | A | 3 | (bir şeye) abone olmak
 absagen | A | 2 | iptal etmek (randevu, davet)
 abstimmen über | über+A | 3 | (bir şey hakkında) oylama yapmak
@@ -29,7 +29,7 @@ angeben | A | 3 | belirtmek, bildirmek
 anhaben | A | 2 | (üstünde bir şey) giymiş olmak
 anklicken | A | 2 | (bir şeye) tıklamak
 ankommen | - | 1 | varmak, gelmek
-ankommen auf | auf+A | 3 | (bir şeye) bağlı olmak (Es kommt darauf an.)
+ankommen auf | auf+A | 3 | (duruma / bir şeye) bağlı olmak, önemli olmak
 ankündigen | A | 3 | duyurmak, önceden haber vermek
 sich anmelden | - | 2 | kaydolmak, kayıt yaptırmak
 sich anmelden für | für+A | 2 | (bir şeye) kaydolmak
@@ -54,14 +54,14 @@ arbeiten an | an+D | 3 | (bir şey) üzerinde çalışmak
 sich ärgern über | über+A | 2 | (bir şeye) sinirlenmek
 atmen | - | 3 | nefes almak
 auffallen | D | 3 | (birinin) dikkatini çekmek, gözüne çarpmak
-auffordern zu | A zu+D | 3 | (birini bir şeye) çağırmak, davet etmek
+auffordern zu | A zu+D | 3 | (birine bir şeyi yapması için) çağrıda bulunmak
 aufführen | A | 3 | sahnelemek
 aufgeben | A | 2 | vazgeçmek, bırakmak; (paketi) postaya vermek
-aufhalten | A | 3 | alıkoymak, oyalamak
+aufhalten | A | 3 | alıkoymak, oyalamak; (dönüşlü) bulunmak
 aufheben | A | 3 | (yerden) kaldırmak; saklamak
 aufhören mit | mit+D | 2 | (bir şeyi) bırakmak, (bir şeye) son vermek
 aufladen | A | 3 | şarj etmek
-auflösen | A | 3 | çözmek, eritmek; dağıtmak
+auflösen | A | 3 | (suda) eritmek; (grubu) dağıtmak; çözmek
 aufnehmen | A | 3 | kaydetmek (ses, video); kabul etmek
 aufpassen auf | auf+A | 2 | (birine / bir şeye) dikkat etmek, göz kulak olmak
 aufräumen | A | 2 | toplamak, düzenlemek (oda)
@@ -73,7 +73,7 @@ ausdrucken | A | 2 | yazıcıdan çıkarmak
 ausfallen | - | 2 | iptal olmak (ders, tren); arıza yapmak
 ausfüllen | A | 1 | doldurmak (form)
 ausgeben für | A für+A | 2 | (bir şeye para) harcamak
-ausgehen | - | 2 | (eğlenmeye) dışarı çıkmak
+ausgehen | - | 2 | (eğlenmeye) dışarı çıkmak; (ışık) sönmek
 ausmachen | A | 2 | kapatmak (ışık, cihaz); kararlaştırmak
 ausreichen | - | 3 | yetmek, yeterli olmak
 ausrichten | D A | 3 | (birine bir mesajı) iletmek
@@ -84,7 +84,7 @@ aussprechen | A | 2 | telaffuz etmek
 ausstellen | A | 3 | sergilemek; (belge) düzenlemek
 sich(D) aussuchen | A | 2 | (kendine bir şey) seçmek
 auswählen | A | 2 | seçmek
-ausziehen | - | 2 | (evden) taşınıp çıkmak
+ausziehen | - | 2 | (evden) taşınıp çıkmak; (giysiyi) çıkarmak
 sich ausziehen | - | 2 | soyunmak
 backen | A | 2 | (fırında) pişirmek
 baden | - | 2 | banyo yapmak, yıkanmak
@@ -93,7 +93,7 @@ bauen | A | 2 | inşa etmek, yapmak
 beachten | A | 3 | dikkate almak, uymak
 beantragen | A | 3 | (resmî bir şey için) başvurmak
 beantworten | A | 2 | (bir şeyi) cevaplamak
-sich bedanken bei für | bei+D für+A | 2 | (birine bir şey için) teşekkür etmek
+sich bedanken bei für | bei+D für+A | 2 | (birine bir şey için) teşekkür etmek (dönüşlü)
 bedeuten | A | 2 | anlamına gelmek
 bedienen | A | 3 | (birine) hizmet etmek; (makineyi) kullanmak
 sich beeilen | - | 2 | acele etmek
@@ -114,7 +114,7 @@ bekommen | A | 1 | almak (verilen bir şeyi), elde etmek
 beleidigen | A | 3 | (birine) hakaret etmek
 bemerken | A | 3 | fark etmek
 sich bemühen um | um+A | 3 | (bir şey için) çabalamak
-benötigen | A | 3 | (bir şeye) ihtiyaç duymak
+benötigen | A | 3 | (bir şeye) ihtiyaç duymak (resmî dil)
 benutzen | A | 2 | kullanmak
 beobachten | A | 3 | gözlemlemek
 beraten | A | 3 | (birine) danışmanlık yapmak
@@ -160,11 +160,11 @@ brechen | A | 3 | kırmak
 bremsen | - | 3 | fren yapmak
 brennen | - | 3 | yanmak
 bringen | D A | 1 | (birine bir şey) getirmek
-buchen | A | 2 | rezervasyon yapmak
+buchen | A | 2 | rezervasyon yapmak (uçuş, otel, tur)
 buchstabieren | A | 1 | harf harf söylemek, kodlamak
 danken | D | 1 | (birine) teşekkür etmek
 danken für | D für+A | 1 | (birine bir şey için) teşekkür etmek
-darstellen | A | 3 | göstermek, canlandırmak
+darstellen | A | 3 | (bir konuyu) ortaya koymak; (grafik) göstermek; (rolü) canlandırmak
 dauern | - | 2 | sürmek (zaman olarak)
 dekorieren | A | 3 | süslemek
 denken | - | 1 | düşünmek, sanmak
@@ -173,7 +173,7 @@ dienen | D | 3 | (birine / bir şeye) hizmet etmek, yaramak
 diskutieren über | über+A | 2 | (bir şeyi) tartışmak
 donnern | - | 3 | gök gürlemek
 drehen | A | 3 | çevirmek; (film) çekmek
-drucken | A | 2 | basmak, yazdırmak
+drucken | A | 2 | (kâğıda) basmak, yazdırmak
 drücken | A | 2 | bastırmak, basmak (düğme)
 dürfen | - | 1 | -ebilmek (izinli olmak)
 duschen | - | 1 | duş almak
@@ -184,7 +184,7 @@ eilen | - | 3 | acele etmek; acil olmak
 einbrechen | - | 3 | (hırsızlık için bir yere) girmek
 einfallen | D | 3 | (birinin) aklına gelmek
 beeinflussen | A | 3 | etkilemek
-einfügen | A | 3 | eklemek, yapıştırmak
+einfügen | A | 3 | (metne) eklemek, (kopyalananı) yapıştırmak
 einführen | A | 3 | (yeni bir şeyi) getirmek, başlatmak; ithal etmek
 sich einigen auf | auf+A | 3 | (bir şeyde) anlaşmak, uzlaşmak
 einkaufen | - | 1 | alışveriş yapmak
@@ -193,18 +193,18 @@ einnehmen | A | 3 | (ilaç) almak
 einpacken | A | 2 | paketlemek, (çantaya) koymak
 einrichten | A | 3 | (evi) döşemek
 einschalten | A | 2 | açmak (cihaz)
-einsetzen | A | 3 | kullanmak, devreye sokmak
+einsetzen | A | 3 | devreye sokmak, kullanmak; görevlendirmek
 einsteigen | - | 1 | (araca) binmek
 einstellen | A | 3 | ayarlamak; işe almak
 eintragen | A | 3 | (listeye) yazmak, kaydetmek
-eintreten | - | 3 | içeri girmek
+eintreten | - | 3 | içeri girmek; (derneğe) üye olmak
 einzahlen | A | 3 | (para) yatırmak
 einziehen | - | 2 | (yeni eve) taşınmak
 empfangen | A | 3 | karşılamak; (yayın) almak
 empfehlen | D A | 2 | (birine bir şey) tavsiye etmek
 enden | - | 2 | bitmek, sona ermek
 entdecken | A | 3 | keşfetmek
-entfernen | A | 3 | çıkarmak, gidermek
+entfernen | A | 3 | çıkarmak, gidermek, ortadan kaldırmak
 enthalten | A | 3 | içermek
 entlassen | A | 3 | işten çıkarmak; taburcu etmek
 entscheiden | A | 3 | (bir şeye) karar vermek
@@ -228,7 +228,7 @@ sich erholen von | von+D | 2 | (bir şeyden sonra) dinlenmek, kendine gelmek
 erinnern an | A an+A | 3 | (birine bir şeyi) hatırlatmak
 sich erinnern an | an+A | 2 | (birini / bir şeyi) hatırlamak
 sich erkälten | - | 2 | üşütmek, soğuk algınlığına yakalanmak | erkältet, erkältete, hat erkältet
-erkennen | A | 3 | tanımak, fark etmek
+erkennen | A | 3 | (sesinden, yüzünden) tanımak; fark etmek
 erklären | D A | 2 | (birine bir şeyi) açıklamak
 sich erkundigen nach | nach+D | 3 | (bir şeyi) sormak, hakkında bilgi almak
 erlauben | D A | 2 | (birine bir şeye) izin vermek
@@ -245,12 +245,12 @@ erwarten | A | 3 | beklemek (ummak)
 erzählen von | D von+D | 1 | (birine bir şeyden) bahsetmek, anlatmak
 erziehen | A | 3 | (çocuk) yetiştirmek, eğitmek
 essen | A | 1 | yemek
-fahren | - | 1 | (araçla) gitmek
+fahren | - | 1 | (araçla) gitmek; (araba) sürmek
 fallen | - | 2 | düşmek
 fangen | A | 3 | yakalamak
-fassen | A | 3 | tutmak, kavramak
+fassen | A | 3 | kavramak, tutmak; (suçluyu) yakalamak
 faulenzen | - | 3 | tembellik etmek, yan gelip yatmak
-fehlen | D | 2 | (birine) eksik olmak; (biri) tarafından özlenmek
+fehlen | D | 2 | (birinde) eksik olmak; özlenmek, yokluğu hissedilmek
 feiern | A | 1 | kutlamak
 fernsehen | - | 1 | televizyon izlemek
 festhalten | A | 3 | sıkıca tutmak
@@ -284,12 +284,12 @@ sich fürchten vor | vor+D | 3 | (bir şeyden) korkmak
 füttern | A | 3 | (hayvanı) beslemek
 garantieren | D A | 3 | (birine bir şeyi) garanti etmek
 geben | D A | 1 | (birine bir şey) vermek
-gebrauchen | A | 3 | kullanmak
+gebrauchen | A | 3 | kullanmak; (… können ile) işine yaramak
 gefallen | D | 1 | (birinin) hoşuna gitmek
 gehen | - | 1 | gitmek; yürümek
 gehören | D | 2 | (birine) ait olmak
 gehören zu | zu+D | 3 | (bir şeye) dahil olmak
-gelingen | D | 3 | (birinin) başarması (Es gelingt mir.)
+gelingen | D | 3 | başarmak, becermek; (bir iş) iyi olmak, başarılı olmak (başaran kişi D)
 gelten | - | 3 | geçerli olmak
 genehmigen | A | 3 | onaylamak, izin vermek
 genießen | A | 3 | (bir şeyin) tadını çıkarmak
@@ -298,20 +298,20 @@ geschehen | - | 3 | olmak, meydana gelmek
 gewinnen | A | 2 | kazanmak (oyun, ödül)
 sich gewöhnen an | an+A | 3 | (bir şeye) alışmak
 gießen | A | 3 | (çiçek) sulamak; dökmek
-glauben | D | 1 | (birine) inanmak
+glauben | D | 1 | (birine) inanmak; sanmak
 glauben an | an+A | 3 | (bir şeye / birine) inanmak (varlığına, başarısına)
 gratulieren zu | D zu+D | 2 | (birini bir şeyden dolayı) tebrik etmek
-greifen | A | 3 | tutmak, kapmak
+greifen | A | 3 | (elini uzatıp) tutmak, kapmak
 grillen | A | 2 | ızgara yapmak, mangal yapmak
 gründen | A | 3 | kurmak (şirket, dernek)
 grüßen | A | 2 | selamlamak
-gucken | - | 2 | bakmak
+gucken | - | 2 | bakmak (günlük dil)
 haben | A | 1 | sahip olmak, -si olmak (vaktim var, arabam var)
 hageln | - | 3 | dolu yağmak
-halten | A | 2 | tutmak
-halten von | A von+D | 3 | (bir şey hakkında) … düşünmek (Was hältst du davon?)
-handeln von | von+D | 3 | (bir şeyi) konu almak (Es handelt von …)
-hängen | - | 2 | asılı olmak, asılı durmak
+halten | A | 2 | (elde) tutmak; (tren, otobüs) durmak
+halten von | A von+D | 3 | (bir şey hakkında) … düşünmek, (değerli) bulmak
+handeln von | von+D | 3 | (film, kitap) (bir şeyi) konu almak
+hängen | - | 2 | asılı olmak, asılı durmak; (bir yere) asmak
 hassen | A | 2 | (bir şeyden) nefret etmek
 heben | A | 3 | kaldırmak
 heiraten | A | 2 | (biriyle) evlenmek
@@ -346,10 +346,10 @@ klettern | - | 3 | tırmanmak
 klicken | - | 2 | tıklamak
 klingeln | - | 2 | (zil) çalmak
 klingen | - | 3 | kulağa … gelmek
-klopfen | - | 3 | (kapıyı) çalmak, vurmak
+klopfen | - | 3 | (kapıya) vurmak, tıklatmak
 kochen | A | 1 | (yemek) pişirmek
 kommen | - | 1 | gelmek
-können | - | 1 | -ebilmek
+können | - | 1 | -ebilmek (gücü yetmek, bilmek)
 konsumieren | A | 3 | tüketmek
 kontrollieren | A | 2 | kontrol etmek
 sich konzentrieren auf | auf+A | 3 | (bir şeye) odaklanmak
@@ -369,10 +369,10 @@ laufen | - | 1 | koşmak; yürümek
 leben | - | 1 | yaşamak
 legen | A | 2 | (yatay olarak) koymak
 leiden unter | unter+D | 3 | (bir şeyden) acı çekmek, muzdarip olmak
-leihen | D A | 3 | (birine bir şeyi) ödünç vermek
+leihen | D A | 3 | (birine bir şeyi) ödünç vermek; (dönüşlü) ödünç almak
 sich(D) leisten | A | 3 | (bir şeye) parası yetmek, kendine … almak
 leiten | A | 3 | yönetmek
-lernen | A | 1 | öğrenmek
+lernen | A | 1 | öğrenmek; ders çalışmak
 lesen | A | 1 | okumak
 lieben | A | 1 | sevmek
 liefern | A | 3 | teslim etmek (sipariş)
@@ -400,7 +400,7 @@ nachdenken über | über+A | 3 | (bir şey hakkında) düşünmek, kafa yormak
 nachschlagen | A | 3 | (sözlükte) bakmak
 nähen | A | 3 | dikiş dikmek
 sich nähern | D | 3 | (bir şeye) yaklaşmak
-nehmen | A | 1 | almak
+nehmen | A | 1 | almak (eline, yanına); (otobüse, taksiye) binmek
 nennen | A | 3 | adlandırmak, söylemek
 nutzen | A | 3 | kullanmak, yararlanmak
 nützen | D | 3 | (birine) yararı olmak
@@ -433,7 +433,7 @@ reduzieren | A | 3 | azaltmak, indirmek
 regeln | A | 3 | düzenlemek, halletmek
 regnen | - | 1 | yağmur yağmak
 reichen | - | 3 | yetmek
-reinigen | A | 3 | temizlemek
+reinigen | A | 3 | temizlemek (kuru temizleme; resmî dil)
 reisen | - | 1 | seyahat etmek
 reiten | - | 3 | ata binmek
 rennen | - | 3 | koşmak
@@ -456,7 +456,7 @@ schieben | A | 3 | itmek
 schießen | - | 3 | ateş etmek; şut çekmek
 schimpfen über | über+A | 3 | (bir şeye) söylenmek, kızmak
 schlafen | - | 1 | uyumak
-schlagen | A | 3 | vurmak, dövmek
+schlagen | A | 3 | vurmak, dövmek; (rakibi) yenmek
 schließen | A | 2 | kapatmak
 schmecken | D | 1 | (birinin) hoşuna gitmek (tat olarak)
 sich schminken | - | 3 | makyaj yapmak
@@ -466,23 +466,23 @@ schneiden | A | 2 | kesmek
 schreiben | D A | 1 | (birine bir şey) yazmak
 schreiben an | an+A | 2 | (birine) yazmak (mektup vb.)
 schreien | - | 3 | bağırmak
-schütteln | A | 3 | sallamak
+schütteln | A | 3 | sallamak, çalkalamak
 schützen vor | A vor+D | 3 | (birini bir şeyden) korumak
 schweigen | - | 3 | susmak
 schwimmen | - | 1 | yüzmek
 schwitzen | - | 3 | terlemek
 sehen | A | 1 | görmek
 sein | - | 1 | olmak
-senden | D A | 3 | (birine bir şey) göndermek
+senden | D A | 3 | (birine bir şey) göndermek (resmî dil)
 setzen | A | 2 | oturtmak, koymak
-sich setzen | - | 2 | oturmak (oturmak eylemi)
+sich setzen | - | 2 | (ayaktayken bir yere) oturmak
 sichern | A | 3 | güvenceye almak; (dosyayı) kaydetmek
 siegen | - | 3 | galip gelmek
 siezen | A | 3 | (birine) "siz" diye hitap etmek
 singen | A | 2 | şarkı söylemek
 sinken | - | 3 | batmak; düşmek (fiyat)
 sitzen | - | 1 | oturuyor olmak
-sollen | - | 2 | -meli, -mesi gerekmek
+sollen | - | 2 | (başkası istediği için) -mesi gerekmek, -meli
 sorgen für | für+A | 3 | (bir şeyi) sağlamak; (birine) bakmak
 sich sorgen um | um+A | 3 | (biri için) endişelenmek
 sparen | A | 2 | biriktirmek, tasarruf etmek
@@ -498,8 +498,8 @@ stammen aus | aus+D | 3 | (bir yerden) gelmek, kökenli olmak
 starten | - | 3 | başlamak; (uçak) kalkmak
 stattfinden | - | 2 | gerçekleşmek, yapılmak (etkinlik)
 staubsaugen | - | 3 | elektrik süpürgesi çekmek
-stechen | A | 3 | sokmak (arı), batmak
-stecken | A | 3 | sokmak, takmak
+stechen | A | 3 | sokmak (arı), batmak (iğne)
+stecken | A | 3 | (bir şeyin içine) sokmak, takmak
 stehen | - | 1 | ayakta durmak; (metinde) yazmak
 stehlen | D A | 3 | (birinden bir şey) çalmak
 steigen | - | 3 | çıkmak, tırmanmak; artmak
@@ -509,11 +509,11 @@ stimmen | - | 2 | doğru olmak
 stinken | - | 3 | kötü kokmak
 stoppen | A | 3 | durdurmak
 stören | A | 2 | rahatsız etmek
-stoßen | A | 3 | itmek, çarpmak
+stoßen | A | 3 | (bir yere) çarpmak; (sertçe) itmek
 streiken | - | 3 | grev yapmak
 sich streiten mit | mit+D | 3 | (biriyle) kavga etmek, tartışmak
 studieren | A | 1 | (üniversitede) okumak
-stürzen | - | 3 | düşmek
+stürzen | - | 3 | (yere, sertçe) düşmek
 suchen | A | 1 | aramak
 suchen nach | nach+D | 2 | (bir şeyi) aramak
 tanken | - | 2 | benzin almak
@@ -529,11 +529,11 @@ tragen | A | 2 | taşımak; giymek
 trainieren | - | 2 | antrenman yapmak
 transportieren | A | 3 | taşımak (nakliye)
 träumen von | von+D | 2 | (bir şeyi) hayal etmek, rüyasında görmek
-treffen | A | 1 | (birine) rastlamak, (birini) görmek
+treffen | A | 1 | (birine) rastlamak, (biriyle) karşılaşmak
 sich treffen mit | mit+D | 2 | (biriyle) buluşmak
 treiben | A | 3 | (spor) yapmak; sürmek, itmek
 sich trennen von | von+D | 3 | (birinden) ayrılmak
-treten | - | 3 | basmak, adım atmak
+treten | - | 3 | (ayakla) basmak, adım atmak
 trinken | A | 1 | içmek
 trocknen | A | 3 | kurutmak
 tun | A | 2 | yapmak
@@ -560,7 +560,7 @@ sich umziehen | - | 3 | üstünü değiştirmek
 unterbrechen | A | 3 | (sözünü) kesmek, ara vermek
 sich unterhalten mit | mit+D | 2 | (biriyle) sohbet etmek
 sich unterhalten über | über+A | 2 | (bir şey hakkında) sohbet etmek
-unternehmen | A | 3 | (bir şey) yapmak, girişmek
+unternehmen | A | 3 | (gezi, etkinlik gibi bir şey) yapmak
 unterrichten | A | 3 | ders vermek
 unterscheiden | A | 3 | ayırt etmek
 unterschreiben | A | 2 | imzalamak
@@ -572,13 +572,13 @@ sich verabreden mit | mit+D | 2 | (biriyle) buluşmak için sözleşmek
 sich verabschieden von | von+D | 2 | (biriyle) vedalaşmak
 verändern | A | 3 | değiştirmek
 sich verändern | - | 3 | değişmek
-verbessern | A | 2 | düzeltmek, iyileştirmek
+verbessern | A | 2 | iyileştirmek, geliştirmek; düzeltmek
 verbieten | D A | 3 | (birine bir şeyi) yasaklamak
 verbinden | A | 3 | bağlamak; (yarayı) sarmak
 verbrauchen | A | 3 | tüketmek
 verbrennen | A | 3 | yakmak
 verbringen | A | 2 | (zaman) geçirmek
-verdienen | A | 2 | (para) kazanmak
+verdienen | A | 2 | (para) kazanmak; hak etmek
 vereinbaren | A | 3 | kararlaştırmak
 vergessen | A | 1 | unutmak
 vergleichen mit | A mit+D | 3 | (bir şeyi bir şeyle) karşılaştırmak
@@ -591,7 +591,7 @@ verkaufen | D A | 1 | (birine bir şey) satmak
 verlangen | A | 3 | talep etmek
 verlängern | A | 3 | uzatmak
 verlassen | A | 3 | (bir yeri / birini) terk etmek
-sich verlassen auf | auf+A | 3 | (birine / bir şeye) güvenmek
+sich verlassen auf | auf+A | 3 | (birine / bir şeye) güvenmek, bel bağlamak
 sich verlaufen | - | 3 | (yürürken) yolunu kaybetmek
 verletzen | A | 3 | yaralamak
 sich verletzen | - | 3 | yaralanmak
@@ -603,9 +603,9 @@ vermissen | A | 2 | özlemek
 vermuten | A | 3 | tahmin etmek, sanmak
 verpacken | A | 3 | paketlemek
 verpassen | A | 2 | kaçırmak (tren, fırsat)
-verraten | D A | 3 | (birine bir şeyi) söylemek, ele vermek (sır)
+verraten | D A | 3 | (birine bir sırrı) söylemek, ele vermek
 verreisen | - | 3 | seyahate çıkmak
-versäumen | A | 3 | kaçırmak, ihmal etmek
+versäumen | A | 3 | kaçırmak (süre, ders), ihmal etmek
 verschieben | A | 3 | ertelemek
 verschreiben | D A | 3 | (birine ilaç) yazmak
 verschwinden | - | 3 | kaybolmak, ortadan kaybolmak
@@ -641,10 +641,10 @@ waschen | A | 1 | yıkamak
 sich waschen | - | 1 | yıkanmak
 wechseln | A | 2 | değiştirmek; (para) bozdurmak
 wecken | A | 2 | uyandırmak
-wehtun | D | 2 | (birinin bir yeri) acımak
+wehtun | D | 2 | (birinin bir yeri) ağrımak, acımak
 sich weigern | - | 3 | (yapmayı) reddetmek
 weinen | - | 2 | ağlamak
-sich wenden an | an+A | 3 | (birine) başvurmak | wendet, wandte/wendete, hat gewandt/gewendet
+sich wenden an | an+A | 3 | (yardım / bilgi için birine) başvurmak | wendet, wandte/wendete, hat gewandt/gewendet
 werden | - | 1 | olmak (… hâline gelmek)
 werfen | A | 3 | atmak, fırlatmak
 wetten | - | 3 | iddiaya girmek
@@ -668,13 +668,13 @@ zerstören | A | 3 | yok etmek, tahrip etmek
 ziehen | A | 3 | çekmek
 zubereiten | A | 3 | (yemek) hazırlamak
 zuhören | D | 2 | (birini) dinlemek
-zumachen | A | 1 | kapatmak
+zumachen | A | 1 | kapatmak (kapı, pencere; günlük dil)
 zunehmen | - | 2 | kilo almak
-zurechtkommen mit | mit+D | 3 | (bir şeyle / biriyle) başa çıkmak
+zurechtkommen mit | mit+D | 3 | (bir şeyle) başa çıkabilmek, (biriyle) geçinmek
 zusagen | D | 3 | (birinin davetine) evet demek
 zusammenfassen | A | 3 | özetlemek
 zuschauen | D | 3 | (birini) seyretmek
-zustimmen | D | 3 | (birine) katılmak, onaylamak
+zustimmen | D | 3 | (birinin fikrine) katılmak, onaylamak
 zweifeln an | an+D | 3 | (bir şeyden) şüphe etmek
 zwingen zu | A zu+D | 3 | (birini bir şeye) zorlamak
 # Ünite 2 (fit und gesund bleiben) — yeni fiiller hep sona (kimlik satır sırasından; araya ekleme)
@@ -700,7 +700,7 @@ verbreiten | A | 3 | yaymak | verbreitet, verbreitete, hat verbreitet
 befürchten | A | 3 | (kötü bir şeyden) endişe etmek | befürchtet, befürchtete, hat befürchtet
 unterzeichnen | A | 3 | (resmî belge) imzalamak | unterzeichnet, unterzeichnete, hat unterzeichnet
 beitreten | D | 3 | (bir kuruma) katılmak, üye olmak | tritt bei, trat bei, ist beigetreten
-führen zu | zu+D | 3 | -e yol açmak | führt, führte, hat geführt
+führen zu | zu+D | 3 | (bir şeye) yol açmak; (yol bir yere) çıkmak | führt, führte, hat geführt
 zulassen | A | 3 | izin vermek; (resmî) onaylamak | lässt zu, ließ zu, hat zugelassen
 würzen | A | 3 | baharatlamak | würzt, würzte, hat gewürzt
 sich(D) vornehmen | A | 3 | (bir şeyi yapmayı) kafasına koymak, niyet etmek | nimmt vor, nahm vor, hat vorgenommen

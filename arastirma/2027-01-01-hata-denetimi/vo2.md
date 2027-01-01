@@ -1,0 +1,11 @@
+# V-O2 özet
+- Denetlenen: 363 öğe (v488–v702 fiiller, n0001–n0275 isimler), 37 Türkçe anlam değişikliği.
+- Düzeltilen öğe: 21; kalanı kusursuz ya da kabul edilebilir.
+- Güçlüden zayıfa indirilen: 15 kelime; listeden çıkarılan: 1 (Donner → Gewitter); zayıfa eklenen: 3.
+- Türkçe anlam: 35 kabul, 2 düzeltildi (v668 zurechtkommen, n0184 Bogen), 0 red.
+- Tekrar eden kusur 1: yalnız bir bağlamda uyan kelime güçlü sayılmış (Sorte / Art, Idee / Gedanke, Wahl / Auswahl, aufteilen / teilen, ausprobieren / versuchen).
+- Tekrar eden kusur 2: farklı yapı isteyen fiil güçlü (beibringen, entschuldigen, Angst haben).
+- Tekrar eden kusur 3: yeni Türkçe karşılık başka bir kelimeye kapı açmış, listeye eklenmemiş (geliştirmek → entwickeln, krema → Sahne, talimat → Anweisung).
+- Bilerek bırakılan sınır durumlar: Bahnsteig / Gleis, verhaften / festnehmen, Chance / Möglichkeit, Bad / Badezimmer, Blick / Aussicht (örnek cümlelerde çoğunlukla yer değiştiriyor).
+- Çok kelimeli karşılıklar (richtig sein, Spaß haben, Mitglied werden, Staub saugen …) biçimce kabul edildi; kod tek kelime bekliyorsa etkisiz kalır, uygulayan kontrol etsin.
+- Yeni Türkçe anlamların hiçbiri listedeki başka bir öğenin Türkçesiyle birebir çakışmıyor (betikle bakıldı; öneri dosyalarının birbirine karşı değil, şimdiki ana listeye karşı).

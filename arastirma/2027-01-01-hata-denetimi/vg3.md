@@ -1,0 +1,12 @@
+# V-G3 özeti
+- 223 önerinin hepsi denetlendi (kaynak satırlarla karşılaştırıldı: `eski` alanları birebir aynı, alan sayıları doğru). Kusurlu: 19 (9 duzelt, 10 red). Kalan 204 öneri kabul.
+- Dilbilgisi açıkça yanlış alternatif yok; kusurlar zaman uyumu, eksik bilgi, yapıyı atlama ve doğal olmayan söyleyiş.
+- Zaman uyumu: statt-ohne-zu 158 (begann … erklärt hat → hatte), weil-dass 214 (kam … verpasst habe).
+- seit + Perfekt: relativ 120 (kendi kuralımız seit + Präsens).
+- Zaman farkı: weil-dass 131, 230 ("biliyor musun" ≠ wusstest du).
+- Dönüştürmede bilgi düşmüş (umform): relativ 298 (in Bremen), temporal-praep 102 (die ganze Zeit), zuerst-dann-danach 74 (um sieben). Almancası doğru; "richtig" yerine kodda "fast" uygun olur.
+- Sınanan yapı atlanmış: satzklammer 177, trennbar 158 (öffnen), verben-dativ 149 (mir yok), weil-dass 251, 322, wortbildung 179, zu-infinitiv 158. Bunlar doğru Almanca ve doğru çeviri: "yanlış" yerine "doğru ama bu yapıyla dene" denmesi daha adil olur.
+- Anlam / sayı farkı: verben-dativ 178 (keine neuen Schlüssel), tuerkisch-fallen 220 (Informationen, çoğul).
+- Doğal değil: satzklammer 89 (an der Party teilnehmen), 179 (zu Fuß gelaufen).
+- 5 Türkçe düzeltmenin hepsi doğru ve doğal: vergleich 166, weil-dass 107, zu-infinitiv 111, zuerst-dann-danach 144, 236.
+- Sınırda ama kabul: relativ 94 (Die Frau, die Ärztin ist, wohnt neben uns), satzklammer 88 (telefoniert), wenn ↔ falls (zuerst-dann-danach 125, 203, 204), startet (trennbar 86, weil-dass 131; dosyada beginnt zaten kabul).

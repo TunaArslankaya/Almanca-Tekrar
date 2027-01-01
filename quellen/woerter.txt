@@ -5,7 +5,7 @@
 ab | präp | 2 | -den itibaren (ab Montag)
 aber | konj | 1 | ama, fakat
 abhängig | adj | 3 | bağımlı, bağlı (von + D: -e)
-absolut | adj | 3 | kesinlikle, mutlak
+absolut | adj | 3 | kesinlikle, tamamen; mutlak
 abwärts | adv | 3 | aşağı doğru
 abwesend | adj | 3 | orada değil, yok
 ähnlich | adj | 2 | benzer
@@ -22,17 +22,17 @@ alt | adj | 1 | yaşlı; eski
 alternativ | adj | 3 | alternatif
 andere | pron | 2 | diğer, başka
 andererseits | adv | 3 | öte yandan
-anders | adv | 2 | farklı, başka türlü
+anders | adv | 2 | başka türlü, farklı (şekilde)
 anfangs | adv | 3 | başlangıçta
 angenehm | adj | 2 | hoş, rahat
 ängstlich | adj | 3 | korkak, ürkek
 anstrengend | adj | 3 | yorucu
-anwesend | adj | 3 | orada bulunan, hazır
+anwesend | adj | 3 | orada bulunan (derste, toplantıda)
 arbeitslos | adj | 2 | işsiz
 ärgerlich | adj | 3 | sinir bozucu
 arm | adj | 2 | fakir
 auch | adv | 1 | de, da, dahi
-aufmerksam | adj | 3 | dikkatli
+aufmerksam | adj | 3 | dikkatli (dikkatini veren)
 aufwärts | adv | 3 | yukarı doğru
 ausgebildet | adj | 3 | meslek eğitimi almış
 auseinander | adv | 3 | ayrı, birbirinden uzak
@@ -40,7 +40,7 @@ ausgezeichnet | adj | 2 | mükemmel
 ausländisch | adj | 2 | yabancı (ülkeden)
 ausreichend | adj | 3 | yeterli
 ausschließlich | adv | 3 | yalnızca
-außen | adv | 3 | dışarıda, dışta
+außen | adv | 3 | dışta, dıştan (bir şeyin dışı)
 außerhalb | präp | 3 | dışında (+ Gen)
 außer | präp | 3 | hariç, -den başka (+ D)
 außerdem | adv | 2 | ayrıca, bunun dışında
@@ -56,9 +56,9 @@ beide | pron | 2 | her ikisi
 beinahe | adv | 3 | neredeyse
 bekannt | adj | 2 | tanınmış, bilinen
 beliebt | adj | 3 | sevilen, popüler
-bequem | adj | 2 | rahat
-bereit | adj | 3 | hazır
-bereits | adv | 3 | zaten, çoktan
+bequem | adj | 2 | rahat (giysi, koltuk)
+bereit | adj | 3 | hazır (bir şey yapmaya)
+bereits | adv | 3 | zaten, çoktan (yazı dili)
 beruflich | adj | 3 | mesleki
 berufstätig | adj | 3 | çalışan (bir işi olan)
 berühmt | adj | 2 | ünlü
@@ -75,19 +75,19 @@ bitter | adj | 3 | acı (tat)
 blass | adj | 3 | solgun
 blind | adj | 3 | kör
 blond | adj | 2 | sarışın
-bloß | adv | 3 | sadece, yalnızca
+bloß | adv | 3 | sadece, yalnızca (günlük dil)
 böse | adj | 2 | kötü; kızgın
-breit | adj | 2 | geniş
+breit | adj | 2 | geniş (eni)
 bunt | adj | 2 | renkli
 da | adv | 1 | orada; o zaman
-dabei | adv | 3 | bu sırada; yanında
+dabei | adv | 3 | bu sırada; (kişinin) yanında
 dafür | adv | 2 | bunun için
 dagegen | adv | 3 | buna karşı
 daher | adv | 3 | bu yüzden; oradan
 damals | adv | 2 | o zamanlar
-damit | konj | 3 | -sın diye
+damit | konj | 3 | -sın diye; bununla
 danach | adv | 2 | ondan sonra
-daneben | adv | 3 | yanında
+daneben | adv | 3 | (bunun) yanında, yanı başında
 dankbar | adj | 3 | minnettar
 danke | andere | 1 | teşekkürler
 dann | adv | 1 | sonra, o zaman
@@ -96,8 +96,8 @@ dauernd | adv | 3 | sürekli
 denn | konj | 2 | çünkü (ana cümle)
 deshalb | adv | 2 | bu yüzden
 deswegen | adv | 3 | bu nedenle
-deutlich | adj | 3 | açık, belirgin
-dicht | adj | 3 | sık, yoğun
+deutlich | adj | 3 | açık, belirgin (konuşma, yazı)
+dicht | adj | 3 | sık, yoğun (sis, trafik); sızdırmaz
 dick | adj | 1 | şişman; kalın
 dieser | pron | 1 | bu (diese, dieses)
 diesmal | adv | 3 | bu sefer
@@ -109,7 +109,7 @@ dort | adv | 1 | orada
 dorthin | adv | 3 | oraya
 draußen | adv | 2 | dışarıda
 dringend | adj | 2 | acil
-drinnen | adv | 3 | içeride
+drinnen | adv | 3 | içeride (evde, odada)
 drüben | adv | 3 | karşıda, öte tarafta
 dumm | adj | 2 | aptal
 dunkel | adj | 2 | karanlık; koyu
@@ -123,8 +123,8 @@ ebenfalls | adv | 3 | aynı şekilde, keza
 eher | adv | 3 | daha çok, daha ziyade
 ehrlich | adj | 3 | dürüst
 eigentlich | adv | 2 | aslında
-eilig | adj | 3 | acele, acil
-eindeutig | adj | 3 | açık, net
+eilig | adj | 3 | acele (acelesi olan)
+eindeutig | adj | 3 | açık, net (tartışmasız)
 einerseits | adv | 3 | bir yandan
 einfach | adj | 1 | kolay, basit
 einige | pron | 2 | birkaç, bazı
@@ -138,7 +138,7 @@ elegant | adj | 3 | zarif
 elektrisch | adj | 3 | elektrikli
 endgültig | adj | 3 | kesin, nihai
 endlich | adv | 2 | nihayet, sonunda
-eng | adj | 2 | dar
+eng | adj | 2 | dar (giysi, yer); yakın
 entlang | präp | 3 | boyunca (die Straße entlang)
 entschlossen | adj | 3 | kararlı
 entspannend | adj | 3 | rahatlatıcı
@@ -152,9 +152,9 @@ erst | adv | 2 | ancak, daha (erst morgen); önce
 erwachsen | adj | 3 | yetişkin
 etwa | adv | 3 | yaklaşık
 etwas | pron | 1 | bir şey; biraz
-eventuell | adv | 3 | belki, gerekirse
+eventuell | adv | 3 | belki, duruma göre
 ewig | adj | 3 | sonsuz
-extra | adv | 3 | ayrıca, ekstra
+extra | adv | 3 | ekstra, ayrı; özellikle (bilerek)
 extrem | adj | 3 | aşırı
 fair | adj | 3 | adil
 fällig | adj | 3 | vadesi gelmiş
@@ -168,18 +168,18 @@ fest | adj | 3 | sağlam, sabit
 fett | adj | 3 | yağlı
 feucht | adj | 3 | nemli
 finanziell | adj | 3 | maddi, mali
-flach | adj | 3 | düz, yassı
+flach | adj | 3 | düz, yassı; sığ (su)
 fleißig | adj | 2 | çalışkan
 flexibel | adj | 3 | esnek
 fließend | adj | 3 | akıcı
 folgend | adj | 3 | aşağıdaki, sonraki
 frech | adj | 3 | arsız, şımarık
-frei | adj | 1 | boş; özgür; ücretsiz
-freiwillig | adj | 3 | gönüllü
-fremd | adj | 2 | yabancı
+frei | adj | 1 | boş (yer, zaman); özgür; ücretsiz
+freiwillig | adj | 3 | gönüllü, kendi isteğiyle
+fremd | adj | 2 | yabancı, tanımadık
 freundlich | adj | 1 | cana yakın, nazik
 frisch | adj | 2 | taze
-froh | adj | 2 | memnun
+froh | adj | 2 | memnun, sevinçli
 fröhlich | adj | 2 | neşeli
 früh | adj | 1 | erken
 früher | adv | 2 | eskiden
@@ -194,7 +194,7 @@ gegen | präp | 2 | karşı (+ A); sularında (gegen 8 Uhr)
 gegenüber | präp | 2 | karşısında (+ D)
 geheim | adj | 3 | gizli
 gemeinsam | adj | 2 | ortak; birlikte
-gemütlich | adj | 2 | rahat, keyifli
+gemütlich | adj | 2 | rahat, keyifli (ev, ortam)
 genau | adj | 1 | tam, kesin
 genauso | adv | 3 | tıpkı (… gibi), aynen öyle
 genug | adv | 2 | yeterince
@@ -204,33 +204,33 @@ gerecht | adj | 3 | adaletli
 gering | adj | 3 | az, düşük
 gern | adv | 1 | seve seve, memnuniyetle
 geschieden | adj | 2 | boşanmış
-gespannt | adj | 3 | merakla bekleyen
+gespannt | adj | 3 | merakla bekleyen, merak eden
 gestern | adv | 1 | dün
 gesund | adj | 1 | sağlıklı
 gewohnt | adj | 3 | alışık
-gewöhnlich | adj | 3 | olağan, alışılmış
+gewöhnlich | adj | 3 | olağan, sıradan; genellikle
 giftig | adj | 3 | zehirli
 glatt | adj | 3 | kaygan; pürüzsüz
-gleich | adv | 1 | hemen; aynı
+gleich | adv | 1 | birazdan, hemen; aynı
 gleichfalls | adv | 3 | size de (karşılık)
 gleichberechtigt | adj | 3 | eşit haklara sahip
 gleichzeitig | adj | 3 | aynı anda
 glücklich | adj | 2 | mutlu
 gratis | adj | 3 | bedava
 groß | adj | 1 | büyük
-gründlich | adj | 3 | esaslı, titiz
+gründlich | adj | 3 | titiz, esaslı, iyice
 gültig | adj | 2 | geçerli
 günstig | adj | 2 | uygun fiyatlı
 gut | adj | 1 | iyi
 halb | adj | 1 | yarım
 halbtags | adv | 3 | yarım gün
 hallo | andere | 1 | merhaba
-haltbar | adj | 3 | dayanıklı; uzun süre bozulmayan
+haltbar | adj | 3 | uzun süre bozulmayan (gıda); dayanıklı
 hart | adj | 2 | sert
 hässlich | adj | 2 | çirkin
-häufig | adj | 3 | sık
+häufig | adj | 3 | sıkça, sık görülen
 heimlich | adj | 3 | gizlice
-heiß | adj | 1 | sıcak
+heiß | adj | 1 | sıcak, çok sıcak
 hell | adj | 2 | aydınlık; açık (renk)
 herzlich | adj | 2 | içten
 heute | adv | 1 | bugün
@@ -250,25 +250,25 @@ illegal | adj | 3 | yasa dışı
 immer | adv | 1 | her zaman
 in | präp | 1 | içinde (+ D) / içine (+ A)
 indem | konj | 3 | -erek (yaparak)
-individuell | adj | 3 | bireysel
+individuell | adj | 3 | bireysel, kişiye özel
 inklusive | präp | 3 | dahil
-innen | adv | 3 | içeride
+innen | adv | 3 | içeride, iç tarafta
 innerhalb | präp | 3 | içinde (süre ya da yer, + Gen)
 insgesamt | adv | 3 | toplamda
 intelligent | adj | 3 | zeki
-intensiv | adj | 3 | yoğun
+intensiv | adj | 3 | yoğun (çalışma, kurs)
 interessant | adj | 1 | ilginç
-interessiert | adj | 3 | ilgili, meraklı
+interessiert | adj | 3 | ilgi duyan, ilgili (an + D: -e)
 international | adj | 3 | uluslararası
-inzwischen | adv | 3 | bu arada; artık
+inzwischen | adv | 3 | bu arada (geçen sürede); artık
 irgendwann | adv | 3 | bir gün, bir ara
 ja | andere | 1 | evet
 je … desto | konj | 3 | ne kadar … o kadar
 jeder | pron | 1 | her (jede, jedes)
 jederzeit | adv | 3 | her an
 jedes Mal | adv | 3 | her seferinde
-jedoch | adv | 3 | ancak
-jemals | adv | 3 | hiç (bir zaman)
+jedoch | adv | 3 | ancak, fakat
+jemals | adv | 3 | hiç, bir kez olsun (soruda)
 jemand | pron | 2 | biri, birisi
 jetzt | adv | 1 | şimdi
 jeweils | adv | 3 | her biri için
@@ -282,7 +282,7 @@ klein | adj | 1 | küçük
 klug | adj | 3 | akıllı
 knapp | adj | 3 | kıt; ucu ucuna
 komisch | adj | 2 | tuhaf; komik
-komplett | adj | 3 | eksiksiz
+komplett | adj | 3 | tamamen; eksiksiz
 kompliziert | adj | 2 | karmaşık
 körperlich | adj | 3 | bedensel
 korrekt | adj | 3 | doğru, usulüne uygun
@@ -299,17 +299,17 @@ kürzlich | adv | 3 | geçenlerde
 lang | adj | 1 | uzun
 lange | adv | 1 | uzun süre
 langsam | adj | 1 | yavaş
-längst | adv | 3 | çoktan
+längst | adv | 3 | çoktan, uzun zamandır
 langweilig | adj | 1 | sıkıcı
 laut | adj | 1 | yüksek sesli, gürültülü
 lecker | adj | 1 | lezzetli
 ledig | adj | 1 | bekâr
-leer | adj | 2 | boş
+leer | adj | 2 | boş (içinde bir şey / kimse yok)
 leicht | adj | 2 | kolay; hafif
 leider | adv | 1 | maalesef
 leise | adj | 2 | sessiz, alçak sesle
 letzte | adj | 2 | son; geçen (letzte Woche)
-lieb | adj | 2 | sevgili, tatlı
+lieb | adj | 2 | sevgili; tatlı, iyi kalpli (kişi)
 links | adv | 1 | solda, sola
 locker | adj | 3 | gevşek; rahat
 lustig | adj | 2 | komik, eğlenceli
@@ -321,17 +321,17 @@ manchmal | adv | 1 | bazen
 männlich | adj | 2 | erkek, eril
 maximal | adv | 3 | en fazla
 mehr | adv | 1 | daha fazla
-mehrere | pron | 3 | birkaç, birçok
-meinetwegen | adv | 3 | bana göre olur
+mehrere | pron | 3 | birkaç, birden fazla
+meinetwegen | adv | 3 | benim için sorun değil, bence olur
 meistens | adv | 2 | çoğunlukla
 menschlich | adj | 3 | insani
 merkwürdig | adj | 3 | tuhaf
-mild | adj | 3 | ılık; yumuşak
+mild | adj | 3 | ılıman, ılık (hava); acı olmayan (yemek)
 mindestens | adv | 3 | en az
 mit | präp | 1 | ile (+ D)
 miteinander | adv | 3 | birbiriyle
 mitten | adv | 3 | ortasında (mitten in)
-mittlerweile | adv | 3 | bu arada, artık
+mittlerweile | adv | 3 | artık, bu arada (geçen sürede)
 möbliert | adj | 3 | eşyalı
 modern | adj | 2 | modern
 möglich | adj | 1 | mümkün
@@ -341,10 +341,10 @@ mündlich | adj | 2 | sözlü
 mutig | adj | 3 | cesur
 nach | präp | 1 | sonra; -e (şehir, ülke) (+ D)
 nachdem | konj | 3 | -dıktan sonra
-nachher | adv | 2 | sonra
-nächste | adj | 1 | gelecek, bir sonraki
+nachher | adv | 2 | (birazdan) sonra, az sonra
+nächste | adj | 1 | gelecek, bir sonraki; en yakın
 nah | adj | 2 | yakın
-nämlich | adv | 3 | çünkü, yani (açıklama)
+nämlich | adv | 3 | çünkü, yani (fiilden sonra gelir)
 nass | adj | 2 | ıslak
 national | adj | 3 | ulusal
 natürlich | adv | 1 | tabii ki; doğal
@@ -368,7 +368,7 @@ noch mal | adv | 1 | bir kez daha
 normal | adj | 2 | normal
 normalerweise | adv | 2 | normalde
 nötig | adj | 3 | gerekli
-notwendig | adj | 3 | zorunlu
+notwendig | adj | 3 | gerekli, şart
 nun | adv | 3 | şimdi, artık
 nur | adv | 1 | sadece
 nützlich | adj | 3 | faydalı
@@ -376,7 +376,7 @@ ob | konj | 2 | -ip -mediğini (Ich weiß nicht, ob …)
 oben | adv | 1 | yukarıda
 obwohl | konj | 3 | -mesine rağmen
 oder | konj | 1 | veya
-offen | adj | 2 | açık
+offen | adj | 2 | açık (kapı, dükkân)
 öffentlich | adj | 3 | kamusal, halka açık
 offiziell | adj | 3 | resmî
 oft | adv | 1 | sık sık
@@ -394,13 +394,13 @@ positiv | adj | 3 | olumlu
 praktisch | adj | 2 | pratik, kullanışlı
 preiswert | adj | 3 | fiyatına göre ucuz
 prima | adj | 1 | süper, harika
-privat | adj | 2 | özel
+privat | adj | 2 | özel, kişisel
 pro | präp | 2 | başına (pro Person)
 pünktlich | adj | 1 | dakik, zamanında
 realistisch | adj | 3 | gerçekçi
 rechts | adv | 1 | sağda, sağa
 rechtzeitig | adv | 3 | vaktinde
-regelmäßig | adj | 2 | düzenli
+regelmäßig | adj | 2 | düzenli aralıklarla, düzenli olarak
 reich | adj | 2 | zengin
 reif | adj | 3 | olgun
 richtig | adj | 1 | doğru
@@ -419,11 +419,11 @@ scharf | adj | 2 | acı (yemek); keskin
 schlank | adj | 2 | ince, zayıf (vücut)
 schlecht | adj | 1 | kötü
 schließlich | adv | 3 | sonunda; sonuçta
-schlimm | adj | 2 | kötü, berbat
-schmal | adj | 3 | dar
+schlimm | adj | 2 | kötü, vahim (olay, durum)
+schmal | adj | 3 | dar, ensiz
 schmutzig | adj | 2 | kirli
 schnell | adj | 1 | hızlı
-schon | adv | 1 | zaten, çoktan
+schon | adv | 1 | çoktan, şimdiden; zaten
 schön | adj | 1 | güzel
 schrecklich | adj | 2 | korkunç
 schriftlich | adj | 2 | yazılı
@@ -432,9 +432,9 @@ schwach | adj | 3 | zayıf, güçsüz
 schwanger | adj | 3 | hamile
 schwer | adj | 1 | zor; ağır
 schwierig | adj | 2 | zor
-sehr | adv | 1 | çok
+sehr | adv | 1 | çok (derece: çok iyi, çok yorgun)
 seit | präp | 2 | -den beri (+ D)
-seitdem | konj | 3 | -dığından beri
+seitdem | konj | 3 | o zamandan beri; -dığından beri
 selbst | adv | 2 | kendisi; bile
 selbstständig | adj | 3 | bağımsız; serbest çalışan
 selbstverständlich | adv | 3 | elbette
@@ -458,7 +458,7 @@ spannend | adj | 2 | heyecanlı, sürükleyici
 sparsam | adj | 3 | tutumlu
 spät | adj | 1 | geç
 spätestens | adv | 3 | en geç
-speziell | adj | 3 | özel
+speziell | adj | 3 | özel, belirli bir amaca yönelik
 sportlich | adj | 2 | sportif
 ständig | adj | 3 | sürekli
 stark | adj | 2 | güçlü
@@ -484,12 +484,12 @@ trocken | adj | 2 | kuru
 trotz | präp | 3 | -e rağmen (+ Gen)
 trotzdem | adv | 2 | yine de
 typisch | adj | 2 | tipik
-über | präp | 1 | üstünde (+ D) / üstüne (+ A); hakkında
+über | präp | 1 | üstünde, yukarısında (+ D) / üstüne, üzerinden (+ A); hakkında
 überall | adv | 2 | her yerde
 überhaupt | adv | 3 | hiç (überhaupt nicht); zaten
 übermorgen | adv | 1 | öbür gün
-üblich | adj | 3 | olağan
-übrigens | adv | 3 | bu arada
+üblich | adj | 3 | yaygın, âdet olan
+übrigens | adv | 3 | bu arada (konu açılmışken)
 um | präp | 1 | saat (um 8 Uhr); etrafında (+ A)
 um … zu | konj | 3 | -mek için
 umgekehrt | adv | 3 | tam tersi
@@ -503,33 +503,33 @@ unten | adv | 1 | aşağıda
 unter | präp | 2 | altında (+ D) / altına (+ A)
 unterschiedlich | adj | 3 | farklı, çeşitli
 unterwegs | adv | 3 | yolda
-ursprünglich | adv | 3 | aslında, başlangıçta
+ursprünglich | adv | 3 | ilk başta, aslında (sonra değişen)
 vegetarisch | adj | 3 | vejetaryen
 verantwortlich | adj | 3 | sorumlu
 verboten | adj | 2 | yasak
 vergeblich | adj | 3 | boşuna
 verheiratet | adj | 1 | evli
 verliebt | adj | 2 | âşık
-vermutlich | adv | 3 | muhtemelen
+vermutlich | adv | 3 | herhalde, muhtemelen
 vernünftig | adj | 3 | akıllıca, mantıklı
 verpflichtet | adj | 3 | yükümlü
 verrückt | adj | 3 | deli
 verschieden | adj | 2 | farklı, çeşitli
 verständlich | adj | 3 | anlaşılır
 verwandt | adj | 3 | akraba
-viel | adv | 1 | çok
+viel | adv | 1 | çok (miktar: çok para)
 vielleicht | adv | 1 | belki
 voll | adj | 2 | dolu
 völlig | adv | 3 | tamamen
 von | präp | 1 | -den; -in (+ D)
 vor | präp | 1 | önünde (+ D) / önüne (+ A); önce
 vor allem | adv | 3 | özellikle, her şeyden önce
-voraussichtlich | adv | 3 | tahminen
+voraussichtlich | adv | 3 | tahminen (beklentiye göre)
 vorbei | adv | 2 | geçti, bitti
 vorgestern | adv | 2 | evvelsi gün
 vorher | adv | 2 | önceden
 vorhin | adv | 3 | az önce
-vorläufig | adj | 3 | geçici
+vorläufig | adj | 3 | geçici, şimdilik
 vorne | adv | 2 | önde
 vorsichtig | adj | 2 | dikkatli (tedbirli)
 wach | adj | 3 | uyanık
@@ -577,15 +577,15 @@ ziemlich | adv | 2 | oldukça
 zu | präp | 1 | -e (kişi / yer) (+ D); fazla (zu teuer)
 zuerst | adv | 2 | önce, ilk olarak
 zufällig | adv | 3 | tesadüfen
-zufrieden | adj | 2 | memnun
-zukünftig | adj | 3 | gelecekteki
+zufrieden | adj | 2 | memnun (mit + D: -den)
+zukünftig | adj | 3 | bundan sonra; gelecekteki
 zuletzt | adv | 3 | en son
 zumindest | adv | 3 | hiç değilse, en azından
 zunächst | adv | 3 | ilk önce
 zurück | adv | 2 | geri
 zurzeit | adv | 3 | şu sıralar
 zusammen | adv | 1 | birlikte
-zusätzlich | adj | 3 | ek, ilave
+zusätzlich | adj | 3 | ek olarak, ayrıca, fazladan
 zuständig | adj | 3 | yetkili, sorumlu (bir işten)
 zuverlässig | adj | 3 | güvenilir
 zwar … aber | konj | 3 | gerçi … ama
@@ -599,24 +599,24 @@ diplomatisch | adj | 3 | diplomatik, ölçülü
 eigen | adj | 3 | kendi (-ne ait)
 kommerziell | adj | 3 | ticari
 selbe | pron | 3 | aynı (im selben Haus)
-entgegen | präp | 3 | -e rağmen, aksine (+ D)
+entgegen | präp | 3 | -in aksine, tersine (+ D)
 eingespannt sein | andere | 3 | çok meşgul olmak (iş yüzünden)
-vor Gericht gehen | andere | 3 | mahkemeye gitmek
+vor Gericht gehen | andere | 3 | mahkemeye gitmek, dava açmak
 blutig | adj | 3 | kanlı; az pişmiş (et)
 essbar | adj | 3 | yenilebilir
 eiskalt | adj | 3 | buz gibi
 schwindelig | adj | 3 | başı dönen (mir ist schwindelig)
 zur Verfügung stehen | andere | 3 | (birinin) hizmetinde olmak, kullanılabilir olmak
-untersagt sein | andere | 3 | yasak olmak
+untersagt sein | andere | 3 | yasak olmak (resmî)
 klassisch | adj | 3 | klasik
 beruhigend | adj | 3 | sakinleştirici, rahatlatıcı
-feierlich | adj | 3 | törensel, görkemli
-barrierearm | adj | 3 | engelliler için erişilebilir
+feierlich | adj | 3 | törensel, törene yakışır
+barrierearm | adj | 3 | engelliler için büyük ölçüde erişilebilir
 familienfreundlich | adj | 3 | aile dostu
 fantasievoll | adj | 3 | hayal gücü zengin, yaratıcı
 interaktiv | adj | 3 | etkileşimli
 brauchen … zu | andere | 3 | (sadece) … yapman yeter; … yapmana gerek yok
-einigermaßen | adv | 3 | kısmen, bir dereceye kadar, idare eder
+einigermaßen | adv | 3 | idare eder, bir dereceye kadar
 grundsätzlich | adv | 3 | prensipte, temelde
 durch den Kopf gehen | andere | 3 | aklından geçmek
 mithilfe | präp | 3 | yardımıyla (+ G / von + D)
@@ -638,8 +638,8 @@ aneinander | adv | 3 | birbirine
 füreinander | adv | 3 | birbiri için
 voneinander | adv | 3 | birbirinden
 sich Mühe geben | andere | 3 | özen göstermek, emek vermek
-eine Entscheidung treffen | andere | 3 | karar vermek
+eine Entscheidung treffen | andere | 3 | karar vermek (isimli kalıp)
 einen Vertrag schließen | andere | 3 | antlaşma / sözleşme yapmak
-den Faden verlieren | andere | 3 | (konuşurken) konuyu kaybetmek
+den Faden verlieren | andere | 3 | (konuşurken) lafın ucunu kaçırmak, ne diyeceğini unutmak
 ausgewogen | adj | 3 | dengeli (beslenme, oran)
 enttäuscht | adj | 3 | hayal kırıklığına uğramış (von + D: -den)

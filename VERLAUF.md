@@ -776,3 +776,11 @@ Son incelenen log satırı: 2026-12-30 11:50:09
 - Sistem hatası: w0004 „komplett falsch“ geçerli → ` || ` alternatif eklendi. Yoklamada bekannt olup sonra yanlış: Verbindung (die Verbund).
 - Yeni cümle: besitzen 2, Verbindung 1 (+ glossen). Yeni DW metni yok (en yenisi 80315317).
 Son incelenen log satırı: 2026-12-31 22:45:08
+
+**2027-01-01 (Tuna: "çok hata var … hataları çöz"; 22 denetçi + 17 doğrulayıcı ajan)**
+- Tanı (28.12–1.1 log'u, 10 itiraz, 7 "çeviri kötü"): geçerli eş anlamlı yanlış sayılıyor (beginnt ← startet, wenn ← falls, immer ← ständig), Türkçe cümle aranan kelimeye götürmüyor (Lütfen daha yavaş sür → Tempo), çeviri kokan Türkçe, er / sie belirsizliği gizli özneyle (hat er ← hat sie), tam cümlede häufig / oft.
+- Kod: öğe başına yönlü eş anlamlılar (`daten/anlamdas_oge.js`, "tekrar dene"), boşlukta başka kelimeli alternatif "tekrar dene", tam cümlede sorulan kelime yoksa bir kez "yeniden yaz", hedef dışı tam eş anlamlı / bitte / mal / Uhr / dann / schon kuralları, fiil + edatta "edatını da yaz", Türkçe klavye İ / ı, `G.cinsAlts` gizli özne (382 cümle), metin kelimesinin yanlış öğeye bağlanması (Würde, geraten, selber …), build'de kalıplara ` || `.
+- İçerik (ikinci ajan doğruladı): 4221 cümle satırı (4773 alternatif, 910 Türkçe, 41 Almanca düzeltme), 780 gramer alıştırması (1514 alternatif), 331 kelime anlamı, 2097 öğeye eş / yakın anlamlı. Tuna'nın işaretledikleri: zusätzlich, wieso, gehören zu, Umgang, vor allem, Zivilcourage ("medeni cesaret"), kommen auf ("Bu fikir hiç aklıma gelmemişti"), Tempo.
+- Yeniden notlama (6.12'den beri 1046 cevap): 72 yanlış → "tekrar dene", 10 yanlış → "yeniden yaz / edatını da yaz", 2 yanlış → doğru, 1 yanlış → küçük hata; 959 aynı. Testler: birim + 16 uçtan uca geçti; `sim_akis` birikme ölçütü değişiklikten önce de kırmızı (mola yüzünden kayıttaki tempo günde 48 cevap, yük 169).
+- Ayrıntı: CLAUDE.md "1.1.2027 hata denetimi", raporlar `arastirma/2027-01-01-hata-denetimi/`.
+Son incelenen log satırı: 2026-12-31 22:45:08 (değişmedi; bu not uygulama ve içerik değişikliği, 1.1 cevapları gece işine kalır).

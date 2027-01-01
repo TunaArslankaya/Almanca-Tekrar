@@ -3,13 +3,13 @@
 # Seviye: 1 = A1, 2 = A2, 3 = B1 (sıralama için tahmini)
 die Abbildung | 3 | resim, şekil (kitapta)
 das Abenteuer | 3 | macera
-die Abfahrt | 2 | kalkış
+die Abfahrt | 2 | kalkış (tren, otobüs)
 der Abfall | 3 | çöp, atık
 der Abfalleimer | 3 | çöp kovası
 das Abitur | 3 | lise bitirme sınavı (Almanya)
 das Abonnement | 3 | abonelik
 der Abschluss | 3 | bitirme, mezuniyet; diploma
-der Abschnitt | 3 | bölüm, kısım
+der Abschnitt | 3 | bölüm, kısım (metinde, yolda)
 der Absender | 2 | gönderen
 die Absicht | 3 | niyet
 die Abteilung | 2 | bölüm, departman
@@ -30,15 +30,15 @@ der Anbieter | 3 | sağlayıcı, (hizmet) sunan firma
 das Angebot | 1 | teklif; indirimli ürün
 die Änderung | 3 | değişiklik
 der Anfang | 1 | başlangıç
-die Angabe | 3 | bilgi, beyan
+die Angabe | 3 | bilgi (formda verilen), beyan
 der Angehörige | 3 | yakın, akraba (erkek)
 die Angehörige | 3 | yakın, akraba (kadın)
 die Angst | 2 | korku
 die Ankunft | 2 | varış
 die Anlage | 3 | tesis; müzik seti; ek (mektupta)
-die Anleitung | 3 | kullanım talimatı
+die Anleitung | 3 | talimat, yönerge (nasıl yapılacağı)
 die Anmeldung | 1 | kayıt; resepsiyon
-die Annonce | 3 | ilan
+die Annonce | 3 | ilan (gazetede)
 die Anrede | 3 | hitap şekli
 der Anruf | 1 | telefon araması
 der Anrufbeantworter | 2 | telesekreter
@@ -63,7 +63,7 @@ der Arbeiter | 2 | işçi
 die Arbeitserlaubnis | 3 | çalışma izni
 die Arbeitslosigkeit | 3 | işsizlik
 der Arbeitsplatz | 2 | iş yeri; iş (pozisyon)
-die Arbeitsstelle | 3 | iş yeri, kadro
+die Arbeitsstelle | 3 | iş (pozisyon), kadro
 der Architekt | 3 | mimar
 der Ärger | 3 | öfke; sıkıntı, dert
 der Arm | 1 | kol
@@ -135,7 +135,7 @@ der Bedarf | 3 | ihtiyaç
 die Bedeutung | 2 | anlam
 die Bedienungsanleitung | 3 | kullanım kılavuzu
 die Bedingung | 3 | koşul, şart
-der Beginn | 2 | başlangıç
+der Beginn | 2 | başlangıç (daha resmî)
 die Begründung | 3 | gerekçe
 die Behörde | 3 | resmî kurum
 das Bein | 1 | bacak
@@ -146,16 +146,16 @@ die Bekannte | 2 | tanıdık (kadın)
 der Beleg | 3 | makbuz, belge
 das Benzin | 2 | benzin
 die Beratung | 3 | danışmanlık
-der Bereich | 3 | alan
+der Bereich | 3 | alan (iş, konu; bölge)
 der Berg | 1 | dağ
 der Bericht | 3 | rapor, haber
 der Beruf | 1 | meslek
-die Beschäftigung | 3 | uğraş; istihdam
+die Beschäftigung | 3 | iş (resmî dil), uğraş; istihdam
 der Bescheid | 2 | haber, bildirim (Bescheid sagen = haber vermek)
 die Beschreibung | 3 | tarif, betimleme
 die Besprechung | 3 | toplantı, görüşme
 die Besserung | 3 | iyileşme (Gute Besserung! = geçmiş olsun)
-die Bestätigung | 3 | onay
+die Bestätigung | 3 | onay, teyit (belgesi)
 der Besuch | 1 | ziyaret; misafir
 der Betrag | 3 | tutar, miktar
 der Betreuer | 3 | bakıcı, sorumlu (erkek)
@@ -179,15 +179,15 @@ die Bitte | 2 | rica
 das Blatt | 2 | yaprak; kâğıt sayfası
 der Bleistift | 1 | kurşun kalem
 der Blick | 3 | bakış; manzara
-der Blitz | 3 | şimşek
+der Blitz | 3 | şimşek, yıldırım; flaş
 die Blume | 1 | çiçek
 die Bluse | 2 | bluz
 das Blut | 3 | kan
 der Boden | 2 | zemin, yer; toprak
-der Bogen | 3 | yay; (kâğıt) tabaka
+der Bogen | 3 | (kâğıt) tabaka; yay
 das Boot | 3 | kayık, tekne
 die Botschaft | 3 | büyükelçilik; mesaj
-der Braten | 3 | kızartma et, rosto
+der Braten | 3 | et kızartması, rosto
 die Breite | 3 | genişlik
 die Bremse | 3 | fren
 der Brief | 1 | mektup
@@ -206,7 +206,7 @@ das Buch | 1 | kitap
 die Buchhandlung | 2 | kitapçı
 der Buchstabe | 1 | harf
 das Buffet | 3 | açık büfe
-die Bühne | 3 | sahne
+die Bühne | 3 | sahne (üstüne çıkılan yer)
 die Burg | 3 | kale, şato
 der Bürger | 3 | vatandaş
 das Büro | 1 | ofis, büro
@@ -220,7 +220,7 @@ die Chance | 3 | şans, fırsat
 der Chef | 1 | patron, şef (erkek)
 der Coiffeur | 3 | kuaför (CH)
 die Couch | 2 | kanepe
-die Creme | 3 | krem
+die Creme | 3 | krem; krema
 der Cousin | 2 | kuzen (erkek)
 die Cousine | 2 | kuzen (kadın)
 das Dach | 3 | çatı
@@ -239,18 +239,18 @@ die Diät | 3 | diyet
 der Dialekt | 3 | lehçe, şive
 der Dialog | 3 | diyalog
 der Dieb | 3 | hırsız
-der Dienst | 3 | hizmet; görev
+der Dienst | 3 | nöbet, görev; hizmet
 das Ding | 2 | şey, nesne
 das Diplom | 3 | diploma
 der Direktor | 3 | müdür
 die Diskothek | 2 | diskotek
 die Diskussion | 3 | tartışma
 die Distanz | 3 | mesafe
-der Doktor | 2 | doktor
+der Doktor | 2 | doktor (unvan; günlük dilde hekim)
 das Dokument | 3 | belge
 der Donner | 3 | gök gürültüsü
 das Dorf | 2 | köy
-die Dose | 3 | kutu, konserve kutusu
+die Dose | 3 | (metal) kutu, konserve kutusu
 der Dreck | 3 | pislik, kir
 die Droge | 3 | uyuşturucu
 die Drogerie | 3 | kozmetik-temizlik mağazası
@@ -272,17 +272,17 @@ der Einbruch | 3 | hırsızlık (eve girme)
 der Eindruck | 3 | izlenim
 die Einfahrt | 3 | giriş (araç)
 der Einfall | 3 | aklına gelen fikir
-der Einfluss | 3 | etki
+der Einfluss | 3 | etki, nüfuz (birinin / bir şeyin üzerinde)
 die Einführung | 3 | giriş, tanıtım
 der Eingang | 1 | giriş
 der Einkauf | 2 | alışveriş
-das Einkommen | 3 | gelir
+das Einkommen | 3 | gelir (kişinin kazancı)
 die Einladung | 1 | davet
-die Einnahme | 3 | gelir; (ilaç) alımı
-die Einrichtung | 3 | mobilya düzeni; kurum
+die Einnahme | 3 | gelir, hasılat (işletmenin); (ilaç) alımı
+die Einrichtung | 3 | (evin) mobilyaları, döşenme biçimi; kurum
 das Einschreiben | 3 | taahhütlü mektup
 der Eintritt | 2 | giriş (ücreti)
-der Einwohner | 2 | nüfus (kişi), sakin
+der Einwohner | 2 | (şehirde, ülkede) oturan kişi, nüfus
 die Einzahlung | 3 | para yatırma
 die Einzelheit | 3 | ayrıntı
 das Eis | 1 | dondurma
@@ -290,13 +290,13 @@ das Eis | 2 | buz
 die Eisenbahn | 3 | demiryolu, tren
 die Eltern | 1 | anne baba (çoğul)
 der Empfang | 3 | resepsiyon; karşılama; çekim (sinyal)
-der Empfänger | 2 | alıcı
+der Empfänger | 2 | alıcı (mektubu, paketi alan)
 die Empfehlung | 3 | tavsiye
 das Ende1. | 1 | son
 die Energie | 3 | enerji
 der Enkel | 3 | torun (erkek)
 die Entfernung | 3 | uzaklık
-die Entlassung | 3 | işten çıkarma; taburcu
+die Entlassung | 3 | işten çıkarma; (hastaneden) taburcu edilme
 die Entscheidung | 3 | karar
 die Entschuldigung | 1 | özür; affedersiniz
 die Enttäuschung | 3 | hayal kırıklığı
@@ -304,42 +304,42 @@ die Entwicklung | 3 | gelişme
 die Erde | 3 | yeryüzü, dünya (gezegen); toprak
 das Erdgeschoss/ Ergeschoß | 2 | zemin kat
 das Ereignis | 3 | olay
-die Erfahrung | 2 | deneyim
+die Erfahrung | 2 | deneyim, tecrübe
 die Erfindung | 3 | icat
 der Erfolg | 2 | başarı
 das Ergebnis | 2 | sonuç
-die Erhöhung | 3 | artış
+die Erhöhung | 3 | artış, zam (yükseltme)
 die Erholung | 3 | dinlenme
 die Erinnerung | 3 | anı; hatırlatma
 die Erkältung | 2 | soğuk algınlığı
 die Erklärung | 3 | açıklama
 die Erlaubnis | 3 | izin
-das Erlebnis | 3 | yaşantı, deneyim
-die Ermäßigung | 2 | indirim
+das Erlebnis | 3 | yaşanan (özel) olay, deneyim
+die Ermäßigung | 2 | indirim (öğrenci, çocuk, yaşlı için)
 die Ernährung | 3 | beslenme
 die Ernte | 3 | hasat
 die Eröffnung | 3 | açılış
-der Ersatz | 3 | yedek; tazminat
-der Erwachsene | 2 | yetişkin
+der Ersatz | 3 | yedek, yerine geçen şey; tazminat
+der Erwachsene | 2 | yetişkin (kişi)
 die Erzählung | 3 | öykü
-die Erziehung | 3 | eğitim, terbiye
-das Essen | 1 | yemek
+die Erziehung | 3 | (çocuk) yetiştirme, terbiye
+das Essen | 1 | yemek (yenen şey ya da öğün)
 der Essig | 3 | sirke
 der Experte | 3 | uzman
 der Export | 3 | ihracat
 die Fabrik | 2 | fabrika
-das Fach | 2 | ders, branş; bölme
-der Fachmann | 3 | uzman (erkek)
+das Fach | 2 | ders (dalı), branş; (dolapta) göz, raf
+der Fachmann | 3 | uzman, işin ehli (erkek)
 die Fachfrau | 3 | uzman (kadın)
 die Fachleute | 3 | uzmanlar (çoğul)
-die Fähigkeit | 3 | yetenek
+die Fähigkeit | 3 | yetenek, beceri (yapabilme)
 die Fähre | 3 | feribot
 die Fahrbahn | 3 | taşıt yolu, yol (araçların gittiği kısım)
 der Fahrer | 2 | sürücü
 die Fahrkarte | 1 | bilet (ulaşım)
 der Fahrplan | 1 | sefer tarifesi
 das Fahrrad | 1 | bisiklet
-das Fahrzeug | 3 | taşıt
+das Fahrzeug | 3 | taşıt, araç
 der Faktor | 3 | faktör, etken
 der Fall | 3 | durum, vaka
 die Familie | 1 | aile
@@ -349,16 +349,16 @@ der Fasching | 3 | karnaval
 der Fehler | 1 | hata
 die Feier | 2 | kutlama
 der Feierabend | 2 | mesai bitimi
-der Feiertag | 2 | bayram, resmî tatil
+der Feiertag | 2 | resmî tatil günü, bayram
 das Feld | 3 | tarla; alan
 das Fenster | 1 | pencere
 die Fernbedienung | 3 | kumanda
 das Fernsehen | 1 | televizyon (yayın)
 der Fernseher | 1 | televizyon (cihaz)
-das Fest | 2 | bayram, şenlik
+das Fest | 2 | şenlik, büyük kutlama; bayram
 die Festplatte | 3 | sabit disk
-das Fett | 3 | yağ
-das Feuer | 2 | ateş
+das Fett | 3 | yağ (besindeki, vücuttaki)
+das Feuer | 2 | ateş, yangın
 das Feuerzeug | 3 | çakmak
 die Feuerwehr | 2 | itfaiye
 das Fieber | 2 | ateş (hastalık)
@@ -377,15 +377,15 @@ die Flöte | 3 | flüt
 der Flug | 1 | uçuş
 der Flughafen | 1 | havalimanı
 das Flugzeug | 1 | uçak
-der Flur | 2 | koridor
+der Flur | 2 | koridor (evde), hol
 der Fluss | 2 | nehir
 die Flüssigkeit | 3 | sıvı
-die Folge | 3 | sonuç; bölüm (dizi)
-die Forderung | 3 | talep
-die Förderung | 3 | destek, teşvik
+die Folge | 3 | (bir olayın doğurduğu) sonuç; bölüm (dizi)
+die Forderung | 3 | talep (ısrarla istenen şey)
+die Förderung | 3 | teşvik, (maddi) destek
 die Form | 3 | biçim, şekil
 das Formular | 1 | form
-die Forschung | 3 | araştırma
+die Forschung | 3 | (bilimsel) araştırma
 die Fortbildung | 3 | mesleki gelişim kursu
 der Fortschritt | 3 | ilerleme
 die Fortsetzung | 3 | devam (dizinin)
@@ -401,11 +401,11 @@ die Freizeit | 1 | boş zaman
 die Freude | 3 | sevinç
 der Freund | 1 | arkadaş; erkek arkadaş
 die Freundschaft | 3 | arkadaşlık
-der Friede | 3 | barış
+der Friede | 3 | barış (daha seyrek biçim)
 der Friseur | 2 | kuaför, berber
 die Frisur | 3 | saç modeli
-die Frist | 3 | süre, son tarih
-die Frucht | 3 | meyve
+die Frist | 3 | (tanınan) süre, son tarih
+die Frucht | 3 | meyve (bir tane, bir tür)
 das Frühstück | 1 | kahvaltı
 der Führerschein | 2 | ehliyet
 die Führung | 3 | rehberli tur; yönetim
@@ -426,10 +426,10 @@ der Gast | 1 | misafir
 die Gaststätte | 3 | lokanta
 das Gebäude | 2 | bina
 das Gebäck | 3 | kurabiye, hamur işi
-das Gebiet | 3 | bölge
+das Gebiet | 3 | bölge; (bilim, iş) alanı
 das Gebirge | 3 | dağlık bölge
-die Gebrauchsanweisung | 3 | kullanım talimatı
-die Gebühr | 3 | ücret, harç
+die Gebrauchsanweisung | 3 | kullanım kılavuzu (cihazın, ilacın)
+die Gebühr | 3 | harç, (resmî) ücret
 die Geburt | 3 | doğum
 der Geburtstag | 1 | doğum günü
 das Gedicht | 3 | şiir
@@ -437,12 +437,12 @@ die Geduld | 3 | sabır
 die Gefahr | 2 | tehlike
 das Gefängnis | 3 | hapishane
 das Gefühl | 3 | duygu, his
-der Gegner | 3 | rakip
-die Gegend | 2 | bölge, çevre
+der Gegner | 3 | rakip, karşıt
+die Gegend | 2 | yöre, civar, bölge
 der Gegensatz | 3 | zıtlık
 der Gegenstand | 3 | nesne, eşya
 das Gegenteil | 3 | zıt anlam, tersi
-das Gehalt | 3 | maaş
+das Gehalt | 3 | maaş (aylık, sabit)
 das Geheimnis | 3 | sır
 der Gehsteig | 3 | kaldırım (A)
 das Geld | 1 | para
@@ -453,26 +453,26 @@ das Gemüse | 1 | sebze
 die Generation | 3 | kuşak
 das Gepäck | 1 | bagaj
 das Gerät | 2 | cihaz, alet
-das Gericht | 3 | yemek (tabak); mahkeme
-das Geschäft | 1 | dükkân; iş
+das Gericht | 3 | yemek (çeşidi); mahkeme
+das Geschäft | 1 | dükkân, mağaza; (ticari) iş
 das Geschenk | 1 | hediye
 die Geschichte | 2 | hikâye; tarih
 das Geschirr | 3 | bulaşık, tabak çanak
 das Geschlecht | 3 | cinsiyet
 der Geschmack | 3 | tat; zevk
-die Geschwindigkeit | 3 | hız
+die Geschwindigkeit | 3 | hız, sürat
 die Geschwindigkeitsbeschränkung | 3 | hız sınırı
 die Geschwister | 1 | kardeşler (çoğul)
 die Gesellschaft | 3 | toplum; şirket
 das Gesetz | 3 | kanun
 das Gesicht | 2 | yüz
-das Gespräch | 2 | konuşma, görüşme
+das Gespräch | 2 | (karşılıklı) konuşma, görüşme
 die Gesundheit | 2 | sağlık
 das Getränk | 1 | içecek
 die Gewalt | 3 | şiddet
 die Gewerkschaft | 3 | sendika
 das Gewicht | 3 | ağırlık
-der Gewinn | 3 | kazanç; ikramiye
+der Gewinn | 3 | kazanç, kâr; ikramiye
 das Gewissen | 3 | vicdan
 das Gewitter | 2 | fırtına (gök gürültülü)
 die Gewohnheit | 3 | alışkanlık
@@ -480,19 +480,19 @@ das Gewürz | 3 | baharat
 das Gift | 3 | zehir
 die Gitarre | 2 | gitar
 das Glas | 1 | bardak; cam
-das Gleis | 1 | peron hattı
+das Gleis | 1 | peron (numarası); tren rayı
 das Glück | 2 | şans; mutluluk
 der Glückwunsch | 1 | tebrik
 das Gold | 3 | altın
 der Gott | 3 | tanrı
 die Grafik | 3 | grafik
 das Gras | 3 | çimen
-die Gratulation | 3 | tebrik
+die Gratulation | 3 | tebrik (seyrek kullanılan)
 die Grenze | 2 | sınır
 der Grill | 3 | ızgara, mangal
 die Grippe | 3 | grip
 die Größe | 2 | beden; büyüklük
-der Grund | 2 | sebep
+der Grund | 2 | sebep, gerekçe
 das Grundstück | 3 | arsa
 die Gruppe | 1 | grup
 der Gruß | 1 | selam
@@ -503,10 +503,10 @@ der Hafen | 3 | liman
 das Hähnchen/Hühnchen | 2 | tavuk (yemek)
 die Halbpension | 3 | yarım pansiyon
 die Hälfte | 2 | yarı
-die Halle | 3 | salon
+die Halle | 3 | büyük salon, hol (spor, fuar, otel)
 das Hallenbad | 3 | kapalı yüzme havuzu
 der Hals | 2 | boyun; boğaz
-der Halt | 3 | durak; tutunma
+der Halt | 3 | durak, duruş (tren, otobüs); tutunma
 die Haltestelle | 1 | durak
 der Hammer | 3 | çekiç
 die Hand | 1 | el
@@ -518,7 +518,7 @@ die Hauptstadt | 2 | başkent
 der Hauptbahnhof | 1 | merkez istasyon
 das Haus | 1 | ev
 die Hausaufgabe | 1 | ödev
-die Hausfrau/der Hausmann | 2 | ev kadını / ev erkeği
+die Hausfrau/der Hausmann | 2 | ev kadını
 der Haushalt | 3 | ev işleri; bütçe
 der Hausmeister | 3 | kapıcı, apartman görevlisi
 die Haut | 3 | cilt, deri
@@ -530,30 +530,30 @@ die Heizung | 2 | kalorifer
 der Held | 3 | kahraman
 die Hilfe | 1 | yardım
 das Hemd | 2 | gömlek
-die Herausforderung | 3 | meydan okuma, zorluk
-der Herd | 2 | ocak
+die Herausforderung | 3 | zorlu görev, meydan okuma
+der Herd | 2 | ocak (mutfakta)
 die Herkunft | 3 | köken
 der Herr | 1 | bay, beyefendi
 der Hersteller | 3 | üretici
 das Herz | 2 | kalp
 der Himmel | 2 | gökyüzü
 der Hinweise | 3 | ipucu, uyarı, not
-die Hitze | 3 | sıcaklık (bunaltıcı)
+die Hitze | 3 | bunaltıcı sıcak
 das Hobby | 1 | hobi
 die Höhe | 3 | yükseklik
 die Hochzeit | 2 | düğün
 der Hof | 3 | avlu
 der Bauernhof | 3 | çiftlik
 die Hoffnung | 3 | umut
-das Holz | 3 | tahta, odun
+das Holz | 3 | ahşap, tahta, odun
 der Honig | 3 | bal
-der Hörer | 3 | dinleyici; (telefon) ahize
-der Zuhörer | 3 | dinleyici
+der Hörer | 3 | dinleyici (radyo); (telefon) ahize
+der Zuhörer | 3 | dinleyici (konuşma, konser)
 die Hose | 1 | pantolon
 das Hotel | 1 | otel
 der Hügel | 3 | tepe
 der Humor | 3 | mizah
-der Hunger | 1 | açlık (Hunger haben = acıkmak)
+der Hunger | 1 | açlık
 der Husten | 2 | öksürük
 der Hut | 2 | şapka
 die Hütte | 3 | kulübe
@@ -568,7 +568,7 @@ der Inhalt | 3 | içerik
 die Insel | 2 | ada
 das Inserat | 3 | ilan
 das Institut | 3 | enstitü
-das Instrument | 2 | enstrüman, alet
+das Instrument | 2 | müzik aleti, enstrüman; alet
 die Integration | 3 | uyum, entegrasyon
 die Intelligenz | 3 | zekâ
 der Intensivkurs | 3 | yoğun kurs
@@ -587,7 +587,7 @@ die Kabine | 3 | kabin
 der Kaffee | 1 | kahve
 der Kakao | 3 | kakao
 der Kalender | 2 | takvim
-die Kälte | 3 | soğuk
+die Kälte | 3 | soğuk, soğuk hava (isim)
 die Kamera | 2 | kamera
 der Kampf | 3 | mücadele, kavga
 der Kanal | 3 | kanal
@@ -602,16 +602,16 @@ die Chipkarte | 3 | çipli kart
 die Fahrkarte | 1 | bilet (ulaşım)
 die Kartoffel | 1 | patates
 der Käse | 1 | peynir
-die Kasse | 1 | kasa
+die Kasse | 1 | kasa (para ödenen yer)
 die Kassette | 3 | kaset
-der Kasten | 3 | kasa, kutu
+der Kasten | 3 | (içecek) kasası; kutu
 der Katalog | 3 | katalog
 die Katastrophe | 3 | felaket
 der Kauf | 3 | satın alma
-der Käufer | 3 | alıcı
+der Käufer | 3 | alıcı (satın alan kişi)
 der Keller | 2 | bodrum
-der Kellner | 1 | garson
-die Kenntnisse | 3 | bilgiler, beceriler (çoğul)
+der Kellner | 1 | garson (erkek)
+die Kenntnisse | 3 | (öğrenilmiş) bilgi, bilgiler (çoğul)
 das Kennzeichen | 3 | plaka; özellik
 die Kerze | 3 | mum
 die Kette | 3 | zincir; kolye
@@ -633,11 +633,11 @@ das Klima | 3 | iklim
 die Klimaanlage | 3 | klima
 die Klingel | 3 | zil
 die Klinik | 2 | klinik
-der Kloß | 3 | köfte biçimli hamur (patates vb.)
+der Kloß | 3 | haşlama hamur / patates topu
 die Kneipe | 3 | birahane
 das Knie | 2 | diz
 der Knochen | 3 | kemik
-der Knödel | 3 | knödel (patates / ekmek köftesi; Güney Almanya, Avusturya)
+der Knödel | 3 | haşlama hamur topu (Güney Almanya)
 der Knopf | 3 | düğme
 der Koch | 2 | aşçı (erkek)
 die Köchin | 2 | aşçı (kadın)
@@ -645,30 +645,30 @@ der Koffer | 1 | bavul
 der Kollege | 1 | iş arkadaşı (erkek)
 die Kommunikation | 3 | iletişim
 der Kompromiss | 3 | uzlaşma
-die Konferenz | 3 | konferans
+die Konferenz | 3 | konferans (toplantı)
 der Konflikt | 3 | çatışma
 der König | 3 | kral
 die Konkurrenz | 3 | rekabet; rakipler
 das Konsulat | 3 | konsolosluk
 der Konsum | 3 | tüketim
-der Kontakt | 2 | iletişim, temas
+der Kontakt | 2 | irtibat, temas, iletişim
 das Konto | 1 | hesap (banka)
 das Girokonto | 3 | vadesiz hesap
 die Kontrolle | 2 | kontrol
 das Konzert | 1 | konser
 der Kopf | 1 | baş, kafa
-die Kopie | 2 | fotokopi
+die Kopie | 2 | kopya, fotokopi
 der Kopierer | 3 | fotokopi makinesi
 der Körper | 2 | vücut
 die Kosten | 3 | masraflar (çoğul)
 das Kostüm | 3 | kostüm; etek ceket
 die Kraft | 3 | güç
 das Kraftfahrzeug | 3 | motorlu taşıt
-das Kraftwerk | 3 | santral
+das Kraftwerk | 3 | (elektrik) santrali
 der Kranke | 3 | hasta (erkek)
 die Kranke | 3 | hasta (kadın)
 das Krankenhaus | 1 | hastane
-die Krankenkasse | 2 | sağlık sigortası
+die Krankenkasse | 2 | sağlık sigortası (kurumu)
 der Krankenpfleger | 3 | hemşire (erkek)
 die Krankenschwester | 2 | hemşire (kadın)
 der Krankenwagen | 2 | ambulans
@@ -679,34 +679,34 @@ der Kreis | 3 | daire, çember; ilçe
 das Kreuz | 3 | haç, çarpı işareti
 die Kreuzung | 3 | kavşak
 der Krieg | 3 | savaş
-die Kriminalpolizei | 3 | adli polis, suç soruşturma polisi (Kripo)
+die Kriminalpolizei | 3 | adli polis, suç soruşturma polisi
 der Krimi | 3 | polisiye (film, roman)
 die Krise | 3 | kriz
 die Kritik | 3 | eleştiri
 die Küche | 1 | mutfak
-der Kuchen | 1 | kek, pasta
+der Kuchen | 1 | kek, (sade) pasta
 der Kugelschreiber | 1 | tükenmez kalem
 der Kuli | 1 | tükenmez kalem (günlük dil)
 der Kühlschrank | 1 | buzdolabı
 die Kultur | 3 | kültür
 der Kunde | 2 | müşteri (erkek)
-die Kündigung | 3 | fesih; işten çıkarma
+die Kündigung | 3 | fesih; istifa; işten çıkarma
 die Kunst | 3 | sanat
 der Künstler | 3 | sanatçı
-der Kunststoff | 3 | plastik
+der Kunststoff | 3 | plastik (sanayi malzemesi)
 der Kurs | 1 | kurs
 der Kursleiter | 2 | kurs öğretmeni (erkek)
-die Kursleiter | 2 | kurs öğretmeni
+die Kursleiter | 2 | kurs öğretmeni (kadın)
 die Kurve | 3 | viraj
 der Kuss | 2 | öpücük
-die Küste | 3 | kıyı
-der Laden | 2 | dükkân
+die Küste | 3 | deniz kıyısı, sahil
+der Laden | 2 | dükkân (günlük dil)
 die Lage | 3 | konum; durum
 das Lager | 3 | depo; kamp
 die Lampe | 1 | lamba
 das Land | 1 | ülke; kırsal
 die Landwirtschaft | 3 | tarım
-die Landschaft | 3 | manzara, doğa
+die Landschaft | 3 | (doğal) manzara, arazi
 die Landung | 3 | iniş (uçak)
 die Länge | 3 | uzunluk
 die Langeweile | 3 | can sıkıntısı
@@ -718,12 +718,12 @@ der Lautsprecher | 3 | hoparlör
 das Leben | 1 | hayat
 der Lebenslauf | 2 | özgeçmiş
 die Lebensmittel | 1 | gıda maddeleri (çoğul)
-das Leder | 3 | deri
+das Leder | 3 | deri (malzeme: çanta, ayakkabı)
 die Lehre | 3 | çıraklık eğitimi
 die Lehrstelle | 3 | çıraklık yeri
 der Lehrer | 1 | öğretmen (erkek)
 der Lehrling | 3 | çırak
-die Leistung | 3 | başarı, performans
+die Leistung | 3 | performans, (okul, iş) başarısı
 der Leiter | 3 | yönetici, şef
 die Leitung | 3 | yönetim; hat, boru
 die Leiter | 3 | merdiven (seyyar)
@@ -743,10 +743,10 @@ die Liste | 2 | liste
 die Literatur | 3 | edebiyat
 das Loch | 3 | delik
 der Löffel | 2 | kaşık
-der Lohn | 3 | ücret, maaş
-das Lokal | 2 | lokal, restoran
+der Lohn | 3 | (işçinin aldığı) ücret, maaş
+das Lokal | 2 | restoran, bar (yeme içme yeri)
 die Lösung | 2 | çözüm
-die Luft | 2 | hava
+die Luft | 2 | hava (soluduğumuz)
 die Lüge | 3 | yalan
 die Lust | 2 | istek, heves (Lust haben = canı istemek)
 das Mädchen | 1 | kız çocuk
@@ -760,7 +760,7 @@ der Mangel | 3 | eksiklik, kusur
 der Mann | 1 | adam; koca
 die Mannschaft | 3 | takım
 der Mantel | 2 | palto
-die Mappe | 3 | dosya, klasör
+die Mappe | 3 | (evrak) dosyası (ince, karton)
 das Märchen | 3 | masal
 die Margarine | 3 | margarin
 die Marke | 3 | marka; pul
@@ -800,11 +800,11 @@ das Mineralwasser | 2 | maden suyu
 der Mitarbeiter | 2 | çalışan, eleman
 das Mitglied | 3 | üye
 die Mitte | 2 | orta
-das Mittel | 3 | araç; ilaç
+das Mittel | 3 | ilaç, çare (bir şeye karşı); araç, yöntem
 das Möbel | 2 | mobilya
 die Mobilbox | 3 | sesli mesaj kutusu
 die Mobilität | 3 | hareketlilik
-das Mobiltelefon | 3 | cep telefonu
+das Mobiltelefon | 3 | cep telefonu (resmî)
 die Mode | 3 | moda
 das Modell | 3 | model
 die Möglichkeit | 3 | imkân
@@ -813,9 +813,9 @@ der Mond | 3 | ay (gök cismi)
 der Monitor | 3 | monitör
 der Motor | 3 | motor
 das Motorrad | 2 | motosiklet
-die Mühe | 3 | zahmet
+die Mühe | 3 | zahmet, çaba, emek
 der Müll | 2 | çöp
-die Müllabfuhr | 3 | çöp toplama
+die Müllabfuhr | 3 | çöp toplama (servisi)
 die Mülltonne | 3 | çöp bidonu
 der Mund | 2 | ağız
 die Münze | 3 | madeni para
@@ -829,12 +829,12 @@ der Mut | 3 | cesaret
 die Mutter | 1 | anne
 der Nachbar | 1 | komşu (erkek)
 die Nachbarin | 1 | komşu (kadın)
-die Nachfrage | 3 | talep
+die Nachfrage | 3 | talep (bir ürüne, piyasada)
 die Nachhilfe | 3 | özel ders (takviye)
 die Nachricht | 2 | haber; mesaj
 die Nachspeise | 3 | tatlı (yemek sonrası)
 der Nachteil | 3 | dezavantaj
-der Nachwuchs | 3 | yeni nesil; çocuk
+der Nachwuchs | 3 | yeni nesil; yavru, bebek
 die Nadel | 3 | iğne
 der Nagel | 3 | çivi; tırnak
 die Nähe | 2 | yakınlık, civar
@@ -849,7 +849,7 @@ der Neffe | 3 | yeğen (erkek)
 der Nerv | 3 | sinir
 das Netz | 3 | ağ, file
 das Netzwerk | 3 | ağ (network)
-die Neuigkeit | 3 | yenilik, haber
+die Neuigkeit | 3 | yeni haber, yeni gelişme
 die Nichte | 3 | yeğen (kadın)
 der Nichtraucher | 3 | sigara içmeyen
 die Notaufnahme | 3 | acil servis
@@ -857,11 +857,11 @@ der Notausgang | 3 | acil çıkış
 der Notfall | 3 | acil durum
 der Notruf | 3 | acil çağrı
 die Note | 2 | not (okul)
-die Notiz | 3 | not
+die Notiz | 3 | not (kısa yazı)
 die Nudel | 2 | makarna
 die Nummer | 1 | numara
-der Ober | 3 | garson (resmî)
-das Obst | 1 | meyve
+der Ober | 3 | garson (eskimiş söz)
+das Obst | 1 | meyve (genel, topluca)
 die Öffentlichkeit | 3 | kamuoyu
 das Ohr | 2 | kulak
 das Öl | 2 | yağ (sıvı)
@@ -877,7 +877,7 @@ der Ordner | 3 | klasör
 die Ordnung | 3 | düzen
 die Organisation | 3 | organizasyon, kuruluş
 das Original | 3 | orijinal
-der Ort | 2 | yer; kasaba
+der Ort | 2 | yer (coğrafi); kasaba
 der Vorort | 3 | banliyö
 der Wohnort | 2 | ikamet yeri
 der Ozean | 3 | okyanus
@@ -887,23 +887,23 @@ die Panne | 3 | arıza (araç)
 das Papier | 1 | kâğıt
 das Parfüm | 3 | parfüm
 der Park | 1 | park
-der Partner | 2 | partner, eş
+der Partner | 2 | partner, eş; (iş) ortağı
 die Party | 1 | parti
 der Pass | 1 | pasaport
 der Passagier | 3 | yolcu
-der Patient | 2 | hasta
+der Patient | 2 | hasta (doktorun, hastanenin)
 die Pause | 1 | mola, teneffüs
 das Pech | 3 | şanssızlık
-die Pension | 3 | pansiyon; emeklilik (A)
+die Pension | 3 | pansiyon; emeklilik (Avusturya)
 die Person | 1 | kişi
 die Personalien | 3 | kimlik bilgileri (çoğul)
 das Personal | 3 | personel
-der Pfeffer | 3 | biber (karabiber)
+der Pfeffer | 3 | karabiber
 die Pflanze | 2 | bitki
 das Pflaster | 3 | yara bandı
 die Pflaume | 3 | erik
 der Pfleger | 3 | bakıcı, hemşire (erkek)
-die Pflicht | 3 | görev, yükümlülük
+die Pflicht | 3 | yükümlülük, zorunlu görev
 die Phantasie/Fantasie | 3 | hayal gücü
 das Picknick | 3 | piknik
 die Pille | 3 | hap
@@ -913,7 +913,7 @@ das Plakat | 3 | afiş
 der Plan | 2 | plan
 die Planung | 3 | planlama
 das Plastik | 3 | plastik
-der Platz | 1 | yer; meydan
+der Platz | 1 | (boş) yer; meydan
 die Politik | 3 | siyaset
 der Politiker | 3 | politikacı
 die Polizei | 1 | polis (teşkilat)
@@ -938,11 +938,11 @@ der Profi | 3 | profesyonel
 der Profisportler | 3 | profesyonel sporcu
 das Programm | 2 | program
 das Projekt | 3 | proje
-der Prospekt | 3 | broşür
+der Prospekt | 3 | broşür (tanıtım, reklam)
 der Protest | 3 | protesto
 der Prozess | 3 | süreç; dava
 die Prüfung | 1 | sınav
-das Publikum | 3 | seyirci
+das Publikum | 3 | seyirci topluluğu, dinleyiciler
 der Pullover | 1 | kazak
 der Punkt | 2 | nokta; puan
 die Puppe | 3 | oyuncak bebek
@@ -950,7 +950,7 @@ die Qualifikation | 3 | nitelik, yeterlilik
 die Qualität | 3 | kalite
 die Quittung | 3 | makbuz, fiş
 das Quiz | 3 | bilgi yarışması
-der Rabatt | 3 | indirim
+der Rabatt | 3 | indirim (mağazada, üründe)
 das Rad | 2 | bisiklet (kısa)
 das Rad | 3 | tekerlek
 der Radfahrer | 3 | bisikletli
@@ -961,14 +961,14 @@ der Rat | 3 | tavsiye, öğüt / kurul, meclis
 das Rätsel | 3 | bilmece
 das Rathaus | 2 | belediye binası
 der Raucher | 3 | sigara içen
-der Raum | 2 | oda, alan
+der Raum | 2 | oda, kapalı mekân
 die Reaktion | 3 | tepki
 die Realität | 3 | gerçeklik
-die Recherche | 3 | araştırma
-der Rechner | 3 | bilgisayar; hesap makinesi
+die Recherche | 3 | araştırma (bilgi / kaynak toplama)
+der Rechner | 3 | bilgisayar (günlük dil); hesap makinesi
 die Rechnung | 1 | fatura, hesap
 das Recht | 3 | hak; hukuk
-die Rede | 3 | konuşma, söylev
+die Rede | 3 | konuşma (topluluk önünde), söylev
 das Referat | 3 | sunum ödevi
 die Reform | 3 | reform
 das Regal | 2 | raf
@@ -982,17 +982,17 @@ die Reinigung | 3 | temizleme; kuru temizleme
 der Reis | 1 | pirinç
 die Reise | 1 | seyahat, yolculuk
 das Reisebüro | 1 | seyahat acentesi
-die Reklame | 3 | reklam
+die Reklame | 3 | reklam (günlük dil)
 der Rekord | 3 | rekor
 die Religion | 3 | din
 die Rente | 3 | emeklilik; emekli maaşı
 der Rentner | 3 | emekli
 die Reparatur | 3 | tamir
-die Reportage | 3 | röportaj, haber programı
+die Reportage | 3 | haber programı (yerinde çekilmiş)
 der Reporter | 3 | muhabir
 die Reservierung | 3 | rezervasyon
 der Respekt | 3 | saygı
-der Rest | 3 | kalan, artık
+der Rest | 3 | geri kalan, artan kısım
 das Restaurant | 1 | restoran
 das Rezept | 2 | reçete; tarif
 die Rezeption/Reception | 2 | resepsiyon
@@ -1008,19 +1008,19 @@ die Rose | 3 | gül
 der Rucksack | 2 | sırt çantası
 die Rückkehr | 3 | dönüş
 der Rücken | 2 | sırt
-die Rücksicht | 3 | saygı, düşünceli davranma
-die Rufnummer | 3 | telefon numarası
+die Rücksicht | 3 | (başkalarına karşı) düşünceli olma
+die Rufnummer | 3 | telefon numarası (resmî)
 die Ruhe | 2 | sessizlik, huzur
 die Runde | 3 | tur
-die Rundfahrt | 3 | (şehir) turu
-der Saal | 3 | salon
+die Rundfahrt | 3 | gezi turu (otobüs, tekne ile)
+der Saal | 3 | salon (tören, konser, toplantı)
 die Sache | 2 | şey; mesele
 der Sack | 3 | çuval
 der Saft | 1 | meyve suyu
 die Saison | 3 | sezon
 der Salat | 1 | salata
 die Salbe | 3 | merhem
-der Salon | 3 | salon
+der Salon | 3 | salon (kuaför, güzellik)
 das Salz | 1 | tuz
 der Sand | 3 | kum
 der Sänger | 3 | şarkıcı
@@ -1030,7 +1030,7 @@ der Schaden | 3 | hasar, zarar
 der Schalter | 2 | gişe; şalter
 der Schatten | 3 | gölge
 das Schaufenster | 3 | vitrin
-der Schauspieler | 3 | oyuncu (erkek)
+der Schauspieler | 3 | oyuncu (film, tiyatro, erkek)
 die Scheibe | 3 | dilim; cam
 die Scheidung | 3 | boşanma
 der Schein | 3 | kâğıt para; belge
@@ -1052,7 +1052,7 @@ der Schnee | 1 | kar
 das Schnitzel | 2 | şinitzel
 der Schnupfen | 3 | nezle
 die Schokolade | 1 | çikolata
-der Schreck | 3 | korku, dehşet
+der Schreck | 3 | ani korku, irkilme
 das Schreiben | 3 | yazı, mektup (resmî)
 die Schrift | 3 | yazı, el yazısı
 der Schriftsteller | 3 | yazar
@@ -1070,7 +1070,7 @@ die Schwester | 1 | kız kardeş
 die Schwierigkeit | 3 | zorluk
 das Schwimmbad | 1 | yüzme havuzu
 der See | 1 | göl
-die See | 3 | deniz
+die See | 3 | deniz (örn. Kuzey Denizi)
 die Nord-/Ostsee | 3 | Kuzey / Baltık Denizi
 die Sehenswürdigkeit | 2 | görülecek yer
 die Seife | 2 | sabun
@@ -1079,17 +1079,17 @@ der Sekretär | 3 | sekreter (erkek)
 das Semester | 3 | dönem (üniversite)
 das Seminar | 3 | seminer
 der Sender | 3 | kanal, istasyon (TV/radyo)
-die Sendung | 3 | yayın, program
+die Sendung | 3 | yayın, program (TV, radyo); gönderi
 die Senioren | 3 | yaşlılar (çoğul)
 die Serie | 3 | dizi
 der Service | 3 | hizmet, servis
 der Serviceangestellte | 3 | garson (CH)
 die Sicherheit | 3 | güvenlik
-der Sieg | 3 | zafer
+der Sieg | 3 | zafer, galibiyet
 der Sieger | 3 | kazanan
 der Sinn | 3 | anlam; duyu
 die Situation | 3 | durum
-der Sitz | 3 | koltuk; merkez
+der Sitz | 3 | oturacak yer, koltuk; merkez (şirket)
 der Ski/Schi | 2 | kayak
 die Socke | 2 | çorap
 das Sofa | 2 | kanepe
@@ -1098,7 +1098,7 @@ das Sonderangebot | 2 | özel indirim
 die Sonne | 1 | güneş
 die Sorge | 3 | endişe, kaygı (korku değil)
 die Soße/Sauce | 3 | sos
-das Souvenir | 3 | hatıra eşya
+das Souvenir | 3 | hediyelik eşya, hatıra (geziden)
 der Sozialarbeiter | 3 | sosyal hizmet uzmanı
 der Spaß | 1 | eğlence (Spaß machen = eğlenceli olmak)
 der Spaziergang | 2 | yürüyüş, gezinti
@@ -1107,7 +1107,7 @@ der Speisewagen | 3 | yemekli vagon
 der Spezialist | 3 | uzman
 der Spiegel | 3 | ayna
 das Spiel | 1 | oyun; maç
-der Spieler | 3 | oyuncu
+der Spieler | 3 | oyuncu (spor, oyun)
 der Spielplatz | 2 | oyun parkı
 das Spielzeug | 3 | oyuncak
 der Sport | 1 | spor
@@ -1119,21 +1119,21 @@ die Muttersprache | 2 | ana dil
 die Zweitsprache | 3 | ikinci dil
 die Sprechstunde | 3 | görüşme saati, muayene saati
 die Spritze | 3 | iğne, enjeksiyon
-die Spur | 3 | iz
+die Spur | 3 | iz; şerit (yol)
 das Stadion | 3 | stadyum
 die Stadt | 1 | şehir
 der Stadtplan | 1 | şehir haritası
 der Standpunkt | 3 | bakış açısı
 der Star | 3 | yıldız (ünlü)
 der Start | 3 | başlangıç; kalkış
-die Station | 3 | istasyon; (hastanede) servis
+die Station | 3 | durak, istasyon; (hastanede) servis
 die Statistik | 3 | istatistik
 der Stau | 2 | trafik sıkışıklığı
 der Staub | 3 | toz
 die Steckdose | 3 | priz
-der Stecker | 3 | fiş
+der Stecker | 3 | fiş (elektrik)
 der Stein | 3 | taş
-die Stelle | 2 | yer; iş, pozisyon
+die Stelle | 2 | (belli) yer, nokta; iş, pozisyon
 der Stempel | 3 | mühür, kaşe
 der Stern | 3 | yıldız
 die Steuer | 3 | vergi
@@ -1143,16 +1143,16 @@ der Stift | 2 | kalem
 der Stil | 3 | tarz, üslup
 der Stiefel | 3 | çizme
 die Stimme | 3 | ses; oy
-die Stimmung | 3 | hava, atmosfer; ruh hâli
+die Stimmung | 3 | ortam, atmosfer; ruh hâli
 das Stockwerk | 2 | kat
 der Stoff | 3 | kumaş; madde; konu
-die Störung | 3 | arıza; rahatsızlık
+die Störung | 3 | rahatsız etme; arıza
 die Strafe | 3 | ceza
 der Strafzettel | 3 | trafik cezası kâğıdı
 der Strand | 2 | plaj
 die Straße | 1 | cadde, sokak
 die Straßenbahn | 2 | tramvay
-die Strecke | 3 | güzergâh, mesafe
+die Strecke | 3 | (gidilen) yol, mesafe; güzergâh
 das Streichholz | 3 | kibrit
 der Streik | 3 | grev
 der Streit | 3 | kavga, tartışma
@@ -1160,10 +1160,10 @@ der Stress | 2 | stres
 der Strom | 2 | elektrik; akıntı
 der Strumpf | 3 | çorap (uzun)
 das Stück/-stück | 2 | parça, tane; (tiyatro) oyun
-die Studie | 3 | araştırma, çalışma
+die Studie | 3 | araştırma, (bilimsel) çalışma
 der Student | 1 | üniversite öğrencisi (erkek)
-der Studierende | 3 | üniversite öğrencisi (erkek)
-die Studierende | 3 | üniversite öğrencisi (kadın)
+der Studierende | 3 | üniversite öğrencisi (erkek, resmî)
+die Studierende | 3 | üniversite öğrencisi (kadın, resmî)
 das Studium | 2 | üniversite eğitimi
 das Studio | 3 | stüdyo
 die Stufe | 3 | basamak; seviye
@@ -1193,7 +1193,7 @@ das Taschentuch | 3 | mendil
 die Tasse | 1 | fincan
 die Tastatur | 3 | klavye
 die Taste | 3 | tuş
-die Tat | 3 | eylem, suç
+die Tat | 3 | yapılan iş, eylem; suç
 der Täter | 3 | fail
 die Tätigkeit | 3 | faaliyet, iş
 die Tatsache | 3 | gerçek, olgu
@@ -1202,7 +1202,7 @@ die Technologie | 3 | teknoloji
 der Tee | 1 | çay
 das Teil | 3 | parça (yedek parça)
 der Teil | 2 | kısım, bölüm
-die Teilzeit | 3 | yarı zamanlı
+die Teilzeit | 3 | yarı zamanlı çalışma
 die Teilnahme | 3 | katılım
 der Teilnehmer | 3 | katılımcı
 das Telefon | 1 | telefon
@@ -1223,10 +1223,10 @@ die Therapie | 3 | terapi
 das Ticket | 1 | bilet
 das Tier | 1 | hayvan
 das Haustier | 2 | evcil hayvan
-der Tierpark | 3 | hayvanat bahçesi
+der Tierpark | 3 | hayvanat bahçesi (geniş, yeşil alanlı)
 der Tipp | 2 | ipucu, tavsiye
 der Tisch | 1 | masa
-der Titel | 3 | başlık; unvan
+der Titel | 3 | (film, kitap) adı, başlık; unvan
 die Tochter | 1 | kız evlat
 der Tod | 3 | ölüm
 die Toilette | 1 | tuvalet
@@ -1251,7 +1251,7 @@ das Treppenhaus | 3 | merdiven boşluğu
 das Trinkgeld | 2 | bahşiş
 die Tropfen | 3 | damla (ilaç, çoğul)
 das Trottoir | 3 | kaldırım (CH)
-das Tuch | 3 | bez, örtü
+das Tuch | 3 | bez, örtü; şal
 die Tür | 1 | kapı
 der Turm | 3 | kule
 die Tüte | 2 | poşet
@@ -1267,9 +1267,9 @@ die Überstunde | 3 | fazla mesai
 die Überweisung | 3 | havale; sevk (doktor)
 die Überzeugung | 3 | inanç, kanaat
 das Ufer | 3 | kıyı (nehir, göl)
-die Uhr | 1 | saat
+die Uhr | 1 | saat (alet, saat kaç)
 die Umfrage | 3 | anket
-die Umgebung | 3 | çevre
+die Umgebung | 3 | çevre (bir yerin etrafı)
 die Umleitung | 3 | yol değişikliği (trafik)
 der Umtausch | 3 | değiştirme (ürün)
 die Umwelt | 2 | çevre (doğa)
@@ -1277,7 +1277,7 @@ der Umweltschutz | 3 | çevre koruma
 die Umweltverschmutzung | 3 | çevre kirliliği
 der Umzug | 2 | taşınma
 der Unfall | 2 | kaza
-das Unglück | 3 | talihsizlik; kaza
+das Unglück | 3 | felaket, (büyük) kaza; talihsizlik
 die Uniform | 3 | üniforma
 die Universität | 2 | üniversite
 die Unterhaltung | 3 | sohbet; eğlence
@@ -1289,20 +1289,20 @@ der Unterschied | 2 | fark
 die Unterschrift | 2 | imza
 die Unterstützung | 3 | destek
 die Untersuchung | 3 | muayene; inceleme
-die Urkunde | 3 | resmî belge
+die Urkunde | 3 | resmî belge; başarı belgesi
 der Urlaub | 1 | tatil (izin)
 die Ursache | 3 | sebep
-das Urteil | 3 | hüküm, karar
+das Urteil | 3 | hüküm, (mahkeme) kararı; yargı
 die Vase | 3 | vazo
 der Vater | 1 | baba
-die Verabredung | 3 | buluşma, randevu
+die Verabredung | 3 | buluşma, randevu (arkadaşla)
 der Abschied | 3 | veda
-die Veranstaltung | 3 | etkinlik
+die Veranstaltung | 3 | etkinlik (konser, toplantı gibi)
 die Verantwortung | 3 | sorumluluk
 das Verbot | 3 | yasak
 die Verbindung | 3 | bağlantı
-der Verbrecher | 3 | suçlu
-der Verdacht | 3 | şüphe
+der Verbrecher | 3 | suçlu (suç işleyen kişi)
+der Verdacht | 3 | şüphe (suçlu sanma)
 der Verein | 2 | dernek, kulüp
 die Vergangenheit | 3 | geçmiş
 der Vergleich | 3 | karşılaştırma
@@ -1317,9 +1317,9 @@ die Verletzung | 3 | yaralanma
 der Verlierer | 3 | kaybeden
 der Verlust | 3 | kayıp
 der Vermieter | 2 | ev sahibi (kiraya veren)
-die Vermietung | 3 | kiralama
+die Vermietung | 3 | kiraya verme
 die Vermittlung | 3 | aracılık
-die Versammlung | 3 | toplantı
+die Versammlung | 3 | toplantı (kalabalık, resmî)
 die Versichertenkarte | 3 | sigorta kartı
 die Versicherung | 2 | sigorta
 die Verspätung | 2 | gecikme
@@ -1327,8 +1327,8 @@ das Verständnis | 3 | anlayış
 der Versuch | 3 | deneme
 der Vertrag | 2 | sözleşme
 das Vertrauen | 3 | güven
-der Vertreter | 3 | temsilci
-die Vertretung | 3 | vekil, vekâlet
+der Vertreter | 3 | temsilci; (birinin) yerine bakan kişi
+die Vertretung | 3 | vekâlet, (birinin) yerine bakma
 die Verwaltung | 3 | idare, yönetim
 der Verwandte | 2 | akraba (erkek)
 die Verwandte | 2 | akraba (kadın)
@@ -1338,40 +1338,40 @@ der Virus | 3 | virüs
 die Visitenkarte | 3 | kartvizit
 das Visum | 3 | vize
 das Vitamin | 3 | vitamin
-die Vollzeit | 3 | tam zamanlı
+die Vollzeit | 3 | tam zamanlı çalışma
 die Voraussetzung | 3 | ön koşul
 die Vorbereitung | 3 | hazırlık
 die Vorfahrt | 3 | geçiş önceliği
 der Vorort | 3 | banliyö
 der Vorschlag | 3 | öneri
 die Vorschrift | 3 | yönetmelik, kural
-die Vorsicht | 2 | dikkat
+die Vorsicht | 2 | dikkat, tedbir (tehlikeye karşı)
 die Vorstellung | 3 | gösteri; tanıtım; hayal
 das Vorstellungsgespräch | 3 | iş görüşmesi
 der Vorteil | 3 | avantaj
-der Vortrag | 3 | konferans, sunum
+der Vortrag | 3 | sunum, konuşma (bir konuda)
 die Vorwahl | 3 | alan kodu (telefon)
 der Vorwurf | 3 | suçlama, sitem
 der Wagen | 2 | araba; vagon
 die Wahl | 3 | seçim
-die Wahrheit | 3 | gerçek
+die Wahrheit | 3 | gerçek, hakikat (yalanın zıddı)
 der Wald | 2 | orman
-die Wand | 2 | duvar
+die Wand | 2 | duvar (iç, oda)
 die Wanderung | 3 | doğa yürüyüşü
 die Ware | 3 | mal, ürün
-die Wärme | 3 | sıcaklık
+die Wärme | 3 | sıcaklık, ısı (soğuğun zıddı)
 die Wäsche | 2 | çamaşır
 das Waschmittel | 3 | deterjan
 das Wasser | 1 | su
 der Wecker | 2 | çalar saat
 der Weg | 1 | yol
 der Wein | 1 | şarap
-die Weiterbildung | 3 | mesleki gelişim
+die Weiterbildung | 3 | (mesleki) ek eğitim, gelişim kursu
 die Welt | 2 | dünya
 die Werbung | 3 | reklam
 das Werk | 3 | eser; (büyük) fabrika, tesis
 die Werkstatt | 3 | atölye, tamirhane
-das Werkzeug | 3 | alet
+das Werkzeug | 3 | alet, takım (tamir için)
 der Wert | 3 | değer
 der Wettbewerb | 3 | yarışma
 das Wetter | 1 | hava (durumu)
@@ -1380,11 +1380,11 @@ die Wettervorhersage | 3 | hava tahmini
 die Wiederholung | 3 | tekrar
 die Wiese | 2 | çayır
 der Wind | 2 | rüzgâr
-die Wirkung | 3 | etki
+die Wirkung | 3 | etki (ilaç, önlem)
 die Wirklichkeit | 3 | gerçeklik
 der Wirt | 3 | lokanta sahibi
 die Wirtschaft | 3 | ekonomi
-das Wissen | 3 | bilgi
+das Wissen | 3 | bilgi (insanın bildikleri)
 die Wissenschaft | 3 | bilim
 der Wissenschaftler | 3 | bilim insanı
 der Witz | 3 | fıkra, espri
@@ -1402,17 +1402,17 @@ das Wunder | 3 | mucize
 der Wunsch | 2 | dilek, istek
 die Wurst | 1 | sucuk, sosis
 die Zahl | 1 | sayı
-die Anzahl | 3 | sayı, miktar
+die Anzahl | 3 | sayı (kaç tane), adet
 die Zahlung | 3 | ödeme
 der Zahn | 2 | diş
 die Zahncreme/-pasta | 3 | diş macunu
-die Zange | 3 | pense
+die Zange | 3 | pense, kerpeten
 das Zeichen | 3 | işaret
 das Verkehrszeichen | 3 | trafik işareti
 die Zeichnung | 3 | çizim
 die Zeile | 3 | satır
 die Zeit | 1 | zaman
-der Zeitpunkt | 3 | an, zaman noktası
+der Zeitpunkt | 3 | (belirli) an, zaman
 die Zeitschrift | 2 | dergi
 die Zeitung | 1 | gazete
 das Zelt | 3 | çadır
@@ -1429,21 +1429,21 @@ die Zinsen | 3 | faiz (çoğul)
 der Zirkus | 3 | sirk
 die Zitrone | 2 | limon
 der Zoll | 3 | gümrük
-die Zone | 3 | bölge
+die Zone | 3 | bölge (yaya bölgesi gibi)
 der Zoo | 2 | hayvanat bahçesi
 der Zucker | 1 | şeker
 der Zufall | 3 | tesadüf
 der Zugang | 3 | erişim, giriş
 der Zug | 1 | tren
 das Zuhause | 3 | ev, yuva
-der Zuhörer | 3 | dinleyici
+der Zuhörer | 3 | dinleyici (konuşma, konser)
 die Zukunft | 2 | gelecek
 die Zusammenarbeit | 3 | işbirliği
-der Zusammenhang | 3 | bağlam
-der Zuschauer | 3 | seyirci
+der Zusammenhang | 3 | bağlam; bağlantı, ilişki
+der Zuschauer | 3 | seyirci (kişi), izleyici
 der Zuschlag | 3 | ek ücret
 der Zustand | 3 | hâl, durum (bir şeyin)
-die Zustimmung | 3 | onay
+die Zustimmung | 3 | onay, rıza (izin verme)
 die Zutaten | 3 | malzemeler (yemek, çoğul)
 der Zweck | 3 | amaç
 der Zweifel | 3 | şüphe

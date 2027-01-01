@@ -694,7 +694,7 @@ n0692 | der Künstler | 2918
 n0693 | der Kunststoff | 37292
 n0694 | der Kurs | 1886
 n0695 | der Kursleiter | -
-n0696 | die Kursleiter | -
+n0696 | die Kursleiterin | -
 n0697 | die Kurve | 7438
 n0698 | der Kuss | 1820
 n0699 | die Küste | 4071

@@ -1,0 +1,11 @@
+# vo6 — o6.jsonl doğrulaması
+- Denetlenen: 398 öğe (61 Türkçe anlam değişikliği dahil). 74 düzeltme satırı, 7 Türkçe düzeltme, 76 kelime güçlüden zayıfa. Kalan öğeler kusursuz; Türkçe önerilerin hiçbiri tümden red değil.
+- Kusur türü 1 (en sık): iki anlamlı kelimede yalnız İKİNCİ anlamın karşılığı güçlü yazılmış: sauer–wütend, rund–ungefähr, letzte–vorige, komisch–lustig, umsonst–vergeblich, selbst–sogar, selbstständig–unabhängig.
+- Kusur türü 2: aynı Türkçe karşılık, farklı kullanım: gleich–sofort, glücklich–froh, schlecht–schlimm, schmal–eng, immer–ständig, wenigstens / zumindest–mindestens, sonst–andernfalls, seitdem–seit, zusätzlich–außerdem.
+- Çıkarılan: fast–kaum (zıt yön), jemals–nie (olumsuz), gegenüber–vor, schnell–sofort (başka anlam).
+- Eklenen (kesin karşılık): nahezu, hin und wieder ve stets güçlüye; seither, rasch, "einen Vertrag abschließen".
+- Ölçü: aranan kelimenin BİRİNCİ Türkçe anlamını taşıyan eş anlamlı güçlü bırakıldı (leicht–einfach, schwer–schwierig, natürlich–klar), yalnız ikincil anlamdaki zayıfa indirildi.
+- YÖN önemli: listeler aranan → yazılan yönünde. ungefähr → rund güçlü, rund → ungefähr zayıf; ständig → immer güçlü, immer → ständig zayıf; wütend → sauer güçlü, sauer → wütend zayıf; kostenlos → umsonst ve vergeblich → umsonst güçlü. Simetrik gruba çevrilirse bu ayrım kaybolur.
+- Mevcut daten/anlamdas.js grupları ile çelişen yerler: zumindest / mindestens / wenigstens, rund / etwa / ungefähr, wohl / gut, komplett / total / vollständig / völlig (bugün güçlü grup). Hangisinin geçerli olacağına birleştirirken karar verilmeli.
+- Yazım / yan biçimler (gerne, nahe, vorn, selbständig, so dass, mit Hilfe, schwindlig) doğrudan doğru sayılmalı; o6'nın notuna katılıyorum.
+- "überhaupt" anlamındaki "(überhaupt nicht)" sızıntı değil: app.js parantezde cevap geçiyorsa gizliyor.

@@ -15,7 +15,7 @@ n | die Ehrlichkeit | (Sg.) | dürüstlük | In einer Freundschaft ist Ehrlichke
 n | die Gerechtigkeit | (Sg.) | adalet | Viele junge Leute demonstrieren für mehr Gerechtigkeit in der Welt. | Gerechtigkeit | Birçok genç dünyada daha fazla adalet için gösteri yapıyor.
 n | die Gleichberechtigung | (Sg.) | eşit haklılık (kadın–erkek eşitliği) | Die Gleichberechtigung von Frauen und Männern steht im Grundgesetz. | Gleichberechtigung | Kadın ve erkeğin eşit hakları Anayasa'da yazılıdır.
 n | die Hilfsbereitschaft | (Sg.) | yardımseverlik | An meiner Nachbarin schätze ich besonders ihre große Hilfsbereitschaft. | Hilfsbereitschaft | Komşumda en çok büyük yardımseverliğini takdir ediyorum.
-n | die Zivilcourage | (Sg.) | sivil cesaret (haksızlığa karşı çıkma cesareti) | Sie hat Zivilcourage gezeigt und dem Mann in der Straßenbahn geholfen. | Zivilcourage | Cesaret gösterip tramvaydaki adama yardım etti.
+n | die Zivilcourage | (Sg.) | medeni cesaret (haksızlığa karşı çıkma cesareti) | Sie hat Zivilcourage gezeigt und dem Mann in der Straßenbahn geholfen. | Zivilcourage | Cesaret gösterip tramvaydaki adama yardım etti.
 n | die Solidarität | (Sg.) | dayanışma | Nach dem Hochwasser war die Solidarität unter den Nachbarn sehr groß. | Solidarität | Selden sonra komşular arasındaki dayanışma çok büyüktü.
 n | die Würde | (Sg.) | onur, (insan) haysiyeti | Artikel 1 des Grundgesetzes beginnt mit dem Satz: „Die Würde des Menschen ist unantastbar.“ | Würde | Anayasa'nın 1. maddesi şu cümleyle başlar: "İnsan onuru dokunulmazdır."
 n | der Wert | die Werte | değer | Welche Werte sind dir in deinem Leben am wichtigsten? | Werte | Hayatında hangi değerler senin için en önemli?

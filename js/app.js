@@ -57,7 +57,10 @@
     v: () => vById[id].anz, w: () => wById[id].de, p: () => pById[id].titel,
     n: () => (byId[id].plOnly ? 'die ' : byId[id].art + ' ') + byId[id].lemma,
   })[kind(id)]();
-  const kurzTr = t => String(t).split(';')[0].trim();
+  // ilk anlam: ';' ayırır, parantez içindeki ';' ayırmaz (1.1.2027: "saat (alet; …)" yarım kalıyordu)
+  const kurzTr = t => String(t).replace(/\([^)]*\)/g, m => m.replace(/;/g, '\u0001')).split(';')[0].replace(/\u0001/g, ';').trim();
+  // Türkçe klavye (1.1.2027, "Zİel"): İ → I, ı → i; Almancada bu harfler yok
+  const trKlavye = s => String(s == null ? '' : s).replace(/İ/g, 'I').replace(/ı/g, 'i').replace(/\u0307/g, '');
   // Türkçe → Almanca soruda: Türkçe anlamın parantezi cevabı içeriyorsa gizle ("-den itibaren (ab Montag)" → "-den itibaren (…)")
   function maskTr(tr, de) {
     const stems = String(de).replace(/^(der|die|das|sich)\s+/i, '').split(/[\s…/]+/).filter(w => w.length >= 2 && !/^(sich|der|die|das|sein|A|D)$/i.test(w))
@@ -1544,7 +1547,17 @@
   // bulunamazsa küçük hata 'eş anlamlı' (not 2). anlamdasBul → eşleşen kelime (gösterim için) | null
   let _anl = null, _anlZ = null;
   const anK = x => String(x || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  // 1.1.2027 (22 denetçi + 17 doğrulayıcı): öğe başına, YÖNLÜ liste daten/anlamdas_oge.js → window.ANLAMDAS_OGE = { id: { g: [güçlü], z: [zayıf] } }
+  // (çok anlamlı kelimeler grupları birbirine bağlamasın: ausmachen hem ausschalten hem vereinbaren). Öğenin zayıf dediği kelime grup
+  // güçlü dese de zayıftır; grup listeleri (ANLAMDAS / ANLAMDAS_ZAYIF) eklenir.
   function anlamdasOf(id, zayif) {
+    const temel = anlamdasGrup(id, zayif), o = (window.ANLAMDAS_OGE || {})[id];
+    if (!o) return temel;
+    const var_ = (l, x) => (l || []).some(y => anK(y) === anK(x)), out = [];
+    (zayif ? (o.z || []).concat(temel.filter(x => !var_(o.g, x))) : (o.g || []).concat(temel.filter(x => !var_(o.z, x)))).forEach(x => { if (x && !var_(out, x)) out.push(x); });
+    return out;
+  }
+  function anlamdasGrup(id, zayif) {
     if (zayif) {
       if (!_anlZ) { _anlZ = new Map(); (window.ANLAMDAS_ZAYIF || []).forEach(g => (g || []).forEach(w => { const k = anK(w), m = _anlZ.get(k) || _anlZ.set(k, []).get(k); g.forEach(x => { if (anK(x) !== k && !m.includes(x)) m.push(x); }); })); }
       let l0 = ''; try { l0 = String(lemmaOf(id) || ''); } catch (e) { return []; }
@@ -1585,6 +1598,8 @@
     if (x || !ANL_BICIM.has(q.bicimSor || q.bicim) || !gueltig(q.id + ':x')) return x;
     try { x = anlamdasBul(q.id, input); } catch (e) { x = null; }
     if (!x && /^bos/.test(q.bicimSor || q.bicim || '') && esAnlamli(input, q.id)) x = String(input).trim();
+    // 1.1.2027: boşluğa cümlenin kabul edilen alternatifindeki BAŞKA kelime yazıldı (Der Kurs _____ nächste Woche: beginnt ← startet)
+    if (!x && q.bosBaska) { try { x = q.bosBaska(input); } catch (e) { x = null; } }
     // zayıf çift (Erde / Welt): tekrar dene hakkı var, küçük hataya çevrilmez (q.synZayif)
     if (!x) { try { x = anlamdasBul(q.id, input, true); } catch (e) { x = null; } if (x) q.synZayif = true; }
     else q.synZayif = false;
@@ -1913,10 +1928,20 @@
     });
     return out;
   }
+  // alternatifteki parça aranan kelimenin başka biçimi mi (regnete / hat geregnet, Oma / Omas) yoksa başka kelime mi (beginnt / startet)
+  function bosBaskaKelime(a, cevap) {
+    const k = x => G.norm(String(x)).toLowerCase().split(/\s+/).filter(Boolean), A = k(a), C = k(cevap);
+    return !A.some(x => C.some(y => { if (x === y) return true; let s = null; try { s = G.kelimeSinifi(x, y); } catch (e) { s = null; } return !!s && s !== 'karisma' || (typeof G.aileAyni === 'function' && G.aileAyni(x, y)); }));
+  }
+  // boşluğa cümlenin alternatifindeki başka kelime yazıldıysa o kelime (gösterim için) | null
+  function bosBaskaBul(inp, cevap, cumle, alts) {
+    const u = G.norm(String(inp || '')).toLowerCase().replace(/[.,!?;:]/g, ' ').replace(/\s+/g, ' ').trim(); if (!u) return null;
+    return bosAlts(cumle, cevap, alts).filter(a => bosBaskaKelime(a, cevap)).find(a => { const t = a.toLowerCase(); return t === u || (!/\s/.test(t) && !/\s/.test(u) && (s => s && s !== 'karisma')(G.kelimeSinifi(u, t))); }) || null;
+  }
   function ifadeBosPruef(id, inp, cevap, cumle, alts) {
     const w = kind(id) === 'w' ? wById[id] : null, cok = !!w && /[\s…]/.test(w.de.trim());
     const temiz = cok ? String(inp).replace(/\s*(…|\.\.\.)\s*/g, ' ').trim() : inp;
-    const ba = bosAlts(cumle, cevap, alts);
+    const ba = bosAlts(cumle, cevap, alts).filter(a => !bosBaskaKelime(a, cevap));
     const r = G.bosPruef(temiz, cevap, ba.length ? ba : null, cumle ? { cumle, art: bosArt(id, cevap) } : null);
     if (!cok || r.urteil !== 'falsch') return r;
     const tk = s => G.norm(String(s)).toLowerCase().replace(/[.,!?;:]/g, ' ').split(/\s+/).filter(Boolean);
@@ -1935,6 +1960,7 @@
       ziel: l.answer, input: true, placeholder: 'boşluktaki kelime(ler)', kontext: x.de, modus, lvGercek: Math.min(lv, 1),
       ipGizli: lv === 0 && hinweisHTML ? `<div class="chips">${hinweisHTML}</div>` : null,
       pruef: inp => ifadeBosPruef(id, inp, l.answer, l.text, x.alts),
+      bosBaska: inp => bosBaskaBul(inp, l.answer, l.text, x.alts),
       loesungHTML: () => deHTML(x.de),
       erkl: () => [`${deItemHTML(id)}: ${esc(trOf(id))}`],
       frageText: l.text,
@@ -1957,23 +1983,27 @@
   function cinsNotHTML(x) {
     if (!x || !cinsEk([x.de].concat(x.alts || []), x.tr).length) return '';
     const m = /(^|[^a-zçğıöşü])(onunla|onun|ona|onu|ondan|onda|onsuz|o)(?=[^a-zçğıöşü]|$)/i.exec(x.tr);
-    return `<div class="chips"><span class="chip">„${esc(m ? m[2].toLowerCase() : 'o')}“: erkek de olur kadın da, ikisi de doğru</span></div>`;
+    // 1.1.2027: Türkçede zamir yoksa da (gizli özne: "Mağdura yardım etti.") kişi erkek ya da kadın olabilir
+    return `<div class="chips"><span class="chip">${m ? `„${esc(m[2].toLowerCase())}“: erkek de olur kadın da, ikisi de doğru` : 'kişi erkek de olur kadın da (er / sie): ikisi de doğru'}</span></div>`;
   }
-  function cumlePruef(inp, hedefler, hf, fiil, hfListe) {
+  function cumlePruef(inp, hedefler, hf, fiil, hfListe, hfVar) {
     if (typeof G.cumleKontrol !== 'function') return G.pruefen(inp, hedefler[0], hedefler.slice(1));
     // hedef kelimenin biçimi alternatifte farklı olabilir (geregnet / regnete): her hedef kendi biçimiyle denenir, en iyisi alınır
     const sira = { richtig: 2, fast: 1, falsch: 0 };
-    const r = hedefler.map((h, i) => G.cumleKontrol(inp, [h], { hedefKelime: (hfListe && hfListe[i]) || hf || '', fiil: fiil || undefined }) || {})
+    // hfVar[i]: i. hedefte sorulan kelime var mı (1.1.2027: kelimeyi içermeyen kabul edilen alternatif — "Fahr bitte langsamer!" ← Tempo —
+    // doğru cümledir, ama sorulan kelime üretilmedi: hedefsiz → arayüz bir kez "sorulan kelimeyle yeniden yaz" der)
+    const r = hedefler.map((h, i) => Object.assign({ hi: i }, G.cumleKontrol(inp, [h], { hedefKelime: (hfListe && hfListe[i]) || hf || '', fiil: fiil || undefined }) || {}))
       .reduce((a, b) => !a || (sira[b.urteil] || 0) > (sira[a.urteil] || 0) || ((sira[b.urteil] || 0) === (sira[a.urteil] || 0) && (b.skor || 0) > (a.skor || 0)) ? b : a, null) || {};
     const urteil = ['richtig', 'fast', 'falsch'].includes(r.urteil) ? r.urteil : 'falsch', enYakin = r.enYakin || hedefler[0];
     const yapi = (r.tags || []).some(t => t === 'fiil yeri' || t === 'kelime sırası');
-    return { urteil, tip: urteil === 'richtig' ? 'dogru' : urteil === 'fast' ? (yapi ? 'cumleYapi' : 'cumleFast') : 'cumleYanlis', tags: (r.tags || []).slice(), diff: r.diff || [], cumle: true, enYakin, skor: r.skor, ziel: enYakin };
+    return { urteil, tip: urteil === 'richtig' ? 'dogru' : urteil === 'fast' ? (yapi ? 'cumleYapi' : 'cumleFast') : 'cumleYanlis', tags: (r.tags || []).slice(), diff: r.diff || [], cumle: true, enYakin, skor: r.skor, ziel: enYakin,
+      hedefsiz: !!(hf && hfVar && urteil !== 'falsch' && hfVar[r.hi] === false) };
   }
   // tam cümle sorusunun ortak alanları (fiil / isim / diğer kelime / dönüşlü)
   function tamCumle(id, x, modus) {
-    const hedefler = hedefListe(x), hf = hedefForm(id, x.de), hfListe = hedefler.map(h => hedefForm(id, h) || hf);
+    const hedefler = hedefListe(x), hf = hedefForm(id, x.de), hfOz = hedefler.map(h => hedefForm(id, h)), hfListe = hfOz.map(h => h || hf), hfVar = hfOz.map(h => !!h);
     return { ziel: x.de, hedefler, input: true, placeholder: 'Almanca cümle', kontext: x.de, modus, voll: true, lvGercek: 2, hedefForm: hf, cumleYardim: !zorAktif,
-      pruef: inp => cumlePruef(inp, hedefler, hf, vById[id], hfListe), loesungHTML: () => deHTML(x.de), frageText: x.tr };
+      pruef: inp => cumlePruef(inp, hedefler, hf, vById[id], hfListe, hfVar), loesungHTML: () => deHTML(x.de), frageText: x.tr };
   }
 
   function frageUebersetzen(v, lv, ue) {
@@ -2628,10 +2658,46 @@
   // zamir yoksa eşleşmez ("in einigen Gegenden" ≠ sich einigen). satz verilmezse zamir denetimi yok.
   function tokTemiz(t) { return String(t).replace(/^[„“"(‚‘»«]+|[.,!?;:“"”)…’‘»«]+$/g, ''); }
   function cumleBasi(ws, i) { return i === 0 || /[.!?:„“"]$/.test(ws[i - 1]) || /^[„“"]/.test(ws[i]); }
+  // 1.1.2027 (cevap denetimi: "Würde man versuchen …" → die Würde, "ins Visier geraten" → raten, "selber" → selbe, "Stärke" → stärken,
+  // "zählt … nach" → zählen, "friert … fest" → fest, e-posta çıktısı → der Ausdruck "ifade", "im tropischen Teil" → das Teil):
+  //  · cümle başında büyük harf bilgi vermez: isim biçimi küçük harfle de bir kelimeyse (Würde / würde, Fragen / fragen) belirsiz → yok;
+  //    düz cümlenin (soru / emir değil) başındaki kelime çekimli fiil sayılmaz (Stärke ist …, Schwimmen ist gesund);
+  //  · aynı yazılan iki öğe (der Ausdruck ×2, der / das Teil) metinden ayırt edilemez → yok;
+  //  · cümle ayrılabilen önekle bitiyorsa öneksiz fiil o cümlenin fiili değildir (zählen ≠ nachzählen); önekle aynı yazılan kelime (fest) de;
+  //  · belli biçimler başka kelime: geraten (≠ raten), gefallen (≠ fallen), selber (≠ selbe), entfernt (uzak; ≠ entfernen), in der / aller Regel
+  const METIN_YASAK = new Set(['geraten|raten', 'gefallen|fallen', 'selber|selbe', 'entfernt|entfernen']);
+  const METIN_ONEK = new Set(['ab', 'an', 'auf', 'aus', 'bei', 'ein', 'fest', 'her', 'hin', 'los', 'mit', 'nach', 'vor', 'weg', 'zu', 'zurück', 'zusammen', 'weiter', 'teil', 'statt', 'durch', 'um']);
+  const BAS_BELIRSIZ = new Set(['würde', 'würden', 'wäre', 'wären', 'hätte', 'hätten', 'könnte', 'könnten', 'müsste', 'sollte', 'essen', 'leben', 'laut', 'weg', 'dank', 'morgen', 'trotz', 'zeit', 'kraft', 'statt', 'teil', 'mal']);
+  let _esYazilan = null;
+  function esYazilan(x) {
+    if (!_esYazilan) {
+      const say = new Map(), ek = k => say.set(k, (say.get(k) || 0) + 1);
+      NL.forEach(n => ek('n|' + n.lemma)); VERBEN.forEach(v => ek('v|' + v.inf)); WOERTER.forEach(w => ek('w|' + w.de));
+      _esYazilan = new Set([...say].filter(([, n]) => n > 1).map(([k]) => k));
+    }
+    let l = ''; try { l = lemmaOf(x); } catch (e) { return false; }
+    return _esYazilan.has(kind(x) + '|' + l);
+  }
   function metinEsle(c, basta, satz) {
-    const m = formIdx();
-    let x = m.get(c) || (basta ? m.get(c.charAt(0).toLowerCase() + c.slice(1)) : null) || null;
-    if (x && satz != null && kind(x) === 'v' && vById[x] && vById[x].refl && !/\b(sich|mich|dich|uns|euch)\b/i.test(satz)) x = null;
+    const m = formIdx(), kucuk = c.charAt(0).toLowerCase() + c.slice(1);
+    let x = m.get(c) || null;
+    if (basta) {
+      if (x && kind(x) === 'n' && kucuk !== c && (m.has(kucuk) || BAS_BELIRSIZ.has(kucuk))) return null;
+      if (!x) {
+        x = m.get(kucuk) || null;
+        if (x && kucuk !== c && kind(x) === 'v' && satz != null && !/[?!][“”"]?\s*$/.test(String(satz))) return null;
+      }
+    }
+    if (!x) return null;
+    if (satz != null && kind(x) === 'v' && vById[x] && vById[x].refl && !/\b(sich|mich|dich|uns|euch)\b/i.test(satz)) return null;
+    let lem = ''; try { lem = String(lemmaOf(x) || ''); } catch (e) { lem = ''; }
+    if (METIN_YASAK.has(c.toLowerCase() + '|' + lem.replace(/^sich(\(D\))?\s+/, '')) || esYazilan(x)) return null;
+    if (satz != null) {
+      const st = String(satz), son = tokTemiz(st.trim().split(/\s+/).pop() || '').toLowerCase();
+      if (METIN_ONEK.has(son) && son !== c.toLowerCase() && kind(x) === 'v' && vById[x] && !vById[x].pre && c !== vById[x].inf && c !== vById[x].p2s) return null;
+      if (METIN_ONEK.has(son) && son === c.toLowerCase() && kind(x) === 'w') return null;
+      if (lem === 'Regel' && /\bin (der|aller) Regel\b/.test(st)) return null;
+    }
     return x;
   }
   const wortSuchen = (t, basta, satz) => metinEsle(tokTemiz(t), !!basta, satz);
@@ -4269,21 +4335,27 @@
         fq.pruef = k === 'n' ? i2 => pruefWort(byId[id], i2, { cumle: cm, artGizli: ag }) : k === 'v' ? i2 => pruefAbr(vById[id], i2, false, { cumle: cm }) : fq.pruef;
       }
       q = Object.assign(fq, { id, bicim: b, antwort: inp, yoklama: b === 'yoklama' }); r = fq.pruef(inp);
-      if (r.urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
+      if (r.urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: [q.synZayif ? 'yakın anlamlı: tekrar dene' : 'anlamdaş: tekrar dene'] };
+      if (k === 'v' && r.tip === 'edat' && !G.norm(inp.replace(/\+/g, ' ')).split(' ').some(w => EDATLAR.includes(w.toLowerCase()))) return { ergebnis: 'tekrar', tip: 'edat', etiketler: ['edat yazılmadı: tekrar dene'] };
     } else if (b === 'kalip') {
       if (k !== 'v') return null; r = pruefAbr(vById[id], inp, true); q.ziel = r.ziel || e.loesung;
       if (r.urteil !== 'richtig' && (synTreffer(synOf(id), inp) || anlamdasBul(id, inp))) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
     }
     else if (b === 'bos0' || b === 'bos') {
       q.modus = e.modus;
-      r = /_____/.test(String(e.frage)) && !(e.modus === 'luecke' && k === 'v') ? ifadeBosPruef(id, inp, e.loesung, e.frage) : G.bosPruef(inp, e.loesung);
-      if (r.urteil !== 'richtig' && bosSon(r, inp, e.loesung, id).urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: ['anlamdaş: tekrar dene'] };
+      // cümlenin kabul edilen alternatifleri canlıdaki gibi (kaynak cümle boşluk metninden bulunur)
+      let alts = null;
+      try { const P = satzPool(id); const y = P.own.concat(P.extra).find(z => { const l = wortLuecke(id, z.de); return l && l.text === e.frage; }); alts = y ? y.alts : null; } catch (x) { alts = null; }
+      r = /_____/.test(String(e.frage)) && !(e.modus === 'luecke' && k === 'v') ? ifadeBosPruef(id, inp, e.loesung, e.frage, alts) : G.bosPruef(inp, e.loesung);
+      if (alts) q.bosBaska = i2 => bosBaskaBul(i2, e.loesung, e.frage, alts);
+      if (r.urteil !== 'richtig' && bosSon(r, inp, e.loesung, id).urteil !== 'richtig' && synBul(q, inp)) return { ergebnis: 'anlamdaş', tip: 'syn', etiketler: [q.synZayif ? 'yakın anlamlı: tekrar dene' : 'anlamdaş: tekrar dene'] };
     } else if (b === 'metin') {
       const u = uPruef(inp, e.loesung, null, id);
       return { ergebnis: u.u, tip: u.cekim ? 'cekim' : u.karisma ? 'karisma' : u.esAnlam ? 'esanlam' : u.umlaut ? 'umlaut' : u.u === 'richtig' ? 'dogru' : u.u === 'fast' ? 'yazim' : 'yanlis', etiketler: u.hinweis ? [u.hinweis] : [] };
     } else if (b === 'cumle') {
       const havuz = (k === 'v' ? (SAETZE[id] || []).concat(SAETZE_REFL[id] || []) : NSAETZE[id] || []), x = havuz.find(y => y.de === e.loesung) || { de: e.loesung, tr: e.frage };
       const tq = tamCumle(id, x, e.modus); q = Object.assign(tq, { id, bicim: b, antwort: inp }); r = tq.pruef(inp);
+      if (inp.trim().split(/\s+/).length >= 3 && (r.hedefsiz || (r.urteil === 'falsch' && (r.tags || []).includes('hedef kelime')))) return { ergebnis: 'tekrar', tip: 'hedef', etiketler: ['sorulan kelime yok: yeniden yaz'] };
     } else return null;
     r = kontrolSon(q, r, inp);
     let tip = tipAus(r, q);
@@ -4295,15 +4367,39 @@
   function auswerten(input, weissNicht) {
     const q = aktuell;
     if (!q || q.done) return;
+    if (typeof input === 'string') input = trKlavye(input);
     ipucuKapat(q);
     // anlamdaşı yazdıysa: yanlış sayma, tekrar sor (önce kendi cevabı: doğruysa anlamdaş kontrolüne hiç girme)
     // 5.12: yakın anlamlılar da (daten/anlamdas.js; cümlede boşlukta eş anlamlı): en çok iki kez "tekrar dene"; sonra küçük hata 'eş anlamlı'
     const syn = !weissNicht && (q.synN || 0) < 2 && q.pruef(input).urteil !== 'richtig' && synBul(q, input);
     if (syn) {
       q.synN = (q.synN || 0) + 1; q.synSon = syn; q.synCevap = input;
-      $('#sonuc').innerHTML = `<div class="sonuc fast"><div class="baslik">≈ ${esc(syn)} da olur, ama aranan başka bir kelime. Tekrar dene${q.synN >= 2 ? ' (ya da Bilmiyorum)' : ''}.</div></div>`;
+      $('#sonuc').innerHTML = `<div class="sonuc fast"><div class="baslik">${q.synZayif ? `„${esc(syn)}“ yakın anlamlı, ama aranan başka bir kelime` : `≈ ${esc(syn)} da olur, ama aranan başka bir kelime`}. Tekrar dene${q.synN >= 2 ? ' (ya da Bilmiyorum)' : ''}.</div></div>`;
       const i = $('#cevap'); i.value = ''; i.focus();
       return;
+    }
+    // 1.1.2027 (Tuna: "Lütfen daha yavaş sür!" → "Bitte fahr langsamer." yanlış sayıldı, aranan Tempo): tam cümlede cümle kurulmuş ama
+    // sorulan kelime yok (ya da kelimeyi içermeyen kabul edilen alternatif yazıldı) → yanlış sayma, bir kez kelimenin anlamını söyleyip
+    // yeniden yazdır (ipucu sayılır: seviye atlamaz); ikinci cevap olduğu gibi değerlendirilir
+    if (!weissNicht && q.voll && !q.hedefN && q.id && !istMuell(input) && String(input).trim().split(/\s+/).length >= 3) {
+      let r0 = null; try { r0 = q.pruef(input); } catch (e) { r0 = null; }
+      if (r0 && r0.cumle && (r0.hedefsiz || (r0.urteil === 'falsch' && (r0.tags || []).includes('hedef kelime')))) {
+        q.hedefN = 1; q.hedefCevap = input; q.yardim = (q.yardim || []).concat('hedef'); q.ipucu = 1;
+        $('#sonuc').innerHTML = `<div class="sonuc fast"><div class="baslik">${r0.hedefsiz ? 'Cümlen doğru' : 'Cümlen olabilir'}, ama sorulan kelime yok: „${esc(kurzTr(trOf(q.id)))}“ anlamındaki kelimeyi kullanarak yeniden yaz (ya da Bilmiyorum).</div></div>`;
+        const i = $('#cevap'); if (i) { i.focus(); try { i.setSelectionRange(i.value.length, i.value.length); } catch (e) { /* yok */ } }
+        return;
+      }
+    }
+    // 1.1.2027 (denetim: "Wegen der Kälte _____ wir … den Ausflug." → yalnız "verzichten" yazınca 'edat' yanlışı): fiil doğru, edat hiç
+    // yazılmamış → bir kez "edatını da yaz" (edatı yine kendisi bulur; yanlış edat yanlış kalır)
+    if (!weissNicht && !q.voll && !q.edatN && q.id && kind(q.id) === 'v' && ['yaz0', 'yaz', 'yoklama', 'kalip'].includes(q.bicimSor || q.bicim)) {
+      let r0 = null; try { r0 = q.pruef(input); } catch (e) { r0 = null; }
+      if (r0 && r0.tip === 'edat' && !G.norm(String(input).replace(/\+/g, ' ')).split(' ').some(w => EDATLAR.includes(w.toLowerCase()))) {
+        q.edatN = 1;
+        $('#sonuc').innerHTML = '<div class="sonuc fast"><div class="baslik">Fiil doğru. Edatını da yaz (fiil + edat).</div></div>';
+        const i = $('#cevap'); if (i) { i.value = String(input).trim() + ' '; i.focus(); try { i.setSelectionRange(i.value.length, i.value.length); } catch (e) { /* yok */ } }
+        return;
+      }
     }
     // boş / rastgele: bilmiyorum gibi
     if (!weissNicht && istMuell(input)) { weissNicht = true; q.bos = true; }
@@ -4383,7 +4479,7 @@
     const digerHTML = diger.length ? `<div class="satir dikey"><span class="et">diğer doğru çeviriler</span><ul class="cd-alts">${diger.map(d => `<li>${deHTML(d)}</li>`).join('')}</ul></div>` : '';
     const acik = cumle && yanlis ? [...new Set(etiket)].map(t => etiketAcik(t, asil)).filter(Boolean) : [];
     const acikHTML = acik.length ? `<ul class="cd-acik">${acik.map(a => `<li>${a}</li>`).join('')}</ul>` : '';
-    const yardimNotu = q.yardim && q.yardim.length ? `<div class="soluk cy-sonuc">İpucu kullandın (${q.yardim.map(y => y === 'ilk' ? 'ilk kelime' : 'kelime bankası').join(' + ')}): seviye atlamaz.</div>` : '';
+    const yardimNotu = q.yardim && q.yardim.length ? `<div class="soluk cy-sonuc">İpucu kullandın (${q.yardim.map(y => y === 'ilk' ? 'ilk kelime' : y === 'hedef' ? 'sorulan kelimenin anlamı' : 'kelime bankası').join(' + ')}): seviye atlamaz.</div>` : '';
     const zorEt = q.sonuc && q.sonuc.zor && urteil === 'richtig' ? '<span class="etiket zor-et">zor soru ✓</span>' : '';
     return `<div class="sonuc ${urteil}${artYanlis ? ' art-hata' : ''}">
       <div class="baslik">${titel}${etiket.length || zorEt ? `<span class="etiketler">${zorEt}${etiket.map(t => `<span class="etiket">${esc(t)}</span>`).join('')}</span>` : ''}</div>

@@ -1,12 +1,12 @@
 # Dönüşlü fiil çeviri cümleleri: fiil | Almanca | Türkçe (kişi ve zaman çeşitli). Yeni satır sona.
-v017 | Wir haben uns auf der Party gut amüsiert. | Partide çok iyi eğlendik.
+v017 | Wir haben uns auf der Party gut amüsiert. || Wir haben uns auf der Party sehr gut amüsiert. | Partide çok iyi eğlendik.
 v017 | Amüsierst du dich auf dem Fest? | Şenlikte eğleniyor musun?
 v017 | Die Kinder amüsieren sich im Park. | Çocuklar parkta eğleniyor.
-v017 | Ich glaube, dass er sich gut amüsiert hat. | Sanırım o (erkek) iyi eğlendi.
+v017 | Ich glaube, dass er sich gut amüsiert hat. || Ich glaube, er hat sich gut amüsiert. | Sanırım o (erkek) iyi eğlendi.
 v029 | Ich habe mich für den Deutschkurs angemeldet. | Almanca kursuna kaydoldum.
 v029 | Hast du dich für die Prüfung angemeldet? | Sınava kaydoldun mu?
 v029 | Ihr müsst euch bis Freitag anmelden. | Siz (hepiniz) cumaya kadar kaydolmak zorundasınız.
-v029 | Sie meldet sich morgen beim Sportverein an. | O (kadın) yarın spor kulübüne kaydoluyor.
+v029 | Sie meldet sich morgen beim Sportverein an. || Sie meldet sich morgen im Sportverein an. | O (kadın) yarın spor kulübüne kaydoluyor.
 v035 | Schnall dich bitte an! | Lütfen kemerini tak!
 v035 | Ich schnalle mich im Auto immer an. | Arabada her zaman kemerimi takarım.
 v035 | Hat er sich angeschnallt? | O (erkek) kemerini taktı mı?
@@ -16,9 +16,9 @@ v036 | Hast du dir die Wohnung angesehen? | Daireye baktın mı?
 v036 | Wir haben uns gestern das Museum angesehen. | Dün müzeyi gezip gördük.
 v036 | Sehen Sie sich bitte dieses Foto an! | Lütfen bu fotoğrafa bakın (siz).
 v039 | Du musst dich mehr anstrengen. | Daha çok çabalaman gerekiyor.
-v039 | Ich habe mich bei der Prüfung sehr angestrengt. | Sınavda çok çabaladım.
-v039 | Er strengt sich in der Schule nicht an. | O (erkek) okulda çabalamıyor.
-v039 | Wir strengen uns an, weil wir die Prüfung bestehen wollen. | Sınavı geçmek istediğimiz için çabalıyoruz.
+v039 | Ich habe mich bei der Prüfung sehr angestrengt. || Ich habe mich in der Prüfung sehr angestrengt. | Sınavda çok çabaladım.
+v039 | Er strengt sich in der Schule nicht an. | O (erkek) okulda çaba göstermiyor.
+v039 | Wir strengen uns an, weil wir die Prüfung bestehen wollen. || Wir strengen uns an, weil wir die Prüfung bestehen möchten. | Sınavı geçmek istediğimiz için çabalıyoruz.
 v045 | Ich ziehe mich schnell an. | Hızlıca giyiniyorum.
 v045 | Zieh dich warm an, es ist kalt! | Sıkı giyin, hava soğuk!
 v045 | Hat sich das Kind angezogen? | Çocuk giyindi mi?
@@ -31,7 +31,7 @@ v063 | Reg dich nicht auf! | Sinirlenme!
 v063 | Sie hat sich über die hohe Miete aufgeregt. | O (kadın) yüksek kiraya sinirlendi.
 v063 | Warum regt ihr euch über das Wetter auf? | Siz (ikiniz) neden havaya sinirleniyorsunuz?
 v063 | Ich rege mich auf, wenn jemand zu spät kommt. || Ich rege mich darüber auf, wenn jemand zu spät kommt. | Biri geç kalınca sinirleniyorum.
-v075 | Ich muss mich ein bisschen ausruhen. | Biraz dinlenmem gerekiyor.
+v075 | Ich muss mich ein bisschen ausruhen. || Ich muss mich etwas ausruhen. | Biraz dinlenmem gerekiyor.
 v075 | Hast du dich am Wochenende ausgeruht? | Hafta sonu dinlendin mi?
 v075 | Ruhen Sie sich nach der Operation aus! | Ameliyattan sonra dinlenin (siz).
 v075 | Wir ruhen uns nach dem Essen kurz aus. | Yemekten sonra kısa bir süre dinleniyoruz.
@@ -40,32 +40,32 @@ v080 | Ich habe mir ein neues Handy ausgesucht. | Kendime yeni bir cep telefonu 
 v080 | Hat sie sich ein Kleid ausgesucht? | O (kadın) kendine bir elbise seçti mi?
 v080 | Wir suchen uns ein Hotel am Meer aus. | Kendimize deniz kenarında bir otel seçiyoruz.
 v083 | Ich ziehe mich aus und gehe ins Bett. | Soyunuyorum ve yatağa gidiyorum.
-v083 | Zieh dich bitte aus, der Arzt kommt gleich. | Lütfen soyun, doktor birazdan geliyor.
+v083 | Zieh dich bitte aus, der Arzt kommt gleich. || Zieh dich bitte aus, der Arzt kommt bald. | Lütfen soyun, doktor birazdan geliyor.
 v083 | Er hat sich schnell ausgezogen. | O (erkek) hızlıca soyundu.
 v083 | Die Kinder ziehen sich am Strand aus. | Çocuklar plajda soyunuyor.
 v091 | Ich bedanke mich bei dir für das Geschenk. | Hediye için sana teşekkür ederim.
-v091 | Hast du dich bei deiner Oma bedankt? | Büyükannene teşekkür ettin mi?
-v091 | Wir haben uns beim Lehrer für die Hilfe bedankt. | Yardımı için öğretmene teşekkür ettik.
+v091 | Hast du dich bei deiner Oma bedankt? || Hast du dich bei deiner Großmutter bedankt? | Büyükannene teşekkür ettin mi?
+v091 | Wir haben uns beim Lehrer für die Hilfe bedankt. || Wir haben uns beim Lehrer für seine Hilfe bedankt. | Yardımı için öğretmene teşekkür ettik.
 v091 | Sie bedankt sich bei ihren Kollegen für die Blumen. | O (kadın) çiçekler için iş arkadaşlarına teşekkür ediyor.
-v094 | Beeil dich, der Zug fährt gleich! | Acele et, tren birazdan kalkıyor!
+v094 | Beeil dich, der Zug fährt gleich! || Beeil dich, der Zug fährt gleich ab! || Beeil dich, der Zug fährt bald ab! | Acele et, tren birazdan kalkıyor!
 v094 | Wir müssen uns beeilen. | Acele etmemiz gerekiyor.
-v094 | Ich habe mich beeilt, aber der Bus war schon weg. | Acele ettim ama otobüs çoktan gitmişti.
+v094 | Ich habe mich beeilt, aber der Bus war schon weg. || Ich habe mich beeilt, aber der Bus war schon abgefahren. | Acele ettim ama otobüs çoktan gitmişti.
 v094 | Beeilt euch bitte! | Lütfen acele edin (ikiniz)!
-v096 | Das Büro befindet sich im zweiten Stock. | Ofis ikinci katta bulunuyor.
+v096 | Das Büro befindet sich im zweiten Stock. || Das Büro befindet sich in der zweiten Etage. | Ofis ikinci katta bulunuyor.
 v096 | Wo befindet sich der Bahnhof? | Tren istasyonu nerede bulunuyor?
-v096 | Ich befinde mich gerade in Bremen. | Şu anda Bremen'de bulunuyorum.
-v096 | Das Hotel hat sich früher am Markt befunden. | Otel eskiden pazar yerinde bulunuyordu.
-v111 | Ich bemühe mich um einen Studienplatz. | Üniversitede bir yer bulmak için çabalıyorum.
+v096 | Ich befinde mich gerade in Bremen. || Ich befinde mich im Moment in Bremen. | Şu anda Bremen'de bulunuyorum.
+v096 | Das Hotel hat sich früher am Markt befunden. || Das Hotel befand sich früher am Markt. || Früher befand sich das Hotel am Marktplatz. | Otel eskiden pazar yerinde bulunuyordu.
+v111 | Ich bemühe mich um einen Studienplatz. || Ich bemühe mich, einen Studienplatz zu finden. || Ich bemühe mich, einen Studienplatz zu bekommen. | Üniversitede bir yer bulmak için çabalıyorum.
 v111 | Er hat sich sehr um seine Gäste bemüht. | O (erkek) misafirleri için çok çaba gösterdi.
 v111 | Bemühen Sie sich bitte nicht! | Lütfen zahmet etmeyin (siz).
 v111 | Wir bemühen uns, pünktlich zu sein. | Dakik olmaya çabalıyoruz.
-v119 | Beruhige dich doch! | Sakinleş artık!
+v119 | Beruhige dich doch! || Beruhige dich endlich! || Beruhig dich doch! | Sakinleş artık!
 v119 | Sie hat sich schnell beruhigt. | O (kadın) çabuk sakinleşti.
 v119 | Ich beruhige mich, wenn ich Musik höre. || Wenn ich Musik höre, beruhige ich mich. | Müzik dinlediğimde sakinleşiyorum.
 v119 | Hat sich das Baby beruhigt? | Bebek sakinleşti mi?
 v121 | Ich beschäftige mich gern mit Computern. | Bilgisayarlarla uğraşmayı severim.
 v121 | Womit beschäftigst du dich in deiner Freizeit? | Boş zamanında neyle uğraşıyorsun?
-v121 | Wir haben uns lange mit dem Problem beschäftigt. | Uzun süre bu sorunla uğraştık.
+v121 | Wir haben uns lange mit dem Problem beschäftigt. || Wir haben uns lange mit diesem Problem beschäftigt. | Uzun süre bu sorunla uğraştık.
 v121 | Er beschäftigt sich viel mit seinen Kindern. | O (erkek) çocuklarıyla çok ilgileniyor.
 v124 | Ich beschwere mich über das kalte Essen. | Soğuk yemekten şikâyet ediyorum.
 v124 | Die Nachbarn haben sich über die laute Musik beschwert. | Komşular yüksek sesli müzikten şikâyet etti.
@@ -79,39 +79,39 @@ v141 | Du musst dich mehr bewegen. | Daha çok hareket etmen gerekiyor.
 v141 | Ich bewege mich jeden Tag eine Stunde. | Her gün bir saat hareket ediyorum.
 v141 | Er hat sich nach dem Unfall nicht bewegt. | O (erkek) kazadan sonra hareket etmedi.
 v141 | Bewegt euch nicht! | Kıpırdamayın (hepiniz)!
-v143 | Ich bewerbe mich um eine Stelle bei der Post. | Postanede bir iş için başvuruyorum.
-v143 | Sie hat sich um einen Studienplatz in Bremen beworben. | O (kadın) Bremen'de bir üniversite yeri için başvurdu.
+v143 | Ich bewerbe mich um eine Stelle bei der Post. || Ich bewerbe mich um einen Job bei der Post. | Postanede bir iş için başvuruyorum.
+v143 | Sie hat sich um einen Studienplatz in Bremen beworben. | O (kadın) Bremen'de üniversitede bir yer için başvurdu.
 v143 | Hast du dich um das Praktikum beworben? | Staja başvurdun mu?
 v143 | Wir bewerben uns, weil wir Geld brauchen. | Paraya ihtiyacımız olduğu için başvuruyoruz.
-v175 | Ich dusche mich jeden Morgen. | Her sabah duş alıyorum.
-v175 | Hast du dich nach dem Sport geduscht? | Spordan sonra duş aldın mı?
-v175 | Er duscht sich immer kalt. | O (erkek) hep soğuk suyla duş alıyor.
-v175 | Wir haben uns im Hotel geduscht. | Otelde duş aldık.
-v177 | Das Buch eignet sich gut für Anfänger. | Kitap yeni başlayanlar için çok uygun.
+v175 | Ich dusche mich jeden Morgen. || Ich dusche jeden Morgen. | Her sabah duş alıyorum.
+v175 | Hast du dich nach dem Sport geduscht? || Hast du nach dem Sport geduscht? | Spordan sonra duş aldın mı?
+v175 | Er duscht sich immer kalt. || Er duscht immer kalt. | O (erkek) hep soğuk suyla duş alıyor.
+v175 | Wir haben uns im Hotel geduscht. || Wir haben im Hotel geduscht. | Otelde duş aldık.
+v177 | Das Buch eignet sich gut für Anfänger. || Das Buch eignet sich sehr gut für Anfänger. | Kitap yeni başlayanlar için çok uygun.
 v177 | Eignet sich die Wohnung für eine Familie? | Daire bir aile için uygun mu?
 v177 | Ich eigne mich nicht für diesen Beruf. | Bu meslek için uygun değilim.
-v177 | Der Raum hat sich gut für die Feier geeignet. | Oda kutlama için çok uygun oldu.
-v184 | Wir haben uns auf einen Termin geeinigt. | Bir randevu tarihinde anlaştık.
+v177 | Der Raum hat sich gut für die Feier geeignet. || Der Raum hat sich sehr gut für die Feier geeignet. || Das Zimmer hat sich sehr gut für die Feier geeignet. | Oda kutlama için çok uygundu.
+v184 | Wir haben uns auf einen Termin geeinigt. | Bir randevu tarihi üzerinde anlaştık.
 v184 | Habt ihr euch auf ein Restaurant geeinigt? | Siz (ikiniz) bir restoran üzerinde anlaştınız mı?
 v184 | Die Kollegen einigen sich auf einen Plan. | İş arkadaşları bir plan üzerinde anlaşıyor.
-v184 | Ich hoffe, dass wir uns schnell einigen. | Umarım çabuk anlaşırız.
+v184 | Ich hoffe, dass wir uns schnell einigen. || Hoffentlich einigen wir uns schnell. || Ich hoffe, wir einigen uns schnell. | Umarım çabuk anlaşırız.
 v206 | Ich habe mich für das blaue Hemd entschieden. | Mavi gömlekte karar kıldım.
 v206 | Hast du dich entschieden? | Karar verdin mi?
-v206 | Sie entscheidet sich für ein Studium in Bremen. | O (kadın) Bremen'de okumayı seçiyor.
-v206 | Wir entscheiden uns für den Zug, weil er billiger ist. | Daha ucuz olduğu için treni seçiyoruz.
-v207 | Er hat sich zu einer Reise entschlossen. | O (erkek) bir yolculuğa çıkmaya karar verdi.
+v206 | Sie entscheidet sich für ein Studium in Bremen. || Sie entscheidet sich dafür, in Bremen zu studieren. | O (kadın) Bremen'de okumayı seçiyor.
+v206 | Wir entscheiden uns für den Zug, weil er billiger ist. || Wir entscheiden uns für den Zug, weil er günstiger ist. | Daha ucuz olduğu için treni seçiyoruz.
+v207 | Er hat sich zu einer Reise entschlossen. || Er hat sich entschlossen, eine Reise zu machen. | O (erkek) bir yolculuğa çıkmaya karar verdi.
 v207 | Ich habe mich entschlossen, Deutsch zu lernen. | Almanca öğrenmeye karar verdim.
-v207 | Wir entschließen uns zum Umzug. | Taşınmaya karar veriyoruz.
-v207 | Hast du dich zu einem Sprachkurs entschlossen? | Bir dil kursuna gitmeye karar verdin mi?
+v207 | Wir entschließen uns zum Umzug. || Wir entschließen uns, umzuziehen. | Taşınmaya karar veriyoruz.
+v207 | Hast du dich zu einem Sprachkurs entschlossen? || Hast du dich entschlossen, einen Sprachkurs zu machen? || Hast du dich entschlossen, einen Sprachkurs zu besuchen? | Bir dil kursuna gitmeye karar verdin mi?
 v209 | Ich entschuldige mich für die Verspätung. | Gecikme için özür dilerim.
 v209 | Hast du dich bei ihr entschuldigt? | Ondan (kadın) özür diledin mi?
 v209 | Er hat sich bei seinem Freund für den Fehler entschuldigt. | O (erkek) hata için arkadaşından özür diledi.
-v209 | Entschuldigen Sie sich bitte bei der Nachbarin! | Lütfen komşu kadından özür dileyin (siz).
-v214 | Der Unfall hat sich gestern Abend ereignet. | Kaza dün akşam meydana geldi.
+v209 | Entschuldigen Sie sich bitte bei der Nachbarin! || Entschuldigen Sie sich bitte bei Ihrer Nachbarin! | Lütfen (kadın) komşudan özür dileyin (siz).
+v214 | Der Unfall hat sich gestern Abend ereignet. || Der Unfall ereignete sich gestern Abend. | Kaza dün akşam meydana geldi.
 v214 | Wo hat sich das ereignet? | Bu nerede meydana geldi?
-v214 | Solche Dinge ereignen sich leider oft. | Böyle şeyler maalesef sık sık meydana geliyor.
+v214 | Solche Dinge ereignen sich leider oft. || Solche Dinge ereignen sich leider häufig. || So etwas ereignet sich leider oft. | Böyle şeyler maalesef sık sık meydana geliyor.
 v214 | Weißt du, wann sich der Unfall ereignet hat? | Kazanın ne zaman meydana geldiğini biliyor musun?
-v222 | Ich habe mich im Urlaub gut erholt. | Tatilde iyi dinlendim.
+v222 | Ich habe mich im Urlaub gut erholt. || Ich habe mich in den Ferien gut erholt. | Tatilde iyi dinlendim.
 v222 | Hast du dich von der Grippe erholt? | Gripten sonra kendine geldin mi?
 v222 | Er erholt sich langsam von der Operation. | O (erkek) ameliyattan sonra yavaş yavaş kendine geliyor.
 v222 | Wir müssen uns vom Stress erholen. | Stresten sonra dinlenmemiz gerekiyor.
@@ -120,11 +120,11 @@ v224 | Erinnerst du dich an mich? | Beni hatırlıyor musun?
 v224 | Sie hat sich nicht an den Namen erinnert. | O (kadın) adı hatırlamadı.
 v224 | Wir erinnern uns gern an den Urlaub in Italien. | İtalya'daki tatili severek hatırlıyoruz.
 v225 | Ich habe mich erkältet. | Üşüttüm.
-v225 | Zieh eine Jacke an, sonst erkältest du dich! | Ceket giy, yoksa üşütürsün!
+v225 | Zieh eine Jacke an, sonst erkältest du dich! || Zieh dir eine Jacke an, sonst erkältest du dich! | Ceket giy, yoksa üşütürsün!
 v225 | Er erkältet sich jeden Winter. | O (erkek) her kış üşütüyor.
 v225 | Die Kinder haben sich im Schwimmbad erkältet. | Çocuklar yüzme havuzunda üşüttü.
 v228 | Ich erkundige mich nach dem Weg. | Yolu soruyorum.
-v228 | Hast du dich nach den Preisen erkundigt? | Fiyatları sordun mu?
+v228 | Hast du dich nach den Preisen erkundigt? | Fiyatlar hakkında bilgi aldın mı?
 v228 | Sie hat sich nach meiner Mutter erkundigt. | O (kadın) annemi sordu.
 v228 | Erkundigen Sie sich bitte am Schalter! | Lütfen gişeden bilgi alın (siz).
 v233 | Ich ernähre mich gesund. | Sağlıklı besleniyorum.
@@ -132,36 +132,36 @@ v233 | Ernährst du dich vegetarisch? | Vejetaryen mi besleniyorsun?
 v233 | Er hat sich lange nur von Pizza ernährt. | O (erkek) uzun süre sadece pizzayla beslendi.
 v233 | Wir müssen uns besser ernähren. | Daha iyi beslenmemiz gerekiyor.
 v270 | Ich freue mich auf das Wochenende. | Hafta sonunu dört gözle bekliyorum.
-v270 | Freust du dich auf die Ferien? | Tatili dört gözle bekliyor musun?
-v270 | Die Kinder haben sich sehr auf Weihnachten gefreut. | Çocuklar Noel'i dört gözle bekledi.
+v270 | Freust du dich auf die Ferien? || Freust du dich auf den Urlaub? | Tatili dört gözle bekliyor musun?
+v270 | Die Kinder haben sich sehr auf Weihnachten gefreut. || Die Kinder haben sich auf Weihnachten gefreut. | Çocuklar Noel'i dört gözle bekledi.
 v270 | Wir freuen uns auf deinen Besuch. | Ziyaretini dört gözle bekliyoruz.
 v274 | Ich fühle mich heute nicht gut. | Bugün kendimi iyi hissetmiyorum.
 v274 | Wie fühlst du dich? | Kendini nasıl hissediyorsun?
-v274 | Sie hat sich in Bremen sofort wohl gefühlt. | O (kadın) Bremen'de kendini hemen rahat hissetti.
+v274 | Sie hat sich in Bremen sofort wohl gefühlt. || Sie hat sich in Bremen sofort wohlgefühlt. || Sie hat sich in Bremen gleich wohlgefühlt. | O (kadın) Bremen'de kendini hemen rahat hissetti.
 v274 | Fühlen Sie sich besser? | Kendinizi daha iyi hissediyor musunuz (siz)?
 v278 | Ich fürchte mich vor Hunden. | Köpeklerden korkuyorum.
 v278 | Fürchtest du dich vor der Prüfung? | Sınavdan korkuyor musun?
-v278 | Das Kind hat sich vor dem Gewitter gefürchtet. | Çocuk fırtınadan korktu.
+v278 | Das Kind hat sich vor dem Gewitter gefürchtet. || Das Kind hat sich vor dem Sturm gefürchtet. | Çocuk fırtınadan korktu.
 v278 | Wir fürchten uns nicht vor der Dunkelheit. | Karanlıktan korkmuyoruz.
 v294 | Ich habe mich an das Wetter in Bremen gewöhnt. | Bremen'deki havaya alıştım.
-v294 | Hast du dich an die neue Arbeit gewöhnt? | Yeni işe alıştın mı?
+v294 | Hast du dich an die neue Arbeit gewöhnt? || Hast du dich an den neuen Job gewöhnt? | Yeni işe alıştın mı?
 v294 | Er gewöhnt sich langsam an das deutsche Essen. | O (erkek) Alman yemeklerine yavaş yavaş alışıyor.
 v294 | Wir müssen uns an die neuen Regeln gewöhnen. | Yeni kurallara alışmamız gerekiyor.
-v327 | Ich informiere mich im Internet über die Uni. | İnternette üniversite hakkında bilgi ediniyorum.
+v327 | Ich informiere mich im Internet über die Uni. || Ich informiere mich im Internet über die Universität. | İnternette üniversite hakkında bilgi ediniyorum.
 v327 | Hast du dich über die Kurse informiert? | Kurslar hakkında bilgi edindin mi?
 v327 | Sie hat sich über die Preise informiert. | O (kadın) fiyatlar hakkında bilgi edindi.
 v327 | Informieren Sie sich bitte über die Öffnungszeiten! | Lütfen açılış saatleri hakkında bilgi edinin (siz).
 v330 | Ich interessiere mich für Musik. | Müzikle ilgileniyorum.
 v330 | Wofür interessierst du dich? | Neyle ilgileniyorsun?
-v330 | Er hat sich früher sehr für Fußball interessiert. | O (erkek) eskiden futbolla çok ilgilenirdi.
+v330 | Er hat sich früher sehr für Fußball interessiert. || Früher interessierte er sich sehr für Fußball. | O (erkek) eskiden futbolla çok ilgilenirdi.
 v330 | Wir interessieren uns für die Wohnung. | Daireyle ilgileniyoruz.
 v331 | Ich habe mich geirrt. | Yanıldım.
 v331 | Du irrst dich! | Yanılıyorsun!
 v331 | Sie irrt sich nie. | O (kadın) asla yanılmaz.
-v331 | Ich glaube, dass Sie sich irren. | Sanırım yanılıyorsunuz (siz).
+v331 | Ich glaube, dass Sie sich irren. || Ich glaube, Sie irren sich. | Sanırım yanılıyorsunuz (siz).
 v350 | Ich kann mich nicht auf die Arbeit konzentrieren. | İşe odaklanamıyorum.
-v350 | Konzentrier dich auf die Prüfung! | Sınava odaklan!
-v350 | Er hat sich ganz auf das Spiel konzentriert. | O (erkek) tamamen oyuna odaklandı.
+v350 | Konzentrier dich auf die Prüfung! || Konzentriere dich auf die Prüfung! | Sınava odaklan!
+v350 | Er hat sich ganz auf das Spiel konzentriert. || Er hat sich völlig auf das Spiel konzentriert. | O (erkek) tamamen oyuna odaklandı.
 v350 | Wir konzentrieren uns jetzt auf die Grammatik. | Şimdi dilbilgisine odaklanıyoruz.
 v355 | Ich kümmere mich um die Kinder. | Çocuklarla ilgileniyorum.
 v355 | Wer kümmert sich um den Hund? | Köpekle kim ilgileniyor?
@@ -172,17 +172,17 @@ v361 | Langweilst du dich? | Sıkılıyor musun?
 v361 | Wir haben uns auf der Party gelangweilt. | Partide sıkıldık.
 v361 | Er langweilt sich, weil er nichts zu tun hat. | O (erkek) yapacak bir şeyi olmadığı için sıkılıyor.
 v368 | Ich kann mir kein Auto leisten. | Araba almaya param yetmiyor.
-v368 | Wir haben uns einen schönen Urlaub geleistet. | Kendimize güzel bir tatil ısmarladık.
+v368 | Wir haben uns einen schönen Urlaub geleistet. | Paraya kıyıp güzel bir tatil yaptık.
 v368 | Kannst du dir die Wohnung leisten? | Daireye paran yetiyor mu?
-v368 | Sie leistet sich jeden Monat ein neues Kleid. | O (kadın) her ay kendine yeni bir elbise alıyor.
+v368 | Sie leistet sich jeden Monat ein neues Kleid. | O (kadın) her ay paraya kıyıp kendine yeni bir elbise alıyor.
 v376 | Die Reise hat sich gelohnt. | Yolculuk zahmetine değdi.
-v376 | Lohnt sich das? | Buna değer mi?
+v376 | Lohnt sich das? || Lohnt es sich? | Buna değer mi?
 v376 | Es lohnt sich, früh aufzustehen. | Erken kalkmaya değer.
-v376 | Ich glaube, dass sich der Kurs lohnt. | Sanırım kurs buna değer.
+v376 | Ich glaube, dass sich der Kurs lohnt. || Ich glaube, der Kurs lohnt sich. | Sanırım kurs zahmetine değer.
 v385 | Ich melde mich morgen bei dir. | Yarın sana haber veririm.
-v385 | Hast du dich bei deinen Eltern gemeldet? | Ailene haber verdin mi?
-v385 | Er hat sich lange nicht bei mir gemeldet. | O (erkek) uzun zamandır bana haber vermedi.
-v385 | Melden Sie sich bitte bei der Sekretärin! | Lütfen kadın sekretere haber verin (siz).
+v385 | Hast du dich bei deinen Eltern gemeldet? || Hast du dich bei deiner Familie gemeldet? | Ailene haber verdin mi?
+v385 | Er hat sich lange nicht bei mir gemeldet. | O (erkek) uzun zamandır beni arayıp sormadı.
+v385 | Melden Sie sich bitte bei der Sekretärin! | Lütfen (kadın) sekretere haber verin (siz).
 v386 | Ich kann mir die Wörter nicht merken. | Kelimeleri aklımda tutamıyorum.
 v386 | Merk dir das! | Bunu aklında tut!
 v386 | Hast du dir die Telefonnummer gemerkt? | Telefon numarasını aklında tuttun mu?
@@ -194,24 +194,24 @@ v397 | Nähern Sie sich dem Tier nicht! | Hayvana yaklaşmayın (siz)!
 v420 | Ich rasiere mich jeden Morgen. || Jeden Morgen rasiere ich mich. | Her sabah tıraş oluyorum.
 v420 | Hast du dich heute rasiert? | Bugün tıraş oldun mu?
 v420 | Er rasiert sich nur am Wochenende. | O (erkek) sadece hafta sonu tıraş oluyor.
-v420 | Ich habe keine Zeit, weil ich mich noch rasieren muss. | Vaktim yok, çünkü daha tıraş olmam gerekiyor.
+v420 | Ich habe keine Zeit, weil ich mich noch rasieren muss. || Ich habe keine Zeit, denn ich muss mich noch rasieren. | Vaktim yok, çünkü daha tıraş olmam gerekiyor.
 v457 | Sie schminkt sich vor dem Spiegel. | O (kadın) aynanın önünde makyaj yapıyor.
 v457 | Hast du dich heute geschminkt? | Bugün makyaj yaptın mı?
-v457 | Ich schminke mich nur selten. | Sadece nadiren makyaj yapıyorum.
-v457 | Die Schauspielerinnen haben sich vor der Show geschminkt. | Kadın oyuncular gösteriden önce makyaj yaptı.
+v457 | Ich schminke mich nur selten. || Ich schminke mich selten. || Ich schminke mich sehr selten. | Çok nadir makyaj yapıyorum.
+v457 | Die Schauspielerinnen haben sich vor der Show geschminkt. || Die Schauspielerinnen haben sich vor der Vorstellung geschminkt. | Kadın oyuncular gösteriden önce makyaj yaptı.
 v473 | Setz dich bitte! | Lütfen otur!
-v473 | Darf ich mich zu Ihnen setzen? | Yanınıza oturabilir miyim (siz)?
-v473 | Er hat sich neben mich gesetzt. | O (erkek) yanıma oturdu.
-v473 | Wir setzen uns ans Fenster. | Pencerenin yanına oturuyoruz.
+v473 | Darf ich mich zu Ihnen setzen? || Darf ich mich neben Sie setzen? || Kann ich mich zu Ihnen setzen? | Yanınıza oturabilir miyim (siz)?
+v473 | Er hat sich neben mich gesetzt. || Er hat sich zu mir gesetzt. | O (erkek) yanıma oturdu.
+v473 | Wir setzen uns ans Fenster. | Pencere kenarına oturuyoruz.
 v482 | Ich sorge mich um meine Mutter. | Annem için endişeleniyorum.
 v482 | Sie hat sich um ihren Sohn gesorgt. | O (kadın) oğlu için endişelendi.
 v482 | Sorgst du dich um deine Gesundheit? | Sağlığın için endişeleniyor musun?
 v482 | Wir sorgen uns, weil er nicht anruft. | O (erkek) aramadığı için endişeleniyoruz.
-v509 | Ich habe mich mit meinem Bruder gestritten. | Erkek kardeşimle kavga ettim.
-v509 | Streitest du dich oft mit deiner Schwester? | Kız kardeşinle sık sık tartışır mısın?
-v509 | Die Nachbarn streiten sich jeden Abend. | Komşular her akşam kavga ediyor.
-v509 | Streitet euch nicht! | Kavga etmeyin (ikiniz)!
-v528 | Ich treffe mich heute mit Freunden. | Bugün arkadaşlarla buluşuyorum.
+v509 | Ich habe mich mit meinem Bruder gestritten. || Ich habe mit meinem Bruder gestritten. | Erkek kardeşimle kavga ettim.
+v509 | Streitest du dich oft mit deiner Schwester? || Streitest du oft mit deiner Schwester? || Streitest du dich häufig mit deiner Schwester? | Kız kardeşinle sık sık tartışır mısın?
+v509 | Die Nachbarn streiten sich jeden Abend. || Die Nachbarn streiten jeden Abend. | Komşular her akşam kavga ediyor.
+v509 | Streitet euch nicht! || Streitet nicht! | Kavga etmeyin (ikiniz)!
+v528 | Ich treffe mich heute mit Freunden. || Ich treffe mich heute mit meinen Freunden. | Bugün arkadaşlarla buluşuyorum.
 v528 | Wann triffst du dich mit Anna? | Anna'yla ne zaman buluşuyorsun?
 v528 | Wir haben uns im Café getroffen. | Kafede buluştuk.
 v528 | Er trifft sich jeden Freitag mit seinen Kollegen. | O (erkek) her cuma iş arkadaşlarıyla buluşuyor.
@@ -219,10 +219,10 @@ v530 | Sie hat sich von ihrem Freund getrennt. | O (kadın) erkek arkadaşından
 v530 | Warum trennst du dich von ihm? | Neden ondan (erkek) ayrılıyorsun?
 v530 | Wir trennen uns am Bahnhof. | İstasyonda ayrılıyoruz.
 v530 | Ich habe gehört, dass sich die beiden getrennt haben. | İkisinin ayrıldığını duydum.
-v537 | Ich überlege mir das noch. | Bunu biraz daha düşünüyorum.
-v537 | Hast du dir das gut überlegt? | Bunu iyice düşündün mü?
+v537 | Ich überlege mir das noch. || Ich überlege es mir noch. | Bunu biraz daha düşüneceğim.
+v537 | Hast du dir das gut überlegt? || Hast du es dir gut überlegt? | Bunu iyice düşündün mü?
 v537 | Wir haben uns eine Lösung überlegt. | Bir çözüm düşündük.
-v537 | Überlegen Sie sich das bitte bis morgen! | Lütfen bunu yarına kadar düşünün (siz).
+v537 | Überlegen Sie sich das bitte bis morgen! || Überlegen Sie es sich bitte bis morgen! | Lütfen bunu yarına kadar düşünün (siz).
 v549 | Er hat sich plötzlich umgedreht. | O (erkek) aniden arkasına döndü.
 v549 | Dreh dich bitte um! | Lütfen arkanı dön!
 v549 | Ich drehe mich um und sehe meinen Lehrer. | Arkama dönüyorum ve öğretmenimi görüyorum.
@@ -233,10 +233,10 @@ v554 | Sie zieht sich für das Konzert um. | O (kadın) konser için üstünü d
 v554 | Wir müssen uns vor dem Essen umziehen. | Yemekten önce üstümüzü değiştirmemiz gerekiyor.
 v556 | Ich habe mich lange mit meiner Nachbarin unterhalten. | (Kadın) komşumla uzun uzun sohbet ettim.
 v556 | Worüber unterhaltet ihr euch? | Siz (ikiniz) ne hakkında sohbet ediyorsunuz?
-v556 | Er unterhält sich gern mit älteren Menschen. | O (erkek) yaşlı insanlarla sohbet etmeyi sever.
+v556 | Er unterhält sich gern mit älteren Menschen. || Er unterhält sich gern mit alten Menschen. | O (erkek) yaşlı insanlarla sohbet etmeyi sever.
 v556 | Wir unterhalten uns auf Deutsch. | Almanca sohbet ediyoruz.
 v566 | Ich habe mich mit Lisa zum Essen verabredet. | Lisa'yla yemek için sözleştim.
-v566 | Verabredest du dich oft mit Kollegen? | Sık sık iş arkadaşlarınla buluşmak için sözleşir misin?
+v566 | Verabredest du dich oft mit Kollegen? || Verabredest du dich oft mit deinen Kollegen? | Sık sık iş arkadaşlarınla buluşmak için sözleşir misin?
 v566 | Wir verabreden uns für Samstag. | Cumartesi için sözleşiyoruz.
 v566 | Sie hat sich mit einer Freundin im Park verabredet. | O (kadın) bir kız arkadaşıyla parkta buluşmak için sözleşti.
 v567 | Ich verabschiede mich von meinen Gästen. | Misafirlerimle vedalaşıyorum.
@@ -244,126 +244,126 @@ v567 | Hast du dich von deiner Familie verabschiedet? | Ailenle vedalaştın mı
 v567 | Er hat sich nicht verabschiedet. | O (erkek) vedalaşmadı.
 v567 | Wir verabschieden uns am Flughafen. | Havalimanında vedalaşıyoruz.
 v569 | Die Stadt hat sich sehr verändert. | Şehir çok değişti.
-v569 | Du hast dich gar nicht verändert! | Hiç değişmemişsin!
-v569 | Ich glaube, dass sich das Wetter bald verändert. | Sanırım hava yakında değişecek.
+v569 | Du hast dich gar nicht verändert! || Du hast dich überhaupt nicht verändert! | Hiç değişmemişsin!
+v569 | Ich glaube, dass sich das Wetter bald verändert. || Ich glaube, das Wetter verändert sich bald. | Sanırım hava yakında değişecek.
 v569 | Wir verändern uns mit der Zeit. | Zamanla değişiyoruz.
 v580 | Die Kinder vergnügen sich im Schwimmbad. | Çocuklar yüzme havuzunda eğleniyor.
 v580 | Wir haben uns auf dem Volksfest vergnügt. | Halk şenliğinde eğlendik.
 v580 | Habt ihr euch gut vergnügt? | Siz (hepiniz) iyi eğlendiniz mi?
 v580 | Er vergnügt sich am Wochenende mit Freunden. | O (erkek) hafta sonu arkadaşlarıyla eğleniyor.
-v583 | Er hat sich sehr komisch verhalten. | O (erkek) çok tuhaf davrandı.
+v583 | Er hat sich sehr komisch verhalten. || Er hat sich sehr seltsam verhalten. | O (erkek) çok tuhaf davrandı.
 v583 | Verhalte dich bitte ruhig! | Lütfen sakin davran!
-v583 | Wie verhältst du dich in so einer Situation? | Böyle bir durumda nasıl davranırsın?
+v583 | Wie verhältst du dich in so einer Situation? || Wie verhältst du dich in einer solchen Situation? | Böyle bir durumda nasıl davranırsın?
 v583 | Die Kinder verhalten sich im Unterricht gut. | Çocuklar derste iyi davranıyor.
 v589 | Du kannst dich auf mich verlassen. | Bana güvenebilirsin.
 v589 | Ich verlasse mich auf meine Freunde. | Arkadaşlarıma güveniyorum.
-v589 | Er hat sich auf den Wetterbericht verlassen. | O (erkek) hava raporuna güvendi.
+v589 | Er hat sich auf den Wetterbericht verlassen. || Er hat sich auf die Wettervorhersage verlassen. | O (erkek) hava raporuna güvendi.
 v589 | Kann man sich auf den Bus verlassen? | Otobüse güvenilebilir mi?
 v590 | Ich habe mich in der Stadt verlaufen. | Şehirde yolumu kaybettim.
 v590 | Hast du dich verlaufen? | Yolunu mu kaybettin?
-v590 | Die Touristen verlaufen sich oft in der Altstadt. | Turistler eski şehirde sık sık yollarını kaybediyor.
+v590 | Die Touristen verlaufen sich oft in der Altstadt. || Die Touristen verlaufen sich häufig in der Altstadt. | Turistler eski şehirde sık sık yollarını kaybediyor.
 v590 | Wir haben uns im Wald verlaufen. | Ormanda yolumuzu kaybettik.
 v592 | Ich habe mich beim Sport verletzt. || Während ich Sport gemacht habe, habe ich mich verletzt. || Ich habe mich verletzt, als ich Sport gemacht habe. || Beim Sport habe ich mich verletzt. | Spor yaparken yaralandım.
 v592 | Hast du dich verletzt? | Yaralandın mı?
 v592 | Pass auf, sonst verletzt du dich! | Dikkat et, yoksa yaralanırsın!
-v592 | Er hat sich am Bein verletzt. | O (erkek) bacağından yaralandı.
+v592 | Er hat sich am Bein verletzt. || Er hat sich das Bein verletzt. | O (erkek) bacağından yaralandı.
 v593 | Er hat sich in seine Kollegin verliebt. | O (erkek) kadın iş arkadaşına âşık oldu.
 v593 | Ich habe mich sofort in die Stadt verliebt. | Şehre hemen âşık oldum.
 v593 | Verliebst du dich schnell? | Çabuk âşık olur musun?
 v593 | Sie verliebt sich in einen Studenten aus Spanien. | O (kadın) İspanyalı bir öğrenciye âşık oluyor.
 v611 | Ich verstehe mich gut mit meiner Mitbewohnerin. | (Kadın) ev arkadaşımla iyi anlaşıyorum.
-v611 | Verstehst du dich mit deinen Kollegen? | İş arkadaşlarınla anlaşıyor musun?
+v611 | Verstehst du dich mit deinen Kollegen? || Verstehst du dich gut mit deinen Kollegen? | İş arkadaşlarınla anlaşıyor musun?
 v611 | Wir haben uns von Anfang an gut verstanden. | Baştan beri iyi anlaştık.
-v611 | Er versteht sich nicht mit seinem Vater. | O (erkek) babasıyla anlaşamıyor.
+v611 | Er versteht sich nicht mit seinem Vater. || Er versteht sich nicht gut mit seinem Vater. | O (erkek) babasıyla anlaşamıyor.
 v622 | Ich bereite mich auf die Prüfung vor. | Sınava hazırlanıyorum.
 v622 | Hast du dich auf das Gespräch vorbereitet? | Görüşmeye hazırlandın mı?
 v622 | Wir müssen uns gut auf die Reise vorbereiten. | Yolculuğa iyi hazırlanmamız gerekiyor.
 v622 | Sie hat sich nicht vorbereitet, weil sie krank war. | O (kadın) hasta olduğu için hazırlanmadı.
-v628 | Darf ich mich vorstellen? | Kendimi tanıtabilir miyim?
+v628 | Darf ich mich vorstellen? || Kann ich mich vorstellen? | Kendimi tanıtabilir miyim?
 v628 | Stell dich bitte kurz vor! | Lütfen kendini kısaca tanıt!
-v628 | Er hat sich beim Chef vorgestellt. | O (erkek) kendini patrona tanıttı.
+v628 | Er hat sich beim Chef vorgestellt. || Er hat sich dem Chef vorgestellt. | O (erkek) kendini patrona tanıttı.
 v628 | Wir stellen uns der Klasse vor. | Kendimizi sınıfa tanıtıyoruz.
 v629 | Ich kann mir das nicht vorstellen. || Das kann ich mir nicht vorstellen. | Bunu hayal edemiyorum.
 v629 | Stell dir vor, ich habe eine Wohnung gefunden! | Düşünsene, bir daire buldum!
-v629 | Hast du dir das so vorgestellt? | Bunu böyle mi hayal etmiştin?
+v629 | Hast du dir das so vorgestellt? || Hast du es dir so vorgestellt? || Hattest du dir das so vorgestellt? | Bunu böyle mi hayal etmiştin?
 v629 | Er stellt sich sein Leben in Deutschland schön vor. | O (erkek) Almanya'daki hayatını güzel hayal ediyor.
 v636 | Ich wasche mich mit kaltem Wasser. | Soğuk suyla yıkanıyorum.
 v636 | Hast du dich gewaschen? | Yıkandın mı?
-v636 | Die Katze wäscht sich. | Kedi kendini temizliyor.
+v636 | Die Katze wäscht sich. | Kedi yıkanıyor.
 v636 | Er hat sich nach der Arbeit gewaschen. | O (erkek) işten sonra yıkandı.
 v640 | Er weigert sich, das Zimmer aufzuräumen. | O (erkek) odayı toplamayı reddediyor.
-v640 | Ich habe mich geweigert, mehr zu bezahlen. | Daha fazla ödemeyi reddettim.
+v640 | Ich habe mich geweigert, mehr zu bezahlen. || Ich habe mich geweigert, mehr zu zahlen. | Daha fazla ödemeyi reddettim.
 v640 | Warum weigerst du dich, mitzukommen? | Neden birlikte gelmeyi reddediyorsun?
 v640 | Die Arbeiter weigern sich, am Sonntag zu arbeiten. | İşçiler pazar günü çalışmayı reddediyor.
 v642 | Wenden Sie sich bitte an die Information! | Lütfen danışmaya başvurun (siz).
-v642 | Ich habe mich an meinen Lehrer gewendet. | Öğretmenime başvurdum.
+v642 | Ich habe mich an meinen Lehrer gewendet. || Ich habe mich an meinen Lehrer gewandt. | Öğretmenime başvurdum.
 v642 | An wen kann ich mich wenden? | Kime başvurabilirim?
 v642 | Wende dich an den Hausmeister, wenn die Heizung kaputt ist! | Kalorifer bozuksa kapıcıya başvur!
 v654 | Ich wundere mich über das Wetter. | Havaya şaşırıyorum.
 v654 | Er hat sich über die hohe Rechnung gewundert. | O (erkek) yüksek faturaya şaşırdı.
 v654 | Wunderst du dich nicht? | Şaşırmıyor musun?
 v654 | Wir wundern uns darüber, dass er nicht gekommen ist. || Wir wundern uns, dass er nicht gekommen ist. | Onun (erkek) gelmemesine şaşırıyoruz.
-v656 | Ich wünsche mir ein Fahrrad zum Geburtstag. | Doğum günüm için bir bisiklet istiyorum.
-v656 | Was wünschst du dir zu Weihnachten? | Noel için ne istiyorsun?
-v656 | Sie hat sich immer einen Hund gewünscht. | O (kadın) hep bir köpek istedi.
+v656 | Ich wünsche mir ein Fahrrad zum Geburtstag. | Doğum günümde hediye olarak bir bisiklet istiyorum.
+v656 | Was wünschst du dir zu Weihnachten? | Noel'de hediye olarak ne istiyorsun?
+v656 | Sie hat sich immer einen Hund gewünscht. | O (kadın) hep bir köpeği olsun istedi.
 v656 | Wir wünschen uns mehr Zeit für die Familie. | Aile için daha fazla zaman istiyoruz.
-v111 | Ich bemühe mich um eine Stelle in Bremen. | Bremen'de bir iş bulmaya uğraşıyorum.
+v111 | Ich bemühe mich um eine Stelle in Bremen. || Ich bemühe mich, in Bremen eine Stelle zu finden. || Ich bemühe mich um einen Job in Bremen. | Bremen'de bir iş bulmaya uğraşıyorum.
 v111 | Er hat sich sehr um eine gute Note bemüht. | İyi bir not için çok çabaladı.
-v642 | Mit Fragen zu den Kosten wenden Sie sich bitte an das Sekretariat. | Masraflarla ilgili sorularınız için lütfen sekreterliğe başvurun.
-v642 | Wegen der Kritik habe ich mich an meinen Lehrer gewendet. | Eleştiri yüzünden öğretmenime başvurdum.
+v642 | Mit Fragen zu den Kosten wenden Sie sich bitte an das Sekretariat. || Bei Fragen zu den Kosten wenden Sie sich bitte an das Sekretariat. | Masraflarla ilgili sorularınız için lütfen sekreterliğe başvurun.
+v642 | Wegen der Kritik habe ich mich an meinen Lehrer gewendet. || Wegen der Kritik habe ich mich an meinen Lehrer gewandt. | Eleştiri yüzünden öğretmenime başvurdum.
 v589 | Ihr könnt euch auf unseren Hausmeister verlassen. || Sie können sich auf unseren Hausmeister verlassen. | Siz (hepiniz) kapıcımıza güvenebilirsiniz.
 v589 | Wir haben uns auf den Zug verlassen und sind zu spät gekommen. | Trene güvendik ve geç kaldık.
-v589 | Verlass dich nicht auf das Wetter, nimm einen Regenschirm mit. | Havaya güvenme, yanına bir şemsiye al.
-v278 | Viele Menschen fürchten sich vor Spinnen. | Birçok insan örümceklerden korkar.
-v278 | Als Kind habe ich mich vor dem Zahnarzt gefürchtet. | Çocukken dişçiden korkardım.
+v589 | Verlass dich nicht auf das Wetter, nimm einen Regenschirm mit. || Verlass dich nicht auf das Wetter, nimm einen Schirm mit. | Havaya güvenme, yanına bir şemsiye al.
+v278 | Viele Menschen fürchten sich vor Spinnen. || Viele Leute fürchten sich vor Spinnen. | Birçok insan örümceklerden korkar.
+v278 | Als Kind habe ich mich vor dem Zahnarzt gefürchtet. || Als Kind fürchtete ich mich vor dem Zahnarzt. | Çocukken dişçiden korkardım.
 v278 | Fürchtet ihr euch nicht vor der langen Reise? | Siz (hepiniz) uzun yolculuktan korkmuyor musunuz?
-v590 | Ohne Handy verlaufe ich mich in jeder fremden Stadt. | Telefonsuz her yabancı şehirde yolumu kaybederim.
+v590 | Ohne Handy verlaufe ich mich in jeder fremden Stadt. || Ohne Telefon verlaufe ich mich in jeder fremden Stadt. | Telefonsuz her yabancı şehirde yolumu kaybederim.
 v590 | Er hat sich auf dem Weg zum Bahnhof verlaufen. | Gara giderken yolunu kaybetti.
 v590 | Passt auf, dass ihr euch im Park nicht verlauft! | Dikkat edin (hepiniz), parkta yolunuzu kaybetmeyin!
-v177 | Diese Schuhe eignen sich nicht für nasses Wetter. | Bu ayakkabılar ıslak hava için uygun değil.
+v177 | Diese Schuhe eignen sich nicht für nasses Wetter. || Diese Schuhe eignen sich nicht für regnerisches Wetter. | Bu ayakkabılar yağışlı havaya uygun değil.
 
-v629 | Ich kann mir gut vorstellen, nach dem Studium in Bremen zu arbeiten. | Üniversiteden sonra Bremen'de çalışmayı rahatlıkla hayal edebiliyorum.
+v629 | Ich kann mir gut vorstellen, nach dem Studium in Bremen zu arbeiten. || Ich kann mir gut vorstellen, nach der Uni in Bremen zu arbeiten. | Üniversiteden sonra Bremen'de çalışmayı rahatlıkla hayal edebiliyorum.
 v119 | Vor der Prüfung war ich sehr nervös, aber dann habe ich mich beruhigt. || Vor der Prüfung war ich sehr nervös, aber dann beruhigte ich mich. | Sınavdan önce çok gergindim ama sonra sakinleştim.
 v654 | Ich habe mich gewundert, dass die Miete in Bremen so hoch ist. || Ich habe mich darüber gewundert, dass die Miete in Bremen so hoch ist. || Ich wunderte mich, dass die Miete in Bremen so hoch ist. | Bremen'de kiranın bu kadar yüksek olmasına şaşırdım.
 v642 | Wenn Sie Fragen zur Aufenthaltserlaubnis haben, wenden Sie sich bitte an die Ausländerbehörde. || Wenden Sie sich bitte an die Ausländerbehörde, wenn Sie Fragen zur Aufenthaltserlaubnis haben. | Oturma izniyle ilgili sorularınız varsa lütfen Yabancılar Dairesi'ne başvurun.
 v111 | Ich bemühe mich sehr, im Deutschkurs jeden Tag nur Deutsch zu sprechen. | Almanca kursunda her gün sadece Almanca konuşmak için çok çabalıyorum.
 v121 | In meiner Hausarbeit beschäftige ich mich mit dem Klima in Norddeutschland. || Ich beschäftige mich in meiner Hausarbeit mit dem Klima in Norddeutschland. | Dönem ödevimde Kuzey Almanya'daki iklimi ele alıyorum.
-v177 | Diese Wohnung eignet sich nicht für eine WG, weil sie nur zwei Zimmer hat. || Weil sie nur zwei Zimmer hat, eignet sich diese Wohnung nicht für eine WG. | Bu daire sadece iki odası olduğu için WG için uygun değil.
-v125 | Weil die Nachbarn jede Nacht laut sind, habe ich mich beim Vermieter beschwert. || Ich habe mich beim Vermieter beschwert, weil die Nachbarn jede Nacht laut sind. | Komşular her gece gürültü yaptığı için ev sahibine şikâyet ettim.
-v420 | Weil ich heute ein Vorstellungsgespräch habe, habe ich mich gründlich rasiert. || Ich habe mich gründlich rasiert, weil ich heute ein Vorstellungsgespräch habe. | Bugün bir iş görüşmem olduğu için güzelce tıraş oldum.
-v592 | Beim Fußballspielen hat sich mein Mitbewohner am Knie verletzt. || Mein Mitbewohner hat sich beim Fußballspielen am Knie verletzt. | Ev arkadaşım futbol oynarken dizinden yaralandı.
+v177 | Diese Wohnung eignet sich nicht für eine WG, weil sie nur zwei Zimmer hat. || Weil sie nur zwei Zimmer hat, eignet sich diese Wohnung nicht für eine WG. | Bu daire sadece iki odalı olduğu için WG'ye uygun değil.
+v125 | Weil die Nachbarn jede Nacht laut sind, habe ich mich beim Vermieter beschwert. || Ich habe mich beim Vermieter beschwert, weil die Nachbarn jede Nacht laut sind. || Weil die Nachbarn jede Nacht Lärm machen, habe ich mich beim Vermieter beschwert. | Komşular her gece gürültü yaptığı için ev sahibine şikâyet ettim.
+v420 | Weil ich heute ein Vorstellungsgespräch habe, habe ich mich gründlich rasiert. || Ich habe mich gründlich rasiert, weil ich heute ein Vorstellungsgespräch habe. || Weil ich heute ein Bewerbungsgespräch habe, habe ich mich gründlich rasiert. | Bugün bir iş görüşmem olduğu için güzelce tıraş oldum.
+v592 | Beim Fußballspielen hat sich mein Mitbewohner am Knie verletzt. || Mein Mitbewohner hat sich beim Fußballspielen am Knie verletzt. || Mein Mitbewohner hat sich am Knie verletzt, als er Fußball gespielt hat. | Ev arkadaşım futbol oynarken dizinden yaralandı.
 v590 | Am ersten Tag habe ich mich auf dem Campus verlaufen und bin zu spät gekommen. || Ich habe mich am ersten Tag auf dem Campus verlaufen und bin zu spät gekommen. | İlk gün kampüste yolumu kaybettim ve geç kaldım.
-v509 | Meine Mitbewohner streiten sich oft darüber, wer den Müll rausbringen muss. | Ev arkadaşlarım çöpü kimin çıkaracağı konusunda sık sık tartışıyor.
-v030 | Bis Ende Oktober muss ich mich für die Sprachprüfung an der Uni anmelden. || Ich muss mich bis Ende Oktober für die Sprachprüfung an der Uni anmelden. | Ekim sonuna kadar üniversitedeki dil sınavına kaydolmam gerekiyor.
+v509 | Meine Mitbewohner streiten sich oft darüber, wer den Müll rausbringen muss. || Meine Mitbewohner streiten oft darüber, wer den Müll rausbringen muss. | Ev arkadaşlarım çöpü kimin çıkaracağı konusunda sık sık tartışıyor.
+v030 | Bis Ende Oktober muss ich mich für die Sprachprüfung an der Uni anmelden. || Ich muss mich bis Ende Oktober für die Sprachprüfung an der Uni anmelden. || Bis Ende Oktober muss ich mich für die Sprachprüfung an der Universität anmelden. | Ekim sonuna kadar üniversitedeki dil sınavına kaydolmam gerekiyor.
 v589 | Auf den Bus kann man sich morgens nicht verlassen, deshalb fahre ich mit dem Rad. || Man kann sich morgens nicht auf den Bus verlassen, deshalb fahre ich mit dem Rad. || Auf den Bus kann man sich morgens nicht verlassen, deshalb fahre ich mit dem Fahrrad. | Sabahları otobüse güvenilmez, bu yüzden bisikletle gidiyorum.
-v278 | Viele Studenten fürchten sich vor der mündlichen Prüfung, weil sie frei sprechen müssen. | Birçok öğrenci serbest konuşmak zorunda oldukları için sözlü sınavdan korkuyor.
-v184 | Nach einer langen Diskussion haben wir uns auf einen gemeinsamen Termin geeinigt. || Wir haben uns nach einer langen Diskussion auf einen gemeinsamen Termin geeinigt. | Uzun bir tartışmadan sonra ortak bir tarihte anlaştık.
+v278 | Viele Studenten fürchten sich vor der mündlichen Prüfung, weil sie frei sprechen müssen. | Birçok öğrenci serbest konuşmak zorunda olduğu için sözlü sınavdan korkuyor.
+v184 | Nach einer langen Diskussion haben wir uns auf einen gemeinsamen Termin geeinigt. || Wir haben uns nach einer langen Diskussion auf einen gemeinsamen Termin geeinigt. || Nach einer langen Diskussion haben wir uns auf ein gemeinsames Datum geeinigt. | Uzun bir tartışmadan sonra ortak bir tarihte anlaştık.
 v063 | Mein Mitbewohner regt sich auf, wenn jemand sein Essen aus dem Kühlschrank nimmt. || Wenn jemand sein Essen aus dem Kühlschrank nimmt, regt sich mein Mitbewohner auf. | Biri buzdolabından yemeğini alınca ev arkadaşım sinirleniyor.
-v690 | Bevor ich zurück in die Türkei ziehe, muss ich mich beim Einwohnermeldeamt abmelden. | Türkiye'ye geri taşınmadan önce adres kayıt dairesinden kaydımı sildirmem gerekiyor.
+v690 | Bevor ich zurück in die Türkei ziehe, muss ich mich beim Einwohnermeldeamt abmelden. || Bevor ich in die Türkei zurückziehe, muss ich mich beim Einwohnermeldeamt abmelden. | Türkiye'ye geri taşınmadan önce adres kayıt dairesinden kaydımı sildirmem gerekiyor.
 v690 | Ich habe mich gestern vom Deutschkurs abgemeldet. | Dün Almanca kursundan kaydımı sildirdim.
 v690 | Wenn du krank bist, musst du dich von der Prüfung abmelden. | Hastaysan sınavdan kaydını sildirmen gerekir.
 v690 | Meine Mitbewohnerin meldet sich nächste Woche beim Einwohnermeldeamt ab, weil sie nach Spanien zieht. || Nächste Woche meldet sich meine Mitbewohnerin beim Einwohnermeldeamt ab, weil sie nach Spanien zieht. | Ev arkadaşım İspanya'ya taşındığı için gelecek hafta adres kayıt dairesinden kaydını sildiriyor.
 v690 | Wir haben uns vom Sportkurs abgemeldet, weil er so spät am Abend stattfindet. || Weil er so spät am Abend stattfindet, haben wir uns vom Sportkurs abgemeldet. | Akşam çok geç saatte yapıldığı için spor kursundan kaydımızı sildirdik.
 v690 | Wenn du nicht mitkommen kannst, melde dich bitte bis Mittwoch vom Ausflug ab. || Melde dich bitte bis Mittwoch vom Ausflug ab, wenn du nicht mitkommen kannst. | Gelemeyeceksen lütfen çarşambaya kadar geziden kaydını sildir.
-v278 | Mein kleiner Bruder fürchtet sich vor dem Gewitter. | Küçük erkek kardeşim fırtınadan korkuyor.
+v278 | Mein kleiner Bruder fürchtet sich vor dem Gewitter. || Mein kleiner Bruder fürchtet sich vor dem Sturm. | Küçük erkek kardeşim fırtınadan korkuyor.
 v278 | Ich fürchte mich vor dem Zahnarzt, aber ich gehe trotzdem hin. | Diş hekiminden korkuyorum ama yine de gidiyorum.
 # 18.11: Tuna'nın kurs listesi (quellen/kurs_kelimeler.txt)
-v700 | Ich habe mir vorgenommen, jeden Tag zwanzig Minuten Deutsch zu lernen. | Her gün yirmi dakika Almanca çalışmaya karar verdim.
-v700 | Für das neue Jahr habe ich mir vorgenommen, mehr Sport zu treiben. | Yeni yıl için daha çok spor yapmaya karar verdim.
+v700 | Ich habe mir vorgenommen, jeden Tag zwanzig Minuten Deutsch zu lernen. | Her gün yirmi dakika Almanca çalışmayı kafama koydum.
+v700 | Für das neue Jahr habe ich mir vorgenommen, mehr Sport zu treiben. || Für das neue Jahr habe ich mir vorgenommen, mehr Sport zu machen. | Yeni yıl için daha çok spor yapmayı kafama koydum.
 v700 | Was hast du dir für das Wochenende vorgenommen? | Hafta sonu için ne planladın?
-v700 | Wir nehmen uns vor, weniger Zeit am Handy zu verbringen. | Telefonda daha az vakit geçirmeye karar veriyoruz.
-v700 | Er hatte sich vorgenommen, pünktlich zu sein, aber er kam wieder zu spät. | O (erkek) dakik olmaya karar vermişti ama yine geç kaldı.
-v700 | Ich nehme mir fest vor, diesmal nicht aufzugeben. | Bu sefer pes etmemeye kesin karar veriyorum.
-v701 | Nach der Prüfung gönne ich mir ein paar Tage Urlaub. | Sınavdan sonra kendime birkaç günlük tatil hediye ediyorum.
-v701 | Du solltest dir mal eine Pause gönnen. | Kendine biraz mola vermelisin.
-v701 | Heute habe ich mir ein Stück Kuchen gegönnt. | Bugün kendime bir dilim pasta ısmarladım.
-v701 | Sie gönnt sich nie etwas, weil sie immer spart. | O (kadın) kendine hiçbir şey ısmarlamıyor, çünkü hep tasarruf ediyor.
-v701 | Nach der langen Woche haben wir uns ein gutes Essen gegönnt. | Uzun haftanın ardından kendimize güzel bir yemek ısmarladık.
-v294 | Ich kann mich einfach nicht daran gewöhnen, so früh aufzustehen. | Bu kadar erken kalkmaya bir türlü alışamıyorum.
+v700 | Wir nehmen uns vor, weniger Zeit am Handy zu verbringen. | Telefonda daha az vakit geçirmeyi kafamıza koyuyoruz.
+v700 | Er hatte sich vorgenommen, pünktlich zu sein, aber er kam wieder zu spät. || Er hatte sich vorgenommen, pünktlich zu sein, aber er ist wieder zu spät gekommen. | O (erkek) dakik olmayı kafasına koymuştu ama yine geç kaldı.
+v700 | Ich nehme mir fest vor, diesmal nicht aufzugeben. || Ich nehme mir fest vor, dieses Mal nicht aufzugeben. | Bu sefer pes etmemeyi kesin kafama koyuyorum.
+v701 | Nach der Prüfung gönne ich mir ein paar Tage Urlaub. | Sınavdan sonra kendimi birkaç günlük tatille ödüllendiriyorum.
+v701 | Du solltest dir mal eine Pause gönnen. || Du solltest dir eine Pause gönnen. | Kendine bir molayı çok görmemelisin.
+v701 | Heute habe ich mir ein Stück Kuchen gegönnt. || Heute habe ich mir ein Stück Torte gegönnt. | Bugün kendime bir dilim pasta ısmarladım.
+v701 | Sie gönnt sich nie etwas, weil sie immer spart. || Sie gönnt sich nichts, weil sie immer spart. | O (kadın) hep tasarruf ettiği için kendine her şeyi çok görüyor.
+v701 | Nach der langen Woche haben wir uns ein gutes Essen gegönnt. || Nach einer langen Woche haben wir uns ein gutes Essen gegönnt. | Uzun bir haftanın ardından kendimize güzel bir yemek ısmarladık.
+v294 | Ich kann mich einfach nicht daran gewöhnen, so früh aufzustehen. || Ich kann mich nicht daran gewöhnen, so früh aufzustehen. | Bu kadar erken kalkmaya bir türlü alışamıyorum.
 v294 | Nach drei Monaten habe ich mich an das Wetter in Bremen gewöhnt. | Üç ay sonra Bremen'deki havaya alıştım.
 v294 | Gewöhnst du dich langsam an die deutsche Sprache? | Yavaş yavaş Almancaya alışıyor musun?
 v629 | Kannst du dir vorstellen, im Ausland zu leben? | Yurt dışında yaşamayı hayal edebiliyor musun?
-v629 | Ich kann mir das gut vorstellen. | Bunu çok iyi hayal edebiliyorum.
+v629 | Ich kann mir das gut vorstellen. || Ich kann mir das sehr gut vorstellen. || Ich kann es mir gut vorstellen. | Bunu çok iyi hayal edebiliyorum.
 v121 | Ich beschäftige mich gern mit Musik. | Müzikle uğraşmayı severim.
 v701 | Nach der Prüfung gönne ich mir ein Eis. | Sınavdan sonra kendime bir dondurma ısmarlıyorum.
-v701 | Du hast viel gearbeitet, gönn dir eine Pause. | Çok çalıştın, kendine bir mola ver.
+v701 | Du hast viel gearbeitet, gönn dir eine Pause. || Du hast viel gearbeitet, gönne dir eine Pause. | Çok çalıştın, kendine bir molayı çok görme.

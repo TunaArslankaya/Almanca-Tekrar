@@ -1,0 +1,88 @@
+zeit	id	bicim	soru	cevap	doğrusu	log	önce	sonra	etiket
+2026-12-06 22:26:14	x1568:wort	yaz	plan, niyet | Wegen der hohen Kosten mussten wir … _____ aufgeben.	die Plane	das Vorhaben	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-06 22:27:41	v142:satz	cumle	Araştırma sporun sağlıklı olduğunu kanıtlıyor.	Die Studie überweist dass, die Sport gesund ist.	Die Studie beweist, dass Sport gesund ist.	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-06 22:31:18	n0339:wort	yoklama	taşıt | Wem gehört … _____?	das Auto	das Fahrzeug	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-06 22:35:35	v518:satz	bos	Deutschland war noch bis zum Jahr 1990 in zwei Staaten _____.	verteilen	geteilt	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-07 20:36:35	v112:abr	yaz	(bir şeye) ihtiyaç duymak	bedürfen	benötigen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-07 20:38:09	g:temporal:73	gram:ordnen	solange / du / noch / müde / bist / solltest / du / nicht / Auto fahren	solange du müde bist solltest du noch nicht Auto fahren	Solange du noch müde bist, solltest du nicht Auto fahren.	falsch	falsch	richtig	
+2026-12-07 20:38:35	x1550:nsatz	bos	Im Unterricht haben wir über _____ zwischen Männern und Frauen diskutiert.	die Gleichberechtigung	Gerechtigkeit	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-07 20:48:46	v184:satz	cumle	İş arkadaşları bir plan üzerinde anlaşıyor.	Die Kollegen eignen sich über einen Plan.	Die Kollegen einigen sich auf einen Plan.	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-07 20:49:44	n0825:wort	yaz	cesaret	die Courage	der Mut	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-07 20:52:02	v099:abr	yaz	(birine) eşlik etmek | Kannst du mich morgen zur Ausländerbehörde _____? Mein Deutsch ist noch nicht so gut.	mitkommen	begleiten (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 14:31:42	w0252:prod	yaz	içinde (süre ya da yer, + Gen) | Die Südafrikanerin Coral Hart hat die KI _____ eines Jahres über 200 Romane generieren lassen.	während	innerhalb	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 14:32:32	v691:abr	yaz	bulup çıkarmak, öğrenmek	feststellen	herausfinden (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 14:33:25	v181:abr	yoklama	etkilemek	wirken	beeinflussen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 14:34:14	v146:abr	yaz	(birine bir şey) sunmak, teklif etmek	vorschlgen	bieten (Dat, Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 23:30:08	v187:abr	yoklama	(ilaç) almak | Wie muss ich die Tropfen _____?	benutzen	einnehmen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 23:32:43	n0931:wort	yoklama	ürün | An … _____ besteht großer Bedarf.	die Artikel	das Produkt	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-08 23:35:59	n0146:wort	yaz	alan	das Gebiet	der Bereich	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-08 23:36:18	w0154:nsatz	bos	Diese sagen eine hohe Wahrscheinlichkeit für _____ El-Niño-Ereignisse in den 2030er-Jahren voraus.	sehr	extreme	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-09 21:26:48	v004:abr	yoklama	(bir şeye) bağlı olmak	abhängig von	abhängen von (von + Dat)	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-10 16:15:48	n0931:wort	yaz	ürün	die Artikel	das Produkt	fast	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 16:16:47	v004:abr	yaz	(bir şeye) bağlı olmak	abhängig von	abhängen von (von + Dat)	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-10 16:22:04	w0252:prod	yaz	içinde (süre ya da yer, + Gen)	während	innerhalb	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 16:29:53	n1160:wort	yoklama	araştırma, çalışma | Wir führen … _____ über Arbeitslosigkeit durch.	die Forsachen	die Studie	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 16:34:56	n0350:nsatz	bos	Hinter dem Dorf liegt ein großes _____ mit Weizen.	das Gebiet	Feld	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 16:37:24	v122:abr	yaz	(birlikte / resmî olarak) karar almak	verienbaren	beschließen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 16:38:11	w0259:nsatz	bos	Das Wort „Maus“ hat _____ zwei Bedeutungen.	jetzt	inzwischen	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-10 22:52:45	n0532:wort	yaz	köken | … _____ hat sie mit Sprachen wie Englisch oder Niederländisch gemeinsam, sie sind deshalb einander ähnlich.	die Heimat	die Herkunft	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-10 22:56:12	w0154:prod	yaz	aşırı | Die Prüfung war _____ schwer.	sehr	extrem	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 11:23:55	w0502:prod	yoklama	aslında, başlangıçta | _____ wollte ich in einem Restaurant arbeiten. Aber dann bin ich Busfahrerin geworden.	Tatsächlich	ursprünglich	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 11:24:22	w0330:prod	yaz	bu arada, artık | Ich wohne _____ seit drei Jahren in Bremen.	jetzt	mittlerweile	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 11:27:06	w0541:prod	yaz	yüzünden (+ Gen) | Ich rufe _____ meiner Tochter an.	für	wegen	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:54:42	w0011:nsatz	bos	Ich habe den Kurs bestanden, _____ nur knapp.	aber	allerdings	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:54:52	w0262:prod	yaz	ne kadar … o kadar	je umso	je … desto	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-11 20:55:27	n0464:wort	yaz	kanun	die Regel	das Gesetz	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:56:59	n0519:wort	yoklama	ev işleri; bütçe | Ich kümmere mich um … _____, d. h. ich putze, wasche, koche etc.	Hausarbeit	der Haushalt	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:57:59	w0368:prod	yaz	şimdi, artık	inzwischen	nun	fast	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:58:08	w0584:prod	yoklama	ek, ilave | Sie müssen in Zukunft eine Stunde _____ arbeiten.	mehr	zusätzlich	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 20:58:24	w0500:prod	yoklama	farklı, çeşitli | Die Wettervorhersagen für das Wochenende sind sehr _____.	Ander	unterschiedlich	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 21:00:03	n0350:wort	yaz	tarla; alan | Die Bauern arbeiten den ganzen Tag auf … _____.	der Gebiet	das Feld	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-11 21:01:19	v146:abr	yaz	(birine bir şey) sunmak, teklif etmek	vorschlagen	bieten (Dat, Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-12 19:07:56	v413:abr	yoklama	(hastaya) bakmak | Meine Mutter ist sehr krank. Ich muss sie _____.	jümmern	pflegen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-12 19:11:33	v023:abr	yoklama	belirtmek, bildirmek	melden	angeben (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-13 12:42:39	v129:abr	yoklama	temin etmek, alıp getirmek | Kannst du mir Brot _____?	mitbringen	besorgen (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-13 12:45:00	v023:abr	yaz	belirtmek, bildirmek	melden	angeben (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-13 12:50:52	v004:abr	yaz	(bir şeye) bağlı olmak	abhängig von	abhängen von (von + Dat)	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-14 20:24:53	w0012:prod	yaz	genel	generall	allgemein	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-14 20:27:30	v122:abr	yaz	(birlikte / resmî olarak) karar almak	vereibaren	beschließen (Akk)	fast	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-15 14:44:12	v047:abr	yoklama	(bir şey) üzerinde çalışmak | Wir müssen noch … der Präsentation _____.	arbeiten	arbeiten an (an + Dat)	falsch	falsch	tekrar	edat yazılmadı: tekrar dene
+2026-12-15 14:47:15	v146:abr	yaz	(birine bir şey) sunmak, teklif etmek	anbieten	bieten (Dat, Akk)	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-15 14:48:08	w0532:prod	yoklama	gerçek, doğru | Was ich sage, ist _____.	richtig	wahr	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-15 14:49:14	v589:satz	cumle	Sabahları otobüse güvenilmez, bu yüzden bisikletle gidiyorum.	Morgens ist das Bus nicht zuverläsig, deshalb gehe ich mit dem Rad.	Auf den Bus kann man sich morgens nicht verlassen, deshalb fahre ich mit dem Rad.	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-15 14:54:39	n0532:wort	yaz0	köken	der Heia	die Herkunft	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-15 14:55:03	w0475:prod	yoklama	ölü | Meine Großeltern sind schon lange _____.	verstorben	tot	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-15 22:34:04	n0463:nsatz	bos	Ich fühle mich in großer _____ wohl.	Gemeinschaft	Gesellschaft	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-16 22:55:59	v307:abr	yoklama	(bir şey hakkında) … düşünmek (Was hältst du davon?) | Was _____ Sie … meinem Vorschlag?	denken	halten von (Akk, von + Dat)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-16 22:57:21	v023:abr	yaz	belirtmek, bildirmek	melden	angeben (Akk)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-16 22:59:12	v307:abr	yaz	(bir şey hakkında) … düşünmek (Was hältst du davon?)	denken an	halten von (Akk, von + Dat)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-16 23:01:47	n1145:nsatz	bos	In manchen Farben sind giftige _____.	Material	Stoffe	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-16 23:03:20	w0118:prod	yaz	aynı şekilde, keza | Mein Zug hatte Verspätung, und der Anschlusszug hatte _____ Verspätung.	auch	ebenfalls	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-16 23:09:10	v700:satz	cumle	Bu sefer pes etmemeye kesin karar veriyorum.	Ich habe mir unbedingt vorgenommen, dass ich diesmal nicht aufgebe.	Ich nehme mir fest vor, diesmal nicht aufzugeben.	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-21 07:02:07	w0502:prod	yaz	aslında, başlangıçta | _____ wollte ich in einem Restaurant arbeiten. Aber dann bin ich Busfahrerin geworden.	Zunächst	ursprünglich	fast	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-21 07:09:07	n0350:wort	yaz	tarla; alan | Ich weiß nicht, wie ich … _____ ausfüllen soll.	die Gebiet	das Feld	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-21 07:09:55	w0539:nsatz	cumle	Tatil için ne vaktimiz ne de paramız var.	Wir haben für den Urlaub entweder Geld noch Zeit.	Für Urlaub haben wir weder Zeit noch Geld.	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-23 21:38:08	n0380:nsatz	metin	Laura Revell kritisiert: Die FCC hat eine Entscheidung mit globalen _____ allein getroffen und fühlt sich für die Umweltfolgen nicht zuständig.	Ergebnis	Folgen	fast	fast	falsch	
+2026-12-23 21:38:31	v697:abr	yoklama	-e yol açmak	verursachen	führen zu (zu + Dat)	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-24 22:07:19	w0500:prod	yaz	farklı, çeşitli	verschiedene	unterschiedlich	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-24 22:08:43	w0557:nsatz	bos	Wie lange sind Sie hier? – _____ fragen Sie?	Warum	Wieso	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-24 22:09:35	n0463:wort	yaz	toplum; şirket	die Gemeinscaft	die Gesellschaft	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-25 20:39:42	v482:abr	yoklama	(biri için) endişelenmek | Du musst dich nicht … mich _____.	sorgen	sich sorgen um (um + Akk)	falsch	falsch	tekrar	edat yazılmadı: tekrar dene
+2026-12-28 22:00:45	n0261:wort	yoklama	evlilik | Sie hat zwei Kinder aus erster _____.	die Hochzeit	die Ehe	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-28 22:04:52	w0257:prod	yaz	ilgili, meraklı	neugerig	interessiert	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-28 22:07:10	v620:abr	yaz	(bir şeyden) vazgeçmek | Wegen der Kälte _____ wir … den Ausflug.	verzichten	verzichten auf (auf + Akk)	falsch	falsch	tekrar	edat yazılmadı: tekrar dene
+2026-12-28 22:15:17	n1003:nsatz	cumle	Bana çok zor olmayan bir roman önerebilir misin?	Kannst du mir nicht schweriges Gedicht empfehlen?	Kannst du mir einen Roman empfehlen, der nicht zu schwer ist?	falsch	falsch	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-29 22:09:24	w0157:nsatz	bos	Heben Sie die Quittung auf, _____ Sie das Gerät später umtauschen möchten.	Wenn	falls	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-29 22:10:19	v493:satz	bos	Der Kurs _____ nächste Woche.	beginnt	startet	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-29 22:36:58	w0500:prod	yaz	farklı, çeşitli | Die Wettervorhersagen für das Wochenende sind sehr _____.	verschiedene	unterschiedlich	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-29 22:38:58	w0502:prod	yaz	aslında, başlangıçta | Das Wort kommt _____ aus der französischen Sprache.	tatsäclich	ursprünglich	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-29 22:39:30	n0506:wort	yaz	durak; tutunma	der Haltestelle	der Halt	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-29 22:41:39	n1208:nsatz	cumle	Lütfen daha yavaş sür!	Bitte fahr langsamer.	Fahr bitte mit weniger Tempo!	richtig	richtig	tekrar	sorulan kelime yok: yeniden yaz
+2026-12-30 11:44:45	w0234:prod	yoklama	buraya | Ich komme oft _____. In diesem Café gibt es guten Kuchen.	hier	hierher	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2026-12-30 11:45:47	w0459:prod	yoklama	sürekli | Ich habe schon ein paar Mal bei meiner Freundin angerufen. Es ist _____ besetzt.	immer	ständig	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-30 11:46:56	v589:abr	yaz	(birine / bir şeye) güvenmek | … meinen Bruder kann ich mich immer _____.	verlassen	sich verlassen auf (auf + Akk)	falsch	falsch	tekrar	edat yazılmadı: tekrar dene
+2026-12-30 11:49:11	w0459:prod	yaz	sürekli	immer	ständig	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2026-12-31 22:44:39	w0004:prod	yoklama	kesinlikle, mutlak | Was Sie da sagen, ist _____ falsch.	komplett	absolut	falsch	falsch	anlamdaş	anlamdaş: tekrar dene
+2027-01-01 14:13:39	w0004:prod	yaz	kesinlikle, mutlak | Lucas meint, dass dieser Prozess sehr belastend und für das Training _____ nicht ideal ist.	unbedingt	absolut	falsch	falsch	anlamdaş	yakın anlamlı: tekrar dene
+2027-01-01 14:14:46	v565:satz	cumle	Stres sık sık baş ağrısına yol açar.	Stress verursacht häufig Kopfschmerzen.	Stress verursacht oft Kopfschmerzen.	richtig	falsch	richtig	
+2027-01-01 14:21:53	x1553:nsatz	cumle	Sivil cesaretle mağdura yardım etti.	Mit der Zivilcourage hat er dem Opfer geholfen.	Mit Zivilcourage hat sie dem Opfer geholfen.	richtig	falsch	fast	artikel/çekim

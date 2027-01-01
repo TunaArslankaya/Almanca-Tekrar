@@ -765,7 +765,11 @@
   // teil'in etiketi (FORMAT.md: o teil'de sınanan hata türü): biçim (artikel/çekim, zaman, yardımcı fiil) sınanıyor mu
   const teilEtiket = u => { const g = GR[uKonu(u)]; return g ? (((g.teile || {})[u.teil] || {}).etiket || g.kopf.etiket || '') : ''; };
   const BICIM_ET = new Set(['artikel/çekim', 'zaman', 'yardımcı fiil', '']);
+  // Türkçe klavye (1.1.2027): İ → I, ı → i (Almancada yok; "Zİel")
+  const trK = x => typeof x === 'string' ? x.replace(/İ/g, 'I').replace(/ı/g, 'i').replace(/\u0307/g, '') : Array.isArray(x) ? x.map(y => typeof y === 'string' ? trK(y) : y) : x;
   function pruef(u, giris) {
+    // yalnız yazılan Almanca cevapta (seçmeli türlerin şıkları Türkçe olabilir: "Hadi birlikte yemek yapalım!")
+    if ((u.tur === 'luecke' && !u.opt) || ['text', 'ceviri', 'umform', 'dinle'].includes(u.tur)) giris = trK(giris);
     kipAktif = KIP_KONU.has(uKonu(u)); bicimAktif = BICIM_ET.has(teilEtiket(u));
     iyelikSecim = /\((?:[^()]*\b(?:mein|dein|sein|ihr|unser|euer)\b[^()]*·[^()]*\b(?:mein|dein|sein|ihr|unser|euer)\b[^()]*)\)/.test(String(u.soru || ''));
     try { return pruef0(u, giris); } finally { kipAktif = false; bicimAktif = true; iyelikSecim = false; }
@@ -782,6 +786,10 @@
     const artT = et === 'artikel/çekim' || et === 'hâl', edatT = et === 'edat' || et === 'hâl', bicimT = BICIM_ET.has(et);
     if (x.t === 'yanlis' && w && h) {
       if (ISLEV_ART.test(w) && ISLEV_ART.test(h)) return artT ? null : 'artikel/çekim';
+      // 1.1.2027 (denetim, g:wortbildung:34: "Danke für ihre Einladung" ← deine): iyelik kişisi farklı, eki aynı (deine / ihre / Ihre / eure) ve
+      // teil iyelik / artikel sınamıyorsa konu dışı tek hata
+      { const IY = /^(mein|dein|sein|ihr|unser|euer|eur)(e|en|em|er|es)?$/, mw = IY.exec(w), mh = IY.exec(h);
+        if (mw && mh && (mw[2] || '') === (mh[2] || '') && mw[1] !== mh[1]) return artT || iyelikSecim ? null : 'iyelik'; }
       if ((ISLEV_EDAT.test(w) || ISLEV_ART.test(w)) && ISLEV_EDAT.test(h)) return edatT || (ISLEV_ART.test(w) && artT) ? null : 'edat';
       if (Gq && Gq.aileAyni && Gq.aileAyni(x.w, x.d)) return bicimT ? null : 'fiil biçimi';
       if (h.length <= 4 && h.length >= 3 && w[0] === h[0] && dlev(w, h) === 1 && !(Gq && Gq.fiilBicimiMi && Gq.fiilBicimiMi(x.d))) return 'yazım';

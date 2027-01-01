@@ -32,10 +32,22 @@ def lines(path):
 
 goethe = json.load(open(P("daten", "goethe_b1.json"), encoding="utf-8"))
 # Goethe PDF ayrıştırma artıkları (8.11 inceleme): bozuk harf, yanlış maddeye düşmüş ya da öğenin anlamına uymayan örnek
-GOETHE_BSP_FIX = {"Die Rechnung ist Énde des Monats fällig.": "Die Rechnung ist Ende des Monats fällig."}
+GOETHE_BSP_FIX = {"Die Rechnung ist Énde des Monats fällig.": "Die Rechnung ist Ende des Monats fällig.",
+    # 1.1.2027 (öğe denetimi): ayrıştırma / dizgi hataları
+    "Ich suche für meinen Sohn einen Sitz fürs Auto. Erst ist erst drei Jahre alt.": "Ich suche für meinen Sohn einen Sitz fürs Auto. Er ist erst drei Jahre alt.",
+    "Mit tut der Magen weh. Ich habe Magenschmerzen.": "Mir tut der Magen weh. Ich habe Magenschmerzen.",
+    "3. Gefällt dir der neue Job? – Nur zum Teil.": "Gefällt dir der neue Job? – Nur zum Teil.",
+    "IchholenochGeldvomGeldautomaten.": "Ich hole noch Geld vom Geldautomaten.",
+    "Ich habe bei einem Ratespiel mitge - macht. Der Hauptgewinn ist ein Auto.": "Ich habe bei einem Ratespiel mitgemacht. Der Hauptgewinn ist ein Auto.",
+    "Bitte schreiben Sie Ihren Namen auf den Antwortbogen. Ich esse gern Bohnen.": "Bitte schreiben Sie Ihren Namen auf den Antwortbogen."}
 GOETHE_BSP_AUS = {
     "Warst du schon mal an der Nord/Ostsee?",   # "sehen" maddesine düşmüş: cümlede sehen yok
     "Ich stehe meist eher auf als mein Mann.",  # eher = daha erken; öğe "daha çok, daha ziyade"
+    # 1.1.2027: örnek başka fiilin / anlamın cümlesi (öğenin sorusu olmasın)
+    "Schalten Sie bitte das Licht aus, wenn Sie gehen.",   # ausschalten; öğe schalten = vites değiştirmek
+    "Warum hast du den Brief noch nicht ausgedruckt?",     # ausdrucken; öğe drucken
+    "Ich habe nicht gemerkt, dass es schon so spät ist. Ich muss gehen.",   # merken = fark etmek; öğe sich merken = aklında tutmak
+    "Das Hotel liegt etwa 100 m vom Strand entfernt.",     # entfernt = uzak; öğe entfernen = çıkarmak
 }
 # 5.12 (denetim: "Januar haben wir _____." ← "Ihr Schreiben vom 3. Januar haben wir erhalten."): PDF ayrıştırması sıra sayısındaki noktada
 # ("3. Januar") ya da satır sonunda cümleyi bölmüş; kalan parça (ay adıyla ya da küçük harfle başlayan) örnek cümle değil → atılır
@@ -156,6 +168,12 @@ for (n, s), g in zip(tr_lines, g_nouns):
     pl = g.get("pl")
     if lemma == "Hinweis":
         pl = "-e"
+    # 1.1.2027: Goethe listesinde kısaltılmış dişil madde ("die -in, -nen") yanlış ayrıştırılmış: die Kursleiter → die Kursleiterin;
+    # die Jugendliche çoğulu -n (nomen.txt anahtarı Goethe'deki hâliyle kalır)
+    if (g["art"], lemma) == ("die", "Kursleiter"):
+        lemma = "Kursleiterin"
+    if (g["art"], lemma) == ("die", "Jugendliche") and pl == "-nen":
+        pl = "-n"
     plural_only = pl is None and "çoğul" in tr
     if skip:
         nomen.append({"id": f"n{len(nomen) + 1:04d}", "art": g["art"], "lemma": lemma, "tr": tr, "skip": True, "tier": tier})
@@ -1159,11 +1177,12 @@ for fn, ziel, gecerli in (("redemittel.txt", redemittel, None), ("kaliplar.txt",
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        parts = [x.strip() for x in line.split("|")]
+        # 1.1.2027: kaliplar.txt'te de Almanca alanı " || " ile kabul edilen alternatifler alabilir (saetze.txt gibi; ilki asıl → "alts")
+        parts = satz_parca(line) if fn == "kaliplar.txt" else [x.strip() for x in line.split("|")]
         if len(parts) != 3 or not all(parts) or (gecerli is not None and parts[0] not in gecerli):
             errors.append(f"{fn}:{i}: 'anahtar | Almanca | Türkçe' olmalı")
             continue
-        ziel.setdefault(parts[0], []).append({"de": parts[1], "tr": parts[2]})
+        ziel.setdefault(parts[0], []).append(satz_kayit(parts[1], parts[2], f"{fn}:{i}") if fn == "kaliplar.txt" else {"de": parts[1], "tr": parts[2]})
 # Kalıp cümleleri fiilin cümle havuzunda (6.11): KALIPLAR.satz = { fiil: [KALIPLAR.fiil[fiil] içindeki sıra, …] }.
 # Yalnız tam cümle ([.!?] ile biter, 4–22 kelime) ve saetze.txt'te aynısı olmayan; uygulama (satzPool) fiili G.luecke ile ayrıca arar.
 def cumle_mi(de, en_az=4):

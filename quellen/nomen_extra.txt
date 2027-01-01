@@ -54,15 +54,15 @@ der Grieche, -n | 2 | Yunan (erkek)
 der Russe, -n | 2 | Rus (erkek)
 der Pole, -n | 2 | Polonyalı (erkek)
 der Chinese, -n | 2 | Çinli (erkek)
-die Clique, -n | 3 | klik, arkadaş grubu
+die Clique, -n | 3 | arkadaş grubu (hep aynı kişiler)
 die Harmonie | 3 | uyum, ahenk
 die Erwartung, -en | 3 | beklenti
 die Behauptung, -en | 3 | iddia
-der Ehegatte, -n | 3 | eş (koca)
-die Ehegattin, -nen | 3 | eş (karı)
+der Ehegatte, -n | 3 | eş, koca (resmî)
+die Ehegattin, -nen | 3 | eş, karı (resmî)
 der Feind, -e | 3 | düşman
 die Feindin, -nen | 3 | (kadın) düşman
-die Beute | 3 | av
+die Beute | 3 | av, ganimet (yakalanan şey)
 die Ente, -n | 2 | ördek
 die Fliege, -n | 2 | sinek
 der Fuchs, ¨-e | 2 | tilki
@@ -93,7 +93,7 @@ der Schlafanzug, ¨-e | 2 | pijama
 die Zahnpasta | 2 | diş macunu
 der Alarmknopf, ¨-e | 3 | alarm düğmesi
 das Festnetz | 3 | sabit hat (telefon)
-der Klang, ¨-e | 3 | ses, tını
+der Klang, ¨-e | 3 | ses, tını (müzik)
 der Jazz | 3 | caz
 die Klassik | 3 | klasik müzik
 die Forscherin, -nen | 3 | araştırmacı (kadın)
@@ -107,14 +107,14 @@ die Ehrlichkeit | 3 | dürüstlük
 die Gerechtigkeit | 3 | adalet
 die Gleichberechtigung | 3 | hak eşitliği (kadın–erkek eşitliği)
 die Hilfsbereitschaft | 3 | yardımseverlik
-die Zivilcourage | 3 | sivil cesaret
+die Zivilcourage | 3 | medeni cesaret
 die Solidarität | 3 | dayanışma
 die Würde | 3 | onur, (insan) haysiyeti
 die Bildung | 3 | eğitim, öğrenim
 das Vorurteil, -e | 3 | önyargı
 das Zusammenleben | 3 | birlikte yaşam
 der Umgang | 3 | (biriyle) ilişki; (bir şeyle) başa çıkma
-das Bedürfnis, -se | 3 | ihtiyaç
+das Bedürfnis, -se | 3 | ihtiyaç (kişisel, insani)
 die Not, ¨-e | 3 | sıkıntı, darlık; acil durum
 das Ehrenamt, ¨-er | 3 | gönüllü (karşılıksız) görev
 der Feuerwehrmann, ¨-er | 3 | itfaiyeci (çoğul ayrıca: die Feuerwehrleute)
@@ -140,8 +140,8 @@ die Währung, -en | 3 | para birimi
 die Grenzkontrolle, -n | 3 | sınır kontrolü
 der Weltkrieg, -e | 3 | dünya savaşı
 der Frieden | 3 | barış
-der Ausstieg, -e | 3 | çıkış, ayrılma
-die Dienstleistung, -en | 3 | hizmet
+der Ausstieg, -e | 3 | iniş (araçtan); çekilme, ayrılma
+die Dienstleistung, -en | 3 | hizmet (ekonomide, sektör)
 die Brezel, -n | 3 | brezel
 die Semmel, -n | 3 | küçük ekmek (Güney Almanya)
 der Quark | 3 | quark (yumuşak taze peynir)
