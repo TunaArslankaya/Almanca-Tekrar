@@ -8568,3 +8568,7 @@
 2026-12-31 22:44:55;wort;n0967:wort;das Recht;"hak; hukuk | Nach deutschem _____ kann er dafür nicht bestraft werden.";Gericht;falsch;das Recht;basamak:B2 | bicim:yaz | not:m1 | R:0.68 | S:0.1 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-31 22:45:00;prod;w0234:prod;hierher;buraya | Ich komme oft _____. In diesem Café gibt es guten Kuchen.;Hierher;richtig;hierher;basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:2.3 | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
 2026-12-31 22:45:08;gram;g:praep-verben:53;praep-verben/wo;Mit wem hast du dich gestern getroffen?;hata yok;richtig;Mit wem hast du dich gestern getroffen?;tur:akis | tür:fehler | z:1 | sek:7
+2026-12-31 22:45:59;nsatz;w0170:nsatz;fließend;Mein Kollege spricht _____ Deutsch.;fließen;fast;fließend;basamak:B2 | bicim:bos | not:m2 | R:0.48 | S:0.9 | karışma: „fließen“ başka kelime | sek:6 | ipucu:1 | ipucu-düğme:açmadı
+2026-12-31 22:46:04;prod;w0626:prod;bedürftig;muhtaç, yoksul | Wer _____ ist, bekommt vom Staat Unterstützung.;bedürftig;richtig;bedürftig;basamak:B2 | bicim:yaz | not:m4 | R:0.73 | S:5.8 | kurtarma | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2026-12-31 22:46:07;prod;w0501:prod;unterwegs;yolda;unterwegs;richtig;unterwegs;basamak:B2 | bicim:yaz | not:m4 | R:0.93 | S:2.3 | sek:3 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2026-12-31 22:46:07;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:2 | yanlış:3 | puan:101 | dk:3 | yeni:2 | seviye+:5 | tekrar:8 | ipucusuz:6 | gram:1/1 | bildi:1
