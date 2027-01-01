@@ -8587,3 +8587,15 @@
 2027-01-01 14:14:10;gram;g:genitiv:39;genitiv/artikel;Das Büro der Chefin ist im zweiten Stock.;hata yok;richtig;Das Büro der Chefin ist im zweiten Stock.;tur:akis | tür:fehler | z:2 | sek:11
 2027-01-01 14:14:13;akt;hatirlat:w0079;dabei;hatırlatma kartı;;gosterildi;"bu sırada; yanında";kaynak:takilan | R:0.53 | sek:3
 2027-01-01 14:14:20;wort;x1559:wort;der Umgang;"(biriyle) ilişki; (bir şeyle) başa çıkma | … _____ mit meinen Nachbarn ist freundlich.";Die umgang;fast;der Umgang;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.65 | S:0.6 | kurtarma | kısmi | yazım, büyük harf, artikel die → der | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2027-01-01 14:14:46;satz;v565:satz;verursachen;Stres sık sık baş ağrısına yol açar.;Stress verursacht häufig Kopfschmerzen.;richtig;Stress verursacht oft Kopfschmerzen.;basamak:B4 | bicim:cumle | not:m3 | R:0.91 | S:31.9 | sek:19 | ipucu:2 | öneri:falsch
+2027-01-01 14:14:46;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:1 | yanlış:5 | puan:101 | dk:2 | yeni:2 | seviye+:3 | tekrar:6 | ipucusuz:4 | gram:1/1 | bildi:1
+2027-01-01 14:14:52;wort;n0398:wort;die Freude;sevinç;die Freude;richtig;die Freude;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.65 | S:0.6 | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-01 14:14:57;luecke;v630:satz;wachsen;In meinem Garten _____ Tomaten und Kartoffeln.;wachsen;richtig;wachsen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:40.5 | sek:5 | ipucu:1
+2027-01-01 14:15:01;satz;v226:satz;erkennen;Doch für Außenstehende ist es nicht einfach, solche Probleme zu _____.;erkennen;richtig;erkennen;basamak:B3 | bicim:bos | not:m4 | R:0.91 | S:91.8 | sek:4 | ipucu:1
+2027-01-01 14:15:10;abr;v497:abr;stecken;sokmak, takmak;plug;falsch;stecken (Akk);basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:4 | ipucu:2
+2027-01-01 14:15:14;yeni;v497;stecken;tanıtım;;neu;sokmak, takmak;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2027-01-01 14:15:18;erk;w0157:erk;falls;eğer, … olursa;falls;richtig;falls;basamak:B1 | bicim:sec | not:m3 | R:0.67 | S:0.9 | şık:w0014/w0539/w0451 | çeldirici:biçim/bilinen/bilinen | sek:4
+2027-01-01 14:15:53;nsatz;x1523:nsatz;das Gehirn;Derste beynin işlevi hakkında çok şey öğrendik.;In der Vorlesung haben wir viel über die Funktion des Gehirns gelernt. ;richtig;In der Vorlesung haben wir viel über die Funktion des Gehirns gelernt.;basamak:B4 | bicim:cumle | not:m4 | R:0.91 | S:37.6 | zor | sek:33 | ipucu:2
+2027-01-01 14:16:28;gram;g:relativ:195;relativ/wer-was;Jemand sucht eine Wohnung in Bremen. Diese Person braucht viel Geduld. → Wer …;Wer eine Wohnung sucht, braucht viel Geduld.;richtig;Wer eine Wohnung in Bremen sucht, braucht viel Geduld.;tur:akis | tür:umform | z:2 | ghost:2 | öneri:falsch | sek:26
+2027-01-01 14:16:36;prod;w0621:prod;zur Seite gehen;kenara çekilmek;zur Seite gehen;richtig;zur Seite gehen;basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:3dk | sek:8 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-01 14:16:39;akt;hatirlat:v366;leiden unter;hatırlatma kartı;;gosterildi;(bir şeyden) acı çekmek, muzdarip olmak;kaynak:takilan | R:0.43 | sek:3
