@@ -770,3 +770,9 @@ Son incelenen log satırı: 2026-12-29 22:46:13
 - Log 29.12 22:46:13 sonrası ~70 satır (30.12 11:44–11:50, 5 tur). 19 düzeltme `daten/feedback.js` (sich sorgen um, Kälte, unterwegs, hierher, schwarzen, Freude, extrem, sich Mühe geben, ständig ×2, Verspätung, schätzen, Forderungen, sich verlassen auf, passiv von, erledigt, kommen auf, nun, vorschlagen). Seçmeli yanlış yok. Kanca: w0154, v231, v684, w0368 (leech). Yoklamada bekannt (sich bewegen) sonra yanlış yok. İtiraz yok.
 - Yeni cümle (10) + glossen: nun 2 (Bilmiyorum), extrem 2, ständig 2, erledigen 2, kommen auf 2. Yeni DW metni yok (en yenisi 80315317).
 Son incelenen log satırı: 2026-12-30 11:50:09
+
+**2027-01-01 (gece işi, otomatik)**
+- Log 30.12 11:50:09 sonrası 13 satır (31.12 22:43–22:45, ön test + yazma). 4 düzeltme `daten/feedback.js` (Verbindung yazım, besitzen ↔ gehören, absolut, das Recht). Seçmeli yanlış, kanca, itiraz, `akt;ceviri`, bilmiyorum yok.
+- Sistem hatası: w0004 „komplett falsch“ geçerli → ` || ` alternatif eklendi. Yoklamada bekannt olup sonra yanlış: Verbindung (die Verbund).
+- Yeni cümle: besitzen 2, Verbindung 1 (+ glossen). Yeni DW metni yok (en yenisi 80315317).
+Son incelenen log satırı: 2026-12-31 22:45:08

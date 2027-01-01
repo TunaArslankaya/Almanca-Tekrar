@@ -5502,3 +5502,6 @@ Ich habe noch viele Dinge zu erledigen. | viele = çok; das Ding = şey; haben =
 Hast du schon alle Einkäufe erledigt? | schon = çoktan; alle = bütün; der Einkauf = alışveriş
 Wie kommst du auf diese Idee? | wie = nasıl; die Idee = fikir; kommen = gelmek
 Ich komme nicht auf den Namen des Films. | der Name = ad; der Film = film; nicht = değil
+Ich habe hier keine Verbindung zum Internet. | hier = burada; das Internet = internet; keine = hiç (yok)
+Er besitzt ein kleines Haus am Meer. | das Haus = ev; das Meer = deniz; klein = küçük
+Wir besitzen kein Auto. | das Auto = araba; kein = hiç (yok)

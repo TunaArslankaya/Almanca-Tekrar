@@ -1626,4 +1626,8 @@ window.FEEDBACK = [
   { zeit: "2026-12-30 11:48:41", id: "w0368:prod", antwort: "(Bilmiyorum)", richtig: "nun", urteil: "falsch", text: "nun = şimdi, artık. „Was machen wir nun mit dem Essen?“ Yeni cümleler eklendi." },
   { zeit: "2026-12-30 11:49:11", id: "w0459:prod", antwort: "immer", richtig: "ständig", urteil: "falsch", text: "immer = her zaman; ständig = sürekli. Yine karıştı; yeni cümleler eklendi." },
   { zeit: "2026-12-30 11:49:55", id: "v626:abr", antwort: "vorschalgen", richtig: "vorschlagen (Dat, Akk)", urteil: "fast", text: "Yazım: vor-schla-gen (l ve a yer değiştirdi). Anlam doğru." },
+  { zeit: "2026-12-31 22:44:18", id: "n1300:wort", antwort: "die Verbund", richtig: "die Verbindung", urteil: "fast", text: "Yazım: Verbindung (bağlantı); „Verbund“ başka bir kelime. Yoklamada „biliyorum“ dedin ama yazımı oturmamış; yakında yeniden sorulacak." },
+  { zeit: "2026-12-31 22:44:25", id: "v128:abr", antwort: "gehören", richtig: "besitzen (Akk)", urteil: "falsch", text: "besitzen = sahip olmak (Akk): Er besitzt ein Haus. gehören = ait olmak (Dativ): Das Haus gehört ihm. Yeni cümleler eklendi." },
+  { zeit: "2026-12-31 22:44:39", id: "w0004:prod", antwort: "komplett", richtig: "absolut", urteil: "fast", text: "Sistem hatasıydı: „komplett falsch“ da doğru Almanca; alternatif cümleye eklendi. Aranan kelime absolut (kesinlikle, tamamen): „absolut falsch“." },
+  { zeit: "2026-12-31 22:44:55", id: "n0967:wort", antwort: "Gericht", richtig: "das Recht", urteil: "falsch", text: "„Nach deutschem Recht“ = Alman hukukuna göre. das Gericht = mahkeme; das Recht = hak, hukuk (das Recht auf Bildung = eğitim hakkı)." },
 ];

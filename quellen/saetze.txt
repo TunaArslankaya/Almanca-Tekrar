@@ -1462,3 +1462,5 @@ v231 | Ich habe noch viele Dinge zu erledigen. | Halletmem gereken daha çok şe
 v231 | Hast du schon alle Einkäufe erledigt? | Bütün alışverişleri çoktan hallettin mi?
 v684 | Wie kommst du auf diese Idee? | Bu fikre nasıl geldin?
 v684 | Ich komme nicht auf den Namen des Films. | Filmin adı aklıma gelmiyor.
+v128 | Er besitzt ein kleines Haus am Meer. | Denizin kenarında küçük bir evi var.
+v128 | Wir besitzen kein Auto. | Bizim arabamız yok.

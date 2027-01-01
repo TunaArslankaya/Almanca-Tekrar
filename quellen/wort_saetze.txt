@@ -1720,7 +1720,7 @@ w0001 | ab | Ab nächster Woche bleibt unser Geschäft samstags geschlossen. | G
 w0002 | aber | Heute kann ich nicht, aber morgen ganz bestimmt. | Bugün yapamam ama yarın kesinlikle.
 w0002 | aber | Es lag sehr viel Schnee, aber Enzo ist trotzdem mit dem Motorrad gefahren. | Çok kar vardı ama Enzo yine de motosikletle gitti.
 w0003 | abhängig | Gregor ist finanziell von seinen Eltern abhängig. | Gregor maddi olarak annesine babasına bağımlı.
-w0004 | absolut | Was Sie da sagen, ist absolut falsch. | Söyledikleriniz tamamen yanlış.
+w0004 | absolut | Was Sie da sagen, ist absolut falsch. || Was Sie da sagen, ist komplett falsch. | Söyledikleriniz tamamen yanlış.
 w0004 | absolut | Ich habe absolutes Vertrauen zu dir. | Sana tam bir güvenim var.
 w0005 | abwärts | Von dort führt der Weg abwärts ins Tal. | Oradan yol aşağı, vadiye iniyor.
 w0007 | ähnlich | Emilia ist in einer ganz ähnlichen Situation wie ich. | Emilia benimkine çok benzer bir durumda.
@@ -3729,3 +3729,4 @@ w0154 | extrem | Im Sommer wird es hier extrem heiß. | Yazın burası aşırı 
 w0154 | extrem | Er fährt extrem schnell Auto. | Aşırı hızlı araba kullanıyor.
 w0459 | ständig | Mein Bruder kommt ständig zu spät. | Kardeşim sürekli geç kalıyor.
 w0459 | ständig | Das Telefon klingelt ständig. | Telefon sürekli çalıyor.
+n1300 | die Verbindung | Ich habe hier keine Verbindung zum Internet. | Burada internet bağlantım yok.
