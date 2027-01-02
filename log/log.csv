@@ -8719,3 +8719,11 @@
 2027-01-02 11:24:46;gram;g:passiv:78;passiv/zustand;Entschuldigung, ist dieser Platz besetzt?;ist;falsch;Entschuldigung, ist dieser Platz besetzt?;tur:akis | tür:fehler | z:1 | cümle doğruydu | sek:6
 2027-01-02 11:24:58;akt;ceviri:v428;regeln;düzenlemek, halletmek | Wir müssen die Sache bald _____.;Wir müssen die Sache bald regeln.;kotu;;bicim:yaz | ipucu-tür:trcumle
 2027-01-02 11:25:01;abr;v428:abr;regeln;düzenlemek, halletmek | Wir müssen die Sache bald _____.;entlangen;falsch;regeln (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.9 | kurtarma | düzeltti | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:35:20;nsatz;x1571:nsatz;die Anfrage;Ich habe per E-Mail eine _____ an das Bürgeramt geschickt.;die Forderung;falsch;Anfrage;basamak:B3 | bicim:bos | not:m1 | R:0.88 | S:3.9 | düzeltti | farklı | sek:616 | ipucu:1
+2027-01-02 11:35:20;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2027-01-02 11:35:20;leech;x1571;die Anfrage;(resmî) bilgi talebi, soru;;takiliyor;;günler:2026-11-15,2026-11-18,2027-01-02
+2027-01-02 11:35:26;wort;n0448:wort;die Gemeinschaft;topluluk | … _____ im Dorf ist sehr stark.;die Gemeinschaft;richtig;die Gemeinschaft;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.88 | S:9.3 | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:35:29;satz;v047:satz;arbeiten an;Wir _____ noch daran.;arbeiten;richtig;arbeiten;basamak:B3 | bicim:bos | not:m4 | R:0.87 | S:7.6 | zor | sek:3 | ipucu:1
+2027-01-02 11:35:36;abr;v430:abr;reichen;yetmek | Kannst du mir bitte das Salz _____?;leihen;falsch;reichen;basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.5 | düzeltti | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2027-01-02 11:35:37;leech;v430;reichen;yetmek;;takiliyor;;günler:2026-11-17,2026-11-18,2027-01-02
+2027-01-02 11:35:37;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:0 | yanlış:7 | puan:72 | dk:12 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:4 | gram:0/1
