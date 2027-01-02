@@ -8652,3 +8652,20 @@
 2027-01-02 11:06:26;wort;n0165:wort;der Beweis;kanıt;die ;falsch;der Beweis;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:35 | ipucu:2
 2027-01-02 11:06:30;yeni;n0165;der Beweis;tanıtım;;neu;kanıt;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
 2027-01-02 11:13:32;abr;v451:abr;schießen;"ateş etmek; şut çekmek";a;falsch;schießen;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:2 | ipucu:2 | bilmiyorum
+2027-01-02 11:15:16;yeni;v451;schießen;tanıtım;;neu;"ateş etmek; şut çekmek";basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:103
+2027-01-02 11:15:26;prod;w0265:prod;jedes Mal;her seferinde | Inge erzählt die Geschichte _____ anders.;etwas;falsch;jedes Mal;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | farklı | sek:6 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:15:30;yeni;w0265;jedes Mal;tanıtım;;neu;her seferinde;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2027-01-02 11:15:35;wort;n0014:wort;die Ahnung;fikir, sezgi (keine Ahnung = hiç bilmiyorum);die Ahnung;richtig;die Ahnung;basamak:B2 | bicim:yaz | not:m4,a3 | R:0.95 | S:4.1 | sek:4 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:15:38;akt;hatirlat:v231;erledigen;hatırlatma kartı;;gosterildi;halletmek;kaynak:vadeli | R:0.66 | kanca | sek:3
+2027-01-02 11:15:39;art;n0216:art;die Chance;Chance;die;richtig;die Chance;basamak:A | bicim:artikel | not:a3 | R:0.72 | S:2.3 | sek:1
+2027-01-02 11:15:50;gram;g:praep-verben:88;praep-verben/da;Was hältst du von dem Vorschlag? – Ich halte nicht viel ___.;darüber;falsch;davon;tur:akis | tür:luecke | z:1 | sek:7
+2027-01-02 11:15:56;nsatz;w0079:nsatz;dabei;Beim Fußballspiel am Samstag war ich leider nicht _____.;dabei;richtig;dabei;basamak:B2 | bicim:bos | not:m4 | R:0.53 | S:1.5 | sek:6 | ipucu:1 | ipucu-düğme:açmadı
+2027-01-02 11:16:06;abr;v681:abr;empfinden;hissetmek, duymak | Viele Menschen _____ Stress im Alltag.;erfühlen;falsch;empfinden (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.69 | S:0.2 | kurtarma | düzeltti | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2027-01-02 11:16:11;art;n0433:art;die Geduld;Langsam verliere ich ___ Geduld mit meinem Vermieter. [Nom/Akk];die Geduld;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.73 | S:3.2 | hâl:Nom/Akk | sek:5
+2027-01-02 11:16:11;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:5 | küçük:0 | yanlış:7 | puan:65 | dk:11 | yeni:3 | seviye+:0 | tekrar:8 | ipucusuz:3 | gram:0/1
+2027-01-02 11:16:16;art;n0629:art;das Klima;mit ___ Klima [Dat];dem;richtig;dem;basamak:A | bicim:artOb | not:a3 | R:0.75 | S:4.4 | hâl:Dat | sek:3
+2027-01-02 11:16:26;wort;n0165:wort;der Beweis;kanıt;die a;falsch;der Beweis;basamak:B2 | bicim:yaz | not:m1 | R:0.00 | S:0.2 | ilk:10dk | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:16:31;stamm;v571:stamm;verbieten;Hier ist Rauchen _____.;verboten;richtig;verboten;basamak:K | bicim:kokSatz | not:k3 | R:0.70 | S:33.7 | kök:verbieten | sek:5
+2027-01-02 11:16:32;art;n0874:art;die Ordnung;Ordnung;die;richtig;die Ordnung;basamak:A | bicim:artikel | not:a3 | R:0.76 | S:18.5 | sek:1
+2027-01-02 11:16:40;wort;n1058:wort;die Schuld;suç, kabahat;der Tat;falsch;die Schuld;basamak:B2 | bicim:yaz | not:m1 | R:0.73 | S:0.5 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:16:40;leech;n1058;die Schuld;suç, kabahat;;takiliyor;;günler:2026-12-16,2026-12-22,2027-01-02
