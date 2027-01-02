@@ -2242,7 +2242,7 @@ v564 | Der Arzt hat mich gründlich untersucht. || Der Arzt hat mich genau unter
 v564 | Die Polizei untersucht den Unfall. | Polis kazayı inceliyor.
 v565 | einen Unfall verursachen | bir kazaya sebep olmak
 v565 | Der Sturm hat große Schäden verursacht. || Der Sturm hat großen Schaden verursacht. | Fırtına büyük hasara yol açtı.
-v565 | Stress verursacht oft Kopfschmerzen. | Stres sık sık baş ağrısına yol açar.
+v565 | Stress verursacht oft Kopfschmerzen. || Stress verursacht häufig Kopfschmerzen. | Stres sık sık baş ağrısına yol açar.
 v568 | die Welt verändern | dünyayı değiştirmek
 v568 | Du hast dich sehr verändert. || Du hast dich stark verändert. | Çok değiştin.
 v568 | Das Studium hat mein Leben verändert. || Die Universität hat mein Leben verändert. || Die Uni hat mein Leben verändert. | Üniversite hayatımı değiştirdi.

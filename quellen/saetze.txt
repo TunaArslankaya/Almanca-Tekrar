@@ -1464,3 +1464,5 @@ v684 | Wie kommst du auf diese Idee? || Wie bist du auf diese Idee gekommen? | B
 v684 | Ich komme nicht auf den Namen des Films. || Ich komme nicht auf den Titel des Films. | Filmin adı aklıma gelmiyor.
 v128 | Er besitzt ein kleines Haus am Meer. | Deniz kenarında küçük bir eve sahip.
 v128 | Wir besitzen kein Auto. | Bir arabaya sahip değiliz.
+v128 | Meine Großeltern besitzen ein Grundstück auf dem Land. | Büyükanne ve büyükbabamın kırsalda bir arsası var.
+v128 | Besitzen Sie ein Auto, oder fahren Sie mit dem Bus? | Arabanız var mı, yoksa otobüsle mi gidiyorsunuz?

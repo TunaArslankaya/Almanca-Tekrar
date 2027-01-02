@@ -2689,7 +2689,7 @@ x1557 | das Vorurteil | Das ist doch nur ein Vorurteil! || Das ist nur ein Vorur
 x1549 | die Ehrlichkeit | Ehrlichkeit ist mir in einer Freundschaft sehr wichtig. || In einer Freundschaft ist mir Ehrlichkeit sehr wichtig. | Bir arkadaşlıkta dürüstlük benim için çok önemli.
 x1548 | die Fairness | Im Sport ist Fairness wichtiger als der Sieg. | Sporda fair play zaferden daha önemlidir.
 x1552 | die Hilfsbereitschaft | Nach dem Unfall war die Hilfsbereitschaft der Nachbarn groß. | Kazadan sonra komşuların yardımseverliği büyüktü.
-x1553 | die Zivilcourage | Mit Zivilcourage hat sie dem Opfer geholfen. || Sie hat Zivilcourage gezeigt und dem Opfer geholfen. | Medeni cesaret gösterip mağdura yardım etti.
+x1553 | die Zivilcourage | Mit Zivilcourage hat sie dem Opfer geholfen. || Sie hat Zivilcourage gezeigt und dem Opfer geholfen. | Medeni cesaretiyle mağdura yardım etti.
 x1547 | die Toleranz | Toleranz bedeutet, andere Meinungen zu respektieren. || Toleranz heißt, andere Meinungen zu respektieren. || Toleranz bedeutet, dass man andere Meinungen respektiert. | Hoşgörü, başka fikirlere saygı göstermek demektir.
 n0596 | die Karriere | Sie hat für ihre Karriere viele Jahre im Ausland gearbeitet. || Er hat für seine Karriere viele Jahre im Ausland gearbeitet. | Kariyeri için yıllarca yurt dışında çalıştı.
 n0297 | die Entscheidung | Die Entscheidung ist mir nicht leichtgefallen. || Diese Entscheidung ist mir nicht leichtgefallen. || Diese Entscheidung war für mich nicht leicht. | Bu karar bana kolay gelmedi.
@@ -3730,3 +3730,10 @@ w0154 | extrem | Er fährt extrem schnell Auto. || Er fährt extrem schnell. | A
 w0459 | ständig | Mein Bruder kommt ständig zu spät. | Erkek kardeşim sürekli geç kalıyor.
 w0459 | ständig | Das Telefon klingelt ständig. | Telefon sürekli çalıyor.
 n1300 | die Verbindung | Ich habe hier keine Verbindung zum Internet. || Ich habe hier keine Internetverbindung. | Burada internet bağlantım yok.
+w0522 | vor allem | Ich lerne jeden Tag Deutsch, vor allem neue Wörter. | Her gün Almanca çalışıyorum, özellikle yeni kelimeleri.
+w0522 | vor allem | Vor allem im Winter ist es in Norddeutschland sehr kalt. | Özellikle kışın Kuzey Almanya'da hava çok soğuk.
+w0522 | vor allem | Die Stadt ist schön, vor allem die Altstadt gefällt mir. | Şehir güzel, özellikle eski şehir hoşuma gidiyor.
+n0325 | der Experte | Der Experte warnt vor falschen Nachrichten im Internet. | Uzman internetteki yalan haberlere karşı uyarıyor.
+n0325 | der Experte | Für dieses Problem brauchen wir einen Experten. | Bu sorun için bir uzmana ihtiyacımız var.
+w0599 | eingespannt sein | Im Moment bin ich beruflich sehr eingespannt und habe wenig Freizeit. | Şu sıralar işim yoğun ve boş zamanım az.
+w0599 | eingespannt sein | Wenn du so eingespannt bist, können wir das Treffen verschieben. | Bu kadar yoğunsan buluşmayı erteleyebiliriz.

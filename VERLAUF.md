@@ -784,3 +784,11 @@ Son incelenen log satırı: 2026-12-31 22:45:08
 - Yeniden notlama (6.12'den beri 1046 cevap): 72 yanlış → "tekrar dene", 10 yanlış → "yeniden yaz / edatını da yaz", 2 yanlış → doğru, 1 yanlış → küçük hata; 959 aynı. Testler: birim + 16 uçtan uca geçti; `sim_akis` birikme ölçütü değişiklikten önce de kırmızı (mola yüzünden kayıttaki tempo günde 48 cevap, yük 169).
 - Ayrıntı: CLAUDE.md "1.1.2027 hata denetimi", raporlar `arastirma/2027-01-01-hata-denetimi/`.
 Son incelenen log satırı: 2026-12-31 22:45:08 (değişmedi; bu not uygulama ve içerik değişikliği, 1.1 cevapları gece işine kalır).
+
+**2027-01-02 (gece işi, otomatik)**
+- Log 31.12 22:45:08 sonrası 74 satır (1.1 14:12–14:24, 5 tur). 29 düzeltme `daten/feedback.js`'te. Seçmeli yanlış: ständig ↔ immer (1); artikel: der Tempo → dem (mit + Dat), an der → die Tafel (Akk, yön), die Tat → der Tat / der Preis → die Preis, die Umgang.
+- Bilmiyorum: besitzen, vor allem, der Experte, eingespannt sein (her birine 2–3 yeni cümle + glossen). Yoklamada bekannt olup sonra yanlış: yok (wach doğru).
+- İtirazlar (öneri:falsch): Stress verursacht häufig (haklı, ` || ` eklendi), wer-Satz „Wer eine Wohnung sucht …“ (haklı, alternatif eklendi), Wg/2 Zimmer (haklı), Mit der Zivilcourage … er (doğru ama artikelsiz daha doğal), Danke für ihre Einladung (fazla cömert: deine olmalıydı, kaynağa eklenmedi).
+- `akt;ceviri`: x1553 Zivilcourage Türkçe: „Medeni cesaret gösterip mağdura yardım etti.“ → „Medeni cesaretiyle mağdura yardım etti.“; w0522 vor allem cümlesi doğru bulundu (değişiklik yok).
+- Yeni DW metni yok (en yenisi 80315317, Katzenliebe; günün içeriği yerine bilmiyorum kelimeleri işlendi).
+Son incelenen log satırı: 2027-01-01 14:24:37

@@ -5505,3 +5505,12 @@ Ich komme nicht auf den Namen des Films. | der Name = ad; der Film = film; nicht
 Ich habe hier keine Verbindung zum Internet. | hier = burada; das Internet = internet; keine = hiç (yok)
 Er besitzt ein kleines Haus am Meer. | das Haus = ev; das Meer = deniz; klein = küçük
 Wir besitzen kein Auto. | das Auto = araba; kein = hiç (yok)
+Meine Großeltern besitzen ein Grundstück auf dem Land. | die Großeltern = büyükanne ve büyükbaba; das Grundstück = arsa; das Land = kırsal
+Besitzen Sie ein Auto, oder fahren Sie mit dem Bus? | das Auto = araba; der Bus = otobüs; fahren = gitmek (araçla)
+Ich lerne jeden Tag Deutsch, vor allem neue Wörter. | jeden Tag = her gün; das Wort = kelime; neu = yeni
+Vor allem im Winter ist es in Norddeutschland sehr kalt. | der Winter = kış; Norddeutschland = Kuzey Almanya; kalt = soğuk
+Die Stadt ist schön, vor allem die Altstadt gefällt mir. | die Stadt = şehir; die Altstadt = eski şehir; gefallen = hoşuna gitmek
+Der Experte warnt vor falschen Nachrichten im Internet. | warnen vor = uyarmak; falsch = yanlış; die Nachricht = haber
+Für dieses Problem brauchen wir einen Experten. | das Problem = sorun; brauchen = ihtiyacı olmak
+Im Moment bin ich beruflich sehr eingespannt und habe wenig Freizeit. | der Moment = an; beruflich = işle ilgili; die Freizeit = boş zaman
+Wenn du so eingespannt bist, können wir das Treffen verschieben. | das Treffen = buluşma; verschieben = ertelemek; können = -ebilmek
