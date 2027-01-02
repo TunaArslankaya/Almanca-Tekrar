@@ -8694,3 +8694,20 @@
 2027-01-02 11:20:04;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
 2027-01-02 11:20:04;leech;n1354;die Wahrheit;gerçek;;takiliyor;;günler:2026-10-09,2026-11-23,2027-01-02
 2027-01-02 11:20:09;art;n1000:art;das Risiko;Ich nehme keinen Kredit auf. ___ Risiko ist mir zu hoch. [Akk];Das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:10.5 | hâl:Akk | sek:4
+2027-01-02 11:20:27;abr;v400:abr;nutzen;kullanmak, yararlanmak | Viele Studenten _____ das Semesterticket auch am Wochenende für Ausflüge.;verwenden;fast;nutzen (Akk);basamak:B2 | bicim:yaz | not:m2 | R:0.75 | S:9.2 | eş anlamlı: „verwenden“ yazdın | sek:16 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:20:27;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:3 | küçük:4 | yanlış:5 | puan:73 | dk:2 | yeni:0 | seviye+:0 | tekrar:9 | ipucusuz:1 | gram:1/1
+2027-01-02 11:20:33;art;n0067:art;die Art;Mir gefällt ___ ruhige Art meiner neuen Kollegin. [Nom/Akk];die;richtig;die;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:25.8 | hâl:Nom/Akk | sek:5
+2027-01-02 11:20:41;wort;n0371:wort;die Flucht;kaçış | Wer auf … _____ ist und in einem anderen Land bleiben will, muss dort Asyl beantragen.;Flucht;fast;die Flucht;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.75 | S:11.3 | artikel eksik | sek:5 | ipucu:2 | ipucu-tür:decumle
+2027-01-02 11:20:50;nsatz;w0493:nsatz;unbedingt;Verkauft wird auf einem Markt: Das ist nicht _____ ein Ort wie ein Marktplatz.;unbedingt;richtig;unbedingt;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:43.6 | zor | sek:8 | ipucu:1
+2027-01-02 11:20:53;art;n0469:art;die Gewalt;mit ___ Gewalt [Dat];der;richtig;der;basamak:A | bicim:artOb | not:a3 | R:0.88 | S:9.8 | hâl:Dat | sek:3
+2027-01-02 11:20:56;nsatz;n0102:nsatz;der Autor;Doch dann wurden gegen den kanadisch-haitianischen _____ plötzlich Betrugsvorwürfe erhoben.;Autor;richtig;Autor;basamak:B3 | bicim:bos | not:m4 | R:0.90 | S:20.7 | sek:3 | ipucu:1
+2027-01-02 11:21:03;gram;g:praep-verben:62;praep-verben/kontrast;Morgen kommt meine Schwester. Ich freue mich schon ___ ihren Besuch.;auf;richtig;auf;tur:akis | tür:wahl | z:1 | sek:6
+2027-01-02 11:21:11;wort;x1576:wort;der Bundestag;Federal Meclis;die Budestag;fast;der Bundestag;basamak:B2 | bicim:yaz | not:m3,a1 | R:0.75 | S:8.7 | kurtarma | kısmi | yazım, artikel die → der | sek:4 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:21:24;nsatz;w0012:nsatz;allgemein;Wir haben nur über _____ Probleme gesprochen.;allgemein;fast;allgemeine;basamak:B3 | bicim:bos | not:m2 | R:0.75 | S:7.6 | zor | çekim | sek:10 | ipucu:1
+2027-01-02 11:22:02;nsatz;n0111:nsatz;der Balkon;Oda küçük ama parka bakan bir balkonu var.;Das Zimmer ist zwar klein aber es hat ;falsch;Das Zimmer ist klein, aber es hat einen Balkon mit Blick auf den Park.;basamak:B4 | bicim:cumle | not:m1 | R:0.89 | S:118.0 | düzeltme:geç | artikel/çekim, edat, eksik kelime, fazla kelime, hedef kelime | sek:31 | ipucu:2
+2027-01-02 11:22:15;wort;x1560:wort;das Bedürfnis;ihtiyaç | Jeder Mensch hat … _____ nach Sicherheit.;die Sicherheit;falsch;das Bedürfnis;basamak:B2 | bicim:yaz | not:m1 | R:0.89 | S:0.2 | düzeltti | kelime yanlış | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2027-01-02 11:23:06;nsatz;w0448:nsatz;sonnig;Balkonlu, güneş alan bir daire arıyoruz.;Wir suchen eine Wohnung, die Balkon hat und hell ist.;richtig;Wir suchen eine sonnige Wohnung mit Balkon.;basamak:B4 | bicim:cumle | not:m3 | R:0.89 | S:143.7 | sek:33 | ipucu:2 | öneri:falsch
+2027-01-02 11:23:13;wort;n0300:wort;die Entwicklung;gelişme | … _____ der Technik geht sehr schnell.;die Entwicklung;richtig;die Entwicklung;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.75 | S:7.6 | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:23:13;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:3 | yanlış:2 | puan:116 | dk:3 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:3 | gram:1/1
+2027-01-02 11:23:16;art;n1255:art;der Typ;Typ;der;richtig;der Typ;basamak:A | bicim:artikel | not:a3 | R:0.62 | S:2.2 | sek:2
+2027-01-02 11:23:22;nsatz;n0825:nsatz;der Mut;Gleichzeitig fordert Penfrat stärkere Regulierungen und mehr politischen _____.;Mut;richtig;Mut;basamak:B3 | bicim:bos | not:m4 | R:0.75 | S:8.3 | zor | sek:5 | ipucu:1
