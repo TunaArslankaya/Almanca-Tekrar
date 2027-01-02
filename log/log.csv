@@ -8646,3 +8646,8 @@
 2027-01-01 14:23:49;prod;w0500:prod;unterschiedlich;farklı, çeşitli | Der Dialekt kann von Dorf zu Dorf schon etwas _____ sein.;unterschiedlich;richtig;unterschiedlich;basamak:B2 | bicim:yaz | not:m4 | R:0.71 | S:1.3 | sek:5 | ipucu:2 | ipucu-tür:decumle
 2027-01-01 14:24:37;nsatz;n0051:nsatz;die Anzeige;Burada park edemezsiniz, yoksa hakkınızda tutanak tutulur.;Hier Sie dürfen hier nicht parken, sonst bekommen Sie eine Anzeige;fast;Hier dürfen Sie nicht parken, sonst bekommen Sie eine Anzeige.;basamak:B4 | bicim:cumle | not:m3 | R:0.89 | S:88.8 | yardım:ilk,banka | fazla kelime | sek:40 | ipucu:0
 2027-01-01 14:24:37;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:8 | küçük:2 | yanlış:2 | puan:100 | dk:3 | yeni:0 | seviye+:4 | tekrar:11 | ipucusuz:6 | gram:0/1
+2027-01-02 11:05:27;prod;w0599:prod;eingespannt sein;çok meşgul olmak (iş yüzünden);eingespannt sein;richtig;eingespannt sein;basamak:B2 | bicim:yaz | not:m4 | R:0.99 | S:11.7 | ısınma | sek:4 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:05:41;abr;v497:abr;stecken;sokmak, takmak;ka;falsch;stecken (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.2 | ısınma | düzeltti | sek:10 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:05:48;wort;n1193:wort;die Tat;eylem, suç;die a;falsch;die Tat;basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.2 | ısınma | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:06:26;wort;n0165:wort;der Beweis;kanıt;die ;falsch;der Beweis;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:35 | ipucu:2
+2027-01-02 11:06:30;yeni;n0165;der Beweis;tanıtım;;neu;kanıt;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
