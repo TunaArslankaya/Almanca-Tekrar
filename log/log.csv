@@ -8711,3 +8711,11 @@
 2027-01-02 11:23:13;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:7 | küçük:3 | yanlış:2 | puan:116 | dk:3 | yeni:0 | seviye+:2 | tekrar:11 | ipucusuz:3 | gram:1/1
 2027-01-02 11:23:16;art;n1255:art;der Typ;Typ;der;richtig;der Typ;basamak:A | bicim:artikel | not:a3 | R:0.62 | S:2.2 | sek:2
 2027-01-02 11:23:22;nsatz;n0825:nsatz;der Mut;Gleichzeitig fordert Penfrat stärkere Regulierungen und mehr politischen _____.;Mut;richtig;Mut;basamak:B3 | bicim:bos | not:m4 | R:0.75 | S:8.3 | zor | sek:5 | ipucu:1
+2027-01-02 11:23:58;nsatz;n0994:nsatz;das Rezept;Bu ağrı kesiciler sadece reçeteyle alınabiliyor.;Diese Schmerztablette können nur mit Rezept nehmen. ;falsch;Diese Schmerztabletten gibt es nur auf Rezept.;basamak:B4 | bicim:cumle | not:m1 | R:0.88 | S:19.7 | düzeltme:geç | farklı cümle | sek:28 | ipucu:2
+2027-01-02 11:24:04;art;n1375:art;der Wetterbericht;___ Wetterbericht war falsch: Statt Sonne hatten wir den ganzen Tag Regen. [Nom];das;falsch;Der;basamak:A | bicim:artOb | not:a1 | R:0.62 | S:0.2 | hâl:Nom | artikel das → der | sek:3
+2027-01-02 11:24:07;art;n1375;der Wetterbericht;kural kartı;;neu;der Wetterbericht;bicim:kuralKart | kural:son parça: Bericht | örnek:n0148 | kanca | sek:3
+2027-01-02 11:24:31;prod;w0624:prod;nicht nur … sondern auch;sadece … değil, … de;nicht sondern auch ;falsch;nicht nur … sondern auch;basamak:B2 | bicim:yaz | not:m1 | R:0.88 | S:2.1 | düzeltti | eksik kelime | sek:17 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:24:36;prod;w0041:prod;außer;hariç, -den başka (+ D) | _____ Lisa hat sich niemand um die Stelle beworben.;Außer;richtig;außer;basamak:B2 | bicim:yaz | not:m4 | R:0.88 | S:5.8 | sek:4 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:24:46;gram;g:passiv:78;passiv/zustand;Entschuldigung, ist dieser Platz besetzt?;ist;falsch;Entschuldigung, ist dieser Platz besetzt?;tur:akis | tür:fehler | z:1 | cümle doğruydu | sek:6
+2027-01-02 11:24:58;akt;ceviri:v428;regeln;düzenlemek, halletmek | Wir müssen die Sache bald _____.;Wir müssen die Sache bald regeln.;kotu;;bicim:yaz | ipucu-tür:trcumle
+2027-01-02 11:25:01;abr;v428:abr;regeln;düzenlemek, halletmek | Wir müssen die Sache bald _____.;entlangen;falsch;regeln (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.9 | kurtarma | düzeltti | sek:8 | ipucu:2 | ipucu-tür:trcumle
