@@ -8669,3 +8669,28 @@
 2027-01-02 11:16:32;art;n0874:art;die Ordnung;Ordnung;die;richtig;die Ordnung;basamak:A | bicim:artikel | not:a3 | R:0.76 | S:18.5 | sek:1
 2027-01-02 11:16:40;wort;n1058:wort;die Schuld;suç, kabahat;der Tat;falsch;die Schuld;basamak:B2 | bicim:yaz | not:m1 | R:0.73 | S:0.5 | düzeltti | kelime yanlış | sek:6 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2027-01-02 11:16:40;leech;n1058;die Schuld;suç, kabahat;;takiliyor;;günler:2026-12-16,2026-12-22,2027-01-02
+2027-01-02 11:16:53;gram;g:praep-verben:19;praep-verben/kasus;Wir arbeiten gerade ___ neuen Projekt.;an einen;falsch;an einem;tur:akis | tür:wahl | z:1 | sek:6
+2027-01-02 11:17:05;satz;v366:satz;leiden unter;Viele Menschen _____ unter der Hitze.;a;falsch;leiden;basamak:B2 | bicim:bos | not:m1 | R:0.43 | S:0.1 | düzeltti | sek:8 | ipucu:1 | ipucu-düğme:açmadı | bilmiyorum
+2027-01-02 11:17:08;akt;hatirlat:v063;sich aufregen über;hatırlatma kartı;;gosterildi;(bir şeye) sinirlenmek, heyecanlanmak;kaynak:kurtarma | R:0.73 | sek:3
+2027-01-02 11:17:16;wort;n1160:wort;die Studie;araştırma, çalışma | In … neu… _____ hören die Teilnehmer ein Konzert.;die Studie;richtig;die Studie;basamak:B2 | bicim:yaz | not:m3,a3 | R:0.74 | S:4.7 | kurtarma | sek:7 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:17:23;prod;w0621:prod;zur Seite gehen;kenara çekilmek;zur Seite gehen;richtig;zur Seite gehen;basamak:B2 | bicim:yaz | not:m3 | R:0.95 | S:2.3 | sek:7 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:17:35;wort;n0325:wort;der Experte;uzman;der Expert;fast;der Experte;basamak:B2 | bicim:yaz | not:m2,a3 | R:0.94 | S:2.4 | çekim | sek:9 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:17:46;abr;v586:abr;verlangen;talep etmek | Jeden Tag Überstunden? Das können Sie nicht _____.;möchten;falsch;verlangen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.74 | S:0.8 | düzeltti | sek:8 | ipucu:2 | ipucu-tür:trcumle
+2027-01-02 11:17:46;leech;v586;verlangen;talep etmek;;takiliyor;;günler:2026-12-07,2026-12-10,2027-01-02
+2027-01-02 11:17:59;nsatz;w0138:nsatz;entlang;Jeden Morgen jogge ich die Weser _____ bis zur Uni.;entlang;richtig;entlang;basamak:B3 | bicim:bos | not:m3 | R:0.91 | S:52.0 | sek:13 | ipucu:1
+2027-01-02 11:17:59;tur;akis;Çalış;;;bitti;;cevap:12 | doğru:6 | küçük:1 | yanlış:5 | puan:83 | dk:2 | yeni:0 | seviye+:2 | tekrar:10 | ipucusuz:3 | gram:0/1
+2027-01-02 11:18:08;art;n0596:art;die Karriere;Gute Kontakte können bei ___ Karriere sehr helfen. [Dat];die;fast;der;basamak:A | bicim:artOb | not:a3 | R:0.91 | S:225.6 | hâl:Dat | hâl | sek:5
+2027-01-02 11:18:30;nsatz;w0166:nsatz;finanziell;Etwa 70 Prozent der 1700 Befragten geben an, dass die _____ Situation in ihrer Gemeinde schlecht oder sehr schlecht ist.;die;falsch;finanzielle;basamak:B3 | bicim:bos | not:m1 | R:0.74 | S:0.7 | zor | düzeltti | farklı | sek:17 | ipucu:1
+2027-01-02 11:18:37;abr;v451:abr;schießen;"ateş etmek; şut çekmek";scheißen;fast;schießen;basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:3dk | kısmi | yazım | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:19:11;akt;ceviri:v413;pflegen;Babasına üç yıl boyunca baktı.;Er hat seinen Vater drei Jahre lang gepflegt.;kotu;;bicim:cumle
+2027-01-02 11:19:12;satz;v413:satz;pflegen;Babasına üç yıl boyunca baktı.;Er hat 3 Jahr seinem Vater gekümmert.;falsch;Er hat seinen Vater drei Jahre lang gepflegt.;basamak:B4 | bicim:cumle | not:m1 | R:0.91 | S:3.6 | zor | düzeltme:geç | artikel/çekim, kelime sırası, eksik kelime, yanlış kelime, hedef kelime | sek:26 | ipucu:2
+2027-01-02 11:19:20;prod;w0265:prod;jedes Mal;her seferinde;jedes mal;fast;jedes Mal;basamak:B2 | bicim:yaz | not:m3 | R:0.00 | S:2.3 | ilk:4dk | kısmi | yazım, groß/klein | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
+2027-01-02 11:19:31;gram;g:passiv:19;passiv/modal;Im Unterricht darf das Handy nicht ___ ___. (benutzen · Passiv);"benutzt ; werden";richtig;"benutzt ; werden";tur:akis | tür:luecke | z:2 | ghost:0 | sek:11
+2027-01-02 11:19:42;nsatz;w0119:nsatz;eher;Michael sieht gerne Serien, ich mag _____ Krimis.;lieber;falsch;eher;basamak:B2 | bicim:bos | not:m1 | R:0.52 | S:0.3 | düzeltti | farklı | sek:7 | ipucu:1 | ipucu-düğme:açmadı
+2027-01-02 11:19:50;abr;v129:abr;besorgen;temin etmek, alıp getirmek | Soll ich die Eintrittskarten _____?;kaufen;falsch;besorgen (Akk);basamak:B2 | bicim:yaz | not:m1 | R:0.75 | S:0.3 | kurtarma | düzeltti | sek:5 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:trcumle
+2027-01-02 11:19:50;leech;v129;besorgen;temin etmek, alıp getirmek;;takiliyor;;günler:2026-12-13,2026-12-28,2027-01-02
+2027-01-02 11:19:54;prod;w0522:prod;vor allem;özellikle, her şeyden önce;vor allem;richtig;vor allem;basamak:B2 | bicim:yaz | not:m4 | R:0.91 | S:1.6 | sek:3 | ipucu:2 | ipucu-tür:tr
+2027-01-02 11:20:04;nsatz;n1354:nsatz;die Wahrheit;In der Zeitung stand nicht die ganze _____ über den Unfall.;Wahr;falsch;Wahrheit;basamak:B3 | bicim:bos | not:m1 | R:0.91 | S:3.1 | düzeltti | farklı | sek:7 | ipucu:1
+2027-01-02 11:20:04;dikkat;;;;;cok-yanlis;;son8 yanlış:5 hızlı/boş:0
+2027-01-02 11:20:04;leech;n1354;die Wahrheit;gerçek;;takiliyor;;günler:2026-10-09,2026-11-23,2027-01-02
+2027-01-02 11:20:09;art;n1000:art;das Risiko;Ich nehme keinen Kredit auf. ___ Risiko ist mir zu hoch. [Akk];Das;richtig;das;basamak:A | bicim:artOb | not:a3 | R:0.89 | S:10.5 | hâl:Akk | sek:4
