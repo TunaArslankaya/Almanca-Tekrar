@@ -8651,3 +8651,4 @@
 2027-01-02 11:05:48;wort;n1193:wort;die Tat;eylem, suç;die a;falsch;die Tat;basamak:B2 | bicim:yaz | not:m1 | R:0.95 | S:0.2 | ısınma | düzeltti | kelime yanlış | sek:4 | ipucu:2 | ipucu-düğme:açmadı | ipucu-tür:tr
 2027-01-02 11:06:26;wort;n0165:wort;der Beweis;kanıt;die ;falsch;der Beweis;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | kelime yanlış | sek:35 | ipucu:2
 2027-01-02 11:06:30;yeni;n0165;der Beweis;tanıtım;;neu;kanıt;basamak:B0 | bicim:tanit | not:- | parti | yoklama | sek:4
+2027-01-02 11:13:32;abr;v451:abr;schießen;"ateş etmek; şut çekmek";a;falsch;schießen;basamak:B2 | bicim:yoklama | not:- | R:- | S:- | yoklama | sek:2 | ipucu:2 | bilmiyorum
